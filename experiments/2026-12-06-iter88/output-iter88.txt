@@ -1,0 +1,11 @@
+double pendulum | expected ['E'] | found ['E']
+bead on rotating hoop | expected ['E'] | found ['E']
+spherical pendulum | expected ['E', 'p_ph'] | found ['E', 'p_ph']
+central, spherical coordinates | expected ['E', 'p_ph'] | found ['E', 'p_ph']
+two-body, CM and relative | expected ['E', 'p_X'] | found ['E', 'p_X']
+generalised-coordinate cases: recall 8/8; unexpected 0
+controls: 8 broken; still reported 0
+isotropic potential: expected True, found True
+coupling k x y: expected False, found False
+Landau gauge with central trap: expected True, found True
+Cartesian: 3/3; controls: 0 of 2 still reported
