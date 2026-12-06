@@ -67,6 +67,8 @@ search space, null, evidence budget, tries, best result, verdict.
 | 056 | H3 | explore | fraction-matched null on 47 targets (22 precise ratios + 25 pairwise forms) | 4 leaves | integer- and fraction-matched | matched | 47 | nominal hits plain 6, integer 5, fraction 3 (chance ~2.4); 39/5 artefact removed | prediction confirmed |
 | 057 | H3 | explore | look-elsewhere of the Koide relation within a six-member family | 200,000 random lepton-like triples, fractions q <= 9 | random triples | log-uniform masses | 200,000 | chance share 0.19% (tol 9.2e-6), 0.58% (tol 3e-5) | family and tolerance chosen knowing the answer; a bound, not a test |
 | 058 | H3 | explore | Koide-type Q for four quark triples | registered 2/3, 3 sigma, 2014 PDG values, mixed schemes | random triples within a factor F of the central masses | log-uniform | 4 | uct, dsb, scb far from 2/3 (14 to 127 sigma); cbt 0.6696 +- 0.0011, 2.7 sigma; chance of passing 1.3-2.7%, four triples tested | not evidence; registered power definition was wrong and is replaced openly |
+| 059 | control | explore | Kepler's third law from planetary data | shapes over a (<= 5 leaves, 87,964), scale fit; Neptune held out | monotone matched, 300 | n/a | 87,964 | n^(3/2), 0.10%, p = 0.0033; Neptune 0.06% | pass, meaningful |
+| 060 | control | explore | Moseley's law from K-alpha energies (values recalled, unsourced) | shapes over Z = 12..30 (91,234) | monotone matched, 300 | n/a | 91,234 | winner 4 + n^3/(n+3), 0.19% max deviation; (Z-1)^2 gives 1.03% | gate passed but winner is an interpolant: gate design failure |
 
 Sources: `experiments/2026-12-06-baseline/` and
 `experiments/2026-12-06-directions/` (numbers are copied from the output files

@@ -29,3 +29,13 @@ def test_junk_is_not_flagged():
     rng = np.random.default_rng(1)
     y = np.exp(rng.uniform(0, 3, size=6))
     assert fit.search(sp, y, n_null=100).p_chance > 0.05
+
+
+def test_kepler_third_law_is_recovered_from_planetary_data():
+    import numpy as np
+    from seed import fit
+    a = np.array([0.387, 0.723, 1.000, 1.524, 5.203, 9.537, 19.19])
+    T = np.array([0.241, 0.615, 1.000, 1.881, 11.86, 29.46, 84.01])
+    sp = fit.build(a, leaves=("n", 1, 2, 3, 4), max_leaves=4)
+    res = fit.search(sp, T, "scale", n_null=50, null="matched")
+    assert fit.same_shape(sp, res.row, a ** 1.5)
