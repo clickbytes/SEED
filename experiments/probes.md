@@ -47,6 +47,8 @@ search space, null, evidence budget, tries, best result, verdict.
 | 036 | ATLAS | explore | subshell order from n + alpha*l | alpha scan on [0, 2], 2001 points | n/a | n/a | 2001 | exact Madelung order for alpha in (2/3, 1) | order is a one-parameter family; explanatory, not predictive |
 | 037 | ATLAS | explore | Woods-Saxon closures, A = 208, relative gap | C scanned 0..40 (41 points), literature V0, r0, a | n/a | n/a | 41 | no exact set; best 6 of 7 at C = 33 (28 missing) | fail |
 | 038 | H1 | explore | exponent null with matched count | 3,000 random dimensional monomials | registry subsets | random | 1 | corpus 98.5%/72% vs null 93.8%/40% (integer-or-half / +-1) | small excess; +-1 residue unexplained |
+| 039 | ATLAS | explore | first-ionisation-energy drops, Z = 1..36, from the filling operator | no parameters; rule fixed before the run | random drops, same rate, 20,000 | n/a | 35 | 26/35 (74%), baseline 52% (95th pct 66%); post hoc variant 86% | fail the 85% gate; above chance; IE values from memory, unverified |
+| 040 | ATLAS | explore | Woods-Saxon, 3 scanned parameters | r0 x a x C = 189 points, relative gap 3 x median | n/a | n/a | 189 | no exact set; best six of seven (28 missing) | fail |
 
 Sources: `experiments/2026-12-06-baseline/` and
 `experiments/2026-12-06-directions/` (numbers are copied from the output files

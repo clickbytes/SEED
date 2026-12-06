@@ -1,0 +1,19 @@
+
+==============================================================================
+5R1 - ionisation-energy drops predicted by the filling operator (no parameters)
+==============================================================================
+transitions: 35; actual drops: 12; predicted drops: 15
+accuracy 26/35 = 74%; true drops found 9, missed 3, false drops 6
+  Z  1 ->  2   H -> He  actual drop False, predicted drop True
+  Z  3 ->  4  Li -> Be  actual drop False, predicted drop True
+  Z 11 -> 12  Na -> Mg  actual drop False, predicted drop True
+  Z 19 -> 20   K -> Ca  actual drop False, predicted drop True
+  Z 20 -> 21  Ca -> Sc  actual drop False, predicted drop True
+  Z 22 -> 23  Ti -> V   actual drop True, predicted drop False
+  Z 25 -> 26  Mn -> Fe  actual drop False, predicted drop True
+  Z 26 -> 27  Fe -> Co  actual drop True, predicted drop False
+  Z 27 -> 28  Co -> Ni  actual drop True, predicted drop False
+baseline (random drops, same rate 43%): mean accuracy 52%, 95th percentile 66%
+5R1 FAIL
+
+POST HOC variant (pairing counts only in subshells with g > 1; chosen after seeing the errors): accuracy 30/35 = 86%. Not an independent test.
