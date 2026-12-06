@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.18 (2026-12-07, iterations 108-111)
+- Documentation consolidation (108); history ledger of iterations 1-108 with 22 error events (109, `docs/history/`); its analysis (110); `docs/lessons.md` and methodology rule 16 (111). No new physics claim.
+
 ## v0.17 (2026-12-07, iteration 107)
 - CUDA numerology meter and F003 extended to 6 leaves (iteration 107). `meter.make_nulls` factored out of `calibrate`.
 

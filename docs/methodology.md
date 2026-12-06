@@ -46,6 +46,10 @@ this repository currently supports a level II or III claim.
     never as physical fact.
 15. Separate empirical results from analytic results, demonstrations and
     hypotheses.
+16. A claim that a result is real needs one step with outside information
+    before it enters `findings/`: a null built before the run, data the
+    project did not write, or a held-out source. Rereading the run's own
+    output is necessary and not sufficient (`lessons.md`, iterations 109-111).
 
 ## Data hygiene
 
