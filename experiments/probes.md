@@ -99,6 +99,7 @@ search space, null, evidence budget, tries, best result, verdict.
 | 088 | baseline | confirm | robustness of the physics-vs-other determinacy contrast | frozen split, laws only, strata by number of quantities and by rank | hypergeometric | n/a | 197 | train 64%, held-out 57%, laws-only 60% vs 22%; p = 1.4e-05; physics higher in every quantity stratum; mean rank 2.26 vs 1.61 at equal mean quantities | holds; mechanism is shared dimensions outside physics; promoted to findings/F001 |
 | 089 | baseline | explore | vocabulary null for the unit-fixed share (F001) | random symbol sets, same sizes, from each corpus's own vocabulary, 20 draws per law | vocabulary shuffle | n/a | 3,940 | physics real 61.4% vs random 60.2% (among sets with a group); other 19.4% vs 40.4% | the 61% is a property of the vocabulary, not of laws; F001 narrowed |
 | 090 | baseline | explore | constants-as-quantities confound of F001 | constants set to 1 per law; laws without constants | none | n/a | 197 | share unchanged (61.4%); laws without constants 68% fixed | confound ruled out |
+| 091 | baseline | confirm | the 100 Feynman equations with assigned dimensions: homogeneity check and mutation control | gate: at least 95 of 100 homogeneous | one random reassignment per equation, 20 rounds | n/a | 100 | 100/100 homogeneous; 4/2000 mutated assignments pass | pass; assignments are mine (units tarball unreachable) |
 Sources: `experiments/2026-12-06-baseline/` and
 `experiments/2026-12-06-directions/` (numbers are copied from the output files
 there, which are the record).
