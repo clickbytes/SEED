@@ -3,13 +3,18 @@ import json, time, warnings
 from collections import Counter
 import numpy as np, sympy as sp
 warnings.filterwarnings("ignore")
+
+FUNCS = {"sin", "cos", "tan", "exp", "log", "sqrt", "ln", "sinh", "cosh", "tanh", "asin", "acos", "atan", "Abs", "Derivative", "Integral", "Subs", "Function", "Symbol"}
+def safe_sympify(text):
+    import re as _re
+    ids = set(_re.findall(r"[A-Za-z][A-Za-z0-9_]*", text)) - FUNCS
+    loc = {n: sp.Symbol(n, positive=True) for n in ids}
+    return sp.sympify(text, locals=loc)
 rows = json.load(open("equations-wikipedia.json", encoding="utf-8"))
 eqs = []
 for r in rows:
     try:
-        names = {n for n in sp.sympify(r["rhs"]).free_symbols} | {n for n in sp.sympify(r["lhs"]).free_symbols}
-        loc = {str(n): sp.Symbol(str(n), positive=True) for n in names}
-        rhs = sp.sympify(r["rhs"], locals=loc); lhs = sp.sympify(r["lhs"], locals=loc)
+        rhs = safe_sympify(r["rhs"]); lhs = safe_sympify(r["lhs"])
     except Exception:
         continue
     if rhs.has(sp.Function) or rhs.atoms(sp.Derivative) or rhs.atoms(sp.Integral) or rhs.atoms(sp.Subs):

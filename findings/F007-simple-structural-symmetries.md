@@ -20,6 +20,10 @@ Iteration 74, own 166-equation corpus (registry dimensions): exchange symmetry 7
 - Dimension assignments are mine; the corpora are textbook-family; the properties themselves are well known to physicists (symmetric forces, proportionalities, inverse-square laws). The measured part is how much of the corpus has them.
 - These are symmetries of formulas, not of Lagrangians: no conservation law, no continuous symmetry, no equations of motion are involved (layer 3b is still open).
 
+## External check (iterations 91 and 94)
+
+Power law in some variable on 66 equations parsed from Wikipedia lists: 52 against null 48.3 [44, 53] (97.5th percentile 53): **not above** the null. Exchange symmetry and scaling beyond units need dimensions, which the external tables did not provide (2 of 66 equations annotated). F007 is **not confirmed** on external data. (The first run of this check said the gate was met because of a parser bug; retracted.)
+
 ## What would withdraw it
 
 A second independent corpus with no excess over the same nulls.

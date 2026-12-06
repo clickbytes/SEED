@@ -1,0 +1,10 @@
+
+W1 (58, iteration 91 rules): 86 equations after loader filters; annotated (every symbol in the external map): 2
+   homogeneous: 1 of 2 (50%); gate >= 90%: False
+     fail: ('tau_C', 'C*R', 'lhs differs')
+
+W2 (widened): 94 equations after loader filters; annotated (every symbol in the external map): 2
+   homogeneous: 1 of 2 (50%); gate >= 90%: False
+     fail: ('tau_C', 'C*R', 'lhs differs')
+
+map: 114 symbols; conflicts dropped 29
