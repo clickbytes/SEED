@@ -131,6 +131,31 @@ class Calibration:
         return min((s.p_chance for s in self.sizes), default=1.0)
 
 
+def make_nulls(target: float, n_null: int = 4000, seed: int = 20261206, spread: float = 0.2,
+               match_integer: bool = False, match_rational: bool = False) -> list[float]:
+    """The random comparison numbers of ``calibrate`` (factored out in iteration 107; behaviour unchanged)."""
+    rng = random.Random(seed)
+    nulls = [target * math.exp(rng.uniform(-spread, spread)) for _ in range(n_null)]
+    nearest = round(target)
+    if match_integer and nearest >= 1 and abs(target - nearest) < NEAR_INTEGER:
+        offset = target - nearest               # absolute distance from the integer, kept in the nulls
+        nulls = []
+        for _ in range(n_null):
+            k = max(1, round(nearest * math.exp(rng.uniform(-spread, spread))))
+            nulls.append(k + offset)
+    if match_rational:
+        for q in range(1, MAX_Q + 1):
+            p_num = round(target * q)
+            if p_num >= 1 and abs(target - p_num / q) < NEAR_RATIONAL:
+                offset = target - p_num / q
+                nulls = []
+                for _ in range(n_null):
+                    x = target * math.exp(rng.uniform(-spread, spread))
+                    nulls.append(max(1, round(x * q)) / q + offset)
+                break
+    return nulls
+
+
 def calibrate(
     target: float,
     rel_uncertainty: float,
@@ -150,27 +175,9 @@ def calibrate(
     this option used a relative 5% criterion that every target above ~20
     satisfied; erratum in iteration 11.
     """
-    rng = random.Random(seed)
     cal = Calibration(target, rel_uncertainty)
     lo, hi = target * math.exp(-WINDOW), target * math.exp(WINDOW)
-    nulls = [target * math.exp(rng.uniform(-spread, spread)) for _ in range(n_null)]
-    nearest = round(target)
-    if match_integer and nearest >= 1 and abs(target - nearest) < NEAR_INTEGER:
-        offset = target - nearest               # absolute distance from the integer, kept in the nulls
-        nulls = []
-        for _ in range(n_null):
-            k = max(1, round(nearest * math.exp(rng.uniform(-spread, spread))))
-            nulls.append(k + offset)
-    if match_rational:
-        for q in range(1, MAX_Q + 1):
-            p_num = round(target * q)
-            if p_num >= 1 and abs(target - p_num / q) < NEAR_RATIONAL:
-                offset = target - p_num / q
-                nulls = []
-                for _ in range(n_null):
-                    x = target * math.exp(rng.uniform(-spread, spread))
-                    nulls.append(max(1, round(x * q)) / q + offset)
-                break
+    nulls = make_nulls(target, n_null, seed, spread, match_integer, match_rational)
     pool: list[tuple[float, str]] = []
     null_p: list[list[float]] = []
     max_leaves = max(levels)

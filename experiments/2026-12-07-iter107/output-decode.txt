@@ -1,0 +1,4 @@
+proton mag. mom. to nuclear magneton ratio: not decoded
+1/alpha / mu_p/mu_N: value 49.0667703128, best 6-leaf error 9.19e-11 (0.28 sigma); formula: ((6+(6^(e/(4^5))))^2)  -> 49.066770308262
+mu_p/mu_N / m_n/m_p: not decoded
+(mu_p/mu_N)^2: value 7.7999962904, best 6-leaf error 4.99e-11 (0.09 sigma); formula: (8-((2^((2/9)^7))/5))  -> 7.799996290017

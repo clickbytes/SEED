@@ -8,3 +8,10 @@ build/
 dist/
 out/
 .DS_Store
+
+# compiled CUDA programs and binary exchange files (iteration 107)
+*.exe
+*.exp
+*.lib
+experiments/**/in-*.bin
+experiments/**/out-*.bin

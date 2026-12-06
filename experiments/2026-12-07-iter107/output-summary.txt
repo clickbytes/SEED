@@ -1,0 +1,5 @@
+K=5: targets with u <= 1.5e-10: 6; chance expectation of 3-sigma matches 0.00; nearest formula 484.0 sigma away; within 3 sigma: 0
+K=6: targets with u <= 1.5e-10: 6; chance expectation of 3-sigma matches 0.04; nearest formula 25.0 sigma away; within 3 sigma: 0
+within 3 sigma, all 50: K=5 11  K=6 31
+corrected p < 0.01 among 6-leaf 3-sigma matches: [('(mu_p/mu_N)^2', 0.003)]
+all corrected p < 0.01 at K=6: [('(mu_p/mu_N)^2', 0.003, 0.09)]

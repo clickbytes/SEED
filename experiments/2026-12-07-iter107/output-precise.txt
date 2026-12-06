@@ -1,0 +1,6 @@
+K = 5: targets with u <= 1e-9: 22; within 3 sigma: 0; chance expectation 0.09 +- 0.30
+K = 6: targets with u <= 1e-9: 22; within 3 sigma: 4; chance expectation 2.23 +- 1.37
+     proton mag. mom. to nuclear magneton ratio    v = 2.792847345 u = 2.9e-10  2.54 sigma, corrected p = 0.431, chance prob of a match at this u = 0.095
+     1/alpha / mu_p/mu_N                           v = 49.066770313 u = 3.3e-10  0.28 sigma, corrected p = 0.063, chance prob of a match at this u = 0.110
+     mu_p/mu_N / m_n/m_p                           v = 2.789002929 u = 5.0e-10  2.08 sigma, corrected p = 0.800, chance prob of a match at this u = 0.170
+     (mu_p/mu_N)^2                                 v = 7.799996290 u = 5.9e-10  0.09 sigma, corrected p = 0.003, chance prob of a match at this u = 0.210
