@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.7 (2026-12-06, iterations 43-63)
+- `findings/` (F001-F006), `docs/critical-review.md`, `docs/definitions.md`; `seed.feynman` (the 100 Feynman equations and the 20 bonus equations with dimension assignments and a homogeneity checker), `seed.corpus.families` (21 parent-limit-child entries), data under `data/feynman/` and `data/xray/` (K, L lines); experiment scripts for iterations 43-62.
+
 ## v0.6 (2026-12-06, iterations 30-42)
 - Sourced K/L X-ray line data (xraydb) in `data/xray/`; Moseley free-shift and relativistic-term fits, subsample and extrapolation controls; the thread is closed pending a primary table. Several registered gates failed (31, 32, 33 partly, 35, 36, 40, 41) and are recorded in `negatives.md`.
 
