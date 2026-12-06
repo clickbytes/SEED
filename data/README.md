@@ -8,6 +8,7 @@ External data, one directory per source, kept exactly as retrieved.
 | `wikipedia/` | JSON of the wikitext of eight English Wikipedia "List of equations" pages (classical mechanics, electromagnetism, nuclear and particle physics, quantum mechanics, gravitation, fluid mechanics, optics, waves) | https://en.wikipedia.org/w/api.php?action=parse&prop=wikitext (text under CC BY-SA 4.0) | 2026-12-06 |
 | `wikipedia-lagrangian/` | JSON of the wikitext of nine English Wikipedia pages on Lagrangian and Hamiltonian mechanics (Lagrangian mechanics, Noether's theorem, Hamiltonian mechanics, Euler-Lagrange equation, Kepler problem, simple harmonic motion, pendulum, double pendulum, calculus of variations) | https://en.wikipedia.org/w/api.php?action=parse&prop=wikitext (CC BY-SA 4.0) | 2026-12-06 |
 | `feynman-units/` | `units.csv` (the authors' units for each variable of the Feynman equations: columns Variable, Units, m, s, kg, K, V), `FeynmanEquations.csv` and `BonusEquations.csv` of the `Feynman_with_units` dataset, from the repository github.com/jpbruneton/QDSR (path `Targets/Feynman_with_units/`, blob of commit 120156648f17...), retrieved 2026-12-06; the files are copies of the Udrescu-Tegmark release | https://github.com/jpbruneton/QDSR | 2026-12-06 |
+| `pdg-2024/` | `values.md`: values read from the PDG 2024 electroweak and QCD reviews, with section numbers; the PDFs are not stored | https://pdg.lbl.gov (mirror ccwww.kek.jp/pdg/2024/reviews/) | 2026-12-06 |
 
 Rules:
 
