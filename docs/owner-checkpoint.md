@@ -24,7 +24,7 @@ For the project owner, in plain terms. Detail: `summary.md`, `verdicts.md`, `neg
 - Moseley with sourced energies (xraydb): the free-shift exponent is 2.065 for Z = 12..30 and drifts to 2.225 up to Z = 80; a fixed exponent 2 plus one extra term fits all windows better; its coefficient agrees within about 25% across three K lines and does not transfer to the L lines (iterations 35-36). It is an effective fit parameter, not a constant.
 - All of this is one compilation; a primary table is the open item. Several registered gates failed (31, 32, 33 partly, 35, 36) and are recorded in `negatives.md`.
 - Out-of-sample (iterations 40-41): the extra-term model beats the free power law by 3 to 20 times in both extrapolation directions, but misses the registered 0.3% / 0.5% levels (0.1-0.5% forward, 1.1-1.5% backward). The Moseley thread is closed until a primary table is available.
-- Tags v0.4, v0.5, v0.6; 40 pull requests.
+- Tags v0.4, v0.5, v0.6; 41 merged pull requests.
 
 ## What I would do next without further input
 Continue with a free-shift grammar for law search, a clean-venv smoke run of all experiment scripts, a documentation consistency audit, then stop adding experiments until a decision on points 1-3.

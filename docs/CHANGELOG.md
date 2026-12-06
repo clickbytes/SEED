@@ -1,7 +1,7 @@
 # Changelog
 
 ## v0.6 (2026-12-06, iterations 30-42)
-- Sourced K/L X-ray line data (xraydb) in `data/xray/`; Moseley free-shift and relativistic-term fits, subsample and extrapolation controls; the thread is closed pending a primary table. Seven registered gates failed and are recorded in `negatives.md`.
+- Sourced K/L X-ray line data (xraydb) in `data/xray/`; Moseley free-shift and relativistic-term fits, subsample and extrapolation controls; the thread is closed pending a primary table. Several registered gates failed (31, 32, 33 partly, 35, 36, 40, 41) and are recorded in `negatives.md`.
 
 ## v0.3 (2026-12-06, iterations 21-29)
 - Iterations 26-28: per-class shuffled-domain p-values, domain-balanced subsamples, the same controls on the non-physics corpus; summary and owner checkpoint refreshed (29).
