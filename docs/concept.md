@@ -1,5 +1,8 @@
 # Concept note
 
+> **Status (2026-12-07):** Historical statement of the idea. Current state: [summary.md](summary.md), [findings](../findings/README.md); how the work is steered now: [lessons.md](lessons.md) (iteration 111).
+
+
 **Status:** research concept. Hypotheses unverified.
 **Working names:** SEED, ZIP, ATLAS are successive stages of one idea, not three approved projects.
 **Last revised:** 2026-12-06

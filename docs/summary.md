@@ -1,10 +1,10 @@
-# Where the project stands (updated after iteration 106, 2026-12-06)
+# Where the project stands (updated after iteration 108, 2026-12-07)
 
-One page. Details: `verdicts.md`, `negatives.md`, `iterations/`, `experiments/probes.md`.
+One page. Details: `verdicts.md`, `negatives.md`, `iterations/`, `experiments/probes.md`; index of all pages: `README.md`; history: `timeline.md`.
 
 ## What exists
-- An instrument set (`src/seed`): dimension and Buckingham-Pi tools, a 166-equation corpus with a frozen train/held-out split, determinacy and analogy analyses, a numerology meter with chance nulls, a one-variable law search (`fit`), a parameter ledger, and small atom/nucleus/molecule operators (`atlas.shells`). 98 tests.
-- A probe log (`experiments/probes.md`, 107 rows), a `findings/` folder (F001 withdrawn, F002 uninformative, F003-F006), and a one-page `definitions.md` and a negatives table.
+- An instrument set (`src/seed`): dimension and Buckingham-Pi tools, a 166-equation corpus with a frozen train/held-out split, determinacy and analogy analyses, a numerology meter with chance nulls, a one-variable law search (`fit`), a parameter ledger, and small atom/nucleus/molecule operators (`atlas.shells`), and a CUDA version of the meter (iteration 107). 101 tests.
+- A probe log (`experiments/probes.md`, 142 rows), a `findings/` folder (F001 withdrawn, F002 uninformative, F003-F008), and a one-page `definitions.md` and a negatives table.
 
 ## What the evidence says so far
 1. **One seed behind all laws (H4): not supported.** the unit-fixed share of physics laws (61% in this repository's own corpus) is a property of its short curated laws and of the vocabulary of physical quantities, not of laws in general (26% on an independent corpus, below its vocabulary null; iterations 44 and 46); shared forms map onto known principles, and the count of cross-domain classes (25) is the same when domain labels are shuffled (iteration 24), so it carries no evidence of cross-domain unity; chemistry/biology/economics fix far less by units (19% in a small sample, below their own vocabulary null).
@@ -38,4 +38,4 @@ One page. Details: `verdicts.md`, `negatives.md`, `iterations/`, `experiments/pr
 28. **CUDA meter (iteration 107).** The numerology enumeration runs on the GPU (equal to the CPU version at 4 leaves to 2.5e-16) and reaches 6 leaves (25.5 million level-5 values). No formula of up to 5 leaves matches the 22 ratios known to 1e-9; none of up to 6 leaves matches the six known to 1.5e-10; over all 50 targets the 6-leaf matches are at chance (31 vs 28.2). Each extra leaf costs about two orders of magnitude of usable precision. F003 extended.
 
 ## What this is not
-No new law, no numerology claim, no evidence for a universal structure. Sixty-three iterations produced five retractions or narrowings (the near-integer meter criterion, the Moseley degeneracy claim, the cross-domain count, the 61% unit-fixed share, the cross-source reach of the shared pieces) found by the project's own controls. The positive results are all at the level of formulas: shared pieces, limit relations, regime parameters, each equal to known textbook structure; the layers where the explanation was expected to lie (symmetry, equations of motion) remain unmeasured. The supported content is: a toolkit, honest limits, and a set of well-recorded negatives. Whether to continue is the owner's decision (`verdicts.md`).
+No new law, no numerology claim, no evidence for a universal structure. The first sixty-three iterations produced five retractions or narrowings (the near-integer meter criterion, the Moseley degeneracy claim, the cross-domain count, the 61% unit-fixed share, the cross-source reach of the shared pieces) found by the project's own controls. The positive results are all at the level of formulas: shared pieces, limit relations, regime parameters, each equal to known textbook structure; the layers where the explanation was expected to lie (symmetry, equations of motion) remain unmeasured. The supported content is: a toolkit, honest limits, and a set of well-recorded negatives. Whether to continue is the owner's decision (`verdicts.md`).

@@ -28,6 +28,14 @@ def audit() -> list[str]:
         for m in re.finditer(r"\]\(([^)#\s]+\.md)", md.read_text(encoding="utf-8")):
             if not (md.parent / m.group(1)).resolve().exists():
                 problems.append(f"{md.relative_to(ROOT)}: broken link {m.group(1)}")
+    idx = (ROOT / "docs/README.md").read_text(encoding="utf-8")
+    for md in sorted((ROOT / "docs").glob("*.md")):
+        if md.name != "README.md" and md.name not in idx:
+            problems.append(f"docs/{md.name} is not listed in docs/README.md")
+    fidx = (ROOT / "findings/README.md").read_text(encoding="utf-8")
+    for md in sorted((ROOT / "findings").glob("F*.md")):
+        if md.name not in fidx:
+            problems.append(f"findings/{md.name} is not listed in findings/README.md")
     return problems
 
 

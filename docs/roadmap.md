@@ -1,5 +1,8 @@
 # Roadmap
 
+> **Status (2026-12-07):** Stage numbering follows the original concept; the stages were replaced by the ladder in [verdicts.md](verdicts.md) and later by the findings in [findings/](../findings/README.md). Current state: [summary.md](summary.md).
+
+
 Stage numbering follows the concept note. Status is honest, not aspirational.
 How the work is steered: [`research-strategy.md`](research-strategy.md). The
 execution graph for pass one: [`plan.md`](plan.md); the graph of possibilities for pass two: [`next-steps.md`](next-steps.md). Conclusions so

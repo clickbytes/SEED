@@ -1,5 +1,8 @@
 # Next steps: a graph of possibilities
 
+> **Status (2026-12-07):** The graph of possibilities written after pass one. Most nodes were executed, narrowed or dropped; what happened to each is in [timeline.md](timeline.md) and [summary.md](summary.md). Not a to-do list.
+
+
 **Written 2026-12-06**, after the first pass (`plan.md`, `verdicts.md`).
 Replaces nothing; `plan.md` stays as the record of pass one.
 

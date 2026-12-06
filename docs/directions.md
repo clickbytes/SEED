@@ -1,5 +1,8 @@
 # Directions not yet covered
 
+> **Status (2026-12-07):** Analysis written early (iteration 12 era); several directions were run later (see [timeline.md](timeline.md)), others dropped (see [negatives.md](negatives.md)). Not a to-do list.
+
+
 **Status:** analysis, backed by first measurements in
 [`experiments/2026-12-06-directions/`](../experiments/2026-12-06-directions/notes.md).
 Nothing here is a result about physics. Several items are results about

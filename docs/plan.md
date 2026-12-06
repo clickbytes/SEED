@@ -1,5 +1,8 @@
 # Execution plan (dependency graph)
 
+> **Status (2026-12-07):** Record of pass one (iterations 1 to 14). Everything in it is done or superseded. Current state: [summary.md](summary.md).
+
+
 Written so that work can proceed without a decision at each step. A node is
 runnable when all its parents are done. Each node has a "done when" that can
 be checked by command, not by judgement.

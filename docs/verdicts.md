@@ -1,5 +1,8 @@
 # Verdicts on the hypothesis ladder
 
+> **Status (2026-12-07):** Verdicts as of the end of pass one. Later results changed several rungs; the current reading is in [summary.md](summary.md) and [findings/](../findings/README.md).
+
+
 **As of 2026-12-06**, after the first full pass of `plan.md`. A verdict is
 about the evidence in this repository, nothing more. "Not supported" means
 the instrument looked and found nothing; it does not mean nothing exists.
