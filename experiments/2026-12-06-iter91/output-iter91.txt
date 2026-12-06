@@ -1,0 +1,15 @@
+external equations after mechanical filters: 58
+A: real links: 5
+    omega = sqrt(-b**2/(4*m**2) + k/m) [b -> 0]  gives   omega = sqrt(k)/sqrt(m)
+    p = A*q + m*v [A -> 0]  gives   p = m*v
+    p = A*q + m*v [m -> 0]  gives   p_p = A*q
+    p = A*q + m*v [q -> 0]  gives   p = m*v
+    p = A*q + m*v [v -> 0]  gives   p_p = A*q
+   null (15 relabellings): [0, 0, 0, 2, 2, 1, 0, 2, 0, 0, 0, 2, 0, 0, 1]; max 2; gate (real above null max): True
+
+B: pi nodes: 1; classes {'N': 1}
+   classified share: 100% (gate >= 51%)
+     N | D_L = sqrt(L)/(2*sqrt(pi)*sqrt(F)) | q None pL 1/2 timey False
+   chi-square 0.0; permutation p = 1.0000 (n = 0); gate p < 0.025: False
+
+C: pure power law in some variable: 48 of 58; null mean 42.4, 95% [39, 46]; gate (above 97.5th): True

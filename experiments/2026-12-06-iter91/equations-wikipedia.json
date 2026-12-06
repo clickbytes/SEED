@@ -1,0 +1,716 @@
+[
+ {
+  "page": "List_of_electromagnetism_equations",
+  "tex": "\\mathbf{J}_\\mathrm{c} = \\rho \\mathbf{v} \\,\\!",
+  "lhs": "J_c",
+  "rhs": "rho*v"
+ },
+ {
+  "page": "List_of_electromagnetism_equations",
+  "tex": "\\mathbf{E} ={\\mathbf{F}\\over q}\\,\\!",
+  "lhs": "E",
+  "rhs": "F/q"
+ },
+ {
+  "page": "List_of_electromagnetism_equations",
+  "tex": "\\varepsilon = \\varepsilon_r \\varepsilon_0\\,\\!",
+  "lhs": "epsilon",
+  "rhs": "epsilon_0*epsilon_r"
+ },
+ {
+  "page": "List_of_electromagnetism_equations",
+  "tex": "\\mathbf{p} = q\\mathbf{a}\\,\\!",
+  "lhs": "p",
+  "rhs": "a*q"
+ },
+ {
+  "page": "List_of_electromagnetism_equations",
+  "tex": "\\mu \\ = \\mu_r \\,\\mu_0 \\,\\!",
+  "lhs": "mu",
+  "rhs": "mu_0*mu_r"
+ },
+ {
+  "page": "List_of_electromagnetism_equations",
+  "tex": "\\mathbf{m} = q_m \\mathbf{a}\\,\\!",
+  "lhs": "m",
+  "rhs": "a*q_m"
+ },
+ {
+  "page": "List_of_electromagnetism_equations",
+  "tex": "\\mathbf{H} = {\\mathbf{F}\\over q_m} \\,",
+  "lhs": "H",
+  "rhs": "F/q_m"
+ },
+ {
+  "page": "List_of_electromagnetism_equations",
+  "tex": "\\mathbf{I} = \\mu_0 \\mathbf{M} \\,\\!",
+  "lhs": "I",
+  "rhs": "M*mu_0"
+ },
+ {
+  "page": "List_of_electromagnetism_equations",
+  "tex": "\\omega = \\gamma B \\,\\!",
+  "lhs": "omega",
+  "rhs": "B*gamma"
+ },
+ {
+  "page": "List_of_electromagnetism_equations",
+  "tex": "V_R = I_R R \\,\\!",
+  "lhs": "V_R",
+  "rhs": "I_R*R"
+ },
+ {
+  "page": "List_of_electromagnetism_equations",
+  "tex": "V_C = I_C X_C\\,\\!",
+  "lhs": "V_C",
+  "rhs": "I_C*X_C"
+ },
+ {
+  "page": "List_of_electromagnetism_equations",
+  "tex": "V_L = I_L X_L\\,\\!",
+  "lhs": "V_L",
+  "rhs": "I_L*X_L"
+ },
+ {
+  "page": "List_of_electromagnetism_equations",
+  "tex": "X_L = \\omega_d L \\,\\!",
+  "lhs": "X_L",
+  "rhs": "omega_dL"
+ },
+ {
+  "page": "List_of_electromagnetism_equations",
+  "tex": "V = I Z\\,\\!",
+  "lhs": "V",
+  "rhs": "I*Z"
+ },
+ {
+  "page": "List_of_electromagnetism_equations",
+  "tex": "Z = \\sqrt{R^2 + \\left ( X_L - X_C \\right )^2 } \\,\\!",
+  "lhs": "Z",
+  "rhs": "sqrt(R**2 + (-X_C + X_L)**2)"
+ },
+ {
+  "page": "List_of_electromagnetism_equations",
+  "tex": "\\tau_C = RC\\,\\!",
+  "lhs": "tau_C",
+  "rhs": "C*R"
+ },
+ {
+  "page": "List_of_electromagnetism_equations",
+  "tex": "\\tau_L = {L\\over R}\\,\\!",
+  "lhs": "tau_L",
+  "rhs": "L/R"
+ },
+ {
+  "page": "List_of_electromagnetism_equations",
+  "tex": "q = q_0 \\cos(\\omega t + \\phi)\\,\\!",
+  "lhs": "q",
+  "rhs": "q_0*cos(omega*t + phi)"
+ },
+ {
+  "page": "List_of_electromagnetism_equations",
+  "tex": "I=-\\omega q_0 \\sin(\\omega t + \\phi)\\,\\!",
+  "lhs": "I",
+  "rhs": "-omega*q_0*sin(omega*t + phi)"
+ },
+ {
+  "page": "List_of_electromagnetism_equations",
+  "tex": "U_B={q_0^2\\sin^2(\\omega t + \\phi)\\over2C}\\,\\!",
+  "lhs": "U_B",
+  "rhs": "q_0**2*sin(omega*t + phi)**2/(2*C)"
+ },
+ {
+  "page": "List_of_electromagnetism_equations",
+  "tex": "q = q_0 eT^{-Rt/2L}\\cos(\\omega't+\\phi)\\,\\!",
+  "lhs": "q",
+  "rhs": "e*q_0*cos(omega*t + phi)/T**(R*t/(2*L))"
+ },
+ {
+  "page": "List_of_equations_in_classical_mechanics",
+  "tex": "\\mathbf{m} = \\mathbf{r}m",
+  "lhs": "m",
+  "rhs": "m*r"
+ },
+ {
+  "page": "List_of_equations_in_classical_mechanics",
+  "tex": "\\mathbf{m}_i = \\mathbf{r}_i m_i",
+  "lhs": "m_i",
+  "rhs": "m_i*r_i"
+ },
+ {
+  "page": "List_of_equations_in_classical_mechanics",
+  "tex": "\\mu = \\frac{m_1 m_2}{m_1 + m_2}",
+  "lhs": "mu",
+  "rhs": "m_1*m_2/(m_1 + m_2)"
+ },
+ {
+  "page": "List_of_equations_in_classical_mechanics",
+  "tex": "\\mathbf{p} = m\\mathbf{v}",
+  "lhs": "p",
+  "rhs": "m*v"
+ },
+ {
+  "page": "List_of_equations_in_classical_mechanics",
+  "tex": "\\mathbf{q} = \\mathbf{q}(t)",
+  "lhs": "q",
+  "rhs": "q(t)"
+ },
+ {
+  "page": "List_of_equations_in_classical_mechanics",
+  "tex": "\\mathbf{v} = {d\\mathbf{r} \\over dt}",
+  "lhs": "v",
+  "rhs": "Derivative(r, t)"
+ },
+ {
+  "page": "List_of_equations_in_classical_mechanics",
+  "tex": "\\mathbf{Y} = m\\mathbf{j}",
+  "lhs": "Y",
+  "rhs": "j*m"
+ },
+ {
+  "page": "List_of_equations_in_classical_mechanics",
+  "tex": "\\boldsymbol{\\Omega} = \\frac{wr}{I\\boldsymbol{\\omega}}",
+  "lhs": "Omega",
+  "rhs": "r*w/(I*omega)"
+ },
+ {
+  "page": "List_of_equations_in_classical_mechanics",
+  "tex": "\\mathbf{r}' = \\mathbf{r} + \\mathbf{V}t",
+  "lhs": "r",
+  "rhs": "V*t + r"
+ },
+ {
+  "page": "List_of_equations_in_classical_mechanics",
+  "tex": "\\mathbf{v}' = \\mathbf{v} + \\mathbf{V}",
+  "lhs": "v",
+  "rhs": "V + v"
+ },
+ {
+  "page": "List_of_equations_in_classical_mechanics",
+  "tex": "\\mathbf{a}' = \\mathbf{a}",
+  "lhs": "a",
+  "rhs": "a"
+ },
+ {
+  "page": "List_of_equations_in_classical_mechanics",
+  "tex": "\\mathbf{a}' = \\mathbf{a} + \\mathbf{A}",
+  "lhs": "a",
+  "rhs": "A + a"
+ },
+ {
+  "page": "List_of_equations_in_classical_mechanics",
+  "tex": "\\theta' = \\theta + \\Omega t",
+  "lhs": "theta",
+  "rhs": "Omega*t + theta"
+ },
+ {
+  "page": "List_of_equations_in_classical_mechanics",
+  "tex": "\\boldsymbol{\\omega}' = \\boldsymbol{\\omega} + \\boldsymbol{\\Omega}",
+  "lhs": "omega",
+  "rhs": "Omega + omega"
+ },
+ {
+  "page": "List_of_equations_in_classical_mechanics",
+  "tex": "\\boldsymbol{\\alpha}' = \\boldsymbol{\\alpha} + \\boldsymbol{\\Lambda}",
+  "lhs": "alpha",
+  "rhs": "Lambda + alpha"
+ },
+ {
+  "page": "List_of_equations_in_classical_mechanics",
+  "tex": "x = A \\sin\\left ( \\omega t + \\phi \\right )",
+  "lhs": "x",
+  "rhs": "A*sin(omega*t + phi)"
+ },
+ {
+  "page": "List_of_equations_in_classical_mechanics",
+  "tex": "\\theta = \\Theta \\sin\\left ( \\omega t + \\phi \\right )",
+  "lhs": "theta",
+  "rhs": "Theta*sin(omega*t + phi)"
+ },
+ {
+  "page": "List_of_equations_in_classical_mechanics",
+  "tex": "x=Ae^{-bt/2m}\\cos\\left ( \\omega' \\right )",
+  "lhs": "x",
+  "rhs": "A*cos(omega)/e**(b*t/(2*m))"
+ },
+ {
+  "page": "List_of_equations_in_classical_mechanics",
+  "tex": "\\gamma = b/m",
+  "lhs": "gamma",
+  "rhs": "b/m"
+ },
+ {
+  "page": "List_of_equations_in_classical_mechanics",
+  "tex": "\\tau = 1/\\gamma",
+  "lhs": "tau",
+  "rhs": "1/gamma"
+ },
+ {
+  "page": "List_of_equations_in_classical_mechanics",
+  "tex": "\\theta=\\Theta e^{-\\kappa t/2m}\\cos\\left ( \\omega \\right )",
+  "lhs": "theta",
+  "rhs": "Theta*cos(omega)/e**(kappa*t/(2*m))"
+ },
+ {
+  "page": "List_of_equations_in_classical_mechanics",
+  "tex": "\\gamma = \\kappa/m",
+  "lhs": "gamma",
+  "rhs": "kappa/m"
+ },
+ {
+  "page": "List_of_equations_in_classical_mechanics",
+  "tex": "\\omega = \\sqrt{\\frac{k}{m}}",
+  "lhs": "omega",
+  "rhs": "sqrt(k)/sqrt(m)"
+ },
+ {
+  "page": "List_of_equations_in_classical_mechanics",
+  "tex": "\\omega' = \\sqrt{\\frac{k}{m}-\\left ( \\frac{b}{2m} \\right )^2 }",
+  "lhs": "omega",
+  "rhs": "sqrt(-b**2/(4*m**2) + k/m)"
+ },
+ {
+  "page": "List_of_equations_in_classical_mechanics",
+  "tex": "\\omega = \\sqrt{\\frac{\\kappa}{I}}",
+  "lhs": "omega",
+  "rhs": "sqrt(kappa)/sqrt(I)"
+ },
+ {
+  "page": "List_of_equations_in_classical_mechanics",
+  "tex": "\\omega = \\sqrt{\\frac{g}{L}}",
+  "lhs": "omega",
+  "rhs": "sqrt(g)/sqrt(L)"
+ },
+ {
+  "page": "List_of_equations_in_classical_mechanics",
+  "tex": "E = T + U",
+  "lhs": "E",
+  "rhs": "T + U"
+ },
+ {
+  "page": "List_of_equations_in_classical_mechanics",
+  "tex": "E = \\frac{m \\left ( \\omega A \\right )^2}{2}e^{-bt/m}",
+  "lhs": "E",
+  "rhs": "m(A*omega)**2/(2*e**(b*t/m))"
+ },
+ {
+  "page": "List_of_equations_in_fluid_mechanics",
+  "tex": "\\mathbf{u}=\\mathbf{u}\\left ( \\mathbf{r},t \\right ) \\,\\!",
+  "lhs": "u",
+  "rhs": "u(r, t)"
+ },
+ {
+  "page": "List_of_equations_in_fluid_mechanics",
+  "tex": "E = \\rho \\left ( U + \\frac{1}{2} \\mathbf{u}^2 \\right ) \\,\\!",
+  "lhs": "E",
+  "rhs": "rho(U + u**2/2)"
+ },
+ {
+  "page": "List_of_equations_in_gravitation",
+  "tex": "\\mathbf{m}_i = \\mathbf{r}_i m_i \\,\\!",
+  "lhs": "m_i",
+  "rhs": "m_i*r_i"
+ },
+ {
+  "page": "List_of_equations_in_gravitation",
+  "tex": "\\mu = Gm \\,\\!",
+  "lhs": "mu",
+  "rhs": "G*m"
+ },
+ {
+  "page": "List_of_equations_in_gravitation",
+  "tex": "\\mathbf{g} = \\mathbf{F}/m \\,\\!",
+  "lhs": "g",
+  "rhs": "F/m"
+ },
+ {
+  "page": "List_of_equations_in_gravitation",
+  "tex": "E_p = - W_{\\infty r} \\,\\!",
+  "lhs": "E_p",
+  "rhs": "-W_oor"
+ },
+ {
+  "page": "List_of_equations_in_gravitation",
+  "tex": "\\boldsymbol{\\Omega} = 2 \\boldsymbol{\\xi} \\,\\!",
+  "lhs": "Omega",
+  "rhs": "2*hbar"
+ },
+ {
+  "page": "List_of_equations_in_gravitation",
+  "tex": "U = -\\frac{G m_1 m_2}{\\left | \\mathbf{r} \\right |} \\approx m \\left | \\mathbf{g} \\right | y\\,\\!",
+  "lhs": "U",
+  "rhs": "-G*approx*g*m*m_1*m_2*y/r"
+ },
+ {
+  "page": "List_of_equations_in_gravitation",
+  "tex": "v = \\sqrt{\\frac{2GM}{r}}\\,\\!",
+  "lhs": "v",
+  "rhs": "sqrt(2)*sqrt(G)*sqrt(M)/sqrt(r)"
+ },
+ {
+  "page": "List_of_equations_in_nuclear_and_particle_physics",
+  "tex": "N_0 = N + N_D \\,\\!",
+  "lhs": "N_0",
+  "rhs": "N + N_D"
+ },
+ {
+  "page": "List_of_equations_in_nuclear_and_particle_physics",
+  "tex": "A = \\lambda N\\,\\!",
+  "lhs": "A",
+  "rhs": "N*lambda"
+ },
+ {
+  "page": "List_of_equations_in_nuclear_and_particle_physics",
+  "tex": "\\lambda = A/N \\,\\!",
+  "lhs": "lambda",
+  "rhs": "A/N"
+ },
+ {
+  "page": "List_of_equations_in_nuclear_and_particle_physics",
+  "tex": "n = t / T_{1/2} \\,\\!",
+  "lhs": "n",
+  "rhs": "t/T_12"
+ },
+ {
+  "page": "List_of_equations_in_nuclear_and_particle_physics",
+  "tex": "\\tau = 1 / \\lambda \\,\\!",
+  "lhs": "tau",
+  "rhs": "1/lambda"
+ },
+ {
+  "page": "List_of_equations_in_nuclear_and_particle_physics",
+  "tex": "H = DQ \\,\\!",
+  "lhs": "H",
+  "rhs": "D*Q"
+ },
+ {
+  "page": "List_of_equations_in_nuclear_and_particle_physics",
+  "tex": "A = Z+N\\,\\!",
+  "lhs": "A",
+  "rhs": "N + Z"
+ },
+ {
+  "page": "List_of_equations_in_nuclear_and_particle_physics",
+  "tex": "M_\\Sigma = Zm_p + Nm_n \\,\\!",
+  "lhs": "M_Sigma",
+  "rhs": "N*m_n + Z*m_p"
+ },
+ {
+  "page": "List_of_equations_in_nuclear_and_particle_physics",
+  "tex": "r=r_0A^{1/3} \\,\\!",
+  "lhs": "r",
+  "rhs": "A**(1/3)*r_0"
+ },
+ {
+  "page": "List_of_equations_in_nuclear_and_particle_physics",
+  "tex": "N = N_0e^{-\\lambda t}\\,\\!",
+  "lhs": "N",
+  "rhs": "N_0/e**(lambda*t)"
+ },
+ {
+  "page": "List_of_equations_in_nuclear_and_particle_physics",
+  "tex": "I = I_0e^{-\\mu x}\\,\\!",
+  "lhs": "I",
+  "rhs": "I_0/e**(mu*x)"
+ },
+ {
+  "page": "List_of_equations_in_nuclear_and_particle_physics",
+  "tex": "g = \\frac{2J+1}{(2s_a+1)(2s_b+1)}",
+  "lhs": "g",
+  "rhs": "(2*J + 1)/((2*s_a + 1)*(2*s_b + 1))"
+ },
+ {
+  "page": "List_of_equations_in_nuclear_and_particle_physics",
+  "tex": "\\tau = \\hbar/\\Gamma",
+  "lhs": "tau",
+  "rhs": "hbar/Gamma"
+ },
+ {
+  "page": "List_of_equations_in_nuclear_and_particle_physics",
+  "tex": "V = -\\alpha/r",
+  "lhs": "V",
+  "rhs": "-alpha/r"
+ },
+ {
+  "page": "List_of_equations_in_quantum_mechanics",
+  "tex": "\\Psi  = \\Psi \\left (\\mathbf{r}, \\mathbf{s_z}, t \\right )",
+  "lhs": "Psi",
+  "rhs": "Psi(r, s_z, t)"
+ },
+ {
+  "page": "List_of_equations_in_quantum_mechanics",
+  "tex": "\\Psi = e^{-iEt/\\hbar}\\psi(x_1,x_2\\cdots x_N)",
+  "lhs": "Psi",
+  "rhs": "psi(x_1, cdots*x_2*x_N)/e**(E*i*t/hbar)"
+ },
+ {
+  "page": "List_of_equations_in_quantum_mechanics",
+  "tex": "\\Psi = \\psi(\\mathbf{r}) e^{-iEt/\\hbar}",
+  "lhs": "Psi",
+  "rhs": "psi(r)/e**(E*i*t/hbar)"
+ },
+ {
+  "page": "List_of_equations_in_quantum_mechanics",
+  "tex": "\\Psi = \\Psi(x,t)",
+  "lhs": "Psi",
+  "rhs": "Psi(x, t)"
+ },
+ {
+  "page": "List_of_equations_in_quantum_mechanics",
+  "tex": "\\Psi = \\Psi(x_1,x_2\\cdots x_N,t)",
+  "lhs": "Psi",
+  "rhs": "Psi(x_1, cdots*x_2*x_N, t)"
+ },
+ {
+  "page": "List_of_equations_in_quantum_mechanics",
+  "tex": "\\Psi = \\Psi(\\mathbf{r},t)",
+  "lhs": "Psi",
+  "rhs": "Psi(r, t)"
+ },
+ {
+  "page": "List_of_equations_in_quantum_mechanics",
+  "tex": "\\phi = hf_0\\,\\!",
+  "lhs": "phi",
+  "rhs": "f_0*h"
+ },
+ {
+  "page": "List_of_equations_in_quantum_mechanics",
+  "tex": "\\mathbf{J} = \\mathbf{L} + \\mathbf{S}\\,\\!",
+  "lhs": "J",
+  "rhs": "L + S"
+ },
+ {
+  "page": "List_of_equations_in_quantum_mechanics",
+  "tex": "S_z = m_s \\hbar\\,\\!",
+  "lhs": "S_z",
+  "rhs": "hbar*m_s"
+ },
+ {
+  "page": "List_of_equations_in_quantum_mechanics",
+  "tex": "L_z = m_\\ell \\hbar\\,\\!",
+  "lhs": "L_z",
+  "rhs": "hbar*m_ell"
+ },
+ {
+  "page": "List_of_equations_in_wave_theory",
+  "tex": "f = 1/T \\,\\!",
+  "lhs": "f",
+  "rhs": "1/T"
+ },
+ {
+  "page": "List_of_equations_in_wave_theory",
+  "tex": "\\mathbf{r} =  \\mathbf{r}_2 - \\mathbf{r}_1 \\,\\!",
+  "lhs": "r",
+  "rhs": "-r_1 + r_2"
+ },
+ {
+  "page": "List_of_equations_in_wave_theory",
+  "tex": "Z = \\rho v\\,\\!",
+  "lhs": "Z",
+  "rhs": "rho*v"
+ },
+ {
+  "page": "List_of_equations_in_wave_theory",
+  "tex": "z = ZS\\,\\!",
+  "lhs": "z",
+  "rhs": "S*Z"
+ },
+ {
+  "page": "List_of_equations_in_wave_theory",
+  "tex": "I = P_0/(\\Omega r^2)\\,\\!",
+  "lhs": "I",
+  "rhs": "P_0/(Omega*r**2)"
+ },
+ {
+  "page": "List_of_equations_in_wave_theory",
+  "tex": "f_r = f_0 \\frac{V \\pm v_r}{V \\mp v_0}\\,\\!",
+  "lhs": "f_r",
+  "rhs": "f_0*pm*v_r/(mp*v_0)"
+ },
+ {
+  "page": "List_of_equations_in_wave_theory",
+  "tex": "p_0 = \\left ( v \\rho \\omega \\right ) s_0\\,\\!",
+  "lhs": "p_0",
+  "rhs": "omega*rho*s_0*v"
+ },
+ {
+  "page": "List_of_equations_in_wave_theory",
+  "tex": "s = \\left [ 2 s_0 \\cos \\left ( \\omega' t \\right ) \\right ] \\cos \\left ( \\omega t \\right )\\,\\!",
+  "lhs": "s",
+  "rhs": "2*s_0*cos(omega*t)**2"
+ },
+ {
+  "page": "List_of_equations_in_wave_theory",
+  "tex": "s = s_0\\cos(k r - \\omega t)\\,\\!",
+  "lhs": "s",
+  "rhs": "s_0*cos(k*r - omega*t)"
+ },
+ {
+  "page": "List_of_equations_in_wave_theory",
+  "tex": "p = p_0 \\sin(k r - \\omega t)\\,\\!",
+  "lhs": "p",
+  "rhs": "p_0*sin(k*r - omega*t)"
+ },
+ {
+  "page": "List_of_equations_in_wave_theory",
+  "tex": "\\omega = \\omega \\left ( k \\right )",
+  "lhs": "omega",
+  "rhs": "omega(k)"
+ },
+ {
+  "page": "List_of_equations_in_wave_theory",
+  "tex": "A = A \\left ( t \\right )",
+  "lhs": "A",
+  "rhs": "A(t)"
+ },
+ {
+  "page": "List_of_equations_in_wave_theory",
+  "tex": "f = f \\left ( t \\right )",
+  "lhs": "f",
+  "rhs": "f(t)"
+ },
+ {
+  "page": "List_of_equations_in_wave_theory",
+  "tex": "A = A_0 e^{-bt} \\sin \\left ( k x - \\omega t + \\phi \\right ) \\,\\!",
+  "lhs": "A",
+  "rhs": "A_0*sin(k*x - omega*t + phi)/e**(b*t)"
+ },
+ {
+  "page": "List_of_equations_in_wave_theory",
+  "tex": "A_n = \\left | A_n \\right | e^{i \\left ( \\mathbf{k}_\\mathrm{n}\\cdot\\mathbf{r} - \\omega_n t + \\phi_n \\right )} \\,\\!",
+  "lhs": "A_n",
+  "rhs": "A_n*e**i(cdotr*k_n - omega_n*t + phi_n)"
+ },
+ {
+  "page": "List_of_equations_in_wave_theory",
+  "tex": "y = 2A \\sin \\left ( k x \\right ) \\cos \\left ( \\omega t \\right ) \\,\\!",
+  "lhs": "y",
+  "rhs": "2*A*sin(k*x)*cos(omega*t)"
+ },
+ {
+  "page": "List_of_equations_in_wave_theory",
+  "tex": "y = 2 A \\cos \\left ( \\frac{\\phi}{2} \\right ) \\sin \\left ( k x - \\omega t + \\frac{\\phi}{2} \\right ) \\,\\!",
+  "lhs": "y",
+  "rhs": "2*A*sin(k*x - omega*t + phi/2)*cos(phi/2)"
+ },
+ {
+  "page": "List_of_optics_equations",
+  "tex": "P = 1/f \\,\\!",
+  "lhs": "P",
+  "rhs": "1/f"
+ },
+ {
+  "page": "List_of_optics_equations",
+  "tex": "m = \\theta_2/\\theta_1 \\,\\!",
+  "lhs": "m",
+  "rhs": "theta_2/theta_1"
+ },
+ {
+  "page": "List_of_optics_equations",
+  "tex": "J = E + M \\,\\!",
+  "lhs": "J",
+  "rhs": "E + M"
+ },
+ {
+  "page": "List_of_optics_equations",
+  "tex": "\\mathbf{p}_\\mathrm{p} = q\\mathbf{A} \\,\\!",
+  "lhs": "p_p",
+  "rhs": "A*q"
+ },
+ {
+  "page": "List_of_optics_equations",
+  "tex": "\\mathbf{p}_\\mathrm{k} = m\\mathbf{v} \\,\\!",
+  "lhs": "p_k",
+  "rhs": "m*v"
+ },
+ {
+  "page": "List_of_optics_equations",
+  "tex": "\\mathbf{p} = m\\mathbf{v} + q\\mathbf{A} \\,\\!",
+  "lhs": "p",
+  "rhs": "A*q + m*v"
+ },
+ {
+  "page": "List_of_optics_equations",
+  "tex": "I = \\frac{P_0}{\\Omega \\left | r \\right |^2}\\,\\!",
+  "lhs": "I",
+  "rhs": "P_0/(Omega*r**2)"
+ },
+ {
+  "page": "List_of_optics_equations",
+  "tex": "\\lambda=\\lambda_0\\sqrt{\\frac{c-v}{c+v}}\\,\\!",
+  "lhs": "lambda",
+  "rhs": "lambda_0*sqrt(c - v)/sqrt(c + v)"
+ },
+ {
+  "page": "List_of_optics_equations",
+  "tex": "\\mathbf{E} = \\mathbf{E}_0 \\sin(kx-\\omega t)\\,\\!",
+  "lhs": "E",
+  "rhs": "E_0*sin(k*x - omega*t)"
+ },
+ {
+  "page": "List_of_optics_equations",
+  "tex": "\\mathbf{B} = \\mathbf{B}_0 \\sin(kx-\\omega t)\\,\\!",
+  "lhs": "B",
+  "rhs": "B_0*sin(k*x - omega*t)"
+ },
+ {
+  "page": "List_of_optics_equations",
+  "tex": "x_2 = -x_1\\,\\!",
+  "lhs": "x_2",
+  "rhs": "-x_1"
+ },
+ {
+  "page": "List_of_optics_equations",
+  "tex": "I = I_0\\cos^2\\theta\\,\\!",
+  "lhs": "I",
+  "rhs": "I_0*cos(theta)**2"
+ },
+ {
+  "page": "List_of_optics_equations",
+  "tex": "\\theta_R = 1.22\\lambda/\\,\\!d",
+  "lhs": "theta_R",
+  "rhs": "1.22*lambda/d"
+ },
+ {
+  "page": "List_of_optics_equations",
+  "tex": "\\phi = \\frac{2 \\pi a}{\\lambda} \\sin\\theta \\,\\!",
+  "lhs": "phi",
+  "rhs": "2*a*pi*sin(theta)/lambda"
+ },
+ {
+  "page": "List_of_optics_equations",
+  "tex": "I = I_0 \\left [ \\frac{ \\sin \\left( \\phi/2 \\right ) }{\\left( \\phi/2 \\right )} \\right ]^2 \\,\\!",
+  "lhs": "I",
+  "rhs": "4*I_0*sin(phi/2)**2/phi**2"
+ },
+ {
+  "page": "List_of_optics_equations",
+  "tex": "I = I_0 \\left ( \\frac{2 J_1(ka \\sin \\theta)}{ka \\sin \\theta} \\right )^2",
+  "lhs": "I",
+  "rhs": "I_{0}(2*J_{1}(a*k*sin(theta))/(a*k*sin(theta)))**2"
+ },
+ {
+  "page": "List_of_optics_equations",
+  "tex": "D_L = \\sqrt{\\frac{L}{4\\pi F}} \\,",
+  "lhs": "D_L",
+  "rhs": "sqrt(L)/(2*sqrt(F)*sqrt(pi))"
+ },
+ {
+  "page": "List_of_optics_equations",
+  "tex": "m_j= -\\frac{5}{2} \\log_{10} \\left | \\frac {F_j}{F_j^0} \\right | \\,",
+  "lhs": "m_j",
+  "rhs": "-5*log(F_j)/(2*log(10))"
+ },
+ {
+  "page": "List_of_optics_equations",
+  "tex": "M = m - 5 \\left [ \\left ( \\log_{10}{D_L} \\right ) - 1 \\right ]\\!\\,",
+  "lhs": "M",
+  "rhs": "m - 5*log(D_L)/log(10) + 5"
+ },
+ {
+  "page": "List_of_optics_equations",
+  "tex": "\\mu = m - M \\!\\,",
+  "lhs": "mu",
+  "rhs": "-M + m"
+ }
+]
