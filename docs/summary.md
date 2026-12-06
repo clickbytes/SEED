@@ -1,10 +1,10 @@
-# Where the project stands (updated after iteration 7, 2026-12-06)
+# Where the project stands (updated after iteration 29, 2026-12-06)
 
 One page. Details: `verdicts.md`, `negatives.md`, `iterations/`, `experiments/probes.md`.
 
 ## What exists
-- An instrument set (`src/seed`): dimension and Buckingham-Pi tools, a 166-equation corpus with a frozen train/held-out split, determinacy and analogy analyses, a numerology meter with chance nulls, a one-variable law search (`fit`), a parameter ledger, and small atom/nucleus/molecule operators (`atlas.shells`). 91 tests.
-- A probe log (`experiments/probes.md`, 46 rows) and a negatives table.
+- An instrument set (`src/seed`): dimension and Buckingham-Pi tools, a 166-equation corpus with a frozen train/held-out split, determinacy and analogy analyses, a numerology meter with chance nulls, a one-variable law search (`fit`), a parameter ledger, and small atom/nucleus/molecule operators (`atlas.shells`). 98 tests.
+- A probe log (`experiments/probes.md`, 76 rows) and a negatives table.
 
 ## What the evidence says so far
 1. **One seed behind all laws (H4): not supported.** 61% of physics laws are fixed up to one number by units alone; shared forms map onto known principles, and the count of cross-domain classes (25) is the same when domain labels are shuffled (iteration 24), so it carries no evidence of cross-domain unity; chemistry/biology/economics fix far less by units (19% in a small sample).
@@ -13,6 +13,9 @@ One page. Details: `verdicts.md`, `negatives.md`, `iterations/`, `experiments/pr
 4. **Nuclear magic numbers are not reproduced** without supplying the answer, in three model families (best: six of seven, 28 missing).
 5. **Magnitudes are not predicted** by a Slater-rule model (rank correlation 0.69-0.85).
 6. **Numerology on CODATA ratios: negative.** With integer- and fraction-matched nulls and a 3-sigma rule, no formula of up to 4 leaves from {1..9, pi, e} matches any dimensionless nucleon/lepton ratio or pairwise product within its uncertainty; planted 4-leaf formulas are found 95% of the time at precision <= 1e-8. The Koide relation (Q = 2/3 within 0.9 sigma) is the one survivor; its chance probability within a six-member family is about 0.2-0.6%.
+7. **Free-shift laws and Moseley.** Kepler and Balmer are recovered exactly (exponent 1.50 at 1.2 x rounding noise; held-out Neptune 0.06%). For Moseley's law the data (recalled, unsourced) prefer (Z - 0.31)^2.07 over the textbook (Z - 1)^2 at 23.6 x versus 3.2 x rounding noise; leave-one-out is stable; a primary-source check is missing.
+8. **The numbers left in laws** (once units fix the rest): 55% are 1, 21% small rationals, 19% contain pi, mostly from geometry (15 of 19), not from the SI constants.
+9. **Analogy engine controls (iterations 24, 26, 27).** The count of cross-domain classes is unchanged when domain labels are shuffled; with domains balanced the classes are *more* domain-specific than chance (96% of 200 subsamples). No support for form sharing across domains.
 
 ## What this is not
-No new law, no numerology claim, no evidence for a universal structure. The supported content is: a toolkit, honest limits, and a set of well-recorded negatives. Whether to continue is the owner's decision (`verdicts.md`).
+No new law, no numerology claim, no evidence for a universal structure. Twenty-nine iterations produced three retractions or errata (the near-integer meter criterion, the Moseley degeneracy claim, the cross-domain count) found by the project's own controls. The supported content is: a toolkit, honest limits, and a set of well-recorded negatives. Whether to continue is the owner's decision (`verdicts.md`).

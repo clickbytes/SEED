@@ -1,4 +1,4 @@
-# Owner checkpoint (2026-12-06, after iteration 15)
+# Owner checkpoint (2026-12-06, refreshed after iteration 29)
 
 For the project owner, in plain terms. Detail: `summary.md`, `verdicts.md`, `negatives.md`.
 
@@ -14,6 +14,11 @@ For the project owner, in plain terms. Detail: `summary.md`, `verdicts.md`, `neg
 3. **Better data.** Quark masses and the ionisation table are secondary sources; the Moseley energies are recalled. A primary-source pass (PDG, NIST) would make several probes citable.
 4. **Name.** ATLAS collides with CERN's experiment; rename before any public release.
 5. **Visibility.** The GitHub repository is private. Public release is your call.
+
+## Since the first version of this page
+- The analogy engine's headline count (25 cross-domain classes) was shown to carry no information about domains; with domains balanced the forms are more domain-specific than chance. This strengthens decision 1 (stop at formula level, keep the tools).
+- Three errors of my own were found and corrected by controls (meter near-integer criterion, Moseley degeneracy, the cross-domain count), all recorded in `negatives.md`.
+- The repository is on GitHub (private) with 28 merged pull requests, tags v0.1, v0.2, iter-01.
 
 ## What I would do next without further input
 Continue with a free-shift grammar for law search, a clean-venv smoke run of all experiment scripts, a documentation consistency audit, then stop adding experiments until a decision on points 1-3.
