@@ -1,0 +1,1 @@
+pooled Z = 54..103: 50 transitions, accuracy 72%, baseline mean 61%, 95th pct 70%
