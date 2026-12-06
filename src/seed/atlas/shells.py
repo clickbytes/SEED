@@ -114,3 +114,34 @@ def scan_plane(kappas=None, mus=None, gap: float = GAP, target=REAL_MAGIC) -> Pl
             if hits > best_hits:
                 best, best_hits = (float(k), float(m)), hits
     return PlaneScan(total, hits_all, len(sets), best, best_hits, sets)
+
+
+# --- atoms: Madelung filling + Hund's rule (iteration 2, 2B1) ---
+GROUND_MULT = [2,1,2,1,2,3,4,3,2,1,2,1,2,3,4,3,2,1,2,1,2,3,4,7,6,5,4,3,2,1,2,3,4,3,2,1]
+SYMS = "H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca Sc Ti V Cr Mn Fe Co Ni Cu Zn Ga Ge As Se Br Kr".split()
+
+
+def madelung_fill(Z):
+    sub = [(n, l) for n in range(1, 8) for l in range(0, min(n, 4))]
+    sub.sort(key=lambda nl: (nl[0] + nl[1], nl[0]))
+    occ, left = [], Z
+    for n, l in sub:
+        k = min(left, 2 * (2 * l + 1))
+        if k:
+            occ.append((n, l, k))
+        left -= k
+        if not left:
+            break
+    return occ
+
+
+def unpaired(occ):
+    u = 0
+    for n, l, k in occ:
+        g = 2 * l + 1
+        u += k if k <= g else 2 * g - k       # Hund: single occupancy first
+    return u
+
+
+def ground_multiplicity(Z: int) -> int:
+    return unpaired(madelung_fill(Z)) + 1

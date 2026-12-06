@@ -24,3 +24,20 @@ def test_other_science_corpora_are_dimension_consistent():
     for name, corpus in build_all().items():
         assert corpus.validate() == [], name
     assert len(combined()) >= 30
+
+
+def test_hund_multiplicity_matches_35_of_36_and_fails_on_chromium():
+    wrong = [Z for Z in range(1, 37) if shells.ground_multiplicity(Z) != shells.GROUND_MULT[Z - 1]]
+    assert wrong == [24]           # Cr; reported, not patched
+
+
+def test_top_gap_criterion_hits_the_real_seven_at_a_recorded_grid_point():
+    # recorded in probe 030; the rule uses k = 7, read from the target (a leak)
+    k, mu = 0.055, 0.46
+    ls = sorted(shells.levels(), key=lambda lv: lv.energy(k, mu))
+    cum, gaps = 0, []
+    for a, b in zip(ls, ls[1:]):
+        cum += a.degeneracy
+        if cum <= 140:
+            gaps.append((b.energy(k, mu) - a.energy(k, mu), cum))
+    assert {c for _, c in sorted(gaps, reverse=True)[:7]} == set(shells.REAL_MAGIC)

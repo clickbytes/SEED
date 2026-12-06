@@ -36,6 +36,10 @@ search space, null, evidence budget, tries, best result, verdict.
 | 025 | ATLAS | explore | magic numbers from HO + spin-orbit + l^2 | (kappa, mu) plane, 61 x 51 points, gap threshold fixed at 0.5 beforehand | n/a | n/a | 3,111 per gap, 4 gaps | all seven in 0% of the plane at gap 0.5; 0.13% at gap 0.3 | nuclei fail |
 | 026 | ATLAS | explore | noble-gas closures from Madelung order | zero parameters | n/a | n/a | 1 | 2, 10, 18, 36, 54, 86, 118: all seven | atoms pass |
 | 027 | H1 | explore | analogy engine on chemistry, biology, economics (31 equations) | same engine | none | n/a | 3 families | fixed-by-units 19% (physics 61%); 5 cross-domain classes; 1 shared power-law class | physics is special in how much units do; sample small |
+| 028 | control | confirm-ish | tie-aware recall of planted laws (metric chosen after P3 failure) | same 12 shapes, matched null, hit if error <= 1.5 x winner | monotone junk, 100 | n/a | 48 + 40 searches | recall 100/100/83/50%, false alarms 0/40 | pass at noise <= 1e-3; band grows to 47 shapes at 5e-2 |
+| 029 | ATLAS | explore | ground-state multiplicity Z=1..36 | Madelung order + Hund, no parameters | n/a | n/a | 1 | 35/36; Cr wrong | pass; Cu right for the wrong reason |
+| 030 | ATLAS | explore | nuclear closures v2: 7 largest gaps | (kappa, mu) grid, 3,111 points, no threshold | n/a | n/a | 3,111 | 19 points (0.61%) give exactly the real seven | weak pass: k = 7 leaks the target |
+| 031 | H1 | explore | exponent vocabulary of power-law forms | all exponents of the 166-equation corpus and 31-equation null corpus | uniform multiples of 1/6 | uniform draw | 1 | 98.5% integer/half-integer; exponent 1 is 59% | description only; null is naive |
 
 Sources: `experiments/2026-12-06-baseline/` and
 `experiments/2026-12-06-directions/` (numbers are copied from the output files
