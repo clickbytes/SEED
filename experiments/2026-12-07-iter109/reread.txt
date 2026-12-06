@@ -1,0 +1,497 @@
+##### 2 | confirmed | failure |  | narrowed
+# Iteration 2 report (2026-12-06)
+
+> **Update:** the 2B2 pass was withdrawn in [iteration 3](iter-03-report.md) (3N1): without supplying k = 7, no grid point gives the real set. The 2E1 exponent vocabulary was shown there to be mostly dimensional structure.
+
+Plan and thresholds: [`iter-02.md`](iter-02.md) (written before the runs). Output:
+`experiments/2026-12-06-iter2/output-iter2.txt`. Probe rows 028-031.
+
+| Node | Result | Gate |
+|---|---|---|
+| 2A1 tie-aware recall | strict recall 100/83/42/8% and tie-aware 100/100/83/50% at noise 1e-4/1e-3/1e-2/5e-2; false alarms 0/40 with the matched null | **pass** (100% at noise <= 1e-3) |
+| 2B1 atoms, Z = 1..36 | 35/36 ground-state multiplicities from Madelung order + Hund; Cr wrong (predicted 5, real 7) | **pass**, Cr reported not patched |
+| 2B2 nuclei v2 | seven largest gaps = {2, 8, 20, 28, 50, 82, 126} at 19 of 3,111 grid points (0.61%), e.g. (kappa, mu) = (0.055, 0.46) | **pass, with caveats below** |
+| 2E1 exponent vocabulary | physics: 268 exponents, 13 distinct values, 98.5% integer or half-integer; exponent 1 is 59%, -1 is 13%; non-physics 94% | reported |
+
+## What the passes are worth
+
+- **2A1.** The metric changed between iteration 1 and 2 (tie-aware instead of
+  strict). The iter-02 plan registered it before the run, but it was chosen
+  *after seeing why P3 failed*, so this is a repaired metric, not an
+  independent confirmation. At noise 1e-2 and above, recall drops (83%, 50%),
+  and the band of indistinguishable shapes grows to 47: the instrument cannot
+  name the law there, only the family. The P-gate caveat in `verdicts.md`
+  therefore stays, narrowed: **instrument is adequate for precise single-
+  variable data (noise <= 1e-3), not for noisy data.**
+- **2B1.** Madelung order is textbook physics, so the operator is "known
+  physics reproduced", not discovery. The honest content is the list of
+  failures: Cr is wrong (the real ground state has a half-filled 4s and a
+  half-filled 3d, which level-filling by one-particle energies does not give),
+##### 4 | gate_failed | plan |  | 
+# Iteration 4 report (2026-12-06)
+
+Plan: [`iter-04.md`](iter-04.md). Output: `experiments/2026-12-06-iter4/output-iter4.txt`. Probes 036-038. All negatives: [`../negatives.md`](../negatives.md).
+
+| Node | Result |
+|---|---|
+| 4Q1 level order | the Madelung order of all subshells with n <= 7, l <= 3 is reproduced by sorting n + alpha*l for **every alpha in (2/3, 1)** (16.7% of [0, 2]); below 2/3 4f comes too early, at 1 or above 3d and 4p swap. One parameter, a clean window |
+| 4Q2 Woods-Saxon | A = 208 neutrons, literature V0, r0, a, spin-orbit strength scanned 0..40: **no exact set**. Best (C = 33) gives {2, 8, 20, 50, 82, 126}: six of seven, 28 missing. **FAIL** |
+| 4Q3 like-for-like null | corpus integer/half-integer 98.5% against 93.8% for matched-size random dimensional monomials; +-1: 72% against 40% |
+| 4Q4 negatives | [`docs/negatives.md`](../negatives.md) |
+
+## Reading
+
+- **Where the level order comes from, in part.** The "Madelung rule" is a window in a one-parameter family `n + alpha*l`. The window is 1/3 wide: alpha = 0.7 to 0.99 all work. That turns a memorised rule into a statement about one number, and the ordering of 22 subshells then needs one number instead of a list. That is a compression of an *input*, but a small and standard one (textbook Madelung/Klechkowski rule, here written with a free exponent), so it is not a new finding. Caveat: the family was proposed after knowing the answer, so it is explanatory, not predictive; the physical reading (screening grows with l, centrifugal penalty) is textbook.
+- **Nuclei remain unreproduced.** Three attempts (HO two-parameter, top-k gaps, Woods-Saxon with relative gap) never give the seven closures without the answer. The shell model works by choosing the spin-orbit strength to make 28 and 50 open; that is fitting, and the leak-free tests say so.
+- **Exponents.** At matched size, the corpus still exceeds the null in integer share by 5 points and in +-1 share by 32 points. The +-1 excess is the one residue in the exponent analysis; plausible cause: physics laws are written in simple ratio and product forms. Not a structure claim.
+
+## Next
+
+```mermaid
+graph TD
+  I4([iter 4 done]) --> R1[5R1 predictive test of n + alpha l: ionisation-energy jumps for Z <= 36]
+  I4 --> R2[5R2 nuclei: 28 specifically, which term opens it, and is it 2 parameters or 3]
+  I4 --> R3[5R3 formula-length vs exponent: does the +-1 excess survive a description-length control]
+  I4 --> R4[5R4 first outside-physics operator probe: boolean/graph composition]
+  R1 --> G{predicts held-out Z}
+  R2 --> G
+  R3 --> R5[iteration 5 report, PR]
+##### 11 | corrected | failure | null_or_control | 
+# Iteration 11 report (2026-12-06)
+
+Plan: [`iter-11.md`](iter-11.md). Outputs: `experiments/2026-12-06-iter11/output-iter11.txt`, `output-iter11-x1.txt`, and `experiments/2026-12-06-iter10/output-iter10-corrected.txt`. Probes 053-055.
+
+## Erratum to iteration 10 (found by the 11X1 smoke check)
+
+The `match_integer` option added in iteration 10 used the criterion "target within 5% of an integer". Every target above about 20 satisfies that, so for large targets the null was built from near-integers and the p-values were pushed too high (the opposite error to the one it was meant to fix). A second copy of the old null block also survived the first patch. Both are fixed (`NEAR_INTEGER = 0.02`, absolute). Effect on the iteration-10 numbers (corrected output in `output-iter10-corrected.txt`):
+
+| | iter 10 as merged | corrected |
+|---|---|---|
+| 10W1 precise ratios, nominal hits (p < 0.05) | 2 of 22 | **3 of 22** (electron-proton 0.038, triton moment 0.027, neutron-electron moment 0.021) |
+| 10W3 pairwise forms, nominal hits | 0 of 28 | **2 of 28** (m_mu/m_e x mu_n/mu_N 0.032; (mu_p/mu_N)^2 = 7.799996 ~ 6 + 9/5, p = 0.003) |
+| formulas within 3 sigma | 0 | 0 (unchanged) |
+| near-integer artefacts (deuteron-proton, helion-, triton-proton) | removed | removed |
+
+The conclusion survives (no formula within 3 sigma of any target), but the statement "0 of 28" in the iteration-10 report was wrong and is superseded by this table. The (mu_p/mu_N)^2 case shows a second null defect: targets near a *simple fraction* (7.8 = 39/5), not only near an integer, look significant. It is 800 sigma off the data, so the sigma rule rejects it; a fraction-matched null is queued.
+
+## 11X1: recall of planted four-leaf formulas (corrected meter)
+
+| u | detection | planted value among 5 closest | false alarms |
+|---|---:|---:|---:|
+| 1e-4 | 10% | 55% | 5% |
+| 1e-6 | 55% | 100% | 5% |
+| 1e-8 | 95% | 100% | 5% |
+| 1e-10 | 95% | 100% | 5% |
+
+So the iteration-9/10 negatives (precisions 1e-8 to 1e-11 for most nucleon and lepton ratios) are informative: a planted 4-leaf formula would have been flagged 95% of the time. For ratios measured at 1e-7 or worse (muon ratios 2.2e-8 are borderline, the neutron moment at 2.3e-7 and the tau ratios at 7e-5 are not) the negative carries little weight.
+
+##### 14 | confirmed | plan |  | narrowed
+# Iteration 14 report (2026-12-06)
+
+Plan: [`iter-14.md`](iter-14.md). Output: `experiments/2026-12-06-iter14/output-iter14.txt`. Probes 059-060.
+
+| Node | Result | Gate |
+|---|---|---|
+| 14A1 Kepler | best of 87,964 shapes is `n^(3/2)`; max deviation 0.10%; p = 0.0033 (300 nulls, the smallest value this run can give); held-out Neptune predicted 164.9 y against 164.8 y (0.06%) | **pass**, and a meaningful one |
+| 14A2 Moseley | best shape `4 + n^3/(n+3)` (5 leaves): max deviation 0.19%, p = 0.0033 | **pass by the registered gate, but the gate was weak** |
+
+## Reading
+
+- **Kepler is a clean positive control on real data.** The exponent 3/2 is recovered from seven planets with three-significant-digit data; runner-ups are nearby exponents with 9 to 21 times the error, and the held-out planet is predicted within 0.06%.
+- **Moseley exposes a limit of the instrument.** `(Z - 1)^2` is the textbook law, and with one scale it fits the 19 K-alpha energies to 1.03% (median 0.21%). The search prefers `4 + n^3/(n+3)`, 0.19% maximum deviation, which has no physical meaning: it is an interpolant. The data are better than the law (screening is not exactly 1 and varies with Z, relativistic corrections enter), so a shape that is physically wrong can fit better than one that is approximately right. The registered gate (p < 0.01 and < 3%) cannot distinguish the two, so this "pass" is reported as **a failure of the gate design**, not a success of the instrument.
+- **Rule for the future (registered now):** a law recovered by the search counts as a recovery only when (a) the shape agrees with the reference form within the data's noise (as with Kepler), or (b) it has no more leaves than the reference and fits as well. A winner with more leaves than the known law and a physically unreadable form is reported as an interpolant. Under this rule: Balmer, Kepler recovered; Moseley interpolant.
+- The K-alpha energies were entered from memory (about 0.1% precision) and **not sourced**; the Moseley conclusions above depend on them only through the claim that (Z - 1)^2 misses by about 1%, which also follows from the known screening constant not being 1.
+
+## Next
+
+```mermaid
+graph TD
+  I14([iter 14 done]) --> B1[15B1 add a leaf-count penalty: rank shapes by error + bits, rerun Moseley, Titius-Bode, Balmer]
+  I14 --> B2[15B2 owner checkpoint document: state, three decisions, what each choice costs]
+  I14 --> B3[15B3 CLI to rerun every experiment: seed experiments list and seed experiments run <name>]
+  I14 --> B4[15B4 one more real dataset: Rydberg series of hydrogen-like ions Z = 1..4 with sourced wavelengths]
+  B1 --> G{penalised search picks the textbook law for Moseley}
+  B4 --> R15[iteration 15 report, PR]
+  B2 --> R15
+  B3 --> R15
+##### 19 | confirmed | plan |  | narrowed
+# Iteration 19 report (2026-12-06)
+
+Plan: [`iter-19.md`](iter-19.md). Output: `experiments/2026-12-06-iter19/output-iter19.txt`. Probe 066.
+
+Question revisited from the owner's first request: once units have fixed a law up to one number, what do those numbers look like?
+
+| 102 FIXED laws, 29 distinct values | share |
+|---|---:|
+| exactly 1 | 54.9% (56) |
+| simple rational (denominator <= 4) | 20.6% (21), of which 1/2 in 13 laws |
+| contains pi | 18.6% (19), e.g. 1/(4 pi) in 3, 4 pi in 2, 3/(8 pi) in 2 |
+| square root | 2.9% (3) |
+| other | 3.0% (3) |
+
+Without definitions and identities (79 laws): 51% are 1, 23% simple rationals, 20% contain pi, 4% a square root.
+
+Registered prediction (share of 1 above 40%, share with pi or square root below 30%): **confirmed** (55% and 22%).
+
+## Reading
+
+- **The pure numbers in physical laws are overwhelmingly 1, 1/2 and simple multiples of pi**: 94% of laws in the corpus fall into those classes (1, simple rationals, pi-containing). A null of random products and quotients of small integers and pi gives 6% ones, 42% small rationals and 34% larger rationals, so the corpus is far simpler than a generator without a preference for simplicity. The null is crude and not a model of how laws arise, so the difference is described, not tested.
+- **Convention dependence is real but not the main source of pi.** Whether a coefficient is 1 or 1/(4 pi) depends on the system of units (Gaussian against SI) and on whether hbar or h is used; only 4 of the 19 pi-containing laws contain the SI constants epsilon_0 or mu_0 (iteration 20); the other 15 carry pi from geometry (circles, spheres, solid angles), so the convention accounts for a minority of the pi's, though it raises their rate (36% against 16%). The census is a statement about the corpus as written in SI, not about nature.
+- **Selection.** The corpus was assembled by the project (textbook laws, one author), so "simple" is partly a property of what gets taught. This corrects nothing in earlier verdicts; it is one more reason to treat the 61% FIXED share as a property of textbook physics.
+- Nothing here points to a distribution or scalar structure for the numbers beyond "mostly 1, 1/2, pi-multiples", which is what the owner's first guess about a pattern in the numbers would have to explain, if it were to be pursued.
+
+## Next
+
+```mermaid
+##### 20 | confirmed | plan |  | yes
+# Iteration 20 report (2026-12-06)
+
+Plan: [`iter-20.md`](iter-20.md). Output: `experiments/2026-12-06-iter20/output-iter20.txt`. Probe 067.
+
+| | laws | containing pi |
+|---|---:|---:|
+| with epsilon_0 or mu_0 | 11 | 4 (36%) |
+| all other FIXED laws | 91 | 15 (16%) |
+
+Prediction (at least twice as often with the SI electric constants): **confirmed** (2.3x). But the convention explains a minority: **15 of the 19 pi-containing laws have no epsilon_0 or mu_0**; their pi comes from geometry (period of a pendulum, Kepler's third law, spherical flux, Jeans length, free-fall time, thermal wavelength, Fermi energy, geometric cross-section, and so on). The correction is applied to the iteration-19 report, which had guessed otherwise.
+
+## Release
+
+`docs/CHANGELOG.md` summarises iterations 1-20 and the repository is tagged `v0.2`.
+
+## Next (iterations 21 onwards, for the owner or a next session)
+
+```mermaid
+graph TD
+  I20([iter 20 done, v0.2]) --> H1[21H1 sourced primary data: PDG quark masses at one scale, NIST X-ray and ionisation tables, replace flagged copies]
+  I20 --> H2[22H2 same-scale quark Koide test, pre-registered tolerance]
+  I20 --> H3[23H3 operator corpus (D11): Maxwell, Poisson, Noether as operators with predictions that can fail]
+  I20 --> H4[24H4 free-shift grammar in the law search with parameter identifiability check]
+  I20 --> H5[25H5 level order from hydrogenic + screening: predict ionisation sign changes for Z = 55..86 including f electrons]
+  H1 --> H2
+  H5 --> D{owner decision on continuing}
+  H3 --> D
+  H4 --> D
+##### 30 | confirmed | failure |  | narrowed
+# Iteration 30 report (2026-12-06)
+
+Plan: [`iter-30.md`](iter-30.md). Output: `experiments/2026-12-06-iter30/output-iter30.txt`. Probe 077. Data: `data/xray/kalpha-energies.json` (xraydb 4.6.2: Elam, Ravel and Sieber line tables; installed outside the project environment).
+
+| energy definition | best (s, p) | rms | textbook (1, 2) | recalled-data pair (0.31, 2.07) |
+|---|---|---:|---:|---:|
+| K-alpha1 | (0.36, 2.065) | 0.041% | 0.330% (310 x rounding noise) | 0.050% |
+| intensity-weighted K-alpha | (0.355, 2.065) | 0.042% | 0.340% (320 x) | 0.049% |
+
+With p fixed at 2 the best shift is 0.93 (K-alpha1) or 0.93 (weighted), the textbook-like value.
+
+**Replication holds**: with sourced values the best exponent is again 2.065 (registered range 2.04 to 2.10) and the textbook pair is far above 10 x noise (310 x). The recalled values of iteration 21 gave (0.31, 2.07); the shift moves from 0.31 to 0.36, the exponent barely.
+
+## Reading
+
+- The recalled values were good: the free-shift result does not depend on my memory of the table, so the earlier worry about unsourced data is resolved for this probe. The flag on the recalled values is replaced by this source.
+- The best fit still sits at about 39 x the rounding noise, i.e. the free-shift power law is not an exact description either (screening varies with Z and relativistic and multi-electron terms enter); the textbook pair is simply a worse approximation (310 x). Neither (1, 2) nor (0.36, 2.065) should be read as a derived constant.
+- This is a single data type with a 19-element range; elements beyond Z = 30 would show larger relativistic effects. Not tested.
+- The quark-mass and ionisation-energy files remain secondary sources.
+
+## Next
+
+```mermaid
+graph TD
+  I30([iter 30]) --> W1[31 same profile for K-beta and for L-alpha lines: does the exponent change in the way Moseley's screening picture predicts]
+  I30 --> W2[31 extend to Z = 31..60 where relativistic corrections grow: does p drift upwards]
+  I30 --> W3[31 xraydb for other tables: ionisation energies by shell as a primary-like source]
+  W1 --> R31[iteration 31 report]
+##### 39 | none | plan |  | 
+
+##### 40 | gate_failed | plan |  | 
+# Iteration 40 report (2026-12-06)
+
+Plan: [`iter-40.md`](iter-40.md). Output: `experiments/2026-12-06-iter40/output-iter40.txt`. Probe 086.
+
+Fit on Z = 20..50, predict Z = 51..80 with frozen parameters (out-of-sample rms of ln E):
+
+| line | relativistic model | free power law |
+|---|---:|---:|
+| K-alpha1 | 0.505% (s 0.86, b 1.9e-05) | 2.592% |
+| K-beta1 | 0.102% (s 1.34, b 2.1e-05) | 1.979% |
+
+Gate (relativistic below 0.3% and below the power law, both lines): **fail** on the 0.3% condition for K-alpha1 (0.505%); K-beta1 passes it; the relativistic model beats the power law on both lines by a factor of 5 to 20.
+
+## Reading
+
+- The extra term extrapolates: a model fitted below Z = 50 predicts Z = 51..80 within 0.1 to 0.5%, where the free power law misses by 2 to 2.6%. This is the first out-of-sample result in the Moseley thread, and it favours the fixed-exponent model clearly, though not to the registered 0.3% for K-alpha1.
+- The fitted b of the training halves (1.9e-05, 2.1e-05) stays in the range found over the whole table, as expected from iteration 37.
+- The gate threshold of 0.3% was chosen without a reference value, which is why K-beta1 passes and K-alpha1 does not by a factor of 1.7; recorded as a failure, not adjusted.
+- Still one compilation; the first-order content (Z^2 with one correction) is textbook relativistic physics, so this is a check of the fitting family's behaviour and not a new law.
+
+## Next
+
+```mermaid
+graph TD
+  I40([iter 40]) --> P1[41 same extrapolation in the other direction: train on 51..80, predict 20..50]
+  I40 --> P2[41 primary table]
+  I40 --> P3[owner decisions 1-3]
+```
+##### 41 | gate_failed | plan |  | 
+# Iteration 41 report (2026-12-06)
+
+Plan: [`iter-41.md`](iter-41.md). Output: `experiments/2026-12-06-iter41/output-iter41.txt`. Probe 087.
+
+Train Z = 51..80, predict Z = 20..50 (out-of-sample rms of ln E):
+
+| line | relativistic model | free power law |
+|---|---:|---:|
+| K-alpha1 | 1.508% (s 0.00, b 2.6e-05) | 5.120% |
+| K-beta1 | 1.059% (s 0.88, b 2.4e-05) | 3.984% |
+
+Gate (relativistic below 0.5% on both lines and below the power law): **fail**; the model is 3 to 4 times better than the power law but 2 to 3 times above the 0.5% threshold.
+
+## Reading
+
+- Backward extrapolation is worse than forward (1.0-1.5% against 0.1-0.5%), as expected from the plan: the heavy-element data constrain the low-Z screening shift badly (the K-alpha1 fit puts s at the grid edge 0). The relativistic model remains clearly better than the power law in both directions.
+- The fitted b stays at 2.4-2.6e-05 for training on the heavy half, 1.9-2.1e-05 on the light half: a drift of about 25%, in line with the "within 25%" statement of iteration 38.
+- Verdict for the thread: the fixed-exponent-plus-extra-term family extrapolates better than the free power law in both directions, but not to the 0.3-0.5% levels pre-registered. Both gates failed and are recorded. No further Moseley iterations without a primary table.
+
+## Next
+
+```mermaid
+graph TD
+  I41([iter 41]) --> Q1[42 close the Moseley thread: primary table or stop]
+  I41 --> Q2[42 owner decisions 1-3]
+```
+
+##### 43 | infrastructure | plan |  | 
+# Iteration 43 report (2026-12-06): which result is strongest? A findings folder
+
+Question from the owner: which lead is the strongest, and can anything go into a `findings/` folder?
+
+Analysis run: `experiments/2026-12-06-iter43/iter43.py` (probe 088), robustness of the physics-vs-other determinacy contrast, the best-supported positive result:
+
+- frozen split: train 64%, held-out 57% (never used for tuning);
+- laws only (definitions and identities removed): 60% against 22%;
+- one-sided hypergeometric p = 1.4e-05;
+- higher in physics in every stratum of the number of quantities;
+- mechanism: equal mean number of quantities (3.75 vs 3.81), lower dimension rank outside physics (1.61 vs 2.26).
+
+Created `findings/` with an admission rule (scope, a survived control, caveats including novelty) and four findings (F001 units fix most physics laws; F002 the left-over numbers are geometry; F003 no short formula for CODATA ratios; F004 forms are domain-specific), plus a ranked list of leads.
+
+Ranking and reasons are in `findings/README.md`. The strongest lead is F001 + F002 ("a physics law is mostly units plus geometry"), and the single most useful next experiment is to repeat both counts on an equation list assembled independently of this repository, because the author of the corpus is also its analyst.
+
+```mermaid
+graph TD
+  I43([iter 43: findings/ created]) --> A[44 freeze an independent equation list: source chosen before looking, extraction rules written first]
+  A --> B[45 recount F001 and F002 on it: gate = gap at least a factor 2, share of 1, small fractions and geometric pi at least 80%]
+  B -- holds --> C[promote F001+F002 to confirmed; write a short note]
+  B -- fails --> D[withdraw or narrow F001/F002; record in negatives]
+  I43 --> E[H2 residual engine pilot, high risk]
+  I43 --> F[owner decisions 1-3]
+```
+
+##### 69 | infrastructure | owner |  | 
+# Iteration 69 report (2026-12-06): consolidation
+
+F007 written with caveats; findings README, summary (item 17), CHANGELOG (v0.8) and the layer-3b row of `definitions.md` updated. Tag `v0.8` after the merge.
+
+```mermaid
+graph TD
+  I69([iter 69, v0.8]) --> A[Lagrangian corpus: 20 Lagrangians with Euler-Lagrange equations written as sympy]
+  A --> B[symmetry finder: which coordinate shifts leave L invariant, matched to the known conserved quantity]
+  B --> C{finder recovers the known conservation laws with a null}
+  I69 --> D{owner: second independent source of formulas}
+  D --> E[repeat F005, F006, F007 on it]
+  C --> F[write-up: what known principles pay for in this corpus]
+  E --> F
+```
+
+##### 76 | gate_failed | failure |  | 
+# Iteration 76 report (2026-12-06)
+
+Plan: [`iter-76.md`](iter-76.md). Output: `experiments/2026-12-06-iter76/output-iter76.txt`. Probe 117. A first run failed on a `pattern()` signature mismatch because a text replacement missed CRLF line endings; fixed and rerun, no change to the design.
+
+Links from limits of constants: **2**; control (random non-constant variables, matched counts): [1, 5, 2, 3, 2, 2, 4, 1, 3, 3], mean 2.6, max 5. Gate (real above the control maximum): **not met**.
+
+| link | judgement (mine) |
+|---|---|
+| II.21.32, c to infinity, matches II.4.23 | true: retarded potential to Coulomb |
+| rel.kinetic_energy, c to infinity, matches mech.kinetic_energy | true: relativistic to Newtonian kinetic energy (within the own corpus; this is the pair iteration 75 matched to the spring energy by coincidence) |
+
+## Reading
+
+- Typing leaves by dimension removes all coincidences of iteration 75: both remaining links are real, and none crosses the two corpora. With the dimension in the key, the 4 coincidental links of iteration 75 disappear.
+- The control still averages 2.6 links (max 5), so the count is not above chance by the registered gate, though the control's links are not checked for physical truth and the real ones are 2 of 2 true. Precision rather than count is the better statistic here; a precision comparison needs the control links judged, which requires my reading of up to 26 links and would be a judgement not a measurement.
+- Cross-corpus links: none. The Feynman set contains no formula with the dimension pattern of the Newtonian limits of the own corpus, so the pools overlap only through the same textbook laws written differently.
+
+## Next
+
+```mermaid
+graph TD
+  I76([iter 76: dimension typing removes coincidences; count not above control]) --> I77[77 judge the control links against the real ones: precision by a registered rule (same-theory pair listed in the family corpus)]
+  I77 --> I78[78 symmetry-compression measure]
+```
+
+##### 78 | gate_failed | owner |  | 
+# Iteration 78 report (2026-12-06)
+
+Plan: [`iter-78.md`](iter-78.md). Output: `experiments/2026-12-06-iter78/output-iter78.txt`. Probe 118.
+
+| reading | real cyclic coordinates (multi-coordinate systems) | null mean, 95% interval | above 97.5th |
+|---|---:|---|---|
+| (a) registered | 8 of 15 | 8.0 [6, 10] | no |
+| (b) only coordinates whose velocity still appears (post hoc) | 8 | 6.0 [4, 9] | no |
+
+Gate: **not met** in either reading.
+
+## Reading
+
+- Reading (a) has a flaw found in the output: when the redraw removes a coordinate from the Lagrangian altogether, that coordinate counts as cyclic, which makes the null as high as the real count. Reading (b) removes that and the null falls to 6.0, still not below the real 8.
+- The result says: with 5 multi-coordinate systems of 2 or 3 coordinates, the number of cyclic coordinates in the hand-written Lagrangians cannot be told from redrawn ones. The corpus is too small (15 coordinates) and written with the answer in view; the redraw also keeps the potentials' structure, so cyclic coordinates arise often anyway. No claim that physical systems have more conserved momenta than chance; the symmetry instrument remains a checked tool and nothing more.
+
+## Next
+
+```mermaid
+graph TD
+  I78([iter 78: conserved-momenta count not above redraw null; corpus too small]) --> I79[79 stop the hand-written Lagrangian line until an external corpus exists]
+  I79 --> I80[80 owner summary and decision on the second independent source]
+```
+
+##### 82 | corrected | owner | rereading_output | 
+# Iteration 82 report (2026-12-06)
+
+Plan: [`iter-82.md`](iter-82.md). Output: `experiments/2026-12-06-iter82/output-iter82.txt`. Probe 122.
+
+## Registered reading: failed by design
+
+The registered count (formulas still containing pi after the substitution) is the same for every coefficient c, because pi cancels whatever c is: all six values tie in all three cases. By the plan's rule a tie is a failure, and the cause is a **design error of mine**: the metric could not see the coefficient. What it does show, independent of c:
+
+| constant | formulas with it | with pi before | with pi after absorbing one pi into the constant |
+|---|---:|---:|---:|
+| epsilon | 34 | 20 | 15 |
+| G | 32 | 14 | **23** (more) |
+| h | 20 | 14 | 9 |
+
+## Post hoc reading (b): numeric atoms (numbers and pi) over the formulas, which depends on c
+
+| constant | before | c = 1 | 2 | 3 | 4 | 6 | 8 | minimum |
+|---|---:|---:|---:|---:|---:|---:|---:|---|
+| epsilon -> 1/(c pi k) | 171 | 152 | 163 | 164 | **151** | 162 | 165 | c = 4, by one atom over c = 1 |
+| G -> g/(c pi) | **145** | 168 | 176 | 181 | 173 | 177 | 178 | none: every substitution is worse than Newton's G |
+| h -> c pi hb | 94 | 79 | **75** | 85 | 82 | 85 | 84 | c = 2 |
+
+## Reading
+
+- **h: supported.** Replacing h by 2 pi hbar removes the most numbers (94 to 75) and 2 is the best coefficient: the pi that travels with h is a cycle. Known (it is why hbar exists), now counted.
+- **epsilon: weak.** The Coulomb constant (c = 4) is the best of the six, but by one atom over c = 1, and 15 of 20 formulas still contain pi afterwards. The sphere is hidden in epsilon only in the point-source laws.
+- **G: the post hoc reading of iteration 81 was wrong as a general statement.** Putting a pi into G makes the corpus worse for every coefficient (145 to at least 168), and more formulas contain pi afterwards (14 to 23). Newton's G is already the "Coulomb-constant" form: point-mass laws have no pi, and 4 pi G or 8 pi G appear only in the field and cosmology equations. The sphere is there, but on the other side: gravity is written unrationalised, electromagnetism in SI is written rationalised. The two conventions are opposite, which is why epsilon carries 4 pi in point laws and G carries it in field laws.
+- So the geometric picture survives in a more exact form: **a 4 pi appears whenever a law connects a point source to a field through a sphere; whether it shows up in the point law or in the field equation is a human convention about the constant** (rationalised or not). That convention, not nature, decides where the pi is written. It is the content of Gauss's law.
+##### 83 | negative | owner |  | 
+# Iteration 83 report (2026-12-06)
+
+Plan: [`iter-83.md`](iter-83.md). Output: `experiments/2026-12-06-iter83/output-iter83.txt`. Probe 123. Also added: `docs/leads.md` (the list of leads with failure criteria).
+
+The rule parity(T) = (exponent of time + exponent of current) mod 2 reproduces **20 of 20** known time-reversal parities of the corpus classes (gate 100%: met). So the T-parity of a quantity is a function of its unit exponents.
+
+## Consequence (logical, not measured)
+
+Two quantities with equal units have equal T-parity under this rule, so any formula that is homogeneous in units is homogeneous in T-parity (equal integer exponents are equal mod 2). A T-grading therefore forbids nothing that units do not already forbid: **lead 10 is answered negatively for T-parity, as a second bookkeeping it adds no constraint.** I did not count formulas to show this; it follows from the rule, and a count would be zero by construction.
+
+Not tested: space-inversion parity P, which needs vector or scalar character that formulas written in magnitudes do not carry. The rule also depends on Gaussian conventions for charge (the I exponent changes there); only SI-class names were checked.
+
+## Next
+
+```mermaid
+graph TD
+  I83([iter 83: T-parity = units mod 2, adds nothing]) --> I84[84 lead 7: which pi vanish with hbar and angular frequency]
+  I84 --> I85[85 lead 2: minimal number of base dimensions, SI against Gaussian]
+```
+
+##### 86 | infrastructure | owner |  | 
+# Iteration 86 report (2026-12-06): synthesis of the leads graph
+
+The graph asked for in the goal is executed as far as the current data go:
+
+| node | outcome |
+|---|---|
+| 10 parity and time reversal | T-parity is (time + current exponent) mod 2: adds nothing beyond units (iteration 83) |
+| 7 which pi vanish with hbar | 11 of 14 formulas lose every pi; the 3 that keep one are geometric or normalisation (iteration 84) |
+| 2 minimal number of dimensions | 87% of formulas need at most M, L, T; current (44% of SI formulas) and temperature (15%) are the extras (iteration 85) |
+| description M | units + cycles + geometry + normalisation account for most numbers: F008 |
+| 1 and 6 geometric coefficients, two kinds of pi | partial support, not a test: sphere (4 pi) and circle (2 pi) both present; geometric pi and cycle pi are separate classes with different companions (F008) |
+| F008 | written, with caveats |
+| 9, 11, 14 Lagrangians and the second independent source | not executed: needs data from outside (see `docs/leads.md`) |
+
+Also: the sentence in the iteration 85 report that gave a wrong count was replaced by the correct one (104 of 120 formulas in ranks 0 to 3).
+
+```mermaid
+graph TD
+  I86([iter 86, v0.11, F008]) --> D{owner: external data}
+  D -- second source of formulas --> R[repeat F005-F008 with the same nulls]
+  D -- Lagrangians or field equations --> N[Noether finder on external data, lead 9]
+  I86 --> X[lead 1: coefficients for line and plane sources need formulas of other dimension: not in the corpora]
+  R --> E[what survives a second source]
+  N --> E
+  X --> E
+```
+
+##### 90 | infrastructure | hook |  | 
+# Iteration 90 report (2026-12-06): consolidation, graph closed
+
+Summary item 21, CHANGELOG v0.12, tag `v0.12` after the merge. All nodes of the leads graph have been executed on the data available, including the external-data branch, with the stated limit that the "external" data (second formula set, new Lagrangians) were written by the project. The two things that would change the status of F005 to F008 and of the symmetry instruments, a formula set and a Lagrangian set from outside, remain the only open items.
+
+##### 101 | confirmed | hook |  | yes
+# Iteration 101 report (2026-12-06)
+
+Plan: [`iter-101.md`](iter-101.md). Output: `experiments/2026-12-06-iter101/output-iter101.txt`. Probe 136. Dimensions: the authors' `units.csv` (third-party copy), not my assignments.
+
+## Result
+
+| corpus | reading | real unit-fixed share | vocabulary null mean [2.5%, 97.5%] | real minus null |
+|---|---|---|---|---|
+| 100 Feynman | (a) as given | 26.0% | 47.6% [38.5, 57.1] | -21.6 points |
+| 100 Feynman | (b) constants set to 1 | 26.0% | 47.6% [38.5, 57.1] | -21.6 points |
+| 120 with the 20 bonus formulas | (a) | 22.5% | 44.4% [35.8, 53.3] | -21.9 points |
+| 120 with the 20 bonus formulas | (b) | 22.5% | 44.4% [35.8, 53.3] | -21.9 points |
+
+Gate (below the null's 2.5th percentile, or at least 5 points below the null mean): met in all four rows. The real share, 26.0%, is the same as in iteration 46 with my dimensions, so the 19 disagreements of iteration 98 do not touch the count of one-group laws. The null mean is higher than in iteration 46 (47.6% against 40%) because the authors' dimensions are finer in places (lengths, intensities), which makes random sets less degenerate; the gap to the real share grows from 14 to 22 points.
+
+## Notes
+
+- Readings (a) and (b) are numerically identical here: setting constants to 1 changes k in none of the 100 laws and, with the same seed, in none of the null draws. So (b) is not an independent check in this run; it is shown because it was registered.
+- The same-corpus caveat holds: the bonus formulas come from the same dataset release.
+
+## Conclusion
+
+The withdrawal of F001 does not depend on my dimension assignments: with the authors' dimensions, Feynman laws are less unit-fixed than random sets of the same quantities. F001 stays withdrawn; nothing in `findings/` is promoted by this.
+
+## Not done: F005
+
+F005 works on expression trees and variable names; the authors' dimensions enter it only in the optional dimension-typed variant, which was not part of the finding. I did not rerun it and do not claim a check of F005 from this iteration.
+
+##### 104 | confirmed | owner |  | yes
+# Iteration 104 report (2026-12-06)
+
+Plan: [`iter-104.md`](iter-104.md). Output: `experiments/2026-12-06-iter104/output-iter104.txt`. Probe 139.
+
+## 1. alpha at low energy determines alpha at the Z mass (closes)
+
+| step | value |
+|---|---|
+| leptons, one loop: e, mu, tau | 0.017435 + 0.009178 + 0.004808 = 0.031421 |
+| hadrons (measured, PDG) | 0.02783 |
+| on-shell alpha(M_Z)^-1 | 128.916 |
+| MS-bar alpha-hat(M_Z)^-1, computed | **127.931** |
+| PDG | 127.930 ± 0.008 |
+
+Gate (within 0.05): **met**, difference +0.001. The "constant" 1/137 becomes 1/127.93 at 91 GeV; 47% of the change comes from virtual electrons, muons and taus (computed here from their masses), 42% from hadrons (measured, not computed), 11% from the convention of the scheme. This is a relation that closes: alpha at one energy follows from alpha at another plus the masses of the charged particles.
+
+## 2. Do the three forces meet? (unification test)
+
+Couplings at M_Z in GUT normalisation: alpha_1^-1 = 59.005, alpha_2^-1 = 29.589, alpha_3^-1 = 8.475. Gap Delta = alpha_3^-1 - alpha_1^-1 at the scale where alpha_1 = alpha_2; input uncertainty from 2,000 (one-loop) or 300 (two-loop) Monte Carlo draws.
+
+| model | loops | alpha_1 = alpha_2 at | Delta | verdict (written before) |
+|---|---|---|---|---|
+| Standard Model | 1 | 1.0e13 GeV | -5.60 ± 0.07 (-83 sigma) | **miss** |
+| Standard Model | 2 | 1.1e13 GeV | -4.92 ± 0.06 (-77 sigma) | **miss** |
+| MSSM, M_S = 1 TeV | 1 | 9.6e15 GeV | -0.62 ± 0.07 | near miss |
+| MSSM, M_S = 1 TeV | 2 | 1.5e16 GeV | +0.20 ± 0.06 | near miss |
+| MSSM, M_S = 0.5 TeV | 2 | 1.8e16 GeV | +0.36 ± 0.06 | near miss |
+| MSSM, M_S = 3 TeV | 2 | 1.0e16 GeV | -0.05 ± 0.06 | meet |

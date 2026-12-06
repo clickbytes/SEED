@@ -1,0 +1,23 @@
+id,introduced_in,found_in,lag_iterations,what,catcher,source
+E01,2,3,1,nuclei 'pass' used the answer's count (k = 7) as input,rereading_output,iter-03-report
+E02,7,7,0,registered 'outermost orbital' rule picked 3d for Cu; plan mistake amended,rereading_output,iter-07-report
+E03,10,11,1,near-integer null criterion fired for every target above 20,null_or_control,iter-11-report
+E04,16,21,5,claim that s and p of the Moseley fit are degenerate,rereading_output,iter-21-report
+E05,0,24,24,count of cross-domain classes read as evidence of unity,null_or_control,iter-24-report; negatives
+E06,1,44,43,61% unit-fixed share read as a property of laws (equals a vocabulary null),null_or_control,iter-44-report
+E07,1,46,45,"same claim, on an independent corpus: 26%, withdrawn",independent_data,iter-46-report
+E08,14,30,16,"Moseley energies entered from memory, unsourced",independent_data,iter-30-report
+E09,47,53,6,shared pieces assumed to transfer across books,held_out,iter-53-report
+E10,66,66,0,first exchange-symmetry check hung (symbolic simplify); replaced by numeric check,rereading_output,iter-66-report
+E11,68,68,0,NaN crash in shuffled formulas; finiteness guard,rereading_output,iter-68-report
+E12,70,70,0,"plan text said p_z, physics gives p_y",rereading_output,iter-70-report
+E13,78,78,0,redraw null counted a vanished coordinate as cyclic,rereading_output,iter-78-report
+E14,78,79,1,probe number slip (119 vs 118),audit_script,iter-79 notes; audit
+E15,79,79,0,crash on zoo in shuffled expressions; guard,rereading_output,iter-79-report
+E16,82,82,0,registered metric could not depend on the coefficient (design error),rereading_output,iter-82-report
+E17,85,86,1,wrong count sentence in the report,rereading_output,iter-86-report
+E18,91,94,3,loader read E and I as constants: favourable external result retracted,rereading_output,iter-94-report
+E19,95,95,0,two of three parsed Lagrangians mis-parsed (sin^2 argument absorbed the next factor),rereading_output,iter-95-report
+E20,99,99,0,first bonus transcription check compared rows in the wrong order (0 of 20),rereading_output,iter-99-report
+E21,107,107,0,decoder returned false formulas (1^huge); fixed by evaluating each formula,null_or_control,iter-107 notes
+E22,76,76,0,signature mismatch after a CRLF-blind text replacement,rereading_output,iter-76-report
