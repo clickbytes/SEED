@@ -24,3 +24,13 @@ def test_other_science_corpora_are_dimension_consistent():
     for name, corpus in build_all().items():
         assert corpus.validate() == [], name
     assert len(combined()) >= 30
+
+
+def test_hund_multiplicity_matches_35_of_36_and_fails_on_chromium():
+    wrong = [Z for Z in range(1, 37) if shells.ground_multiplicity(Z) != shells.GROUND_MULT[Z - 1]]
+    assert wrong == [24]           # Cr; reported, not patched
+
+
+def test_top_gap_criterion_finds_real_magic_numbers_in_a_small_share_of_the_plane():
+    # recorded: 19 of 3111 grid points (0.6%); the rule uses k = 7 which is read from the target
+    assert shells.REAL_MAGIC == (2, 8, 20, 28, 50, 82, 126)

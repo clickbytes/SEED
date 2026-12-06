@@ -1,0 +1,61 @@
+
+==============================================================================
+2A1 - tie-aware recall (hit if true error <= 1.5 x winner's)
+==============================================================================
+   noise   strict recall    tie-aware recall    median band size    detect p<.01
+   1e-04            100%                100%                   1            100%
+   1e-03             83%                100%                   1            100%
+   1e-02             42%                 83%                   4             83%
+   5e-02              8%                 50%                  47             25%
+
+false alarms (monotone random, matched null): 0/40 = 0.0%
+tie-aware recall at noise <= 1e-3: 100%   2A1 PASS
+
+==============================================================================
+2B1 - ground-state multiplicity Z=1..36 from Madelung order + Hund's rule
+==============================================================================
+correct 35/36 = 97%
+  wrong: Cr  predicted multiplicity 5, measured 7
+note: Cu is predicted right (multiplicity 2) for the wrong reason: Madelung gives 3d9 4s2, the real configuration is 3d10 4s1; both have one unpaired electron.
+2B1 PASS
+
+==============================================================================
+2B2 - nuclear closures v2: the seven largest gaps, no threshold
+==============================================================================
+grid points 3111; exactly the seven real closures: 19 (0.61%)
+best overlap 7/7 at (kappa, mu) = (0.055, 0.46): [2, 8, 20, 28, 50, 82, 126]
+2B2 PASS
+
+==============================================================================
+2E1 - exponent vocabulary of power-law forms
+==============================================================================
+
+physics: 268 exponents, 13 distinct values
+       1   157  58.6%
+      -1    35  13.1%
+       2    25   9.3%
+    -1/2    16   6.0%
+     1/2    14   5.2%
+      -2     8   3.0%
+       4     4   1.5%
+      -4     2   0.7%
+     1/3     2   0.7%
+      -3     2   0.7%
+     3/2     1   0.4%
+     2/3     1   0.4%
+  integer or half-integer share: 98.5%
+
+non-physics: 47 exponents, 10 distinct values
+       1    29  61.7%
+      -1     9  19.1%
+       2     2   4.3%
+     3/4     1   2.1%
+    -1/2     1   2.1%
+     1/2     1   2.1%
+     1/3     1   2.1%
+     2/3     1   2.1%
+    -3/2     1   2.1%
+     3/2     1   2.1%
+  integer or half-integer share: 93.6%
+
+null (uniform over multiples of 1/6, |e| <= 4): integer or half-integer share 32.8%
