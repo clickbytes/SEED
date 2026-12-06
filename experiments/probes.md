@@ -52,6 +52,9 @@ search space, null, evidence budget, tries, best result, verdict.
 | 041 | ATLAS | confirm | frozen ionisation-drop rule on Z = 37..54 | rule frozen from iter 5, applied unchanged | random drops, same rate | n/a | 18 | 14/18 = 78%, baseline 95th pct 83% | fail |
 | 042 | ATLAS | explore | same rule, Z <= 36, from the sourced table | fitted region, for reference | random drops | n/a | 35 | 30/35 = 86% | reference only |
 | 043 | ATLAS | explore | second ionisation energy, drops predicted from the ion's electron count | frozen rule | random drops | n/a | 33 | 27/33 = 82%, baseline 95th pct 70% | pass, partially dependent |
+| 044 | ATLAS | explore | Slater-rule magnitudes of IE1, Z = 1..54 | textbook Slater constants, no fitted parameters; as registered and amended | n/a | n/a | 2 | Spearman 0.69 (registered) / 0.85 (amended, post hoc); median error 308% / 99% | fail; plan error found by absurd output |
+| 045 | ATLAS | explore | pooled sign test of IE_k, k = 1..6, Z <= 54 | frozen iter-6 rule on the ion's electron count | random drops, 5,000 | n/a | 268 | 79%, baseline 95th pct 63% | fail by 1 point; far above chance |
+| 046 | ATLAS | explore | d-block configuration exceptions | 8 literature exceptions | n/a | n/a | 8 | 5 of 8 reach half-filled or filled d | description |
 
 Sources: `experiments/2026-12-06-baseline/` and
 `experiments/2026-12-06-directions/` (numbers are copied from the output files
