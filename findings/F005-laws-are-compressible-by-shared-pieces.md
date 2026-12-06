@@ -25,6 +25,8 @@ Two relabelling nulls (uniform; popularity-preserving), a stricter dictionary ru
 
 - Second corpus (iteration 52, the repository's own 166 short equations, not independent): the saving is 4.1% against 9.3%, essentially one piece (the Lorentz factor), above its null in the whole corpus and the train half, and unmeasurable in the 53-formula held-out half. So the result is not yet replicated on held-out data.
 
+- Shape-level view (iteration 54): with every variable replaced by one placeholder the 100 formulas compress by 20.8% of their nodes (null 107 of 1,257 nodes against 261). The pieces that transfer to the 20 bonus formulas (24 nodes against a null of 1.8) are generic algebraic idioms (a difference, a ratio, a difference of squares); the null shuffles operators and so also breaks such idioms, so this transfer does not show shared physics.
+
 ## What would withdraw it
 
 The compression falling inside the relabelling null on a second independent corpus (for example a list of equations from a different textbook series).

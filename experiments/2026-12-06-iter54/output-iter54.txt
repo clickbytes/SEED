@@ -1,0 +1,19 @@
+shape-level dictionary on the 100: 19 entries; nodes 1257 -> 996 (saved 261, 20.8%)
+gate 1: null mean 107, 95% [79, 136]; above 97.5th: True
+top shape-level entries:
+  x8, 12 nodes: Pow2(Add2(Mul3(Pow2(S, -2), Pow2(S, 2), -1), 1), -1/2)
+  x10, 5 nodes: Add2(Mul2(S, -1), S)
+  x3, 18 nodes: Pow2(Add2(exp1(Mul6(Pow2(S, -1), Pow2(S, -1), Pow2(-1, pi), S, S, 1/2)), -1), -1)
+  x4, 9 nodes: Mul4(Pow2(S, -1), Pow2(S, -1), S, S)
+  x4, 7 nodes: Mul4(Pow2(S, -1), S, S, S)
+  x5, 5 nodes: Mul2(Pow2(S, -1), S)
+  x2, 10 nodes: Add3(Pow2(S, 2), Pow2(S, 2), Pow2(S, 2))
+  x2, 10 nodes: Pow2(Add2(Mul3(Pow2(S, -1), S, -1), 1), -1)
+gate 2 transfer to the 20 (488 nodes): saved 24; shuffled null mean 1.8, 95% [0, 10]; above 97.5th: True
+  transfers x1: Add2(Mul2(Pow2(S, 2), -1), Pow2(S, 2))
+  transfers x2: Add2(Mul2(S, -1), S)
+  transfers x2: Mul2(Pow2(S, -1), S)
+
+real	0m2.089s
+user	0m0.000s
+sys	0m0.015s
