@@ -17,7 +17,7 @@ Ranking and reasons are in `findings/README.md`. The strongest lead is F001 + F0
 ```mermaid
 graph TD
   I43([iter 43: findings/ created]) --> A[44 freeze an independent equation list: source chosen before looking, extraction rules written first]
-  A --> B[45 recount F001 and F002 on it: gate = gap at least a factor 2, geometry share at least 80%]
+  A --> B[45 recount F001 and F002 on it: gate = gap at least a factor 2, share of 1, small fractions and geometric pi at least 80%]
   B -- holds --> C[promote F001+F002 to confirmed; write a short note]
   B -- fails --> D[withdraw or narrow F001/F002; record in negatives]
   I43 --> E[H2 residual engine pilot, high risk]

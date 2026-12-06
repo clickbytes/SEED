@@ -18,4 +18,4 @@ Compared with random products and quotients of {1..9, pi} (a crude null): the re
 
 ## Together with F001
 
-A physics law in this corpus is, in about 6 cases of 10, its units plus a number that is 1, a small fraction or a pi from three-dimensional geometry. This is the strongest positive statement the project can make so far and the one to test on an independent corpus (see `README.md`, leads).
+A physics law in this corpus is, in about half the cases (61% fixed x about 90%), its units plus a number that is 1, a small fraction or a pi from three-dimensional geometry (55% + 21% + 15 of the 19 pi cases = about 90% of the fixed laws). This is the strongest positive statement the project can make so far and the one to test on an independent corpus (see `README.md`, leads).
