@@ -1,0 +1,11 @@
+# Iteration 91 plan (2026-12-06): an external source, Wikipedia's "List of equations" pages
+
+The hook (and the project) require data not written by me. Source: nine English Wikipedia pages, fetched through the public API on 2026-12-06 (`data/wikipedia/*.json`, the `<math>` elements of classical mechanics, electromagnetism, nuclear and particle physics, quantum mechanics, gravitation, fluid mechanics, optics, waves; thermodynamics page was a redirect and is excluded). Equations were extracted and parsed mechanically (`experiments/2026-12-06-iter91/extract91.py`, sympy `parse_latex`); the filters are rules, not my choices of equation: exactly one `=`, no vector calculus, sums, integrals, text-labelled or multi-letter subscripts, no `\\`; left side a single symbol; no functions or derivatives in the right side. 119 equations parse before the last filter. The parse is imperfect (some symbols are mangled); the number of mangled ones is reported, not corrected by hand. Dimensions are **not available**, so only dimension-free tests run.
+
+Tests, registered now, each with the null of its original iteration but without dimension groups:
+
+- **A (F006, iteration 61):** exact limit links among the parsed equations (every variable to 0 and infinity, names included); null: popularity-preserving relabelling, 15 runs. Gate: real above the null maximum.
+- **B (F008, iteration 81):** pi census: pi nodes with the rule classes that do not need dimensions: geometric (q, p) in the iteration 81 table with p the exponent of the variable named r, R, d, l or L (the only name-based length set, fixed now), cycle: q = 2 with a variable named t, T, omega, nu, f or h, normalisation: half-integer power of pi. Gate: classified share at least 51% of the pi nodes, and the association of coefficient with companion (permutation test) p < 0.025.
+- **C (F007, iteration 68):** share of equations that are a pure power of at least one variable; null: each leaf redrawn among the variables of its own equation (100 runs). Gate: real above the null's 97.5th percentile.
+
+Everything that fails is reported as a failure. Limits stated now: Wikipedia lists the same textbook equations (Halliday, Feynman-type), so independence from the project is real, independence from the textbook family is not; and the parse yields a biased subset (short, scalar, readable ones).
