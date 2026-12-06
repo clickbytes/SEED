@@ -71,8 +71,7 @@ def u3():
         for m, expr, true_v in measured[u]:
             cal = meter.calibrate(m, u, levels, n_null=1000)
             det += cal.corrected_p < 0.05
-            rec += any(abs(v - true_v) / true_v < 1e-9 for _, v, _ in cal.closest[:3] for _ in [0]) if False else any(
-                abs(eval_v - true_v) / true_v < 1e-9 for eval_v in [c[1] for c in cal.closest])
+            rec += any(abs(c[1] - true_v) / true_v < 1e-9 for c in cal.closest)
         fa = 0
         for t in random_targets:
             fa += meter.calibrate(t, u, levels, n_null=1000).corrected_p < 0.05
