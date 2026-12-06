@@ -47,17 +47,17 @@ So the strongest lead of iteration 43 does not survive in the form stated. What 
 
 ## 5. Multi-directionality: what to stop
 
-| Thread | Iterations | Bears on the central question? | Recommendation |
-|---|---|---|---|
-| Numerology meter on CODATA | 8-13 | yes, negatively; closed with measured power | stop (F003) |
-| One-variable law search, MDL | 1-3, 16-18, 21-22 | instrument only | freeze |
-| Atoms, nuclei, molecules, ionisation rule | 3-8, 23 | no: refits textbook quantum mechanics | stop |
-| Moseley fits | 21, 30-41 | no: recovers a known correction | stop |
-| Koide | 12-15 | known relation, no new data possible here | stop |
-| Analogy classes | 1, 24-28 | yes, negatively | closed (F004) |
-| Determinacy by units | 1, 43-44 | yes; narrowed to a vocabulary property | continue, one level down |
+| Thread | Bears on the central question? | Recommendation |
+|---|---|---|
+| Numerology meter on CODATA | yes, negatively; closed with measured power | stop (F003) |
+| One-variable law search, MDL | instrument only | freeze |
+| Atoms, nuclei, molecules, ionisation rule | no: refits textbook quantum mechanics | stop |
+| Moseley fits | no: recovers a known correction | stop |
+| Koide | known relation, no new data possible here | stop |
+| Analogy classes | yes, negatively | closed (F004) |
+| Determinacy by units | yes; narrowed to a vocabulary property | continue, one level down |
 
-Twelve of the last twenty iterations went to Moseley, which cannot answer the project's question whatever its outcome. Iterations were also short (seconds of computation, thresholds chosen without a reference value), so the count of iterations overstates the depth.
+Eleven of the twenty iterations 24-43 went to Moseley (30-38, 40, 41), which cannot answer the project's question whatever its outcome. Iterations were also short (seconds of computation, thresholds chosen without a reference value), so the count of iterations overstates the depth.
 
 ## 6. A single line of work
 
