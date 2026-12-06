@@ -1,0 +1,21 @@
+B        expected odd  rule odd 
+E        expected even rule even
+acc      expected even rule even
+angmom   expected odd  rule odd 
+charge   expected even rule even
+curr     expected odd  rule odd 
+edens    expected even rule even
+energy   expected even rule even
+force    expected even rule even
+jdens    expected odd  rule odd 
+len      expected even rule even
+magmom   expected odd  rule odd 
+mass     expected even rule even
+mom      expected odd  rule odd 
+pot      expected even rule even
+press    expected even rule even
+temp     expected even rule even
+time     expected odd  rule odd 
+vecpot   expected odd  rule odd 
+vel      expected odd  rule odd 
+rule reproduces 20 of 20 known T-parities
