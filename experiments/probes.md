@@ -86,6 +86,7 @@ search space, null, evidence budget, tries, best result, verdict.
 | 075 | H1 | explore | domain-balanced subsamples (4 per domain, 200) with shuffled-domain control | 12 domains x 4 equations | 20 label shuffles each | n/a | 200 | real minus shuffled: count -0.77 +- 0.99; concentration ratio -0.095 +- 0.059 (lower in 96% of subsamples) | forms are domain-specific, not shared; prediction violated |
 | 076 | H1 | explore | shuffled-domain controls on the 31-equation non-physics corpus | 1,000 label shuffles | label shuffle | n/a | 1,000 | cross-domain 5 vs 4.72 +- 1.03; concentration 0.778 vs 0.774 +- 0.093 | no power at this size; behaves like the physics control |
 | 077 | control | confirm | Moseley free-shift profile with sourced K-alpha energies (xraydb) | same grid as probe 068; Ka1 and weighted Ka | rounding noise | uniform | 2 x 2 grids | best (0.36, 2.065) / (0.355, 2.065); textbook (1, 2) 310-320 x noise | replication holds; recalled values were good |
+| 078 | control | explore | Moseley free-shift fit in four Z windows, K-alpha1 (xraydb) | s in [0,4], p in [1.8,2.6] | rounding / textbook comparison | uniform | 4 windows | best p 2.065, 2.095, 2.135, 2.225; shift reaches 0 for Z >= 46 | exponent drifts with Z; registered gate violated (textbook ratio 8.0 < 10 in window 1) |
 
 Sources: `experiments/2026-12-06-baseline/` and
 `experiments/2026-12-06-directions/` (numbers are copied from the output files
