@@ -55,6 +55,9 @@ search space, null, evidence budget, tries, best result, verdict.
 | 044 | ATLAS | explore | Slater-rule magnitudes of IE1, Z = 1..54 | textbook Slater constants, no fitted parameters; as registered and amended | n/a | n/a | 2 | Spearman 0.69 (registered) / 0.85 (amended, post hoc); median error 308% / 99% | fail; plan error found by absurd output |
 | 045 | ATLAS | explore | pooled sign test of IE_k, k = 1..6, Z <= 54 | frozen iter-6 rule on the ion's electron count | random drops, 5,000 | n/a | 268 | 79%, baseline 95th pct 63% | fail by 1 point; far above chance |
 | 046 | ATLAS | explore | d-block configuration exceptions | 8 literature exceptions | n/a | n/a | 8 | 5 of 8 reach half-filled or filled d | description |
+| 047 | ATLAS | confirm | frozen ionisation-drop rule on Z = 54..85 | iter-6 rule unchanged | random drops, 20,000 | n/a | 32 | 22/32 = 69%, baseline 95th pct 75% | fail; lanthanide and 5d errors |
+| 048 | meter | explore | recall curve of the numerology meter | 20 planted 3-leaf values x 5 measurement errors; 40 random targets | 1,000 nulls per target | n/a | 300 calibrations | detection 0/5/25/70/100% at u = 1e-2..1e-6; false alarms 5% | meter blind above ~1e-5 |
+| 049 | H1 | explore | exponent shares, each distinct vector once | 37 vectors | iter-4 matched null | n/a | 1 | +-1 51%, integer/half-integer 95% | excess shrinks, residue ~10 points |
 
 Sources: `experiments/2026-12-06-baseline/` and
 `experiments/2026-12-06-directions/` (numbers are copied from the output files
