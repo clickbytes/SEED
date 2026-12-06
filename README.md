@@ -71,6 +71,7 @@ docs/
   iterations/       one plan and one report per iteration (pre-registered gates)
   negatives.md      every failed or withdrawn result in one table
   summary.md        one-page current state
+  CHANGELOG.md      what each release contains
   owner-checkpoint.md  decisions waiting for the owner
   prior-art.md      first literature pass (abstracts only)
   verdicts.md       what the evidence supports, per hypothesis rung

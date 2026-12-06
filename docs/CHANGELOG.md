@@ -1,0 +1,25 @@
+# Changelog
+
+## v0.2 (2026-12-06, iterations 1-20)
+
+**Instrument**
+- `seed.fit`: one-variable law search with chance nulls (jitter, monotone-matched), `mode="scale"|"affine"|"mdl"`.
+- `seed.meter`: near-integer (`match_integer`) and near-fraction (`match_rational`) matched nulls; erratum for the first near-integer criterion (iteration 11).
+- `seed.split`: frozen train/held-out split of the corpus (data/splits/corpus-split-v1.json).
+- `seed.atlas.shells`: Madelung + Hund atoms, harmonic-oscillator nuclei, diatomic MO filling.
+- `seed.corpus.other_sciences`: 31-equation chemistry/biology/economics null corpus.
+- `seed experiments list|run`: one entry point for every experiment script.
+
+**Data**
+- `data/ionization/ionization-energies.json` (secondary source), `data/quarks/quark-masses.json` (secondary and old).
+
+**Findings (all in `docs/negatives.md`, `docs/summary.md`, `experiments/probes.md`, 67 rows)**
+- Law search: recall curves; tie-aware recall 100% at noise <= 1e-3; MDL ranking lifts recall for short laws (74% to 92%) and hurts long noisy ones.
+- Meter: blind above ~1e-5 precision for 3-leaf formulas, 95% recall for 4-leaf formulas at <= 1e-8; no CODATA ratio matches a 4-leaf formula within uncertainty.
+- Koide relation: -0.9 sigma, chance 0.2-0.6% within its family; quark triples: not evidence.
+- Filling operators: atoms 35/36 multiplicities, diatomics 8/8 with one external input; ionisation-sign rule 74-86% up to Z = 54, none beyond.
+- Nuclei: not reproduced without supplying the answer in three model families.
+- Pure numbers in FIXED laws: 55% are 1, 21% small rationals, 19% contain pi, mostly from geometry.
+
+**Process**
+- 20 pre-registered iteration plans with gates; every failure and every erratum recorded; each iteration merged by pull request with a review comment.
