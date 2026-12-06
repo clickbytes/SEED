@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.10 (2026-12-06, iterations 74-77)
+- F007 replication on the own corpus; cross-corpus limit patterns (negative); summary item 19.
+
 ## v0.9 (2026-12-06, iterations 70-73)
 - Experiments for iterations 70-72 (Noether finder on Lagrangians, rotation generator, total-derivative extension); summary item 18.
 
