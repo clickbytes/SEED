@@ -1,0 +1,11 @@
+real: 4 links among 120 formulas
+   ('I.6.2b', 'theta1', '0', 'I.6.2', 'sqrt(2)*exp(-theta**2/(2*sigma**2))/(2*sqrt(pi)*sigma)')
+   ('II.21.32', 'c', 'oo', 'II.4.23', 'q/(4*pi*epsilon*r)')
+   ('II.21.32', 'v', '0', 'II.4.23', 'q/(4*pi*epsilon*r)')
+   ('II.24.17', 'd', 'oo', 'I.29.4', 'omega/c')
+null (15 relabellings): [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]; mean 0.0; max 0
+gate (real above the null maximum): True
+
+real	1m34.909s
+user	0m0.015s
+sys	0m0.000s
