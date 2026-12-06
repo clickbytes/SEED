@@ -20,3 +20,5 @@ Everything that failed, was withdrawn, or turned out to be an artefact. Probe nu
 | iter 6, 6S2 | frozen ionisation-drop rule on Z = 37..54 | 78%, not above chance (baseline 95th pct 83%); errors from wrong filling (Pd) and from d-block energetics | the held-out test did not confirm the rule |
 | iter 7, 7T1 | Slater-rule magnitudes of IE1 | rank correlation 0.69 (as registered, with a plan error) and 0.85 (amended); errors up to 440% | sign rule has content, magnitude model does not |
 | iter 7, 7T2 | pooled sign rule, k = 1..6, gate 80% | 79% (baseline 95th pct 63%) | missed the gate by one point |
+| iter 8, 8U2 | frozen ionisation-drop rule on Z = 54..85 | 69%, below chance's 95th percentile (75%); lanthanide and 5d errors | the rule has no demonstrated content past Z = 54 |
+| iter 8, 8U3 | the numerology meter can find a planted 3-leaf formula | only at relative precision <= 1e-5 (70%) or 1e-6 (100%) | earlier "no formula found" for coarse constants means "could not have found" |

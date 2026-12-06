@@ -1,0 +1,41 @@
+
+==============================================================================
+8U2 - frozen rule, IE1, Z = 54..85 -> 55..86
+==============================================================================
+32 transitions; actual drops 9, predicted 7; accuracy 22/32 = 69%
+baseline mean 62%, 95th percentile 75%
+  Z 56 -> 57: actual drop False, predicted True
+  Z 57 -> 58: actual drop True, predicted False
+  Z 58 -> 59: actual drop True, predicted False
+  Z 63 -> 64: actual drop False, predicted True
+  Z 64 -> 65: actual drop True, predicted False
+  Z 74 -> 75: actual drop True, predicted False
+  Z 75 -> 76: actual drop False, predicted True
+  Z 77 -> 78: actual drop True, predicted False
+  Z 82 -> 83: actual drop True, predicted False
+  Z 83 -> 84: actual drop False, predicted True
+8U2 FAIL
+
+==============================================================================
+8U3 - recall curve of the numerology meter
+==============================================================================
+levels enumerated: 1: 11, 2: 246, 3: 9809, 4: 258568
+
+       u   detection (p<.05)   formula recovered    false alarms
+   1e-02                  0%                  5%            5.0%
+   1e-03                  5%                  0%            5.0%
+   1e-04                 25%                 45%            5.0%
+   1e-05                 70%                100%            5.0%
+   1e-06                100%                100%            5.0%
+
+'formula recovered' = the planted value is among the five closest enumerated values.
+
+==============================================================================
+8U5 - exponent shares counting each distinct skeleton once
+==============================================================================
+distinct exponent vectors: 37; exponents 81; +-1 share 50.6%; integer/half-integer 95.1%
+(iter 4, matched null: +-1 40%, integer/half-integer 94%; corpus counting every equation: 72% / 98.5%)
+
+real	0m14.454s
+user	0m0.000s
+sys	0m0.000s
