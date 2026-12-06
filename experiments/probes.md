@@ -83,6 +83,7 @@ search space, null, evidence budget, tries, best result, verdict.
 | 072 | ATLAS | explore | pooled Z = 54..103 | same rule | random drops | n/a | 50 | 36/50 = 72%, baseline 95th pct 70% | marginal |
 | 073 | H1 | explore | shuffled-domain null for the analogy classes | permute domain labels over 166 equations, 500 and 200 times | label shuffle | n/a | 700 | cross-domain classes 25 real vs 25.0 +- 0.9 shuffled; domain concentration 0.746 vs 0.829 +- 0.029 | the count carries no information about domains; classes are more domain-concentrated than chance |
 | 074 | H1 | explore | per-class shuffled-domain p-values for the 26 analogy classes | 2,000 label shuffles | label shuffle | n/a | 26 | 4 classes concentrated (p 0.0005, 0.0015, 0.010, 0.014), 2 survive Bonferroni; the broad proportionality classes have p 0.7-0.8 | concentration is mundane (definitions, relativity); no cross-domain signal |
+| 075 | H1 | explore | domain-balanced subsamples (4 per domain, 200) with shuffled-domain control | 12 domains x 4 equations | 20 label shuffles each | n/a | 200 | real minus shuffled: count -0.77 +- 0.99; concentration ratio -0.095 +- 0.059 (lower in 96% of subsamples) | forms are domain-specific, not shared; prediction violated |
 
 Sources: `experiments/2026-12-06-baseline/` and
 `experiments/2026-12-06-directions/` (numbers are copied from the output files
