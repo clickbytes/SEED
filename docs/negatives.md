@@ -1,0 +1,17 @@
+# Negative and withdrawn results (one table)
+
+Everything that failed, was withdrawn, or turned out to be an artefact. Probe numbers refer to `experiments/probes.md`. Updated every iteration.
+
+| When | Claim tested | Outcome | Why it matters |
+|---|---|---|---|
+| pass 1 | one structure behind all equations (H4) | not supported: 61% of laws are fixed by units alone, shared forms map to known principles | the concept note's main hypothesis is not what the data say |
+| pass 1 | constants form a scalar / have a distribution / ordinal pattern | no (meter: budgets not met) | closes the intuitive "numbers hide a pattern" direction |
+| iter 1, P3 | search recovers planted laws (strict) | recall 75% at noise 1e-3, false alarms 7.5% | instrument limits; false alarms traced to the jitter null |
+| iter 1, P2 | blind search finds baryon mass relations | no, p = 0.4 to 0.6 | multi-number relations at 0.5% are invisible without symmetry input |
+| iter 1, P4 | in-sample p tells law from fluke | no: Titius-Bode p = 0.003, Neptune error 26% | always print held-out error |
+| iter 1, B1 | HO + spin-orbit gives the 7 magic numbers | no at the pre-fixed gap (best 4) | nuclei are not "composition from levels" in this family |
+| iter 2, 2B2 | nuclei reproduced with the 7 largest gaps | passes only because k = 7 comes from the answer: **withdrawn** in iter 3 | a leak looked like a result |
+| iter 3, 3N1 | nuclei without k | 0 of 3,111 grid points, three thresholds | confirms the withdrawal |
+| iter 2, 2E1 | exponent vocabulary is tiny, hence structure | random dimensional monomials give 92% already (iter 3); like for like 94% (iter 4) | description, not evidence |
+| iter 3, 3N2 | configurations 34/36 | bookkeeping: exceptions entered by hand | not a test, labelled so |
+| iter 4, 4Q2 | Woods-Saxon + spin-orbit, closure by relative gap | best 6 of 7 (28 missing) at C = 33; no exact set | a realistic well with literature parameters and one scanned strength does not give all seven |

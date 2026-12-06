@@ -44,6 +44,9 @@ search space, null, evidence budget, tries, best result, verdict.
 | 033 | ATLAS | explore | Madelung configurations vs experiment | Z <= 36 | n/a | n/a | 1 | 34/36 (Cr, Cu), exceptions entered by hand | bookkeeping, not a test |
 | 034 | H1 | explore | exponent vocabulary vs dimensional-structure null | 5,172 random consistent monomials | registry subsets | random | 1 | null 92.3% integer/half-integer, corpus 98.5%; +-1: 35% vs 72% (not like for like) | vocabulary is mostly dimensional structure |
 | 035 | ATLAS | explore | diatomics Li2..Ne2 bond order and magnetism | MO filling, pi-before-sigma for Z <= 7 as input | n/a | n/a | 8 | 8/8 | pass, one external input |
+| 036 | ATLAS | explore | subshell order from n + alpha*l | alpha scan on [0, 2], 2001 points | n/a | n/a | 2001 | exact Madelung order for alpha in (2/3, 1) | order is a one-parameter family; explanatory, not predictive |
+| 037 | ATLAS | explore | Woods-Saxon closures, A = 208, relative gap | C scanned 0..40 (41 points), literature V0, r0, a | n/a | n/a | 41 | no exact set; best 6 of 7 at C = 33 (28 missing) | fail |
+| 038 | H1 | explore | exponent null with matched count | 3,000 random dimensional monomials | registry subsets | random | 1 | corpus 98.5%/72% vs null 93.8%/40% (integer-or-half / +-1) | small excess; +-1 residue unexplained |
 
 Sources: `experiments/2026-12-06-baseline/` and
 `experiments/2026-12-06-directions/` (numbers are copied from the output files

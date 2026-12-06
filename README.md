@@ -69,6 +69,7 @@ docs/
   plan.md           execution graph for pass one (done)
   next-steps.md     graph of possibilities for pass two, with gates and kill rules
   iterations/       one plan and one report per iteration (pre-registered gates)
+  negatives.md      every failed or withdrawn result in one table
   prior-art.md      first literature pass (abstracts only)
   verdicts.md       what the evidence supports, per hypothesis rung
 data/               external data, kept exactly as retrieved (CODATA 2022)
