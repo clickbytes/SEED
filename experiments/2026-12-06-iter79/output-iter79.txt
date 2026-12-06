@@ -1,0 +1,6 @@
+evaluated 118 of 120 formulas; extra symmetries distribution: {np.int64(0): 78, np.int64(1): 31, np.int64(2): 6, np.int64(3): 2, np.int64(4): 1}
+formulas with extra >= 1: 40; mean extra 0.45
+null formulas with extra>=1: mean 31.2, 95% [27, 35]; above: True
+null mean extra: 0.35 [0.29, 0.40]; real 0.45
+of the 40 formulas with extra >= 1, pure monomials (products of powers): 20; others: 20
+non-monomial examples: ['I.6.2:1', 'I.6.2b:1', 'I.11.19:4', 'I.13.12:1', 'I.27.6:1', 'I.30.5:1', 'I.37.4:1', 'I.40.1:1', 'I.44.4:1', 'II.2.42:1', 'II.11.17:1', 'II.36.38:2']
