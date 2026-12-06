@@ -1,0 +1,15 @@
+name | expected | found
+free particle | ['E', 'p_x'] | ['E', 'p_x']
+harmonic oscillator | ['E'] | ['E']
+Kepler | ['E', 'p_phi'] | ['E', 'p_phi']
+inverse square central | ['E', 'p_phi'] | ['E', 'p_phi']
+uniform gravity | ['E', 'p_x'] | ['E', 'p_x']
+projectile 3D | ['E', 'p_x', 'p_y'] | ['E', 'p_x', 'p_y']
+two free particles | ['E', 'p_x1', 'p_x2'] | ['E', 'p_x1', 'p_x2']
+coupled oscillators | ['E'] | ['E']
+Atwood | ['E'] | ['E']
+pendulum | ['E'] | ['E']
+charged particle in B | ['E', 'p_y'] | ['E', 'p_y']
+driven oscillator | [] | []
+recall 20/20 = 100%; unexpected reports 0
+controls: 20 symmetries broken by an added term; still reported 0 (0%)
