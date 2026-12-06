@@ -24,6 +24,8 @@ LEAVES: tuple[tuple[str, float], ...] = tuple(
 ALPHABET = len(LEAVES) + 5            # leaves + five binary operators
 BITS_PER_TOKEN = math.log2(ALPHABET)
 LO, HI = 1e-9, 1e12
+NEAR_RATIONAL = 0.002                 # |target - p/q| below this (q <= MAX_Q) counts as near-rational
+MAX_Q = 9
 NEAR_INTEGER = 0.02                   # |target - nearest integer| below this counts as near-integer
 WINDOW = 0.35                         # final level kept within exp(+-WINDOW) of a target
 
@@ -137,6 +139,7 @@ def calibrate(
     seed: int = 20261206,
     spread: float = 0.2,
     match_integer: bool = False,
+    match_rational: bool = False,
 ) -> Calibration:
     """Best formula per size, and how often chance does as well.
 
@@ -158,6 +161,16 @@ def calibrate(
         for _ in range(n_null):
             k = max(1, round(nearest * math.exp(rng.uniform(-spread, spread))))
             nulls.append(k + offset)
+    if match_rational:
+        for q in range(1, MAX_Q + 1):
+            p_num = round(target * q)
+            if p_num >= 1 and abs(target - p_num / q) < NEAR_RATIONAL:
+                offset = target - p_num / q
+                nulls = []
+                for _ in range(n_null):
+                    x = target * math.exp(rng.uniform(-spread, spread))
+                    nulls.append(max(1, round(x * q)) / q + offset)
+                break
     pool: list[tuple[float, str]] = []
     null_p: list[list[float]] = []
     max_leaves = max(levels)

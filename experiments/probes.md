@@ -64,6 +64,8 @@ search space, null, evidence budget, tries, best result, verdict.
 | 053 | meter | explore | recall of planted 4-leaf formulas (corrected meter) | 20 plants x 4 precisions, 1,000 nulls | integer-matched | matched | 80 + 40 | detection 10/55/95/95% at u = 1e-4/1e-6/1e-8/1e-10; false alarms 5% | iter 9-10 negatives informative at <= 1e-8 |
 | 054 | H3 | explore | erratum: iter 10 rerun with the repaired meter | as probe 051-052 | integer-matched (absolute 0.02) | matched | 50 | 3/22 and 2/28 nominal hits, 0 within 3 sigma; near-simple-fraction artefact (7.8) noted | supersedes the iter-10 counts |
 | 055 | H3 | confirm | Koide relation Q = 2/3 for e, mu, tau, CODATA 2022 | registered hypothesis, uncertainties propagated | n/a | n/a | 1 | Q = 0.66666056 +- 6.6e-6, -0.92 sigma; m_tau predicted 1776.969 vs 1776.861 MeV | pass; look-elsewhere unquantified |
+| 056 | H3 | explore | fraction-matched null on 47 targets (22 precise ratios + 25 pairwise forms) | 4 leaves | integer- and fraction-matched | matched | 47 | nominal hits plain 6, integer 5, fraction 3 (chance ~2.4); 39/5 artefact removed | prediction confirmed |
+| 057 | H3 | explore | look-elsewhere of the Koide relation within a six-member family | 200,000 random lepton-like triples, fractions q <= 9 | random triples | log-uniform masses | 200,000 | chance share 0.19% (tol 9.2e-6), 0.58% (tol 3e-5) | family and tolerance chosen knowing the answer; a bound, not a test |
 
 Sources: `experiments/2026-12-06-baseline/` and
 `experiments/2026-12-06-directions/` (numbers are copied from the output files

@@ -48,3 +48,12 @@ def test_integer_matching_does_not_trigger_for_large_non_integer_targets():
     plain = meter.calibrate(target, 1e-8, levels, n_null=200)
     matched = meter.calibrate(target, 1e-8, levels, n_null=200, match_integer=True)
     assert plain.corrected_p == matched.corrected_p
+
+
+def test_fraction_matched_null_removes_the_near_39_over_5_artefact():
+    from seed import meter
+    target = 7.799996                              # (mu_p/mu_N)^2, near 39/5 by coincidence
+    levels = meter.enumerate_levels([target], 4)
+    plain = meter.calibrate(target, 5.9e-10, levels, n_null=400)
+    matched = meter.calibrate(target, 5.9e-10, levels, n_null=400, match_rational=True)
+    assert plain.corrected_p < 0.05 < matched.corrected_p

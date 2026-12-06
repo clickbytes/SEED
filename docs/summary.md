@@ -12,6 +12,7 @@ One page. Details: `verdicts.md`, `negatives.md`, `iterations/`, `experiments/pr
 3. **Filling operators work where the level order is given.** Atoms: 35/36 ground-state multiplicities; diatomics 8/8 (one external input); the level order is a one-parameter family n + alpha*l (window (2/3, 1)); ionisation-energy drops predicted with 74-86% accuracy against 52-59% by chance, but the pre-registered held-out gates (iter 5, 6, 7) were missed by 1-10 points.
 4. **Nuclear magic numbers are not reproduced** without supplying the answer, in three model families (best: six of seven, 28 missing).
 5. **Magnitudes are not predicted** by a Slater-rule model (rank correlation 0.69-0.85).
+6. **Numerology on CODATA ratios: negative.** With integer- and fraction-matched nulls and a 3-sigma rule, no formula of up to 4 leaves from {1..9, pi, e} matches any dimensionless nucleon/lepton ratio or pairwise product within its uncertainty; planted 4-leaf formulas are found 95% of the time at precision <= 1e-8. The Koide relation (Q = 2/3 within 0.9 sigma) is the one survivor; its chance probability within a six-member family is about 0.2-0.6%.
 
 ## What this is not
 No new law, no numerology claim, no evidence for a universal structure. The supported content is: a toolkit, honest limits, and a set of well-recorded negatives. Whether to continue is the owner's decision (`verdicts.md`).
