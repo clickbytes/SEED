@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.12 (2026-12-06, iterations 87-90)
+- `docs/limit-tree.md`, experiments 87-88, summary item 21.
+
 ## v0.11 (2026-12-06, iterations 78-86)
 - F008; `docs/leads.md`; experiments for iterations 78-85; summary item 20.
 
