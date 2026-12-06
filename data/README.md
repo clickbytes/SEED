@@ -20,3 +20,7 @@ First to k-th ionisation energies, Z = 1..104 as far as the page lists them, par
 ## quarks/quark-masses.json
 
 Quark masses (MeV/c^2) from the property table of the English Wikipedia article "Quark" (wikitext fetched 2026-12-06), which reproduces the 2014 Particle Data Group review. **Secondary and old.** Mixed schemes (MSbar at 2 GeV / at m_c / at m_b; direct top mass). Replace with the current PDG tables, at a single scale, before any quantitative claim.
+
+## xray/kalpha-energies.json
+
+K-alpha1 and K-alpha2 energies (eV) and relative intensities for Z = 12..30 from the PyPI package `xraydb` 4.6.2 (Elam, Ravel, Sieber 2002 tables; energies originate in Deslattes et al. and NIST compilations), retrieved 2026-12-06 with `xraydb.xray_lines(symbol, "K")`. A secondary packaging of primary compilations; better than recalled values, not a primary reference.

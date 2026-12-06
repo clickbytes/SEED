@@ -1,0 +1,6 @@
+K-alpha1: rounding noise 0.0011%; best s = 0.360, p = 2.065, rms 0.041% = 38.9 x noise
+   textbook (1, 2): rms 0.330% = 310.5 x noise;   recalled-data pair (0.31, 2.07): rms 0.050% = 46.8 x noise
+   p fixed at 2: best s = 0.935
+weighted K-alpha: rounding noise 0.0011%; best s = 0.355, p = 2.065, rms 0.042% = 39.8 x noise
+   textbook (1, 2): rms 0.340% = 319.8 x noise;   recalled-data pair (0.31, 2.07): rms 0.049% = 45.7 x noise
+   p fixed at 2: best s = 0.925
