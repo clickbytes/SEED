@@ -136,6 +136,12 @@ def cmd_analogy(args) -> int:
                     _print(f"      {eid}")
     _print(f"\ncross-domain classes: {len(rep.cross_domain())} "
            f"({len(rep.non_trivial_power())} power-law beyond plain proportionality/product)")
+    if args.shuffle:
+        counts = analogy_mod.shuffled_cross_domain_counts(corpus, args.shuffle)
+        mean = sum(counts) / len(counts)
+        share = sum(c >= len(rep.cross_domain()) for c in counts) / len(counts)
+        _print(f"with domain labels shuffled ({args.shuffle} times): mean {mean:.1f} cross-domain classes; "
+               f"{share:.0%} of shuffles reach the real count -- if that share is large the count says nothing about domains")
     _print("A class is a lead: check whether a known principle (Gauss, Poisson, geometry) explains it.")
     return 0
 
@@ -276,6 +282,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     p = sub.add_parser("analogy", help="laws sharing a functional form across domains")
     p.add_argument("--members", action="store_true")
+    p.add_argument("--shuffle", type=int, default=0, help="also run the shuffled-domain null this many times")
     p.set_defaults(func=cmd_analogy)
 
     p = sub.add_parser("meter", help="chance-calibrated formula search for CODATA rows")

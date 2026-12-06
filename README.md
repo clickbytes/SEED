@@ -32,7 +32,7 @@ python -m venv .venv
 .venv\Scripts\python.exe -m seed.cli rewrite "G*M/(r*c**2)" --name Xi_g
 .venv\Scripts\python.exe -m seed.cli atlas              # composition baseline
 .venv\Scripts\python.exe -m seed.cli determinacy --list   # how much of each law is units
-.venv\Scripts\python.exe -m seed.cli analogy --members    # shared forms across domains
+.venv\Scripts\python.exe -m seed.cli analogy --members --shuffle 100   # shared forms, with the shuffled-domain control
 .venv\Scripts\python.exe -m seed.cli meter                # chance-calibrated formula search
 .venv\Scripts\python.exe -m seed.cli ledger --nodes       # independent inputs, dependency graph
 .venv\Scripts\python.exe -m seed.cli report             # validate, mine, rewrite, atlas in one pass

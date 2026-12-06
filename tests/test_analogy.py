@@ -27,3 +27,12 @@ def test_skeleton_forgets_symbols():
     G, M, r = (REGISTRY[n].sym for n in ("G", "M", "r"))
     q, q2 = REGISTRY["q1"].sym, REGISTRY["q2"].sym
     assert skeleton(G * M / r) == skeleton(q * q2 / r)
+
+
+def test_cross_domain_count_is_not_above_its_shuffled_null():
+    from seed import analogy
+    from seed.corpus import load
+    cp = load()
+    real = len(analogy.analyse(cp).cross_domain())
+    counts = analogy.shuffled_cross_domain_counts(cp, n=20)
+    assert sum(c >= real for c in counts) / len(counts) > 0.05     # iteration 24: no information about domains
