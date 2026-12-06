@@ -10,12 +10,14 @@ Everything else stays in `docs/iterations/` and `experiments/probes.md`. A findi
 
 | id | finding | type | new? |
 |---|---|---|---|
-| [F001](F001-units-fix-most-physics-laws.md) | Units alone fix 61% of physics laws up to one number, against 19% in chemistry, biology and economics; the gap comes from fewer independent dimensions per quantity outside physics | positive, measured | known in kind (dimensional analysis); the numbers are ours |
+| [F001](F001-units-fix-most-physics-laws.md) | Units alone fix 61% of physics laws up to one number, against 19% in chemistry, biology and economics; the gap comes from fewer independent dimensions per quantity outside physics | positive, measured; **narrowed in iteration 44: equals a vocabulary null (60.2%), so it is a property of the quantities, not of the laws** | known in kind (dimensional analysis); the numbers are ours |
 | [F002](F002-the-left-over-numbers-are-geometry.md) | Once units fix a law, the remaining number is 1, a small fraction or a pi from geometry in about 90% of cases (95% counting every pi) | positive, measured | known in kind; the census is ours |
 | [F003](F003-no-short-formula-for-codata-ratios.md) | No formula of up to 4 leaves over {1..9, pi, e} matches any precise CODATA mass ratio within 3 sigma, with recall measured | negative, with power | new as a calibrated negative |
 | [F004](F004-shared-forms-are-domain-specific.md) | The functional forms of physics laws are more domain-specific than chance; the cross-domain count carries no information | negative | new for this corpus |
 
 ## Leads, ranked (2026-12-06)
+
+> Superseded in part by iteration 44: lead 1 was narrowed by a vocabulary null. The current plan is the single line of work in [`../docs/critical-review.md`](../docs/critical-review.md), section 6.
 
 Not findings. Ordered by how much a next experiment could strengthen them.
 

@@ -39,3 +39,4 @@ Everything that failed, was withdrawn, or turned out to be an artefact. Probe nu
 | iter 36, 36 | b is a property of the shell (L-beta1 near L-alpha1) | L-beta1 b is 7x the L-alpha1 value | b is line-specific; only the two K lines agree |
 | iter 40, 40 | relativistic Moseley model predicts Z = 51..80 within 0.3% from a fit on 20..50 | 0.505% (K-alpha1), 0.102% (K-beta1); power law 2.6% / 2.0% | gate failed for K-alpha1 only; model still far better than the power law |
 | iter 41, 41 | relativistic model extrapolates backwards (train 51..80, predict 20..50) within 0.5% | 1.51% and 1.06%; power law 5.1% / 4.0% | better than the power law, but not at the registered level |
+| iter 44 | the 61% unit-fixed share is a property of physics laws (F001) | random symbol sets from the same vocabulary give 60.2% | it is a property of the vocabulary of quantities; F001 narrowed |
