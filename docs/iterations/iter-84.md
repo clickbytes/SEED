@@ -1,0 +1,3 @@
+# Iteration 84 plan (2026-12-06): lead 7, which pi vanish with hbar
+
+Iteration 82 counted the effect of h -> c pi hb in aggregate (post hoc metric). Here the question is per formula, fixed now: among formulas containing h (not hbar), after h -> 2 pi hbar, how many lose every pi (cycle pi), how many keep pi, and are the kept ones in the geometric class of iteration 81 (4 pi with a length, normalisation) as opposed to cycle pi? Prediction: formulas that keep pi do so for a geometric or normalisation reason; none keeps a bare `2 pi` multiplying `hbar`. List all formulas by name with the pi before and after. No null: this is an accounting, not a test.
