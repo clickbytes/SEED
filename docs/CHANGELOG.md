@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.13 (2026-12-06, iterations 91-93)
+- `data/wikipedia/`, `data/wikipedia-lagrangian/` (CC BY-SA), `extract91.py` (mechanical LaTeX extraction), experiments 91-92, summary item 22.
+
 ## v0.12 (2026-12-06, iterations 87-90)
 - `docs/limit-tree.md`, experiments 87-88, summary item 21.
 

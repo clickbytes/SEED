@@ -1,0 +1,6 @@
+coupled pendulums (Wikipedia: Pendulum) | expected ['E'] | found ['E']
+spherical pendulum (Wikipedia: Hamiltonian mechanics) | expected ['E', 'p_ph'] | found ['E', 'p_ph']
+central potential, spherical (Wikipedia: Lagrangian mechanics) | expected ['E', 'p_ph'] | found ['E', 'p_ph']
+two bodies, CM and relative (Wikipedia: Lagrangian mechanics) | expected ['E', 'p_R'] | found ['E', 'p_R']
+recall 7/7; unexpected 0
+controls: 7 broken; still reported 0

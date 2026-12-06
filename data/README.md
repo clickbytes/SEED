@@ -6,6 +6,7 @@ External data, one directory per source, kept exactly as retrieved.
 |---|---|---|---|
 | `codata-2022/` | `allascii.txt`: the complete listing of the 2022 CODATA recommended values, 355 rows with standard uncertainties | https://physics.nist.gov/cuu/Constants/Table/allascii.txt | 2026-12-06 |
 | `wikipedia/` | JSON of the wikitext of eight English Wikipedia "List of equations" pages (classical mechanics, electromagnetism, nuclear and particle physics, quantum mechanics, gravitation, fluid mechanics, optics, waves) | https://en.wikipedia.org/w/api.php?action=parse&prop=wikitext (text under CC BY-SA 4.0) | 2026-12-06 |
+| `wikipedia-lagrangian/` | JSON of the wikitext of nine English Wikipedia pages on Lagrangian and Hamiltonian mechanics (Lagrangian mechanics, Noether's theorem, Hamiltonian mechanics, Euler-Lagrange equation, Kepler problem, simple harmonic motion, pendulum, double pendulum, calculus of variations) | https://en.wikipedia.org/w/api.php?action=parse&prop=wikitext (CC BY-SA 4.0) | 2026-12-06 |
 
 Rules:
 
