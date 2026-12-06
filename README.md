@@ -1,6 +1,6 @@
 # SEED: what physical formulas have in common, measured
 
-**A computational research notebook. Evidence through iteration 102 (2026-12-06).**
+**A computational research notebook. Evidence through iteration 106 (2026-12-07).**
 
 > **The question.** Do the laws of physics share a hidden mathematical structure, something beyond what is already in textbooks?
 >
@@ -60,6 +60,15 @@ Taking a quantity to zero or infinity in one formula reproduces another formula 
 - **F001, withdrawn.** On the project's own curated corpus, 61% of laws looked fixed by their units up to one number. On an independent corpus the share is 26%, *below* random sets of the same quantities (47.6% with the authors' units). The 61% was a property of short curated laws, not of physics.
 - **F003.** No formula of up to four symbols over `1…9, π, e` matches a precise CODATA mass ratio within 3σ. The search's recall was measured first, so this is a negative with known power.
 - **F004.** Identical forms across domains occur no more often than chance predicts once labels are shuffled.
+
+## Constants: what follows from what
+
+A second line of work asks whether the constants themselves follow from one another ([map](docs/constants-map.md), iterations 103-106).
+
+- **Many do.** Eight atomic constants (Rydberg, Bohr radius, Hartree energy and others) are the fine-structure constant, the electron mass and SI conventions rewritten. The fine-structure constant at 91 GeV, 1/127.93, follows from its value at rest, 1/137.036, and the masses of the charged particles (computed 127.931 against 127.930 ± 0.008).
+- **The forces do not meet.** Run up in energy, the electromagnetic, weak and strong couplings of the Standard Model miss a common point by 77 standard deviations. They would meet if supersymmetric partners existed at 1-3 TeV, which have not been found.
+- **28 inputs remain** (27 pure numbers once one mass is the unit). Where relations between measurements fail to close, the cause is so far on the measurement side: alpha from rubidium against caesium (5.5σ), the CDF W mass (4.5σ). One relation, Koide's for the lepton masses, closes to 0.9σ with no theory behind it.
+- **π is three-dimensional.** The 4π of Coulomb's law, the √π of the Maxwell distribution and the π²/15 of black-body radiation are what three dimensions give; in other dimensions all three change ([iteration 105](docs/iterations/iter-105-report.md)).
 
 ## What was already known
 
