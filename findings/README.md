@@ -18,7 +18,7 @@ Everything else stays in `docs/iterations/` and `experiments/probes.md`. A findi
 
 ## Note (iteration 46)
 
-F001 was withdrawn after the independent-corpus test: 26% unit-fixed (null 40%), not 61%. F002 was recounted on the independent corpus in iteration 50 and is uninformative (see its status line). The strongest positive result is now F005, measured on the independent corpus.
+F001 was withdrawn after the independent-corpus test: 26% unit-fixed (null 40%), not 61%. F002 was recounted on the independent corpus in iteration 50 and is uninformative (see its status line). The strongest positive result is F005, measured on the independent corpus, narrowed in iteration 53 to within-source (no transfer to the 20 bonus formulas).
 
 ## Leads, ranked (2026-12-06)
 
