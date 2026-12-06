@@ -1,0 +1,4 @@
+real cyclic coordinates: 9 ; in multi-coordinate systems: 8 of 15 coordinates
+null (occurrence-level redraw within system, 200 runs): mean 8.0, 95% [6, 10]; real 8; above: False
+reading (b), added after (a) showed the null was flawed (a coordinate that disappears from the redrawn L counts as cyclic): only coordinates whose velocity still appears are counted
+real 8; null mean 6.0, 95% [4, 9]; above: False
