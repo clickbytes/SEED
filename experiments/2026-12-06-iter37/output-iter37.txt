@@ -1,0 +1,3 @@
+K-alpha1: b 5th..95th percentile 2.21e-05 .. 2.21e-05; ratio 1.00; median 2.21e-05; zeros dropped 0
+K-beta1: b 5th..95th percentile 2.10e-05 .. 2.21e-05; ratio 1.05; median 2.21e-05; zeros dropped 0
+gate (both ranges within a factor 2): pass
