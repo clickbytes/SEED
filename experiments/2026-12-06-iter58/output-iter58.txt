@@ -1,0 +1,18 @@
+limits of constants: 174 tried, 0 failed to evaluate, 1 limit-parent links
+  II.21.32: c -> oo gives the shape of II.4.23: Mul5(Pow2(S, -1), Pow2(S, -1), Pow2(-1, pi), S, 1/4)
+limits of random variables (same count of limits per formula), 10 repetitions: links [6, 2, 6, 1, 0, 3, 1, 4, 5, 2]; mean 3.0
+gate (real 1 above the maximum of the 10 repetitions 6): False
+
+reading (b), added after reading (a) (post hoc): shapes of at least 3 nodes, so that m*v counts
+limits of constants: 6 links of 174 limits
+  I.15.1: c -> oo gives the shape of I.12.1: Mul2(S, S)
+  II.13.34: c -> oo gives the shape of I.12.1: Mul2(S, S)
+  II.21.32: c -> oo gives the shape of II.4.23: Mul5(Pow2(S, -1), Pow2(S, -1), Pow2(-1, pi), S, 1/4)
+  II.35.21: kb -> 0 gives the shape of I.12.1: Mul2(S, S)
+  III.4.33: h -> 0 gives the shape of I.12.1: Mul2(S, S)
+  B.Goldstein8.56: c -> 0 gives the shape of I.12.1: Mul2(S, S)
+random-variable limits, 10 repetitions: [5, 8, 7, 7, 4, 4, 6, 2, 7, 3]; mean 5.3; real above the maximum: False
+
+real	0m11.421s
+user	0m0.000s
+sys	0m0.000s
