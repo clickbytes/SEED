@@ -13,11 +13,12 @@ Everything else stays in `docs/iterations/` and `experiments/probes.md`. A findi
 | [F001](F001-units-fix-most-physics-laws.md) (**withdrawn**, iteration 46) | Units alone fix 61% of physics laws up to one number, against 19% in chemistry, biology and economics; the gap comes from fewer independent dimensions per quantity outside physics | positive, measured; **narrowed in iteration 44: equals a vocabulary null (60.2%), so it is a property of the quantities, not of the laws** | known in kind (dimensional analysis); the numbers are ours |
 | [F002](F002-the-left-over-numbers-are-geometry.md) | Once units fix a law, the remaining number is 1, a small fraction or a pi from geometry in about 90% of cases (95% counting every pi) | positive, measured | known in kind; the census is ours |
 | [F003](F003-no-short-formula-for-codata-ratios.md) | No formula of up to 4 leaves over {1..9, pi, e} matches any precise CODATA mass ratio within 3 sigma, with recall measured | negative, with power | new as a calibrated negative |
+| [F005](F005-laws-are-compressible-by-shared-pieces.md) | An independent corpus of 100 laws is compressible by a dictionary of 11 shared pieces (826 bits, 9.3%; null 4 bits); the saving survives removal of duplicate templates (355 bits on 74 formulas) | positive, controlled | known in kind (the pieces are textbook principles); the measurement is new |
 | [F004](F004-shared-forms-are-domain-specific.md) | The functional forms of physics laws are more domain-specific than chance; the cross-domain count carries no information | negative | new for this corpus |
 
 ## Note (iteration 46)
 
-F001 was withdrawn after the independent-corpus test: 26% unit-fixed (null 40%), not 61%. F002 rests on the same own corpus and is **not** confirmed; it needs the same recount (iteration 48 or later).
+F001 was withdrawn after the independent-corpus test: 26% unit-fixed (null 40%), not 61%. F002 was recounted on the independent corpus in iteration 50 and is uninformative (see its status line). The strongest positive result is now F005, measured on the independent corpus.
 
 ## Leads, ranked (2026-12-06)
 
@@ -25,7 +26,8 @@ F001 was withdrawn after the independent-corpus test: 26% unit-fixed (null 40%),
 
 Not findings. Ordered by how much a next experiment could strengthen them.
 
-1. **F001 + F002 together: "a physics law is mostly units plus geometry".** The strongest result in the repository and the one with a clear test left: the corpus was written by the same author who analyses it, so selection is the main threat. Next: rebuild the count on an equation list assembled by someone else (a textbook index or a public formula collection), frozen before analysis, and check the 61% / 19% gap and the 90% share there. If it holds, it answers the project's question in a plain form: the structure physics laws share is dimensional homogeneity plus the geometry of three-dimensional space; no further seed is needed to explain the corpus.
+0. **F005 (current strongest).** Next test: a second independent corpus, and a name-invariant dictionary (the Lorentz factor with `v` and with `u` as one piece). Superseded text of the former lead 1 follows.
+1. **F001 + F002 together (withdrawn / uninformative, see above): "a physics law is mostly units plus geometry".** The strongest result in the repository and the one with a clear test left: the corpus was written by the same author who analyses it, so selection is the main threat. Next: rebuild the count on an equation list assembled by someone else (a textbook index or a public formula collection), frozen before analysis, and check the 61% / 19% gap and the 90% share there. If it holds, it answers the project's question in a plain form: the structure physics laws share is dimensional homogeneity plus the geometry of three-dimensional space; no further seed is needed to explain the corpus.
 2. **H2, structured failures.** The most original idea in the plan and untested beyond one textbook case (electroweak M_W). A residual engine that looks for compositions whose miss correlates with a missing input could find something not already known. High risk, no result yet.
 3. **Koide relation for charged leptons.** The only numerical relation that survives the meter (-0.92 sigma; chance 0.2-0.6% within its family). Known since 1981 and heavily studied; the quark versions fail with the data used here. Better data cannot come from this project; low chance of a new result.
 4. **Moseley with a relativistic term.** Recovers known physics (fixed exponent 2 plus a correction extrapolates 3-20 times better than a free power law); a check of the instrument, not a lead toward new structure.

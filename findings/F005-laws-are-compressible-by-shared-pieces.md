@@ -1,0 +1,26 @@
+# F005: the laws of an independent corpus are compressible by a small dictionary of shared pieces
+
+**Status:** finding (2026-12-06). Sources: probes 093-095; iterations 47-49; corpus: the 100 Feynman equations (`data/feynman/`), not written by this project.
+
+## Statement
+
+Written as expression trees, the 100 formulas repeat sub-expressions far beyond what their tree shapes and the popularity of their quantities give (compression of non-leaf nodes: 0.263 against a null mean of 0.115, constants-only pieces excluded). A greedy dictionary of 11 pieces of at least 4 nodes shortens the corpus by 826 bits (9.3% of 8,841 bits); relabelled corpora give 4 bits (95% interval 1-18). After removing formulas that repeat an earlier template and formulas that contain nothing of their own, 74 formulas still compress by 355 bits (5.2%) against 8 (6-16) for the null.
+
+## The pieces
+
+The Lorentz factor, the Planck / Bose-Einstein occupation factor, a magnetic Boltzmann argument, the Doppler factor `1/(1 - v/c)`, a depolarisation factor, the squared Euclidean distance. Each has a textbook origin; none is unexplained.
+
+## Controls it survived
+
+Two relabelling nulls (uniform; popularity-preserving), a stricter dictionary rule that excludes bare reciprocals, and de-duplication by template and subsumption. The second null and the dictionary rule were added after seeing the first results, which is stated in the reports.
+
+## Caveats
+
+- One corpus of 100 formulas, textbook-level classical and some quantum physics, chosen by its authors for symbolic regression; no cosmology or particle physics.
+- The measure is on sympy's canonical form of each formula and a flat token cost; the dictionary matches variable names, so the Lorentz factor written with `v` and with `u` counts as two pieces.
+- Repeated pieces reflect derivation relationships among laws as well as common mechanisms; the de-duplication is a proxy, not a derivation graph.
+- This says that laws are made of reusable pieces. It does not say the pieces are anything other than the known principles of physics.
+
+## What would withdraw it
+
+The compression falling inside the relabelling null on a second independent corpus (for example a list of equations from a different textbook series).

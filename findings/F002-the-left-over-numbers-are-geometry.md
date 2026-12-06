@@ -1,6 +1,6 @@
 # F002: the numbers left in unit-fixed laws are mostly 1, small fractions and geometric pi
 
-**Status:** finding, explore level (2026-12-06). Source: probe 066, iteration 19.
+**Status:** replicated but **uninformative** (iteration 50): on the 100 Feynman formulas all 373 numeric atoms are small integers (73.5%), simple rationals (17.7%) or pi (8.8%), 22 distinct values and none other. That textbook formulas contain only such numbers is true of formulas by construction, and no null separates it from the trivial reading; the claim is kept as a description, not as a finding about physics. Original status: finding, explore level (2026-12-06). Source: probe 066, iteration 19.
 
 ## Statement
 
