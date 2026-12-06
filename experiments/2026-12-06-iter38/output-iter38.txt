@@ -1,0 +1,2 @@
+K-alpha2: Z=20..80  rms 0.066%  s 0.78  b 1.63e-05
+b / 2.15e-05 = 0.76; gate (within 1.5): pass
