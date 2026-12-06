@@ -81,6 +81,7 @@ search space, null, evidence budget, tries, best result, verdict.
 | 070 | control | explore | profile of the Kepler fit against rounding noise | p scan 1.40..1.60, s scan 0..0.38 | rounding noise of printed digits | uniform | 11 | minimum at p = 1.50, s = 0, 1.2 x noise; neighbours 30-63 x | pass; calibrates the profile method |
 | 071 | ATLAS | confirm | frozen ionisation-drop rule on the actinide row, Z = 86..103 | iter-6 rule unchanged | random drops, 20,000 | n/a | 18 | 14/18 = 78%, baseline 95th pct 72% | fail the 80% gate; above chance |
 | 072 | ATLAS | explore | pooled Z = 54..103 | same rule | random drops | n/a | 50 | 36/50 = 72%, baseline 95th pct 70% | marginal |
+| 073 | H1 | explore | shuffled-domain null for the analogy classes | permute domain labels over 166 equations, 500 and 200 times | label shuffle | n/a | 700 | cross-domain classes 25 real vs 25.0 +- 0.9 shuffled; domain concentration 0.746 vs 0.829 +- 0.029 | the count carries no information about domains; classes are more domain-concentrated than chance |
 
 Sources: `experiments/2026-12-06-baseline/` and
 `experiments/2026-12-06-directions/` (numbers are copied from the output files

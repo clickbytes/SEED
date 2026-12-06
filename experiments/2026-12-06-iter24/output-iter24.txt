@@ -1,0 +1,8 @@
+real cross-domain classes: 25; domains 12; sizes {'astrophysics': 16, 'atomic': 4, 'cosmology': 12, 'electromagnetism': 33, 'fluids': 6, 'gravitation': 9, 'mechanics': 27, 'nuclear': 8, 'quantum': 12, 'relativity': 11, 'thermodynamics': 16, 'waves': 12}
+shuffled labels: mean 25.0, sd 0.9, min 21, max 26, 95th percentile 26
+share of shuffles with at least the real count: 0.756
+real / null mean = 1.00
+
+second statistic: mean number of distinct domains per class, relative to the class size
+26 classes; real mean (distinct domains / members) = 0.746; shuffled mean 0.829 sd 0.029; real is -2.9 sd from the null
+share of shuffles with a ratio at most the real one (more domain-concentrated): 0.000

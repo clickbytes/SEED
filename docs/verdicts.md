@@ -25,6 +25,10 @@ of laws fixed by units, against 19% in a small chemistry/biology/economics
 corpus), and atoms yield integer closures from a zero-parameter composition
 rule while a two-parameter nuclear model does not.
 
+## Correction after iteration 24
+
+The first-pass count of cross-domain analogy classes (25 at 166 equations) equals its shuffled-label null (25.0 +- 0.9) and the real classes are *more* domain-concentrated than chance. Statements in this document that read the cross-domain count as evidence for shared structure across domains are withdrawn; the classes are still correctly mapped to known principles. See `iterations/iter-24-report.md`.
+
 ## Update after iterations 2-3
 
 - Instrument: adequate for precise single-variable data (noise <= 1e-3, tie-aware recall 100%); at noise >= 1e-2 it can name a family, not a law.
