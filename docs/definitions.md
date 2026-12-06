@@ -18,7 +18,7 @@ One page, written because `critical-review.md` found the project had no definiti
 | 2c | the same, by shape only | placeholder for every variable | 261 of 1,257 nodes (20.8%), null 107 | operator shuffle | 54 |
 | 3 | parent laws by limits of constants | links between formulas whose limit has the shape of another formula | 1 link (c -> oo from the retarded potential to Coulomb) against 3.0 for random variables; no power on this corpus | random-variable limits | 58 |
 | 3c | parent laws, exact limits, all variables | exact limit of one formula equals another | 4 links (3 relations) in 120 formulas against 0 in 15 relabelled copies; finder recall 95% on planted pairs | relabelling | 60-61 |
-| 3b | symmetry, equations of motion | exchange and scaling symmetry of formulas only (F007); no Lagrangians, no equations of motion | 21 vs about 9; 92 vs 85 | occurrence-level reshuffle within dimension | 66-68 |
+| 3b | symmetry, equations of motion | exchange and scaling symmetry of formulas (F007); Noether finder on 12 hand-written Lagrangians and a rotation test with total-derivative extension (instrument checks only, iterations 70-72) | 21 vs about 9; 92 vs 85 | occurrence-level reshuffle within dimension | 66-68 |
 
 Transfer: name-level pieces learned on the 100 save nothing on the 20 bonus formulas from other books; shape-level pieces save 24 nodes there (null 1.8, generic algebra) and 190 nodes on the repository's own corpus (null 69; frozen held-out half 49 against 28).
 

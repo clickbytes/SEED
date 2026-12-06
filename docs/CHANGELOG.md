@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.9 (2026-12-06, iterations 70-73)
+- Experiments for iterations 70-72 (Noether finder on Lagrangians, rotation generator, total-derivative extension); summary item 18.
+
 ## v0.8 (2026-12-06, iterations 64-69)
 - F007; `scripts/audit_docs.py` with a test; experiments for iterations 64-68.
 
