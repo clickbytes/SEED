@@ -1,4 +1,4 @@
-# Where the project stands (updated after iteration 63, 2026-12-06)
+# Where the project stands (updated after iteration 69, 2026-12-06)
 
 One page. Details: `verdicts.md`, `negatives.md`, `iterations/`, `experiments/probes.md`.
 
@@ -24,6 +24,7 @@ One page. Details: `verdicts.md`, `negatives.md`, `iterations/`, `experiments/pr
 14. **Units explain little in bits (iteration 56).** At least 504 bits in 120 formulas (15.8% of the variable-choice cost); nothing for pure products; constraints come from sums and function arguments.
 15. **Limit relations between laws (iterations 58-61; F006).** The limit finder recovers 20 of 21 planted pairs; on the independent 120 formulas it finds 4 links (3 relations: Gaussian centring, retarded to Coulomb potential, waveguide to free space) against 0 in 15 relabelled copies; sparse, at most 2.5% of the formulas.
 16. **Regime parameters (iteration 62).** 65 dimensionless parameters in 60 of 120 formulas, mostly `v/c` (16) and `E/kT` (8); no excess of fundamental constants over chance in the registered reading.
+17. **Leave-family-out and simple symmetries (iterations 64-68; F005, F007).** Removing the Lorentz-factor formulas costs 44% of the dictionary's bits and a long tail remains above the null; 21 of 66 eligible formulas are exchange-symmetric (null about 9) and 92 of 120 are power laws in one variable (null 85), exponents 95% in {1, -1, 2, -2}; both nulls are strong and step-like.
 
 ## What this is not
 No new law, no numerology claim, no evidence for a universal structure. Sixty-three iterations produced five retractions or narrowings (the near-integer meter criterion, the Moseley degeneracy claim, the cross-domain count, the 61% unit-fixed share, the cross-source reach of the shared pieces) found by the project's own controls. The positive results are all at the level of formulas: shared pieces, limit relations, regime parameters, each equal to known textbook structure; the layers where the explanation was expected to lie (symmetry, equations of motion) remain unmeasured. The supported content is: a toolkit, honest limits, and a set of well-recorded negatives. Whether to continue is the owner's decision (`verdicts.md`).

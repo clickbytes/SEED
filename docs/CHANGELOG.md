@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.8 (2026-12-06, iterations 64-69)
+- F007; `scripts/audit_docs.py` with a test; experiments for iterations 64-68.
+
 ## v0.7 (2026-12-06, iterations 43-63)
 - `findings/` (F001-F006), `docs/critical-review.md`, `docs/definitions.md`; `seed.feynman` (the 100 Feynman equations and the 20 bonus equations with dimension assignments and a homogeneity checker), `seed.corpus.families` (21 parent-limit-child entries), data under `data/feynman/` and `data/xray/` (K, L lines); experiment scripts for iterations 43-62.
 

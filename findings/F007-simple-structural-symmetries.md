@@ -1,0 +1,17 @@
+# F007: formulas show exchange symmetry and power-law scaling above a shuffled baseline (modest)
+
+**Status:** finding, weak (2026-12-06). Sources: probes 109-111; iterations 66-68.
+
+## Statement
+
+In the 120 Feynman and bonus formulas: (a) 21 of the 66 formulas with two same-dimension variables are invariant under swapping a pair, against a null mean of about 9 (95% interval 5-14) when leaves are redrawn within dimension; (b) 92 of 120 formulas are a pure power of at least one variable (223 variable-pairs), against a null of 84.8 (interval 81-90), and 95% of the exponents are in {1, -1, 2, -2}.
+
+## Caveats
+
+- The nulls are strong and step-like (iteration 67: the exchange null is about 9 at every redraw probability), so the margin is not a calibrated effect size.
+- Dimension assignments are mine; the corpora are textbook-family; the properties themselves are well known to physicists (symmetric forces, proportionalities, inverse-square laws). The measured part is how much of the corpus has them.
+- These are symmetries of formulas, not of Lagrangians: no conservation law, no continuous symmetry, no equations of motion are involved (layer 3b is still open).
+
+## What would withdraw it
+
+A second independent corpus with no excess over the same nulls.
