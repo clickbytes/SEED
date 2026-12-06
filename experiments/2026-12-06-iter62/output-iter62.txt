@@ -1,0 +1,8 @@
+formulas with at least one regime parameter: 60 of 120; parameters: 65
+real parameters containing a constant: 26 of 65 (40%)
+by type: {'no constant': 39, 'c': 16, 'kb': 8, 'h': 1, 'other constant': 1}
+null (random candidate from the same formula's pool, mean share 35%): count mean 23.0, 95% [20, 26]; real 26; above 97.5th: False
+examples: ['-theta**2/2', '-theta**2/(2*sigma**2)', '-(theta - theta1)**2/(2*sigma**2)', '-v**2/c**2', 'theta', '-u**2/c**2', '-u**2/c**2', '-v**2/c**2', 'u*v/c**2', 'theta', 'theta', 'n*sin(theta2)']
+
+reading (b), added after (a) (post hoc): only parameters built from at least two distinct symbols (ratios), not single dimensionless variables such as an angle
+43 ratio parameters; with a constant 26 (60%); null mean share 52%, count mean 22.4, 95% [20, 25]; above 97.5th: True
