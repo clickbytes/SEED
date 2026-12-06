@@ -1,0 +1,31 @@
+authors' units: 120 variable names; header ['Variable', 'Units', 'm', 's', 'kg', 'T', 'V']
+variable entries (100 equations): agree 446, disagree 19, name missing 0
+   authors' 'Length' vs my '1': 6
+   authors' 'Light intensity' vs my '1': 5
+   authors' 'Dimensionless' vs my 'ndens': 4
+   authors' 'Dimensionless' vs my 'alphavol': 2
+   authors' 'Area' vs my '1': 1
+   authors' 'Drift velocity constant' vs my 'mobility': 1
+
+homogeneous under the authors' units: 100 of 100 (100%); gate >= 95%: True
+
+all disagreements:
+   I.11.19    variable A        authors: Area                       mine: 1          | formula: x1*y1 + x2*y2 + x3*y3
+   I.11.19    variable x1       authors: Length                     mine: 1          | formula: x1*y1 + x2*y2 + x3*y3
+   I.11.19    variable x2       authors: Length                     mine: 1          | formula: x1*y1 + x2*y2 + x3*y3
+   I.11.19    variable x3       authors: Length                     mine: 1          | formula: x1*y1 + x2*y2 + x3*y3
+   I.11.19    variable y1       authors: Length                     mine: 1          | formula: x1*y1 + x2*y2 + x3*y3
+   I.11.19    variable y2       authors: Length                     mine: 1          | formula: x1*y1 + x2*y2 + x3*y3
+   I.11.19    variable y3       authors: Length                     mine: 1          | formula: x1*y1 + x2*y2 + x3*y3
+   I.30.3     variable Int      authors: Light intensity            mine: 1          | formula: Int_0*sin(n*theta/2)**2/sin(theta/2)**2
+   I.30.3     variable Int_0    authors: Light intensity            mine: 1          | formula: Int_0*sin(n*theta/2)**2/sin(theta/2)**2
+   I.37.4     variable Int      authors: Light intensity            mine: 1          | formula: 2*sqrt(I1)*sqrt(I2)*cos(delta) + I1 + I2
+   I.37.4     variable I1       authors: Light intensity            mine: 1          | formula: 2*sqrt(I1)*sqrt(I2)*cos(delta) + I1 + I2
+   I.37.4     variable I2       authors: Light intensity            mine: 1          | formula: 2*sqrt(I1)*sqrt(I2)*cos(delta) + I1 + I2
+   I.40.1     variable n        authors: Dimensionless              mine: ndens      | formula: n_0*exp(-g*m*x/(T*kb))
+   I.40.1     variable n_0      authors: Dimensionless              mine: ndens      | formula: n_0*exp(-g*m*x/(T*kb))
+   I.43.16    variable mu_drift authors: Drift velocity constant    mine: mobility   | formula: Volt*mu_drift*q/d
+   II.11.27   variable n        authors: Dimensionless              mine: ndens      | formula: Ef*alpha*epsilon*n/(-alpha*n/3 + 1)
+   II.11.27   variable alpha    authors: Dimensionless              mine: alphavol   | formula: Ef*alpha*epsilon*n/(-alpha*n/3 + 1)
+   II.11.28   variable n        authors: Dimensionless              mine: ndens      | formula: alpha*n/(-alpha*n/3 + 1) + 1
+   II.11.28   variable alpha    authors: Dimensionless              mine: alphavol   | formula: alpha*n/(-alpha*n/3 + 1) + 1

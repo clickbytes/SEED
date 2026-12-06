@@ -1,0 +1,14 @@
+dataset bonus formulas: 20
+my bonus ids: ['B.Rutherford', 'B.Friedman', 'B.Compton'] ... 20
+step 1 (shape and number of variables, names erased; the first attempt compared rows in the wrong order and is discarded): dataset formulas with a same-shape formula among mine: 17 of 20
+   no same-shape formula of mine: ('test_10:Relativistic abera', 'arccos((cos(theta2) - v/c)/(1 - v*cos(theta2)/c))')
+   no same-shape formula of mine: ('test_13:3.45 Jackson', 'q/(4*pi*epsilon*sqrt(d**2 - 2*d*r*cos(alpha) + r**2))')
+   no same-shape formula of mine: ('test_20:Klein-Nishina (13.', 'alpha**2*h**2*omega_0**2*(omega/omega_0 - sin(beta)**2 + ome')
+step 2: dataset bonus formulas homogeneous under authors' units: 20 of 20; variable missing in units.csv: []
+
+step 3 corpus: 120 formulas homogeneous with all variables in units.csv
+exchange symmetry: 23 of 57 eligible; null mean 9.9, 95% [7, 13]; above: True   (earlier: 21 vs 8.7 [5, 14])
+scaling beyond units: 39 of 117 formulas with extra >= 1; null mean 30.5, 95% [26, 35]; above: True   (earlier: 40 vs 31.2 [27, 35])
+
+pi nodes 41: {'N': 3, 'G': 12, 'O': 15, 'C': 8, 'P2': 3}; classified share 56% (gate >= 51%; earlier 35 of 69 = 51% with the own corpus included)
+coefficient x companion: chi-square 20.8, permutation p = 0.0019 (n = 35); gate p < 0.025: True   (earlier p < 0.0001)

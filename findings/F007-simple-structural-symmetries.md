@@ -24,6 +24,10 @@ Iteration 74, own 166-equation corpus (registry dimensions): exchange symmetry 7
 
 Power law in some variable on 66 equations parsed from Wikipedia lists: 52 against null 48.3 [44, 53] (97.5th percentile 53): **not above** the null. Exchange symmetry and scaling beyond units need dimensions, which the external tables did not provide (2 of 66 equations annotated). F007 is **not confirmed** on external data. (The first run of this check said the gate was met because of a parser bug; retracted.)
 
+## Check with the authors' units (iteration 99)
+
+With dimensions from the Udrescu-Tegmark `units.csv` (a third-party copy) instead of my assignments: exchange symmetry 23 of 57 eligible against null 9.9 [7, 13]; scaling beyond units 39 of 117 against 30.5 [26, 35]. Both gates still met. The objection that the dimensions are mine no longer applies to the Feynman and bonus formulas; the corpus remains textbook-family, and the Wikipedia external set did not confirm the power-law result.
+
 ## What would withdraw it
 
 A second independent corpus with no excess over the same nulls.
