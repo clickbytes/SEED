@@ -1,0 +1,16 @@
+typed real: 1257 tokens; 10 entries; saved 874 bits (10.5%)   [name-based, iteration 48: 826 bits]
+  x8, size 12: 1/sqrt(1 - vel_1**2/c**2)
+  x3, size 18: 1/(exp(freq_1*h/(2*pi*kb*temp_1)) - 1)
+  x3, size 9: B_1*magmom_1/(kb*temp_1)
+  x2, size 10: 1/(1 - vel_1/c)
+  x2, size 8: 1/(-alphavol_1*ndens_1/3 + 1)
+  x2, size 7: (-len_1 + len_2)**2
+  x2, size 7: (-len_3 + len_4)**2
+  x2, size 5: 1/(1_1 - 1)
+typed null: saved mean 70, 95% [-15, 209]
+gate 1 (above the typed null's 97.5th percentile): True
+gate 2 (typed saving above the name-based 826 bits): True
+
+real	0m3.896s
+user	0m0.015s
+sys	0m0.000s

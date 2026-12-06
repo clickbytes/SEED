@@ -41,3 +41,4 @@ Everything that failed, was withdrawn, or turned out to be an artefact. Probe nu
 | iter 41, 41 | relativistic model extrapolates backwards (train 51..80, predict 20..50) within 0.5% | 1.51% and 1.06%; power law 5.1% / 4.0% | better than the power law, but not at the registered level |
 | iter 44 | the 61% unit-fixed share is a property of physics laws (F001) | random symbol sets from the same vocabulary give 60.2% | it is a property of the vocabulary of quantities; F001 narrowed |
 | iter 46 | the 61% unit-fixed share holds for physics laws in general (F001) | independent corpus of 100 laws: 26%; below the vocabulary null (40%, [31, 50]) at every size | the own-corpus share reflected short, curated laws; F001 headline withdrawn |
+| iter 51 | dimension typing reveals sharing beyond variable names | typed saving 874 vs null 70 (net +804); name-based 826 vs 4 (net +822); no net gain | units add no sharing beyond names in this corpus |
