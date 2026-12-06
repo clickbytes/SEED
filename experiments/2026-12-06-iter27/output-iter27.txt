@@ -1,0 +1,9 @@
+domains 12; per-domain size of the smallest: 4
+200 usable subsamples; mean classes per subsample 9.5
+cross-domain count, real minus shuffled: mean -0.77, sd 0.99
+concentration ratio, real minus shuffled: mean -0.095, sd 0.059; share of subsamples with real below shuffled: 96%
+prediction (count within 1, ratio not lower by more than 1 sd): violated
+
+real	0m9.491s
+user	0m0.000s
+sys	0m0.000s
