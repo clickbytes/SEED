@@ -65,3 +65,7 @@ Eleven of the twenty iterations 24-43 went to Moseley (30-38, 40, 41), which can
 2. Fix the corpus: an independent, frozen list (the AI Feynman set is the first candidate), plus a derivation graph so that derived laws are not counted as independent.
 3. Measure in layers, each with its null: units (done; equals the vocabulary null), then symmetry, then parent equations.
 4. Only then ask whether anything is left over that known principles do not pay for. That remainder, if any, is the project's actual subject.
+
+## 7. Status after iterations 45-56 (appended 2026-12-06)
+
+Steps 1 to 3 of the line of work were started: the definition and measures are in `definitions.md`; the independent corpus is the 100 Feynman equations plus the 20 bonus equations (dimensions assigned by me); layer 1 (units) was measured in two ways (iterations 46, 56) and layer 2 (a dictionary of repeated pieces) in four (47-49, 51, 54-55). Findings changed: F001 withdrawn, F002 uninformative, F005 added and narrowed. Layer 3 (symmetry, equations of motion, parent laws) has not been started, and it is where the review expected the explanation to lie.

@@ -105,3 +105,5 @@ them from the PDG before quoting any number.
 ## Findings
 
 Results that survived a control are in [`findings/`](findings/README.md), with a ranked list of leads.
+
+The measures and rules the project works by are on one page: [`docs/definitions.md`](docs/definitions.md); the critical review of the whole approach is [`docs/critical-review.md`](docs/critical-review.md).
