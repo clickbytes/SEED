@@ -48,3 +48,11 @@ def test_diatomics_bond_order_and_magnetism():
              7: (3, False), 8: (2, True), 9: (1, False), 10: (0, False)}
     for Z, expected in known.items():
         assert shells.diatomic(Z) == expected, Z
+
+
+def test_level_order_is_a_one_parameter_family_with_window_between_two_thirds_and_one():
+    sub = [(n, l) for n in range(1, 8) for l in range(0, min(n, 4))]
+    mad = sorted(sub, key=lambda nl: (nl[0] + nl[1], nl[0]))
+    assert sorted(sub, key=lambda nl: (nl[0] + 0.8 * nl[1], nl[0])) == mad
+    assert sorted(sub, key=lambda nl: (nl[0] + 0.5 * nl[1], nl[0])) != mad
+    assert sorted(sub, key=lambda nl: (nl[0] + 1.2 * nl[1], nl[0])) != mad

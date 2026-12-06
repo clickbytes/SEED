@@ -1,0 +1,30 @@
+
+==============================================================================
+4Q1 - n + alpha*l ordering vs the Madelung order
+==============================================================================
+alpha giving exactly the Madelung order: [0.667, 1.000] (16.7% of [0, 2]); contiguous: True
+generic (non-tie) alphas that work: 333 of 2001
+  at alpha = 1 the rule is Madelung with the tie-break 'lower n first' (a second rule)
+
+==============================================================================
+4Q2 - Woods-Saxon neutron levels, A = 208, closures = gap >= 3 x median gap
+==============================================================================
+  C =    0: 28 bound levels, closures [2, 8, 20, 40, 58, 92, 138]
+  C =   10: 28 bound levels, closures [2, 8, 20, 40]
+  C =   20: 29 bound levels, closures [2, 8, 20, 126]
+  C =   30: 29 bound levels, closures [2, 8, 82, 126]
+  C =   40: 29 bound levels, closures [2, 8, 50, 82]
+exact set at C in none of the scanned values
+best: C = 33.0, closures [2, 8, 20, 50, 82, 126]
+4Q2 FAIL
+
+==============================================================================
+4Q3 - like-for-like exponent null (same number of exponents per equation)
+==============================================================================
+corpus: 268 exponents, integer/half-integer 98.5%, +-1 71.6%
+null  : 6719 exponents (3000 monomials), integer/half-integer 93.8%, +-1 40.3%
+note: null monomials can have zero-exponent partners dropped differently; this is a rough match, not a model of how laws are written.
+
+real	0m31.376s
+user	0m0.000s
+sys	0m0.015s
