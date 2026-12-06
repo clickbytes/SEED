@@ -89,6 +89,7 @@ search space, null, evidence budget, tries, best result, verdict.
 | 078 | control | explore | Moseley free-shift fit in four Z windows, K-alpha1 (xraydb) | s in [0,4], p in [1.8,2.6] | rounding / textbook comparison | uniform | 4 windows | best p 2.065, 2.095, 2.135, 2.225; shift reaches 0 for Z >= 46 | exponent drifts with Z; registered gate violated (textbook ratio 8.0 < 10 in window 1) |
 | 079 | control | explore | Moseley p = 2 with relativistic term E = A(Z-s)^2(1+b(Z-s)^2) vs free power law, five windows | b grid 0..2e-3 step 2e-5 (too coarse: every fit hit 2e-5) | none | uniform | 5 windows | full range 0.170% vs 0.932%; windows 2-4 better than power law, window 1 worse | gate fail (0.170% > 0.1%); grid defect recorded |
 | 080 | control | explore | Moseley p = 2 with relativistic term, refined log grid for b | b 1e-7..1e-3 (200 points), s in [0,3] | none | log-uniform | 5 windows | full range 0.106%; b 2.0-3.0e-05 across windows (max/min 1.5) | gate part 1 fail narrowly (0.106% vs 0.1%), part 2 pass; b/alpha^2 about 0.4 noted post hoc, untested |
+| 081 | control | confirm | relativistic coefficient b for K-alpha1 and K-beta1, Z = 20..80 | log grid for b, s in [0,5] | none | log-uniform | 2 lines | b 2.15e-05 for both (grid step about 4.7%); s 0.76 and 1.32 | gate pass; same compilation, three parameters per line |
 
 Sources: `experiments/2026-12-06-baseline/` and
 `experiments/2026-12-06-directions/` (numbers are copied from the output files
