@@ -72,6 +72,8 @@ search space, null, evidence budget, tries, best result, verdict.
 | 061 | control | explore | MDL ranking (bits = P log2 rms + 4(2L-1)) on Balmer, Kepler, Moseley | all shapes <= 5 leaves | n/a | n/a | 3 data sets | textbook ranks 1 for Balmer and Kepler (margins 35 and 40 bits); Moseley: textbook rank 7, winner n^(2-1/n) | exact laws win; approximate laws need a shifted grammar |
 | 062 | control | explore | free-shift power law (Z - s)^p on Moseley and Kepler | grid s, p; A solved | n/a | n/a | grid 300 x 200 | Moseley s = 0.31, p = 2.07, rms 0.02% (p = 2: s = 0.93, rms 0.25%); Kepler s = 0, p = 1.5 | Moseley gate failed: s and p degenerate; Kepler pass |
 | 063 | control | explore | planted-law recall, MDL ranking against maximum-error ranking | 12 shapes x 10 repeats x 3 noise levels, 6 points | n/a | n/a | 360 searches x 2 rankings | strict recall MDL 92/71/23% against 74/42/13%; longer-shape picks 0-1% against 26-87% | gate passed; generator and prior both prefer short shapes |
+| 064 | control | explore | planted 5-leaf laws, MDL against maximum error | 12 shapes x 10 x 3 noise levels | n/a | n/a | 360 x 2 | strict recall MDL 91/38/12% against 87/49/31%; shorter shapes picked 8/55/87% (MDL) | MDL loses on long noisy laws |
+| 065 | control | explore | false alarms of the MDL p-value | 40 random monotone 6-point datasets, 100 matched nulls | monotone junk | matched | 40 | 0/40 below 0.01 | pass |
 
 Sources: `experiments/2026-12-06-baseline/` and
 `experiments/2026-12-06-directions/` (numbers are copied from the output files
