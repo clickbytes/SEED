@@ -1,0 +1,13 @@
+{
+  "source": "English Wikipedia 'Quark', property table (wikitext fetched 2026-12-06), which reproduces the 2014 Particle Data Group review. SECONDARY and OLD source: replace with the current PDG tables before citing.",
+  "unit": "MeV/c^2",
+  "scheme_note": "u, d, s: MSbar at 2 GeV; c: MSbar m_c(m_c); b: MSbar m_b(m_b); t: direct measurement (pole-like). Schemes differ, so combinations across them are only indicative.",
+  "masses": {
+    "u": {"value": 2.3, "plus": 0.7, "minus": 0.5},
+    "d": {"value": 4.8, "plus": 0.5, "minus": 0.3},
+    "s": {"value": 95.0, "plus": 5.0, "minus": 5.0},
+    "c": {"value": 1275.0, "plus": 25.0, "minus": 25.0},
+    "b": {"value": 4180.0, "plus": 30.0, "minus": 30.0},
+    "t": {"value": 173210.0, "plus": 870.0, "minus": 870.0}
+  }
+}

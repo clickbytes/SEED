@@ -26,3 +26,5 @@ Everything that failed, was withdrawn, or turned out to be an artefact. Probe nu
 | iter 10, 10W1 | iter-9 meter hits were real | artefact of a null without near-integer matching: 2 of 4 vanish, all four refuted by the sigma rule | meter v2 (`match_integer`) |
 | iter 10, 10W3 | simple relations between precise constants (alpha, mass ratios, moments) | none among 28 pairwise forms within 3 sigma | negative inside the 4-leaf grammar |
 | iter 11 (erratum) | iter-10 meter v2 reported 0 of 28 pairwise hits | the near-integer criterion fired for every target above ~20; corrected counts 3/22 and 2/28 nominal hits, still none within 3 sigma | an error of mine, found by a smoke check, fixed and disclosed |
+| iter 13, 13Z2 | Koide-type Q = 2/3 holds for quark triples | three of four triples 14 to 127 sigma off; (c, b, t) within 2.7 sigma but chance 1-3% per triple x 4 triples and mixed mass schemes | not evidence |
+| iter 13 | registered definition of the test's power | conditioned on the observed masses, returned 55.6%; replaced | planning error disclosed |
