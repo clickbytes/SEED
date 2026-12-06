@@ -1,0 +1,11 @@
+epsilon -> 1/(c pi k): 34 formulas contain it; with pi before substitution: 20
+   with pi after substitution, by c: {1: 15, 2: 15, 3: 15, 4: 15, 6: 15, 8: 15} ; minimum at c = [1, 2, 3, 4, 6, 8]
+G -> g/(c pi): 32 formulas contain it; with pi before substitution: 14
+   with pi after substitution, by c: {1: 23, 2: 23, 3: 23, 4: 23, 6: 23, 8: 23} ; minimum at c = [1, 2, 3, 4, 6, 8]
+h -> c pi hb: 20 formulas contain it; with pi before substitution: 14
+   with pi after substitution, by c: {1: 9, 2: 9, 3: 9, 4: 9, 6: 9, 8: 9} ; minimum at c = [1, 2, 3, 4, 6, 8]
+
+reading (b), post hoc: the registered count cannot depend on c (pi cancels for every c); count instead the numeric atoms (numbers and pi) over the formulas, which does depend on c
+epsilon: numeric atoms before 171; after, by c: {1: 152, 2: 163, 3: 164, 4: 151, 6: 162, 8: 165}; minimum at c = [4]
+G: numeric atoms before 145; after, by c: {1: 168, 2: 176, 3: 181, 4: 173, 6: 177, 8: 178}; minimum at c = [1]
+h: numeric atoms before 94; after, by c: {1: 79, 2: 75, 3: 85, 4: 82, 6: 85, 8: 84}; minimum at c = [2]
