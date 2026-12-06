@@ -19,12 +19,12 @@ _K = {"law": Kind.LAW, "sol": Kind.SOLUTION, "def": Kind.DEFINITION,
       "approx": Kind.APPROXIMATION, "id": Kind.IDENTITY}
 
 
-def _namespace() -> dict[str, sp.Symbol]:
-    return {s.name: s.sym for s in REGISTRY}
+def _namespace(registry=REGISTRY) -> dict[str, sp.Symbol]:
+    return {s.name: s.sym for s in registry}
 
 
-def build(rows) -> list[Equation]:
-    ns = _namespace()
+def build(rows, registry=REGISTRY, source: str = SOURCE) -> list[Equation]:
+    ns = _namespace(registry)
     out = []
     for row in rows:
         eid, name, domain, lhs, rhs, kind, regime, *rest = row
@@ -32,6 +32,6 @@ def build(rows) -> list[Equation]:
         out.append(Equation(
             eid=eid, name=name, domain=domain,
             lhs=sp.sympify(lhs, locals=ns), rhs=sp.sympify(rhs, locals=ns),
-            kind=_K[kind], regime=regime, source=SOURCE, tags=tags,
+            kind=_K[kind], regime=regime, source=source, tags=tags,
         ))
     return out

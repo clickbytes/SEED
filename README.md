@@ -53,6 +53,8 @@ src/seed/
   determinacy.py    how much of each law is fixed by its units
   analogy.py        shared functional forms across domains
   meter.py          numerology meter: chance-calibrated formula search
+  fit.py            one-variable law search with chance nulls (Balmer-style data)
+  split.py          frozen train / held-out split of the corpus
   ledger.py         independent parameters and dependency graph
   codata.py         reader for the CODATA listing in data/
   metrics.py        coverage P and cost reduction K, definitions charged
@@ -66,6 +68,7 @@ docs/
   directions.md     directions the concept note missed, ranked, with first measurements
   plan.md           execution graph for pass one (done)
   next-steps.md     graph of possibilities for pass two, with gates and kill rules
+  iterations/       one plan and one report per iteration (pre-registered gates)
   prior-art.md      first literature pass (abstracts only)
   verdicts.md       what the evidence supports, per hypothesis rung
 data/               external data, kept exactly as retrieved (CODATA 2022)

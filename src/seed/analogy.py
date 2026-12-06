@@ -33,17 +33,17 @@ CONSTANTS = frozenset({
 })
 
 
-def _exponents(expr: sp.Expr) -> dict[str, Fraction]:
+def _exponents(expr: sp.Expr, constants=CONSTANTS) -> dict[str, Fraction]:
     out: dict[str, Fraction] = {}
     for factor in sp.Mul.make_args(sp.sympify(expr)):
         base, exponent = factor.as_base_exp()
-        if base.is_Symbol and base.name not in CONSTANTS:
+        if base.is_Symbol and base.name not in constants:
             out[base.name] = Fraction(int(exponent.p), int(exponent.q))
     return out
 
 
-def power_form(eq: Equation) -> tuple[str, tuple[Fraction, ...]] | None:
-    left, right = _exponents(eq.lhs), _exponents(eq.rhs)
+def power_form(eq: Equation, constants=CONSTANTS) -> tuple[str, tuple[Fraction, ...]] | None:
+    left, right = _exponents(eq.lhs, constants), _exponents(eq.rhs, constants)
     if len(left) == 1 and right:
         ((_, head),) = left.items()
         return "y =", tuple(sorted(a / head for a in right.values()))
@@ -59,23 +59,23 @@ def power_form(eq: Equation) -> tuple[str, tuple[Fraction, ...]] | None:
     return "implicit", max(a, b)
 
 
-def skeleton(expr: sp.Expr) -> str:
+def skeleton(expr: sp.Expr, registry=REGISTRY) -> str:
     expr = sp.sympify(expr)
     if expr.is_number:
         return sp.sstr(expr)
     if is_monomial(expr):
         numeric, _ = expr.as_independent(*expr.free_symbols, as_Add=False)
         sign = "-" if numeric.is_negative else ""
-        return sign + ("P" if dimension_of(expr, REGISTRY).is_dimensionless else "X")
+        return sign + ("P" if dimension_of(expr, registry).is_dimensionless else "X")
     if isinstance(expr, sp.Add):
-        return "(" + " + ".join(sorted(skeleton(a) for a in expr.args)) + ")"
+        return "(" + " + ".join(sorted(skeleton(a, registry) for a in expr.args)) + ")"
     if isinstance(expr, sp.Mul):
         mono = sp.Mul(*[a for a in expr.args if is_monomial(a)])
-        rest = sorted(skeleton(a) for a in expr.args if not is_monomial(a))
-        return "*".join(([] if mono == 1 else [skeleton(mono)]) + rest)
+        rest = sorted(skeleton(a, registry) for a in expr.args if not is_monomial(a))
+        return "*".join(([] if mono == 1 else [skeleton(mono, registry)]) + rest)
     if isinstance(expr, sp.Pow):
-        return f"{skeleton(expr.base)}^({sp.sstr(expr.exp)})"
-    return f"{type(expr).__name__}({', '.join(skeleton(a) for a in expr.args)})"
+        return f"{skeleton(expr.base, registry)}^({sp.sstr(expr.exp)})"
+    return f"{type(expr).__name__}({', '.join(skeleton(a, registry) for a in expr.args)})"
 
 
 def _strip_power(expr: sp.Expr) -> sp.Expr:
@@ -117,22 +117,22 @@ class AnalogyReport:
         return out
 
 
-def analyse(corpus: Corpus, min_size: int = 2) -> AnalogyReport:
+def analyse(corpus: Corpus, min_size: int = 2, constants=CONSTANTS) -> AnalogyReport:
     power: dict[tuple, list[Equation]] = defaultdict(list)
     skel: dict[str, list[Equation]] = defaultdict(list)
     inner: dict[str, list[Equation]] = defaultdict(list)
 
     for eq in corpus:
         if is_monomial(sp.sympify(eq.lhs) / sp.sympify(eq.rhs)):
-            form = power_form(eq)
+            form = power_form(eq, constants)
             if form is not None:
                 power[form].append(eq)
             continue
-        skel[skeleton(_strip_power(eq.rhs))].append(eq)
+        skel[skeleton(_strip_power(eq.rhs), corpus.registry)].append(eq)
         seen = set()
         for node in sp.preorder_traversal(sp.sympify(eq.rhs)):
             if isinstance(node, sp.Add):
-                key = skeleton(node)
+                key = skeleton(node, corpus.registry)
                 if key not in seen:
                     seen.add(key)
                     inner[key].append(eq)

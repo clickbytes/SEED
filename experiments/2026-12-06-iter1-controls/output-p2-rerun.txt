@@ -1,0 +1,25 @@
+
+==============================================================================
+P2 - baryon mass relations (the multi-number problem)
+==============================================================================
+masses in MeV (recalled, rounded; isospin averages for the octet)
+
+decuplet D, S*, X*, W
+  best integer relation (coefficients |c|<=3, 1120 candidates): {'D': 1, 'S*': -3, 'X*': 3, 'W': -1}
+  relative residual 3.30e-04   p(chance, same search on random mass sets) = 0.412
+  crude bit count: 11.6 bits won vs 10.1 to choose among the candidates; the null above decides, and it says chance level
+
+octet N, L, S, X
+  best integer relation (coefficients |c|<=3, 1120 candidates): {'N': 1, 'L': 0, 'S': -3, 'X': 2}
+  relative residual 5.55e-04   p(chance, same search on random mass sets) = 0.573
+  crude bit count: 10.8 bits won vs 10.1 to choose among the candidates; the null above decides, and it says chance level
+
+known relations, checked directly (not searched):
+  Gell-Mann-Okubo 2(N+X) - (3L+S) = -25.8 MeV  (0.57% of 2(N+X))
+  decuplet spacings 151.7, 148.1, 140.7 MeV; equal-spacing prediction of W from D,S*,X*: 1680 vs 1672 measured
+
+P2 is reported, not gated. Both real relations sit at the 0.5% level among four numbers:
+a blind integer-relation search cannot tell them from chance (p ~ 0.4-0.6). They were found
+by physics (SU(3) symmetry) saying where to look, not by search.
+
+summary: {'p2': True}

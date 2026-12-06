@@ -3,7 +3,7 @@
 Stage numbering follows the concept note. Status is honest, not aspirational.
 How the work is steered: [`research-strategy.md`](research-strategy.md). The
 execution graph for pass one: [`plan.md`](plan.md); the graph of possibilities for pass two: [`next-steps.md`](next-steps.md). Conclusions so
-far: [`verdicts.md`](verdicts.md).
+far: [`verdicts.md`](verdicts.md). Iterations: [`iterations/iter-01-report.md`](iterations/iter-01-report.md) (and the graph of the next ones).
 
 | # | Stage | Done when | Status (2026-12-06) |
 |---|---|---|---|
@@ -12,8 +12,8 @@ far: [`verdicts.md`](verdicts.md).
 | 3 | Minimal corpus of equations and data | Sources, units, regimes, uncertainties, train/test split | **partial**: 166 entries, all dimension-checked and scoped; sources still read "standard"; CODATA 2022 in `data/`, registry migrated; no held-out split yet |
 | 4 | Baseline: dimensional analysis and subexpression compression | Known examples reproduced, no discovery claimed | **done**: `seed.buckingham`, `seed.determinacy`, `seed.mining`, `seed.metrics`; result in `verdicts.md` |
 | 5 | Search for a shared metafunction | Ranked candidates with full description cost | **not started**; gated by the meter and by the determinacy result (formula-level stop rule triggered, decision pending) |
-| 6 | Object-signature prototype | Inputs and predicted properties strictly separated | **partial**: schema plus leakage guard, no model |
-| 7 | Composition-operator prototype | Tested on small, well-defined systems | **partial**: additive baseline only, fails as designed |
+| 6 | Object-signature prototype | Inputs and predicted properties strictly separated | **partial**: schema plus leakage guard; shell-filling operators in `seed.atlas.shells` (atoms pass, nuclei fail) |
+| 7 | Composition-operator prototype | Tested on small, well-defined systems | **partial**: additive baseline fails as designed; Madelung operator reproduces atomic closures; nuclear HO model fails |
 | 8 | Structure and magnetism validation | Separates states and structures of similar composition | **not started**: control set and failing baseline in place |
 | 9 | Cross-scale transfer | Tests on unseen families | **not started** |
 | 10 | Corpus to 1000 equations | Coverage, compression, accuracy report | **not started**: at 166; growth is only worthwhile if the owner rejects the stop rule |

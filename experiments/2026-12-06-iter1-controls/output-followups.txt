@@ -1,0 +1,56 @@
+
+==============================================================================
+A4 - determinacy and analogy, train versus held-out
+==============================================================================
+train      113 equations  {'fixed': '64%', 'power': '14%', 'function': '22%'}  domains 10
+held-out    53 equations  {'fixed': '57%', 'power': '26%', 'function': '17%'}  domains 10
+cross-domain classes: train 16, held-out 8
+  seen in train and again in held-out: 5  ['y = C * x^(-1)', 'y = C * x^(-1/2, 1/2)', 'y = C * x^(1)', 'y = C * x^(1, 1)', 'y = C * x^(1, 2)']
+  only in held-out (not predicted by train): ['(1 + P)', 'X*(1 + P)', 'y = C * x^(2)']
+
+==============================================================================
+B0/B1 - shell closures: composition without reading the closures
+==============================================================================
+Madelung order (zero parameters): (2, 10, 18, 36, 54, 86, 118)  real: (2, 10, 18, 36, 54, 86, 118)
+match: True
+
+Nuclei: harmonic oscillator + spin-orbit (kappa) + l^2 (mu); closure = gap >= GAP quanta
+pure oscillator (kappa = mu = 0): (2, 8, 20, 40, 70, 112)  real: (2, 8, 20, 28, 50, 82, 126)
+
+   gap   distinct closure sets   share of plane giving all 7    best hits (of 7)
+   0.3                     215                        0.13%                   7
+   0.4                      82                        0.00%                   5
+   0.5                      23                        0.00%                   4  <- fixed before the run
+   0.6                      12                        0.00%                   3
+
+at the fixed gap 0.5: best parameters (0.0475, 0.54), closures (2, 8, 20, 82)
+most common sets in the plane: [((2,), 599), ((2, 8, 20, 40, 70, 112), 488), ((2, 8), 470)]
+
+Verdict (pre-registered criterion: reproduces all seven AND fewer free choices than the list):
+  nuclei:  FAIL   atoms (Madelung): PASS
+
+==============================================================================
+F4 - analogy engine on chemistry, biology, economics
+==============================================================================
+corpus           n   fixed by units / power / function
+physics        166   {'fixed': '61%', 'power': '18%', 'function': '20%'}
+chemistry       13   {'fixed': '31%', 'power': '8%', 'function': '62%'}
+biology          9   {'fixed': '11%', 'power': '22%', 'function': '67%'}
+economics        9   {'fixed': '11%', 'power': '44%', 'function': '44%'}
+non-physics     31   {'fixed': '19%', 'power': '23%', 'function': '58%'}
+
+cross-domain classes: physics 25 | non-physics (3 domains) 5
+
+power-law forms: physics 14 classes, non-physics 1 classes, shared by both: 1
+   y = C * x^(1, 1)                   non-physics members: chem.van_t_hoff, econ.little
+
+tree skeletons: physics 7 classes, non-physics 2 classes, shared by both: 0
+
+inner sums: physics 5 classes, non-physics 3 classes, shared by both: 2
+   (1 + P)                            non-physics members: chem.langmuir, econ.present_value
+   (X + X)                            non-physics members: chem.second_order, chem.michaelis_menten, bio.hill
+
+non-physics classes with no counterpart in physics:
+   [skeleton_classes] X*(X + X)^(-1)                     chem.michaelis_menten, bio.hill
+   [skeleton_classes] X*exp(-P)                          chem.first_order, chem.arrhenius, chem.eyring
+   [inner_sums] (-P + P)                           bio.logistic, econ.gordon, econ.kelly

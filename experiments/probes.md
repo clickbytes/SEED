@@ -26,6 +26,16 @@ search space, null, evidence budget, tries, best result, verdict.
 | 015 | baseline | explore | compression of Xi_g and v/c on 166 equations | structural substitution | none | n/a | 2 | K = 0.2% and 1.4% with definition charged | level-I only; negligible |
 | 016 | H3 | explore | independent inputs and verified relations | ledger of 59 nodes | none | n/a | 1 | 26 roots; 12 relations, 9 relabellings, 6 definitions; with three hypotheses 23 | open, small |
 | 017 | H4 | replay | probes 001 and 002 through the packaged meter | same grammar and nulls, seed 20261206 | same | 32.6, 35.7 | same | 1/alpha corrected p 0.551; m_p/m_e 0.025 | reproduces the prototype; not an independent probe |
+| 018 | control | explore | Balmer lines, 1/lambda for n = 3..6 | shapes over n, 1-4, + - * / ^, <= 5 leaves, scale fit (136,758 shapes) | jitter +-50%, 500 nulls | n/a | 136,758 | 1 - 4/n^2, deviation 5e-6, p = 0.002 | pass: instrument recovers a known law |
+| 019 | control | explore | baryon mass relations (decuplet, octet) | integer coefficients |c| <= 3 (1120 vectors) | random mass sets, 2000 | n/a | 1120 each | residuals 3.3e-4 and 5.6e-4, p = 0.41 and 0.57 | blind search cannot see the real 0.5% relations |
+| 020 | control | explore | planted laws, noise 1e-4..5e-2 | same shapes, 12 planted x 4 noise levels | jitter nulls | n/a | 48 searches | recall 100/75/42/0%, detection 100/100/100/50%; false alarms 0/40 unordered, 3/40 monotone | P3 fail (recall 75% < 80%, false alarms 7.5% > 5%) |
+| 021 | control | post hoc | probe 020 with smoothness-matched null | as 020 | monotone junk for monotone data | n/a | 130 searches | false alarms 0/40 and 0/40; recall unchanged 75% (near-ties) | false-alarm defect fixed; recall limit is identifiability |
+| 022 | control | explore | Titius-Bode, Venus..Uranus, held out Neptune | affine fit, <= 4 leaves (5,061 shapes) | jitter, 300 | n/a | 5,061 | residual 2.7%, p = 0.003; Neptune error 26% | in-sample p calls a failed law a law |
+| 023 | H1 | explore | train vs held-out split of the 166 equations | frozen v1 split | none | n/a | 1 | fixed 64% vs 57%; 5 of 8 held-out cross-domain classes seen in train | consistent |
+| 024 | audit | explore | internal consistency of corpus entries | 24 symbolic derivations of entries from other entries | none | n/a | 24 | 0 inconsistencies | corpus factors consistent where tested; not an external audit |
+| 025 | ATLAS | explore | magic numbers from HO + spin-orbit + l^2 | (kappa, mu) plane, 61 x 51 points, gap threshold fixed at 0.5 beforehand | n/a | n/a | 3,111 per gap, 4 gaps | all seven in 0% of the plane at gap 0.5; 0.13% at gap 0.3 | nuclei fail |
+| 026 | ATLAS | explore | noble-gas closures from Madelung order | zero parameters | n/a | n/a | 1 | 2, 10, 18, 36, 54, 86, 118: all seven | atoms pass |
+| 027 | H1 | explore | analogy engine on chemistry, biology, economics (31 equations) | same engine | none | n/a | 3 families | fixed-by-units 19% (physics 61%); 5 cross-domain classes; 1 shared power-law class | physics is special in how much units do; sample small |
 
 Sources: `experiments/2026-12-06-baseline/` and
 `experiments/2026-12-06-directions/` (numbers are copied from the output files

@@ -1,0 +1,23 @@
+
+==============================================================================
+P3b - planted laws: recall and false-alarm rate (null = matched)
+==============================================================================
+shapes: 112,741  (grid n = 1..6, scale mode, 100 nulls, p < 0.01 means 0 of 100 nulls matched)
+planted shapes: (2+((1+4)^n)), (n+(n^(4/n))), (4^((n/3)^3)), (4^(3/n)), (2+(3/(4^n))), (2+(n*(4^n))), ...
+  noise 1e-04: done (12 s)
+  noise 1e-03: done (25 s)
+  noise 1e-02: done (37 s)
+  noise 5e-02: done (49 s)
+
+   noise    recall (true shape best)      detection (p<0.01)
+   1e-04                        100%                    100%
+   1e-03                         75%                    100%
+   1e-02                         42%                     83%
+   5e-02                          0%                     67%
+
+false alarms on random data (p < 0.01): unordered 0/40, monotone 0/40
+
+recall at noise <= 1e-3: 75%; detection: 100%; worst false-alarm rate: 0.0%
+P3b FAIL
+
+summary: {'p3b (post hoc, matched null)': False}

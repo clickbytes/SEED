@@ -12,6 +12,19 @@ the instrument looked and found nothing; it does not mean nothing exists.
 | H1 | Laws share forms no known principle explains | **not supported** | 166 equations, 25 cross-domain classes, 9 power-law classes beyond plain proportionality. Each was attributed by hand to a known principle (table below). 0 unexplained. | A class with no known principle behind it, after a deeper literature check. |
 | H0 | Parameters are draws from a prior | **not rejected** | Probe 005: nine masses consistent with log-uniform (p = 0.50, weak). | A candidate that beats a broad prior in confirm mode. |
 
+## Qualification added after iteration 1
+
+The pre-registered P-gate failed (`iterations/iter-01-report.md`): recall for
+planted laws was 75% at noise 1e-3 (needed 80%), mostly near-ties between
+shapes, and a blind search cannot see real 0.5% relations among four numbers
+(baryon masses). **H4 and H1 remain "not supported", but the negative is
+weaker than first stated: it is a negative from an instrument with limited
+recall, and the single-number meter has no recall curve yet.** Also from
+iteration 1: physics is special in how much dimensional analysis does (61%
+of laws fixed by units, against 19% in a small chemistry/biology/economics
+corpus), and atoms yield integer closures from a zero-parameter composition
+rule while a two-parameter nuclear model does not.
+
 ## Analogy classes and their known explanations
 
 Attribution is by the author of this repository and has not been checked

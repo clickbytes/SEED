@@ -21,6 +21,7 @@ import sympy as sp
 
 from .buckingham import dimension_matrix
 from .equations import Corpus, Equation, Kind
+from .symbols import REGISTRY
 
 
 class DeterminacyClass(str, Enum):
@@ -61,9 +62,9 @@ class Determinacy:
     number: sp.Expr | None
 
 
-def analyse(eq: Equation) -> Determinacy:
+def analyse(eq: Equation, registry=REGISTRY) -> Determinacy:
     names = sorted(eq.free_names)
-    rank = dimension_matrix(names).rank() if names else 0
+    rank = dimension_matrix(names, registry).rank() if names else 0
     k = len(names) - rank
     mono = is_monomial(sp.sympify(eq.lhs) / sp.sympify(eq.rhs))
     if k <= 0:
@@ -97,4 +98,4 @@ class Report:
 
 
 def report(corpus: Corpus) -> Report:
-    return Report([analyse(eq) for eq in corpus])
+    return Report([analyse(eq, corpus.registry) for eq in corpus])
