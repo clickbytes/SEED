@@ -12,3 +12,7 @@ Rules:
 - Scripts that read them live elsewhere and take the path as an argument.
 - This is the sourced replacement for the placeholder values in
   `seed.symbols` (roadmap stage 3). The registry has not been migrated yet.
+
+## ionization/ionization-energies.json
+
+First to k-th ionisation energies, Z = 1..104 as far as the page lists them, parsed from the `use` rows (kJ/mol) of the English Wikipedia page "Ionization energies of the elements (data page)" (wikitext fetched 2026-12-06). The page cites NIST and the CRC Handbook; this file is a **secondary source**. The iteration-5 values entered from memory agree to 0.026 eV for Z <= 36.

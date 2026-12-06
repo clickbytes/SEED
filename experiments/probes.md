@@ -49,6 +49,9 @@ search space, null, evidence budget, tries, best result, verdict.
 | 038 | H1 | explore | exponent null with matched count | 3,000 random dimensional monomials | registry subsets | random | 1 | corpus 98.5%/72% vs null 93.8%/40% (integer-or-half / +-1) | small excess; +-1 residue unexplained |
 | 039 | ATLAS | explore | first-ionisation-energy drops, Z = 1..36, from the filling operator | no parameters; rule fixed before the run | random drops, same rate, 20,000 | n/a | 35 | 26/35 (74%), baseline 52% (95th pct 66%); post hoc variant 86% | fail the 85% gate; above chance; IE values from memory, unverified |
 | 040 | ATLAS | explore | Woods-Saxon, 3 scanned parameters | r0 x a x C = 189 points, relative gap 3 x median | n/a | n/a | 189 | no exact set; best six of seven (28 missing) | fail |
+| 041 | ATLAS | confirm | frozen ionisation-drop rule on Z = 37..54 | rule frozen from iter 5, applied unchanged | random drops, same rate | n/a | 18 | 14/18 = 78%, baseline 95th pct 83% | fail |
+| 042 | ATLAS | explore | same rule, Z <= 36, from the sourced table | fitted region, for reference | random drops | n/a | 35 | 30/35 = 86% | reference only |
+| 043 | ATLAS | explore | second ionisation energy, drops predicted from the ion's electron count | frozen rule | random drops | n/a | 33 | 27/33 = 82%, baseline 95th pct 70% | pass, partially dependent |
 
 Sources: `experiments/2026-12-06-baseline/` and
 `experiments/2026-12-06-directions/` (numbers are copied from the output files
