@@ -1,5 +1,7 @@
 # Iteration 2 report (2026-12-06)
 
+> **Update:** the 2B2 pass was withdrawn in [iteration 3](iter-03-report.md) (3N1): without supplying k = 7, no grid point gives the real set. The 2E1 exponent vocabulary was shown there to be mostly dimensional structure.
+
 Plan and thresholds: [`iter-02.md`](iter-02.md) (written before the runs). Output:
 `experiments/2026-12-06-iter2/output-iter2.txt`. Probe rows 028-031.
 

@@ -28,7 +28,7 @@ rule while a two-parameter nuclear model does not.
 ## Update after iterations 2-3
 
 - Instrument: adequate for precise single-variable data (noise <= 1e-3, tie-aware recall 100%); at noise >= 1e-2 it can name a family, not a law.
-- Exponent vocabulary: 92% of the integer/half-integer share is reproduced by random dimensionally consistent monomials, so it is not evidence of structure.
+- Exponent vocabulary: random dimensionally consistent monomials already give 92% integer or half-integer exponents (corpus 98.5%), so the vocabulary is not evidence of structure.
 - ATLAS: level-filling operators (atoms 35/36 multiplicities, diatomics 8/8) work given the level order as input; nuclear magic numbers are not reproduced leak-free (iter-3 3N1).
 
 ## Analogy classes and their known explanations
