@@ -1,0 +1,5 @@
+# Iteration 101 plan (2026-12-06): F001 and the vocabulary null with the authors' dimensions
+
+Question: does the withdrawal of F001 (iteration 46: unit-fixed share 26% on the 100 Feynman equations, below a vocabulary null of 40%) depend on my dimension assignments? Rerun the iteration 46 test, readings (a) as given and (b) constants set to 1, with dimension vectors from `data/feynman-units/units.csv` (converted as in iteration 98) for every variable. Unit-fixed = exactly one dimensionless group (k = 1) among laws with k >= 1. Null: for each equation, a random set of (name, dimension) pairs from the pool of all variables of the corpus, same size, 400 corpus-level repetitions, seed fixed in the script.
+
+Gate written now: the iteration 46 conclusion stands if the real share is below the null's 2.5th percentile or at least 5 points below the null mean in both readings; otherwise the withdrawal reading changes and is reported as such. A second run adds the dataset's 20 bonus formulas (120 laws) as a robustness row.

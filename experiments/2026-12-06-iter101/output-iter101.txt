@@ -1,0 +1,4 @@
+100 Feynman (a) as given: real unit-fixed share 26.0%; null mean 47.6%, 2.5-97.5% [38.5%, 57.1%]; real minus null -21.6 points; below 2.5th pct: True
+100 Feynman (b) constants set to 1: real unit-fixed share 26.0%; null mean 47.6%, 2.5-97.5% [38.5%, 57.1%]; real minus null -21.6 points; below 2.5th pct: True
+120 (with bonus) (a) as given: real unit-fixed share 22.5%; null mean 44.4%, 2.5-97.5% [35.8%, 53.3%]; real minus null -21.9 points; below 2.5th pct: True
+120 (with bonus) (b) constants set to 1: real unit-fixed share 22.5%; null mean 44.4%, 2.5-97.5% [35.8%, 53.3%]; real minus null -21.9 points; below 2.5th pct: True
