@@ -15,6 +15,7 @@ Everything else stays in `docs/iterations/` and `experiments/probes.md`. A findi
 | [F003](F003-no-short-formula-for-codata-ratios.md) | No formula of up to 4 leaves over {1..9, pi, e} matches any precise CODATA mass ratio within 3 sigma, with recall measured | negative, with power | new as a calibrated negative |
 | [F005](F005-laws-are-compressible-by-shared-pieces.md) | An independent corpus of 100 laws is compressible by a dictionary of 11 shared pieces (826 bits, 9.3%; null 4 bits); the saving survives removal of duplicate templates (355 bits on 74 formulas) | positive, controlled | known in kind (the pieces are textbook principles); the measurement is new |
 | [F006](F006-limit-relations-between-laws.md) | Exact limit relations between laws exist among independent formulas (4 links, 3 relations, null 0 in 15 runs) and are sparse; the finder recovers 20 of 21 planted pairs | positive, controlled; sparse | known in kind (limits between theories); the measurement is new |
+| [F007](F007-simple-structural-symmetries.md) | Exchange symmetry (21 vs about 9) and power-law scaling (92 vs 85 formulas; exponents 95% in {1, -1, 2, -2}) of formulas, above a strong shuffled baseline | positive, weak | known to physicists; the measurement of their share is new |
 | [F004](F004-shared-forms-are-domain-specific.md) | The functional forms of physics laws are more domain-specific than chance; the cross-domain count carries no information | negative | new for this corpus |
 
 ## Note (iteration 46)
