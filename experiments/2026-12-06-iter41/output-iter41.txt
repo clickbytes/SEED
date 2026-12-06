@@ -1,0 +1,3 @@
+K-alpha1: train 51..80; out-of-sample 20..50 rms: relativistic 1.508% (s 0.00, b 2.6e-05), power law 5.120% (s 0.10, p 2.19)
+K-beta1: train 51..80; out-of-sample 20..50 rms: relativistic 1.059% (s 0.88, b 2.4e-05), power law 3.984% (s 0.15, p 2.20)
+gate (relativistic below 0.5% and below power law, both lines): fail
