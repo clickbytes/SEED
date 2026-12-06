@@ -1,0 +1,16 @@
+homogeneity: 22 of 22 pass; failures: []
+
+pi nodes:
+  line charge field          | lam/(2*pi*eps*r)                                             | coefficient 1/(2*pi) | lengths [('r', -1)]
+  point charge field         | q/(4*pi*eps*r**2)                                            | coefficient 1/(4*pi) | lengths [('r', -2)]
+  ring on axis               | q*z/(4*pi*eps*(R**2 + z**2)**(3/2))                          | coefficient 1/(4*pi) | lengths [('z', 1)]
+  uniform sphere interior    | q*r/(4*pi*R**3*eps)                                          | coefficient 1/(4*pi) | lengths [('r', 1), ('R', -3)]
+  line current B             | I*mu0/(2*pi*r)                                               | coefficient 1/(2*pi) | lengths [('r', -1)]
+  cylindrical capacitor      | 2*pi*L*eps/log(b/a)                                          | coefficient 2*pi | lengths [('L', 1)]
+  spherical capacitor        | 4*pi*R*eps                                                   | coefficient 4*pi | lengths [('R', 1)]
+  plane mass gravity         | 2*pi*G*sigma_m                                               | coefficient 2*pi | lengths []
+  Gauss sphere area          | 4*pi*r**2                                                    | coefficient 4*pi | lengths [('r', 2)]
+  Gauss cylinder area        | 2*pi*L*r                                                     | coefficient 2*pi | lengths [('L', 1), ('r', 1)]
+  spring period              | 2*pi*sqrt(m)/sqrt(k)                                         | coefficient 2*pi | lengths []
+  Kepler period              | 2*pi*a_orb**(3/2)/(sqrt(G)*sqrt(M))                          | coefficient 2*pi | lengths []
+  pendulum period            | 2*pi*sqrt(L)/sqrt(g)                                         | coefficient 2*pi | lengths [('L', 1/2)]
