@@ -1,0 +1,3 @@
+L-alpha1, Z = 40..80 (41 points): rms 0.075%  s 6.15  b 6.75e-06
+free power law: rms 0.056%  s 4.10  p 2.12
+b / 2.2e-05 = 0.31; gate (within factor 3): fail
