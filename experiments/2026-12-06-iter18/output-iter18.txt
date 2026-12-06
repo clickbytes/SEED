@@ -1,0 +1,12 @@
+18E1 - planted 5-leaf shapes
+  noise  strict: max-err  strict: MDL  shorter picked (max-err)   (MDL)
+  1e-03              87%          91%                        0%      8%
+  1e-02              49%          38%                        5%     55%
+  3e-02              31%          12%                        2%     87%
+
+18E2 - false alarms of the MDL p-value on random monotone data (p < 0.01)
+0/40 = 0.0%  (gate <= 5%)
+
+real	0m52.830s
+user	0m0.000s
+sys	0m0.015s
