@@ -1,0 +1,10 @@
+free particle 2D: expected True, found True
+isotropic oscillator: expected True, found True
+Cartesian Kepler: expected True, found True
+anisotropic oscillator: expected False, found False
+uniform gravity: expected False, found False
+Landau gauge B: expected True, found True
+symmetric gauge B: expected True, found True
+central plus uniform field: expected False, found False
+classified correctly: 8/8
+controls: 5 invariant Lagrangians with c1*x^2 added; still reported invariant: 0
