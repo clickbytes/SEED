@@ -17,6 +17,10 @@ The finder (sympy limits plus exact lookup) recovers 20 of 21 planted limit rela
 - Exact matching depends on variable naming within a corpus: pairs with different names for the same quantity (`m` and `m_0`) are not found.
 - Whether the three relations are special to this corpus or typical of physics is not measured.
 
+## External check (iterations 91 and 94)
+
+66 equations parsed mechanically from eight Wikipedia equation lists: 5 links against a relabelling-null maximum of 5 (gate not met; two true relations behind them: damped to undamped oscillator, canonical momentum to `m v`). F006 is **not confirmed** on external data; the set is small and the parse favours short scalar equations. (An earlier version of this check reported the gate met because of a parser bug; retracted, see `docs/iterations/iter-91-report.md`.)
+
 ## What would withdraw it
 
 A second independent corpus giving no more links than its relabelled null.

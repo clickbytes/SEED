@@ -1,5 +1,7 @@
 # Iteration 91 report (2026-12-06)
 
+> **ERRATUM (iteration 94).** The equation loader of this iteration read the symbols `E` and `I` as Euler's number and the imaginary unit (sympy's default), so equations containing them were mis-parsed. After the fix (all identifiers become positive symbols) the set holds **66 equations** and the registered tests give: **A** 5 links against a relabelling-null maximum of 5: gate **not met**; **B** 0 pi nodes: untestable; **C** 52 of 66 against null 42.4 replaced by 48.3 [44, 53]: gate **not met** (52 is below the 97.5th percentile 53). The "gates met" statements below are therefore **superseded**; the original output is kept as `output-iter91-before-fix.txt`, the corrected one as `output-iter91.txt`. The unchanged parts: the source, the extraction rules, and the two true relations behind A (damped to undamped oscillator; canonical momentum to `m v`).
+
 Plan: [`iter-91.md`](iter-91.md). Output: `experiments/2026-12-06-iter91/output-iter91.txt`. Probe 129. Source: eight English Wikipedia "List of equations" pages (`data/wikipedia/`, CC BY-SA), parsed mechanically; **58 equations** survive the registered filters (553 `<math>` elements; 394 with exactly one `=`; 211 to 235 dropped by the skip rules; 119 parsed; 58 after the last filter). Not written by the project. Not independent of the textbook family (Wikipedia lists Halliday- and Feynman-type equations), and the parse selects short scalar formulas. Dimensions unavailable, so only dimension-free tests ran.
 
 | test | result | gate |

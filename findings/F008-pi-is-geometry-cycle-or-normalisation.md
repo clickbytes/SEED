@@ -16,6 +16,10 @@ The table holds both the 3-sphere area (`4 pi r^2`) and the circle (`2 pi r`, li
 - The remaining 28 nodes were read after the run; 19 contain `epsilon` or `G` with a multiple of 4 pi; that reading is post hoc and was corrected for G (iteration 82).
 - Small samples (20 monomials in the table test, 69 nodes); the tables are mine; both corpora are textbook-family.
 
+## External check (iteration 91 and 94)
+
+**Untestable:** the mechanical parse of the Wikipedia equation lists leaves no pi nodes among the 66 equations that survive its filters, and the external dimension map (114 symbols) annotates 2 equations. F008 has not been tested outside the project's corpora.
+
 ## What would withdraw it
 
 A second independent corpus where the coefficient-companion association is absent, or where the rules explain well below 51%.
