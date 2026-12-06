@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.15 (2026-12-06, iterations 97-100)
+- `data/feynman-units/` (the authors' units.csv, third-party copy), iterations 98-99: my dimensions agree in 96%, F007 and F008 hold with the authors' units; summary item 24.
+
 ## v0.14 (2026-12-06, iterations 94-96)
 - Erratum for iteration 91 (parser bug), external dimension map (`dimmap94.py`), Lagrangian parser (`iter95.py`); F006-F008 marked as not confirmed externally; summary items 22-23.
 
