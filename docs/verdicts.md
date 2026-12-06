@@ -34,7 +34,7 @@ rule while a two-parameter nuclear model does not.
 ## Update after iteration 8
 
 - The numerology meter's recall curve (probe 048): detection of a planted 3-leaf formula is 100% at 1e-6 relative error, 70% at 1e-5, 25% at 1e-4, 5% at 1e-3. Every earlier meter statement about a constant measured worse than ~1e-5 reads "the meter could not have found a formula", not "none exists".
-- The filling operator's ionisation-sign rule: content demonstrated for Z <= 54 (74-86% against 52-59% by chance), not past it (69% against a 95th percentile of 75% for Z = 55..86).
+- The filling operator's ionisation-sign rule: content demonstrated for Z <= 54 (74-86% against 52-59% by chance), not past it (69% against a 95th percentile of 75% for Z = 55..86); with the actinide row, pooled over Z = 54..103: 72% against 70%, marginal (iteration 23).
 
 ## Analogy classes and their known explanations
 
