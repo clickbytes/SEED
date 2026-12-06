@@ -1,4 +1,4 @@
-# Where the project stands (updated after iteration 73, 2026-12-06)
+# Where the project stands (updated after iteration 77, 2026-12-06)
 
 One page. Details: `verdicts.md`, `negatives.md`, `iterations/`, `experiments/probes.md`.
 
@@ -26,6 +26,7 @@ One page. Details: `verdicts.md`, `negatives.md`, `iterations/`, `experiments/pr
 16. **Regime parameters (iteration 62).** 65 dimensionless parameters in 60 of 120 formulas, mostly `v/c` (16) and `E/kT` (8); no excess of fundamental constants over chance in the registered reading.
 17. **Leave-family-out and simple symmetries (iterations 64-68; F005, F007).** Removing the Lorentz-factor formulas costs 44% of the dictionary's bits and a long tail remains above the null; 21 of 66 eligible formulas are exchange-symmetric (null about 9) and 92 of 120 are power laws in one variable (null 85), exponents 95% in {1, -1, 2, -2}; both nulls are strong and step-like.
 18. **Symmetry instrument (iterations 70-72).** A Noether finder on hand-written Lagrangians recovers 20 of 20 conserved quantities from cyclic coordinates and time independence (controls 0 of 20), and a rotation test with a total-derivative extension classifies 8 of 8 Cartesian cases (controls 0 of 5). Instrument checks on a corpus written with the answer in view; nothing yet run on Lagrangians not written by the project.
+19. **Replication and cross-corpus limits (iterations 74-76).** F007 replicates on the own corpus (exchange 7 of 30 eligible vs null 3.0; power law 150 vs 145); cross-corpus limit links with name-erased patterns are not above random-variable limits (6 vs 9.0) and with dimension-typed patterns give 2 true links, none across corpora, against a control of 2.6 (gate not met by count).
 
 ## What this is not
 No new law, no numerology claim, no evidence for a universal structure. Sixty-three iterations produced five retractions or narrowings (the near-integer meter criterion, the Moseley degeneracy claim, the cross-domain count, the 61% unit-fixed share, the cross-source reach of the shared pieces) found by the project's own controls. The positive results are all at the level of formulas: shared pieces, limit relations, regime parameters, each equal to known textbook structure; the layers where the explanation was expected to lie (symmetry, equations of motion) remain unmeasured. The supported content is: a toolkit, honest limits, and a set of well-recorded negatives. Whether to continue is the owner's decision (`verdicts.md`).
