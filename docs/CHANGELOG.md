@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.14 (2026-12-06, iterations 94-96)
+- Erratum for iteration 91 (parser bug), external dimension map (`dimmap94.py`), Lagrangian parser (`iter95.py`); F006-F008 marked as not confirmed externally; summary items 22-23.
+
 ## v0.13 (2026-12-06, iterations 91-93)
 - `data/wikipedia/`, `data/wikipedia-lagrangian/` (CC BY-SA), `extract91.py` (mechanical LaTeX extraction), experiments 91-92, summary item 22.
 

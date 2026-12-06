@@ -1,0 +1,7 @@
+candidates: {'math': 1483, 'L = ...': 19, 'no dotted token': 7, 'skip words': 7, 'not single =': 2} -> with dotted tokens and no skip words: 3
+parsed valid Lagrangians: 3 {'math': 1483, 'L = ...': 19, 'no dotted token': 7, 'skip words': 7, 'not single =': 2}
+  Hamiltonian_mechanics. | L = ell**2*m*(v_theta**2 + sin(theta*v_varphi**2)**2)/2 + ell*g*m*cos(thet | coordinates ['theta', 'varphi'] | cyclic ['varphi']
+  Lagrangian_mechanics.j | L = m*(r**2*v_theta**2 + r**2*sin(theta*v_varphi**2)**2 + v_r**2)/2 - V(r) | coordinates ['r', 'theta', 'varphi'] | cyclic ['varphi']
+  Pendulum_%28mechanics% | L = -L**2*k*(-theta_1 + theta_2)**2/2 + L**2*m*(v_theta_1**2 + v_theta_2** | coordinates ['theta_1', 'theta_2'] | cyclic []
+multi-coordinate valid Lagrangians: 3; coordinates 7; cyclic with non-zero momentum 2
+fewer than 8 coordinates: gate 2 untestable
