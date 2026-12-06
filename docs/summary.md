@@ -1,4 +1,4 @@
-# Where the project stands (updated after iteration 99, 2026-12-06)
+# Where the project stands (updated after iteration 106, 2026-12-06)
 
 One page. Details: `verdicts.md`, `negatives.md`, `iterations/`, `experiments/probes.md`.
 
@@ -33,6 +33,8 @@ One page. Details: `verdicts.md`, `negatives.md`, `iterations/`, `experiments/pr
 23. **Lagrangian parser (iteration 95).** Selection rules written first admit 3 of 19 Lagrangian-like formulas on nine Wikipedia pages (the rest are vector, sum, field or symbolic forms); two of the three are mis-parsed by `parse_latex`; the cyclic-coordinate test against a redraw null is untestable (7 coordinates).
 24. **The authors' own units (iterations 98-99).** The Udrescu-Tegmark `units.csv` (third-party copy found by search) agrees with my dimension assignments in 96% of 465 entries, and all 100 equations are homogeneous under it. With their dimensions replacing mine: exchange symmetry 23 of 57 vs null 9.9, scaling beyond units 39 of 117 vs 30.5, pi census 56% explained (p = 0.0019). F007 and F008 hold with units that are not mine; the corpus is still textbook-family and the Wikipedia set stays unconfirmed.
 25. **F001 with the authors' units (iteration 101).** The Feynman unit-fixed share is 26.0% against a vocabulary null of 47.6% [38.5, 57.1] with dimensions that are not mine, so the withdrawal stands. F005 was not rerun (it does not depend on dimensions).
+26. **Constants and their dependencies (iterations 103-106).** Ten atomic relations close by construction; alpha at 91 GeV follows from alpha at rest (127.931 vs 127.930). The three gauge couplings do not meet in the Standard Model (77 sigma); they meet only with supersymmetric partners at 1-3 TeV, not observed. 28 inputs remain (27 pure numbers); non-closures are on the measurement side (alpha Rb vs Cs 5.5 sigma, M_W CDF 4.5 sigma) or hypothesis-conditional; Koide closes with no theory. Map: `docs/constants-map.md`.
+27. **Pi and the dimension of space (iteration 105).** The pi factors of formulas are those of three-dimensional space: 4 pi, sqrt(pi) and pi^2/15 would all change in another number of dimensions; corpus pi nodes fit n = 2 or 3 (12 vs null 4.6), none needs n >= 4.
 
 ## What this is not
 No new law, no numerology claim, no evidence for a universal structure. Sixty-three iterations produced five retractions or narrowings (the near-integer meter criterion, the Moseley degeneracy claim, the cross-domain count, the 61% unit-fixed share, the cross-source reach of the shared pieces) found by the project's own controls. The positive results are all at the level of formulas: shared pieces, limit relations, regime parameters, each equal to known textbook structure; the layers where the explanation was expected to lie (symmetry, equations of motion) remain unmeasured. The supported content is: a toolkit, honest limits, and a set of well-recorded negatives. Whether to continue is the owner's decision (`verdicts.md`).
