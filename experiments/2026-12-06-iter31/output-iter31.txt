@@ -1,0 +1,8 @@
+window          s       p      rms  textbook rms   ratio  p=2: best s
+ 12-30       0.36   2.065   0.041%        0.330%     8.0         0.93
+ 31-45       0.03   2.095   0.036%        0.487%    13.6         1.72
+ 46-60       0.02   2.135   0.060%        0.801%    13.3         3.34
+ 61-80       0.00   2.225   0.136%        1.622%    11.9         3.99
+
+p first window 2.065, last window 2.225; change +0.160; min textbook/best ratio 8.0
+prediction (|change| > 0.05 and textbook above 10x in every window): violated
