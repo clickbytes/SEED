@@ -101,3 +101,7 @@ them from the PDG before quoting any number.
 ```powershell
 .venv\Scripts\python.exe -m pytest -q
 ```
+
+## Findings
+
+Results that survived a control are in [`findings/`](findings/README.md), with a ranked list of leads.
