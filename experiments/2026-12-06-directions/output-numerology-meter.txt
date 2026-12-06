@@ -1,0 +1,54 @@
+grammar: leaves 1 2 3 4 5 6 7 8 9 pi e;  operators + - * / ^
+         16 symbols, 4.0 bits per token, prefix notation
+  1 leaves:        11 new distinct values
+  2 leaves:       246 new distinct values
+  3 leaves:     9,809 new distinct values
+  4 leaves:    26,741 new distinct values  (only values near the targets kept)
+  enumerated in 0.4 s
+
+============================================================================
+1/alpha = 137.035999177   measured to 1.5e-10  ->  evidence budget 32.6 bits
+============================================================================
+leaves  candidates  best formula               rel. error bits won bits paid    net  p(chance)
+     2           6  (6^e)                         4.9e-02      4.4      12.0   -7.6      0.727
+     3         335  (9+(2^7))                     2.6e-04     11.9      20.0   -8.1      0.242
+     4      16,251  (6+((5/e)^8))                 3.0e-05     15.0      28.0  -13.0      0.757
+
+  a random number near 137 is matched to 1.5e-05 (median) by SOME 4-leaf formula
+  a 1-in-1000 match would need a relative error below 2.2e-08
+  smallest p over the sizes: 0.242;  after correcting for picking the
+  best size afterwards: 0.551
+  the five closest formulas -- each one a 'discovery' if looked at alone:
+    (6+((5/e)^8))                = 137.040089024   off by 3.0e-05
+    (7^(4-(4/e)))                = 137.029912773   off by 4.4e-05
+    ((pi*(9^e))/9)               = 137.027406070   off by 6.3e-05
+    ((4+(pi/e))^3)               = 137.047092892   off by 8.1e-05
+    (4*(e+(3^pi)))               = 137.050250115   off by 1.0e-04
+
+============================================================================
+m_p/m_e = 1836.152673426   measured to 1.7e-11  ->  evidence budget 35.7 bits
+============================================================================
+leaves  candidates  best formula               rel. error bits won bits paid    net  p(chance)
+     2           3  (3^7)                         1.9e-01      2.4      12.0   -9.6      0.666
+     3         214  (6*(pi^5))                    1.9e-05     15.7      20.0   -4.3      0.009
+     4      11,039  (6*(pi^5))                    1.9e-05     15.7      28.0  -12.3      0.437
+
+  a random number near 1836 is matched to 2.2e-05 (median) by SOME 4-leaf formula
+  a 1-in-1000 match would need a relative error below 2.9e-08
+  smallest p over the sizes: 0.009;  after correcting for picking the
+  best size afterwards: 0.027
+  the five closest formulas -- each one a 'discovery' if looked at alone:
+    (6*(pi^5))                   = 1836.118108712   off by 1.9e-05
+    ((6*(4+pi))^2)               = 1836.084442673   off by 3.7e-05
+    (((7/2)^6)-2)                = 1836.265625000   off by 6.2e-05
+    (((9/2)^5)-9)                = 1836.281250000   off by 7.0e-05
+    ((3^9)/(8+e))                = 1836.395078523   off by 1.3e-04
+
+============================================================================
+Lenz 1951:  6*pi^5 = 1836.118109  vs  m_p/m_e = 1836.152673   rel. error 1.9e-05
+  bits won 15.7;  bits paid for 3 leaves + 2 operators 20.0
+  the measurement has since reached 1.7e-11: the formula is off by 1e+06 standard uncertainties
+
+positive control: target planted as (5^pi) - (e^3), four leaves, near 137
+  recovered with relative error 0.0e+00;  p(chance) = 0.0000
+  -> the meter does fire when a short formula is really there.

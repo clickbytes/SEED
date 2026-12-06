@@ -1,0 +1,174 @@
+
+power-law forms
+  y = C * x^(1)   16 laws, 9 domain(s)  CROSS-DOMAIN
+      grav.schwarzschild_radius
+      rel.rest_energy
+      rel.beta_definition
+      qm.planck_quantum
+      qm.photon_energy_nu
+      thermo.equipartition
+      bh.bekenstein_entropy
+      mech.virial_gravity
+      wave.light_dispersion
+      wave.radiation_pressure
+      wave.photon_momentum
+      thermo.photon_gas_pressure
+      qm.larmor_frequency
+      nuc.half_life
+      nuc.mass_defect
+      astro.isco_radius
+  y = C * x^(-1, 1)   11 laws, 7 domain(s)  CROSS-DOMAIN
+      grav.potential
+      cosmo.density_parameter
+      wave.phase_speed
+      em.parallel_plate
+      em.wire_field
+      em.faraday_uniform
+      thermo.clausius_entropy
+      nuc.activity
+      astro.eddington_luminosity
+      astro.light_deflection
+      cosmo.low_z_distance
+  y = C * x^(-1/2, 1/2)   8 laws, 5 domain(s)  CROSS-DOMAIN
+      grav.circular_orbit_speed
+      grav.escape_speed
+      mech.sho_frequency
+      mech.pendulum_period
+      wave.string_speed
+      em.debye_length
+      thermo.rms_speed
+      thermo.mean_speed
+  y = C * x^(1, 1)   20 laws, 4 domain(s)  CROSS-DOMAIN
+      mech.newton_second
+      mech.momentum
+      mech.angular_momentum
+      cosmo.hubble_law
+      mech.hooke
+      mech.work
+      mech.power
+      mech.friction
+      mech.impulse
+      mech.torque
+      mech.kinematic_speed
+      em.ohm
+      em.capacitor_charge
+      em.rc_time
+      em.solenoid_field
+      em.drude_conductivity
+      em.lorentz_electric
+      em.loop_moment
+      em.dipole_energy
+      thermo.monatomic_energy
+  y = C * x^(-1)   5 laws, 4 domain(s)  CROSS-DOMAIN
+      qm.de_broglie
+      qm.compton_wavelength
+      bh.hawking_temperature
+      wave.refractive_speed
+      cosmo.hubble_time
+  y = C * x^(-2, 1)   4 laws, 4 domain(s)  CROSS-DOMAIN
+      grav.field_strength
+      em.point_charge_field
+      wave.intensity_spherical
+      astro.flux
+  y = C * x^(1, 2)   11 laws, 3 domain(s)  CROSS-DOMAIN
+      mech.kinetic_energy
+      mech.rotational_energy
+      mech.spring_energy
+      mech.inertia_point
+      mech.inertia_sphere
+      mech.inertia_disc
+      mech.kinematic_distance
+      em.joule_heating
+      em.capacitor_energy
+      em.inductor_energy
+      astro.virial_mass
+  y = C * x^(1, 1, 1)   6 laws, 3 domain(s)  CROSS-DOMAIN
+      em.lorentz_magnetic
+      mech.gravity_potential_surface
+      mech.stokes_drag
+      fluid.hydrostatic
+      fluid.archimedes
+      em.force_on_wire
+  y = C * x^(2)   5 laws, 3 domain(s)  CROSS-DOMAIN
+      grav.friedmann_critical_density
+      em.electric_energy_density
+      em.magnetic_energy_density
+      em.poynting_plane_wave
+      nuc.geometric_cross_section
+  prod x^(1, 1) = C   3 laws, 2 domain(s)  CROSS-DOMAIN
+      em.wave_relation
+      qm.uncertainty_min
+      qm.energy_time
+  y = C * x^(-1, 1, 1)   3 laws, 2 domain(s)  CROSS-DOMAIN
+      em.coulomb_energy
+      em.cyclotron_frequency
+      thermo.fourier
+  y = C * x^(-1, 2)   2 laws, 2 domain(s)  CROSS-DOMAIN
+      grav.virial_energy
+      mech.centripetal_accel
+  y = C * x^(-1/2, -1/2)   2 laws, 2 domain(s)  CROSS-DOMAIN
+      qm.thermal_wavelength
+      em.lc_frequency
+  y = C * x^(-2, 1, 1)   2 laws, 2 domain(s)  CROSS-DOMAIN
+      grav.newton_force
+      em.coulomb_force
+
+skeleton forms
+  (-P + 1)   3 laws, 3 domain(s)  CROSS-DOMAIN
+      grav.time_dilation_static
+      rel.lorentz_factor
+      thermo.carnot
+  X*log(P)   3 laws, 2 domain(s)  CROSS-DOMAIN
+      thermo.boltzmann_entropy
+      mech.rocket
+      thermo.isothermal_work
+  (-X + X)   2 laws, 2 domain(s)  CROSS-DOMAIN
+      thermo.first_law
+      qm.photoelectric
+  (X + X)   2 laws, 2 domain(s)  CROSS-DOMAIN
+      rel.energy_momentum
+      wave.thin_lens
+  X   2 laws, 2 domain(s)  CROSS-DOMAIN
+      fluid.bernoulli
+      wave.double_slit
+  X*(1 + P)   2 laws, 2 domain(s)  CROSS-DOMAIN
+      wave.doppler_sound
+      cosmo.cmb_scaling
+  X*(-P + 1)^(-1/2)   3 laws, 1 domain(s)  one domain
+      rel.total_energy
+      rel.relativistic_momentum
+      rel.time_dilation
+
+recurring inner sums
+  (-P + 1)   11 laws, 4 domain(s)  CROSS-DOMAIN
+      grav.time_dilation_static
+      grav.redshift_static
+      rel.lorentz_factor
+      rel.total_energy
+      rel.relativistic_momentum
+      thermo.carnot
+      astro.gr_precession
+      rel.time_dilation
+      rel.length_contraction
+      rel.doppler_recession
+      rel.kinetic_energy
+  (1 + P)   4 laws, 3 domain(s)  CROSS-DOMAIN
+      wave.doppler_sound
+      cosmo.cmb_scaling
+      rel.doppler_recession
+      rel.velocity_addition
+  (X + X)   4 laws, 3 domain(s)  CROSS-DOMAIN
+      rel.energy_momentum
+      mech.reduced_mass
+      wave.thin_lens
+      rel.velocity_addition
+  (-X + X)   3 laws, 3 domain(s)  CROSS-DOMAIN
+      thermo.first_law
+      qm.photoelectric
+      astro.vis_viva
+  ((-P + 1)^(-1/2) + -1)   2 laws, 2 domain(s)  CROSS-DOMAIN
+      grav.redshift_static
+      rel.kinetic_energy
+
+cross-domain classes: 25 (9 power-law beyond plain proportionality/product)
+A class is a lead: check whether a known principle (Gauss, Poisson, geometry) explains it.

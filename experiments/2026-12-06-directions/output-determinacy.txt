@@ -1,0 +1,153 @@
+
+==============================================================================
+1. DETERMINACY - what is left of each law once the units are accounted for
+==============================================================================
+
+A. fixed by units up to ONE pure number (k = 1): 31 of 50
+   equation                          kind        quantities  the number
+   grav.field_strength               law                  4  1
+   grav.potential                    definition           4  -1
+   grav.circular_orbit_speed         solution             4  1
+   grav.escape_speed                 solution             4  sqrt(2)
+   grav.kepler_third                 solution             4  4*pi**2
+   grav.schwarzschild_radius         definition           4  2
+   grav.friedmann_critical_density   definition           3  3/(8*pi)
+   grav.hydrostatic_scale            approx               4  3/(8*pi)
+   grav.virial_energy                solution             4  -3/5
+   em.point_charge_field             law                  4  1/(4*pi)
+   em.lorentz_magnetic               solution             4  1
+   em.cyclotron_frequency            solution             4  1
+   em.light_speed_from_vacuum        identity             3  1
+   em.wave_relation                  identity             3  1
+   em.bohr_magneton                  definition           4  1/2
+   mech.newton_second                law                  3  1
+   mech.momentum                     definition           3  1
+   mech.kinetic_energy               approx               3  1/2
+   mech.angular_momentum             definition           3  1
+   mech.rotational_energy            solution             3  1/2
+   rel.rest_energy                   law                  3  1
+   qm.planck_quantum                 law                  3  1
+   qm.de_broglie                     law                  3  1
+   qm.compton_wavelength             definition           4  1
+   qm.bohr_radius                    solution             5  4*pi
+   qm.thermal_wavelength             definition           5  sqrt(2)/(2*sqrt(pi))
+   qm.photon_energy_nu               identity             3  1
+   thermo.equipartition              approx               3  1/2
+   thermo.stefan_boltzmann           law                  4  1
+   thermo.radiation_energy_density   law                  4  4
+   cosmo.hubble_law                  approx               3  1
+
+B. power laws with k >= 2: units leave k - 1 exponent(s) free, plus one number: 11
+   equation                          kind          k  the number
+   grav.newton_force                 law           2  1
+   em.coulomb_force                  law           2  1/(4*pi)
+   em.coulomb_energy                 solution      2  1/(4*pi)
+   em.fine_structure_definition      definition    2  1/(4*pi)
+   rel.beta_definition               definition    2  1
+   qm.hydrogen_energy                solution      3  -1/(32*pi**2)
+   qm.rydberg_energy                 identity      2  1/2
+   thermo.ideal_gas                  approx        2  1
+   cosmo.density_parameter           definition    2  1
+   bh.hawking_temperature            law           2  1/(8*pi)
+   bh.bekenstein_entropy             law           2  1/4
+
+C. genuine functions of dimensionless groups (not a power law): 8
+   equation                          kind          k  form of the right-hand side
+   grav.time_dilation_static         solution      2  (-P + 1)^(1/2)
+   grav.redshift_static              solution      2  ((-P + 1)^(-1/2) + -1)
+   rel.lorentz_factor                definition    2  (-P + 1)^(-1/2)
+   rel.total_energy                  law           2  X*(-P + 1)^(-1/2)
+   rel.energy_momentum               law           2  (X + X)
+   rel.relativistic_momentum         law           2  X*(-P + 1)^(-1/2)
+   qm.harmonic_levels                solution      2  X*(1/2 + P)
+   thermo.boltzmann_entropy          law           2  X*log(P)
+
+summary over 50 equations
+    31 (62%)  one pure number each; the rest is dimensional analysis
+        (11 of them are definitions or identities, 20 are laws, solutions or approximations)
+    11 (22%)  one pure number plus small rational exponents
+     8 (16%)  a function, i.e. more than a finite list of numbers
+   distinct pure numbers in A and B: 15
+   -1, -1/(32*pi**2), -3/5, 1, 1/(4*pi), 1/(8*pi), 1/2, 1/4, 2, 3/(8*pi), 4, 4*pi, 4*pi**2, sqrt(2), sqrt(2)/(2*sqrt(pi))
+
+   None of those numbers is measured. They are geometry (4*pi, 3/5), counting (1/2)
+   or convention (1). The measured content of the corpus sits entirely in the
+   constants; the equations themselves add rational exponents and a few functions.
+
+==============================================================================
+2. ANALOGY - laws that are the same form in different symbols
+==============================================================================
+
+power laws, grouped by the exponents of their non-constant quantities
+
+  y = C * x^(1)   7 laws, 5 domain(s)   CROSS-DOMAIN
+      grav.schwarzschild_radius          R = 2*G*M/c**2
+      rel.rest_energy                    E = c**2*m
+      rel.beta_definition                beta = v/c
+      qm.planck_quantum                  E = hbar*omega
+      qm.photon_energy_nu                E = h*nu
+      thermo.equipartition               E = T*k_B/2
+      bh.bekenstein_entropy              S_ent = A_area*c**3*k_B/(4*G*hbar)
+
+  y = C * x^(1, 1)   4 laws, 2 domain(s)   CROSS-DOMAIN
+      mech.newton_second                 F = a*m
+      mech.momentum                      p = m*v
+      mech.angular_momentum              L_ang = I_moment*omega
+      cosmo.hubble_law                   v_rec = H*R
+
+  y = C * x^(-1)   3 laws, 2 domain(s)   CROSS-DOMAIN
+      qm.de_broglie                      lambda_ = h/p
+      qm.compton_wavelength              lambda_ = h/(c*m)
+      bh.hawking_temperature             T = c**3*hbar/(8*pi*G*M*k_B)
+
+  y = C * x^(-1, 1)   2 laws, 2 domain(s)   CROSS-DOMAIN
+      grav.potential                     Phi_g = -G*M/r
+      cosmo.density_parameter            Omega_m = rho/rho_crit
+
+  y = C * x^(-2, 1)   2 laws, 2 domain(s)   CROSS-DOMAIN
+      grav.field_strength                g = G*M/r**2
+      em.point_charge_field              E_field = q/(4*pi*epsilon_0*r**2)
+
+  y = C * x^(-2, 1, 1)   2 laws, 2 domain(s)   CROSS-DOMAIN
+      grav.newton_force                  F = G*M*m/r**2
+      em.coulomb_force                   F = q1*q2/(4*pi*epsilon_0*r**2)
+
+  y = C * x^(-1, 1, 1)   2 laws, 1 domain(s)   one domain
+      em.coulomb_energy                  U_em = q1*q2/(4*pi*epsilon_0*r)
+      em.cyclotron_frequency             omega = B*q/m
+
+  y = C * x^(-1/2, 1/2)   2 laws, 1 domain(s)   one domain
+      grav.circular_orbit_speed          v = sqrt(G)*sqrt(M)/sqrt(r)
+      grav.escape_speed                  v = sqrt(2)*sqrt(G)*sqrt(M)/sqrt(r)
+
+  y = C * x^(1, 2)   2 laws, 1 domain(s)   one domain
+      mech.kinetic_energy                E_k = m*v**2/2
+      mech.rotational_energy             E_k = I_moment*omega**2/2
+
+non-power-law forms (monomials abstracted: P dimensionless, X dimensional; outer power removed)
+
+  (-P + 1)   2 law(s)   CROSS-DOMAIN
+      grav.time_dilation_static          sqrt(-2*G*M/(c**2*r) + 1)
+      rel.lorentz_factor                 1/sqrt(1 - v**2/c**2)
+
+  X*(-P + 1)^(-1/2)   2 law(s)   
+      rel.total_energy                   c**2*m/sqrt(1 - v**2/c**2)
+      rel.relativistic_momentum          m*v/sqrt(1 - v**2/c**2)
+
+  ((-P + 1)^(-1/2) + -1)   1 law(s)   
+      grav.redshift_static               -1 + 1/sqrt(-2*G*M/(c**2*r) + 1)
+
+  (X + X)   1 law(s)   
+      rel.energy_momentum                c**4*m**2 + c**2*p**2
+
+  X*(1/2 + P)   1 law(s)   
+      qm.harmonic_levels                 hbar*omega*(n + 1/2)
+
+  X*log(P)   1 law(s)   
+      thermo.boltzmann_entropy           k_B*log(W_states)
+
+shared inner structure (a sum that recurs inside several laws)
+  (-P + 1)   inside 5 laws, 2 domain(s): grav.redshift_static, grav.time_dilation_static, rel.lorentz_factor, rel.relativistic_momentum, rel.total_energy
+
+forms shared across domains: 6 power-law (3 of them more than plain proportionality or a plain product), 1 non-power-law
+For comparison, `seed mine` (same symbols required) found 0 cross-domain shapes.

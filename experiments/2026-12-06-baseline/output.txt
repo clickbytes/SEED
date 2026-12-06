@@ -1,0 +1,61 @@
+symbols   69 registered, 16 dimensionless
+equations 50 loaded
+  astrophysics       4
+  atomic             3
+  cosmology          3
+  electromagnetism   9
+  gravitation        9
+  mechanics          5
+  quantum            6
+  relativity         6
+  thermodynamics     5
+kinds     law=16, solution=13, definition=12, approx=5, identity=4
+
+all entries dimensionally consistent, scoped and sourced
+
+========================================================================
+recurring shapes
+========================================================================
+6 recurring shapes in 50 equations (spread >= 2)
+
+  score   eqs  dom  shape
+   6.71     4    1  v/c
+   6.32     3    1  1 - v**2/c**2
+   5.66     3    1  r/(G*M)
+   3.46     2    1  -2*G*M/(c**2*r) + 1
+   3.32     2    1  c**2*r/(G*M)
+   2.65     2    1  1/(c**2*m)
+
+A recurring shape is a lead, not a result: run `seed rewrite` to see whether naming it pays for itself.
+
+========================================================================
+baseline: known composite parameters
+========================================================================
+
+Xi_g := G*M/(c**2*r)
+  coverage P           4.0%  (2/50 entries shortened)
+  cost before          506 nodes
+  cost after           503 nodes (equations 492 + definition 11)
+  reduction K          0.6%  (without the definition: 2.8% -- do not report this)
+
+beta := v/c
+  coverage P           8.0%  (4/50 entries shortened)
+  cost before          506 nodes
+  cost after           500 nodes (equations 493 + definition 7)
+  reduction K          1.2%  (without the definition: 2.6% -- do not report this)
+
+========================================================================
+ATLAS composition baseline
+========================================================================
+operator: additive
+  predictions attempted   2
+  within 5%            1
+  no prediction possible  14
+  discriminations failed  3 / 3
+    h2_molecule.binding_energy_J: predicted 4.36e-18, reference 7.24e-19 (relative error 5.02)
+    iron_atom.mass_kg: predicted 9.376e-26, reference 9.273e-26 (relative error 0.0111)
+    cannot separate diamond from graphite on conductivity_S_per_m (differ in bonding geometry)
+    cannot separate diamond from graphite on hardness_mohs (differ in bonding geometry)
+    cannot separate iron_ferromagnetic from iron_paramagnetic on spontaneous_magnetisation_A_per_m (differ in thermal state / magnetic order)
+
+The additive baseline is expected to fail here. Its failures are the bar any proposed signature has to clear.

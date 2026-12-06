@@ -1,0 +1,16 @@
+
+inverse fine-structure constant = 137.035999177   evidence budget 32.6 bits
+  leaves  candidates  best formula                rel.err net bits  p(chance)
+       2           6  (6^e)                       4.9e-02     -7.6      0.727
+       3         335  (9+(2^7))                   2.6e-04     -8.1      0.242
+       4      16,251  (6+((5/e)^8))               3.0e-05    -13.0      0.757
+  corrected for choosing the size afterwards: p = 0.551
+  random numbers here are matched to 1.5e-05 (median); a 1-in-1000 match needs < 2.2e-08
+
+proton-electron mass ratio = 1836.152673426   evidence budget 35.7 bits
+  leaves  candidates  best formula                rel.err net bits  p(chance)
+       2           3  (3^7)                       1.9e-01     -9.6      0.677
+       3         214  (6*(pi^5))                  1.9e-05     -4.3      0.009
+       4      11,039  (6*(pi^5))                  1.9e-05    -12.3      0.426
+  corrected for choosing the size afterwards: p = 0.025
+  random numbers here are matched to 2.3e-05 (median); a 1-in-1000 match needs < 1.5e-08

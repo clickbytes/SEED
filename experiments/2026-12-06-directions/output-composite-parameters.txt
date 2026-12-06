@@ -1,0 +1,119 @@
+
+==============================================================================
+LAYER 1 (established) - atomic constants are compositions of alpha and m_e
+==============================================================================
+once a separate constant    composition                       listed        composed  rel. diff
+Rydberg constant            alpha^2 m_e c / (2 h)    1.097373157e+07 1.097373157e+07      1e-11
+Bohr radius                 hbar / (m_e c alpha)     5.291772105e-11 5.291772105e-11      5e-12
+Hartree energy              alpha^2 m_e c^2          4.359744722e-18 4.359744722e-18      1e-11
+classical electron radius   alpha hbar / (m_e c)     2.817940320e-15 2.817940320e-15      2e-11
+Compton wavelength          h / (m_e c)              2.426310235e-12 2.426310235e-12      1e-13
+
+Five 'constants', two inputs (alpha, m_e) plus unit conversions. Within the CODATA
+table these agree by construction; the experimental test is hydrogen spectroscopy,
+which fixes the Rydberg constant to 1.1e-12.
+
+==============================================================================
+LAYER 2 (established) - the electric charge is literally a component
+==============================================================================
+In the Standard Model the photon is a mixture of two deeper fields, with two
+deeper charges g and g'. The electric charge is what is left after the mixing:
+    g  = 0.6517      g' = 0.3574      mixing angle = 28.74 degrees
+    e  = g * sin(angle) = 0.3134   (same as g g'/sqrt(g^2 + g'^2) = 0.3134)
+    1/alpha = 1/alpha_2 + 1/alpha_Y :  29.58 + 98.37 = 127.95
+
+So the best-known constant in physics is a projection of one number through an
+angle. This is a restatement, not yet a test: two inputs (g, g') replace two
+numbers (alpha, angle). The test is the next layer, where the same two inputs
+must also give the masses.
+
+==============================================================================
+LAYER 3 (established, tested) - the W mass from three other numbers
+==============================================================================
+inputs: alpha, the Fermi constant G_F, the Z mass. If W, Z and the photon are
+components of one structure, the W mass is not free:
+
+  level of the calculation                        M_W/M_Z  M_W (GeV)   off by
+  composition alone                               0.88761     80.939   +0.70%
+  + alpha taken at the right energy               0.87694     79.966   -0.51%
+  + the top quark's quantum correction            0.88283     80.504   +0.16%
+  full calculation (literature)                   0.88123     80.357   -0.03%
+  measured (CODATA 2022)                          0.88145     80.377   +-0.01%
+
+The bare composition is right to under 1%. The remainder is not noise: it
+depends on the top-quark mass, and in the early 1990s that dependence was used
+to predict the top near 175 GeV before it was found there. A composition that
+fails slightly, in a structured way, pointed at a missing piece.
+
+==============================================================================
+LAYER 4 (hypothesis) - three couplings as components of one
+==============================================================================
+If the three force strengths are one number seen at low energy, then given two
+of them the third is fixed. Written as a prediction for the mixing angle:
+    sin^2(theta_W) = (3/5 + r * alpha/alpha_s) / (8/5 + r),  r set by particle content
+
+  particle content                         r  predicted  measured   off by
+  Standard Model                       1.896     0.2076    0.2312   -10.2%
+  with supersymmetric partners         1.400     0.2309    0.2312    -0.1%
+
+One-loop only; higher orders move the prediction by about one percent.
+Three numbers from two: one relation. It fails by 10% with the known particles and
+holds at the percent level with supersymmetric ones -- which have not been found,
+and the proton decay such models predict has not been seen either.
+
+==============================================================================
+LAYER 5 (established, but no reduction) - every mass as a share of one scale
+==============================================================================
+one scale:  v = (sqrt(2) G_F)^(-1/2) = 246.22 GeV
+each fermion mass = y * v / sqrt(2), with y a pure number:
+
+    e    m =  0.000510999 GeV    y = 2.935e-06
+    u    m =      0.00216 GeV    y = 1.241e-05
+    d    m =      0.00467 GeV    y = 2.682e-05
+    s    m =       0.0934 GeV    y = 5.365e-04
+    mu   m =     0.105658 GeV    y = 6.069e-04
+    c    m =         1.27 GeV    y = 7.295e-03
+    tau  m =      1.77686 GeV    y = 1.021e-02
+    b    m =         4.18 GeV    y = 2.401e-02
+    t    m =       172.69 GeV    y = 9.919e-01
+
+    top: y = 0.9919 +- 0.0017   (a tempting 1; it is 4.7 standard uncertainties away)
+         (with the directly measured top mass; other mass definitions give 0.93-0.94)
+    Higgs self-coupling: lambda = m_H^2 / (2 v^2) = 0.1294
+
+Nine masses become nine pure numbers and one shared scale: nothing is saved.
+This layer is a relabelling. It still made a testable claim -- a particle's
+coupling to the Higgs must be proportional to its mass -- and that has been
+confirmed at the LHC from the muon to the top. But the nine numbers themselves
+remain unexplained. This is where a further layer would have to act.
+
+==============================================================================
+LAYER 6 (hypothesis) - masses and mixing angles as components of one matrix
+==============================================================================
+The quark masses and the angles by which quarks mix are, in the theory, all read
+off the same pair of 3x3 matrices. If those matrices have structure, angles and
+masses are related. The oldest such relation (1968):
+    Cabibbo angle  |V_us| = 0.2243 +- 0.0008
+    sqrt(m_d/m_s)         = 0.2236   (quark mass ratio known to ~10%: +-0.011)
+    difference            = -0.3%
+
+It holds within the uncertainty, and the uncertainty is the problem: the mass
+ratio carries about 4 bits, so this can never be more than suggestive until the
+light quark masses are known far better.
+
+==============================================================================
+THE COUNT - a composition is worth (numbers explained) minus (inputs needed)
+==============================================================================
+layer                             explains  from                         relations  status
+atomic constants and spectra     thousands  alpha, m_e, nuclei           thousands  verified to 12 digits
+hadron masses                     hundreds  QCD scale, 3-5 quark masses   hundreds  verified to ~1% (lattice)
+electroweak (W, Z, photon)          dozens  g, g', v (+ top, Higgs)         dozens  verified to 0.03%
+fermion masses via the Higgs             9  9 numbers and v                      0  relabelling; side-claim verified
+unified coupling                         3  2                                    1  fails 10% (SM), ~1% (SUSY)
+Koide                                    3  2                                    1  holds to 1e-5, no theory
+Cabibbo angle from masses                2  1                                    1  holds within ~5%, 4-bit budget
+
+The idea is not a new direction: it is how every past reduction worked. What it
+gives the project is a test that needs no judgement: count inputs and outputs.
+If the difference is zero the proposal is a relabelling. If it is positive, each
+unit of difference is a relation, and each relation has an evidence budget.

@@ -1,0 +1,175 @@
+CODATA rows parsed: 355  (81 exact, 93 dimensionless)
+
+============================================================================
+GUESS 1 - "maybe the constants form some scalar"
+============================================================================
+8 dimensional constants  c G hbar k_B e epsilon_0 m_e m_p
+  independent pure numbers they can form: 3
+11 constants (add h, mu_0, sigma_SB)
+  independent pure numbers they can form: 6
+
+the three numbers that carry physics:
+  alpha            = 7.2973525643e-03
+  m_p / m_e        = 1836.152673426
+  G m_e^2/(hbar c) = 1.7518e-45
+the three extra numbers are pure mathematics, i.e. the 'constants' were redundant:
+  h / hbar                     = 6.2831853   (2 pi      = 6.2831853)
+  epsilon_0 mu_0 c^2           = 1.0000000   (1, by construction)
+  sigma_SB hbar^3 c^2 / k_B^4  = 0.1644934   (pi^2 / 60 = 0.1644934)
+
+k_B appears in none of the three physical numbers: with one temperature-carrying
+constant there is nothing for it to cancel against. It converts kelvin to joules.
+Span of the three physical numbers: 48 orders of magnitude. They do not 'form a scalar';
+they ARE the scalars, and dimensional analysis cannot relate them to each other.
+
+============================================================================
+EVIDENCE BUDGET - how many bits each measured number can pay for
+============================================================================
+quantity                                         value  rel. uncertainty   bits
+electron g factor                         -2.002319304           1.8e-13   42.3
+proton-electron mass ratio                 1836.152673           1.7e-11   35.7
+inverse fine-structure constant            137.0359992           1.5e-10   32.6
+muon-electron mass ratio                   206.7682827           2.2e-08   25.4
+neutron-proton mass ratio                  1.001378419           4.0e-10   31.2
+Newtonian constant of gravitation           6.6743e-11           2.2e-05   15.4
+tau-electron mass ratio                        3477.23           6.6e-05   13.9
+weak mixing angle                              0.22305           1.0e-03    9.9
+
+A formula that costs more bits to write down than the number has in measured
+precision can never be confirmed by that number. G and m_tau can pay for about
+four tokens of formula; alpha and m_p/m_e for about eight.
+The electron g factor is the positive example: its 40+ bits ARE explained, by
+QED, from alpha alone (Schwinger's alpha/2pi and four more orders).
+
+============================================================================
+GUESS 2a - "maybe they have a distribution": leading digits (Benford)
+============================================================================
+expected by Benford:  30.1  17.6  12.5   9.7   7.9   6.7   5.8   5.1   4.6   (% for digit 1..9)
+
+all CODATA rows  (n = 355)
+  observed:           35.5  18.3   9.0   8.2   8.5   7.0   3.1   5.1   5.4
+  vs Benford  chi2 =  12.94  p = 0.114
+  vs uniform  chi2 = 260.98  p = 8.08e-52
+
+distinct mantissas  (n = 296)
+  observed:           34.5  19.3   9.1   7.8   8.4   7.1   3.7   5.1   5.1
+  vs Benford  chi2 =   8.69  p = 0.369
+  vs uniform  chi2 = 207.15  p = 1.99e-40
+
+dimensionless rows only  (n = 93)
+  observed:           34.4  19.4   8.6   7.5  11.8   4.3   4.3   7.5   2.2
+  vs Benford  chi2 =   7.51  p = 0.482
+  vs uniform  chi2 =  68.32  p = 1.06e-11
+
+change of units: dimensional rows (n = 262) multiplied by an arbitrary factor
+    factor   chi2 vs Benford   chi2 vs uniform
+      1.00             13.48            197.14
+      2.00              8.26            150.42
+      3.00             14.02             98.55
+      5.00             13.26             95.60
+      7.30             19.96            132.35
+      3.14             13.48             82.68
+     31.60             13.32             89.27
+  (chi2 at p = 0.05 with 8 degrees of freedom: 15.51; median here: 13.48)
+
+The table is close to Benford and nowhere near uniform, and it stays that way
+under arbitrary changes of units, though not perfectly: some factors push chi2
+past the 5% line. The rows are also not independent (one constant appears in
+several units), so these p-values flatter the fit. What the result does show is
+numbers spread over many decades with no preferred scale -- a fact about units
+and conversions. It carries no information about a hidden seed.
+
+============================================================================
+GUESS 2b - "maybe they have a distribution": the nine charged-fermion masses
+============================================================================
+sorted by mass (MeV), with the step to the next one:
+  e         0.5110   log10 =  -0.29   x     4.23
+  u         2.1600   log10 =   0.33   x     2.16
+  d         4.6700   log10 =   0.67   x    20.00
+  s        93.4000   log10 =   1.97   x     1.13
+  mu      105.6584   log10 =   2.02   x    12.02
+  c      1270.0000   log10 =   3.10   x     1.40
+  tau    1776.8600   log10 =   3.25   x     2.35
+  b      4180.0000   log10 =   3.62   x    41.31
+  t    172690.0000   log10 =   5.24   
+
+span: 5.53 decades
+log-uniform ('scale-invariant random draw') null:  KS = 0.292,  p = 0.50
+  -> not rejected. The masses look like nine random draws on a logarithmic scale.
+     With nine points this test is weak: it cannot rule a pattern out either.
+
+============================================================================
+GUESS 3 - "number them 1, 2, 3 and see if something lines up"
+============================================================================
+3a. all nine masses as rungs 1..9 of one ladder
+    spread of the log-steps (CV) = 0.78;  random ladders are this regular or
+    more in 42% of cases, this irregular or more in 58%.
+    -> no even spacing: rung number does not predict mass.
+
+3b. generation number n = 1, 2, 3 inside each family: is m_n = m_1 * r^(n-1)?
+    a geometric sequence needs m_2^2 / (m_1 m_3) = 1
+    charged leptons (e, mu, tau)   m2/m1 =    206.8   m3/m2 =    16.8   m2^2/(m1 m3) =  12.30
+    up-type quarks (u, c, t)       m2/m1 =    588.0   m3/m2 =   136.0   m2^2/(m1 m3) =   4.32
+    down-type quarks (d, s, b)     m2/m1 =     20.0   m3/m2 =    44.8   m2^2/(m1 m3) =   0.45
+    -> none is geometric; the three families do not even share a ratio.
+
+3c. Koide's relation: Q = (m1 + m2 + m3) / (sqrt(m1) + sqrt(m2) + sqrt(m3))^2
+    charged leptons:  Q = 0.6666605 +- 0.0000068     2/3 = 0.6666667
+                      (Q - 2/3) / sigma = -0.91
+    equivalently  sqrt(m_n) = M (1 + A cos(delta + 2 pi n / 3)),  n = 1, 2, 3
+                      A = 1.414201   (sqrt 2 = 1.414214)
+                      delta = 0.222230 +- 0.000008   (2/9 = 0.222222)
+    tau mass predicted from e and mu alone: 1776.969 MeV;  measured 1776.86 +- 0.12  (+0.9 sigma)
+    the same formula on other triplets (quark masses: unverified, mixed schemes):
+      u, c, t  Q = 0.8490
+      d, s, b  Q = 0.7314
+      c, b, t  Q = 0.6694
+      u, d, s  Q = 0.5670
+      s, c, b  Q = 0.4585
+
+    chance that a random log-uniform triplet lands this close to 2/3:  1.8e-05
+    look-elsewhere: that is for ONE formula and ONE target value. A search that
+    would also have accepted 1/2, 3/4, 3/5 ... and a few hundred other simple
+    symmetric formulas has roughly 10^3 tries: post-trial chance ~ 2e-02.
+    What sets Koide apart is not the fit but that it PREDICTED m_tau in 1981,
+    when the measured value was 1784 MeV, and the measurement moved to it.
+
+3d. are all masses integer powers of one small number?  m_i / m_t = eps^(n_i)
+    best eps = 0.474, rms distance of the exponents from integers = 0.171
+    exponents: t:-0.00  b:4.98  tau:6.13  c:6.58  mu:9.91  s:10.08  d:14.09  u:15.12  e:17.05
+    random mass sets do at least this well, after the same scan over eps, in 45% of cases
+    -> no integer lattice. (Uniformly random exponents would give rms 0.289.)
+
+============================================================================
+NOT A GUESS, A KNOWN FACT - the coupling 'constants' depend on energy
+============================================================================
+
+Standard Model: one-loop 1/alpha_i at energy mu
+    mu (GeV)     1/a1     1/a2     1/a3   spread
+         1e2    58.96    29.63     8.58    50.38
+         1e4    55.96    31.95    13.71    42.25
+         1e6    52.95    34.27    18.84    34.11
+         1e8    49.95    36.59    23.97    25.98
+        1e10    46.94    38.91    29.10    17.84
+        1e12    43.94    41.23    34.23     9.71
+        1e14    40.93    43.55    39.36     4.19
+        1e16    37.93    45.88    44.49     7.95
+        1e18    34.92    48.20    49.62    14.70
+
+supersymmetric (MSSM, from M_Z for simplicity): one-loop 1/alpha_i at energy mu
+    mu (GeV)     1/a1     1/a2     1/a3   spread
+         1e2    58.92    29.57     8.52    50.41
+         1e4    54.09    28.83    10.72    43.37
+         1e6    49.25    28.10    12.92    36.33
+         1e8    44.41    27.37    15.12    29.30
+        1e10    39.57    26.64    17.31    22.26
+        1e12    34.74    25.90    19.51    15.22
+        1e14    29.90    25.17    21.71     8.19
+        1e16    25.06    24.44    23.91     1.15
+        1e18    20.22    23.70    26.11     5.88
+
+At laboratory energies the three force strengths are 1/59, 1/30 and 1/8.5.
+Followed up in energy they converge: to within a few units in the Standard Model
+and to a single point (~1/24 near 2e16 GeV) with supersymmetric particle content.
+This is the one place where 'several constants from one' has quantitative support,
+and it only shows up when the constants are treated as functions, not numbers.

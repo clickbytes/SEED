@@ -1,0 +1,80 @@
+# Verdicts on the hypothesis ladder
+
+**As of 2026-12-06**, after the first full pass of `plan.md`. A verdict is
+about the evidence in this repository, nothing more. "Not supported" means
+the instrument looked and found nothing; it does not mean nothing exists.
+
+| Rung | Claim | Verdict | Evidence | What would change it |
+|---|---|---|---|---|
+| H4 | One seed generates all parameters | **not supported** | Probes 001, 002: no formula beats chance at the evidence budget (1/α: corrected p = 0.55; m_p/m_e: 6π⁵ at 3 leaves p = 0.009, corrected p = 0.025, off by 10⁶ σ today). Probe 004: no ladder, no geometric sequence, no integer lattice in the nine fermion masses. | A formula with p < 10⁻³ inside the evidence budget that survives the next digit. |
+| H3 | A few roots, linked by verified relations | **open, small** | Ledger: 26 independent Standard Model inputs; 12 of 27 derived nodes carry checkable relations, 9 are relabellings, 6 definitions. Three hypotheses (Koide, Cabibbo, unification) would cut 26 → 23, each limited by data or by unobserved physics. | A relation among the 26 that is verified to better than its evidence budget. |
+| H2 | Failed compositions fail in a structured way | **open, untested beyond a known case** | Electroweak M_W: the bare composition misses by 0.7% and the miss depends on the top mass (established physics, not found here). No second case located. | A near-composition whose residual correlates with a missing input, found without being told. |
+| H1 | Laws share forms no known principle explains | **not supported** | 166 equations, 25 cross-domain classes, 9 power-law classes beyond plain proportionality. Each was attributed by hand to a known principle (table below). 0 unexplained. | A class with no known principle behind it, after a deeper literature check. |
+| H0 | Parameters are draws from a prior | **not rejected** | Probe 005: nine masses consistent with log-uniform (p = 0.50, weak). | A candidate that beats a broad prior in confirm mode. |
+
+## Analogy classes and their known explanations
+
+Attribution is by the author of this repository and has not been checked
+against the literature (prior-art pass is shallow).
+
+| Class (166-equation corpus) | Members (examples) | Known principle |
+|---|---|---|
+| `y = C·x₁/x₂` (11 laws, 7 domains) | potential, phase speed, capacitance, activity, Eddington limit | any ratio; the class is the definition of a ratio, no content |
+| `y = C·√(x₁/x₂)` (8, 5 domains) | orbital speed, oscillator ω, string speed, rms speed, Debye length | square root of an energy-like over an inertia-like quantity: energy balance, equipartition, virial |
+| `y = C·x₁/x₂²` (4, 4 domains) | gravity and electric field, spherical intensity, flux | Gauss's law in three dimensions: inverse square from a conserved flux |
+| `y = C·x₁x₂²` (11, 3 domains) | kinetic, spring, capacitor, inductor energy | quadratic energy of a generalised coordinate; mechanical–electrical analogy |
+| `y = C·x₁x₂/x₃²` (2, 2 domains) | Newton, Coulomb | Gauss in three dimensions with source product |
+| `x₁x₂ = C` (3, 2 domains) | λν = c, Δx Δp, ΔE τ | Fourier conjugate pairs (the first is just wave kinematics) |
+| `1 − P` and `(1 − P)^(−1/2)` (11 laws, 4 domains) | time dilation, Lorentz factor, redshift, precession | weak-field GR reproduces the SR factor with v² → 2GM/r; Carnot's `1 − T_c/T_h` is a coincidence of form |
+| `X·log P` (3, 2 domains) | Boltzmann entropy, rocket, isothermal work | each is ∫dx/x; additivity of independent factors |
+| `x₁x₂/x₃`, `x₁x₂x₃^(−1)` (3, 2 domains) | Coulomb energy, cyclotron frequency, Fourier law | shape coincidence among unrelated laws |
+
+The pattern is the interesting part: the structure that *is* shared maps onto
+a small number of general principles (Gauss, quadratic energy, scale
+invariance of logarithms, SR/GR correspondence), and the rest is
+coincidence of form. This is consistent with the known picture and does not
+suggest a new one.
+
+## ZIP and the determinacy stop rule
+
+| Measure | 50 equations | 166 equations |
+|---|---:|---:|
+| fixed by units up to one pure number | 62% | 61% |
+| power law, one number plus exponents | 22% | 18% |
+| genuine function of dimensionless groups | 16% | 20% |
+| distinct pure numbers in the first two classes | 15 | 36 |
+| compression `K` of `Ξ_g` (definition charged) | 0.6% | 0.2% |
+| compression `K` of `v/c` | 1.2% | 1.4% |
+
+The share fixed by units did not fall below 60% on growth. The 36 pure
+numbers are all elementary (rationals, π powers, √2, √3, ln 2): geometry,
+counting and convention, none measured.
+
+`research-strategy.md` §7 said that if the residue is only rational numbers
+and π, ZIP at formula level is finished. The residue here is slightly wider
+(roots and a logarithm) but is of the same kind. **The stop rule is
+triggered in spirit**, with these qualifications:
+
+- the corpus is hand-chosen by one author and biased towards textbook
+  closed forms, which is exactly where units do most of the work;
+- 166 is still a sixth of the 1000-equation target;
+- the conclusion is about closed-form equations. It does not touch operator
+  level structure (D11: Maxwell as dF = 0, Poisson, symmetry groups).
+
+**Recommended decision (yours):** stop ZIP at formula level; keep determinacy
+and analogy as tools; decide D11 separately.
+
+## What survives
+
+- The instrument: meter, determinacy, analogy, ledger, tests, probe log.
+- Two honest negatives (H4, H1) and one open question with a bound (H3: at
+  best 26 → 23 on current hypotheses).
+- A confirm-mode datum for Koide (Belle II, +0.9σ), which is what makes
+  probe 003 the only live lead.
+
+## Decisions needed from the owner
+
+1. Stop ZIP at formula level (recommended), or grow the corpus to 1000 first?
+2. Go on to D11 (operator corpus), or move the effort to ATLAS composition?
+3. Replace the unsourced PDG-era values in the ledger (needs a PDG source the
+   web tool could not return).

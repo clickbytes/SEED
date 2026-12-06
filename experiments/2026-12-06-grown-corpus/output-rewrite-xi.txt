@@ -1,0 +1,9 @@
+corpus cost 1537 nodes over 166 equations
+
+Xi_g := G*M/(c**2*r)
+  coverage P           1.2%  (2/166 entries shortened)
+  cost before         1537 nodes
+  cost after          1534 nodes (equations 1523 + definition 11)
+  reduction K          0.2%  (without the definition: 0.9% -- do not report this)
+
+shortened: grav.time_dilation_static, grav.redshift_static

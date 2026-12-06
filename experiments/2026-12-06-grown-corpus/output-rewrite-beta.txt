@@ -1,0 +1,9 @@
+corpus cost 1537 nodes over 166 equations
+
+beta := v/c
+  coverage P           4.8%  (8/166 entries shortened)
+  cost before         1537 nodes
+  cost after          1515 nodes (equations 1508 + definition 7)
+  reduction K          1.4%  (without the definition: 1.9% -- do not report this)
+
+shortened: rel.lorentz_factor, rel.total_energy, rel.relativistic_momentum, rel.beta_definition, rel.time_dilation, rel.length_contraction, rel.doppler_recession, rel.kinetic_energy

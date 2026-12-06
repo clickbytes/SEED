@@ -1,0 +1,70 @@
+59 nodes   independent Standard Model inputs: 26
+roots outside the Standard Model: ['G', 'Lambda_cosmo']
+conventional (unit system): ['c', 'h', 'k_B', 'e']
+derived: 27   relations: 12   definitions: 6   relabellings: 9
+explained (checkable relations) per input: 12 / 26
+
+if the three hypotheses held, inputs would drop 26 -> 23:
+  alpha_s      from alpha, sin2_thetaW: gauge unification; fails ~10% with known particles, ~0.1% with supersymmetric content (not observed)
+  m_tau        from m_e, m_mu: Koide: Q = (sum m)/(sum sqrt m)^2 = 2/3; holds to 1e-5, no theory
+  theta12_CKM  from m_d, m_s: Cabibbo angle ~ sqrt(m_d/m_s); holds within ~5% (uncertainty-limited)
+
+  c             conventional                                     <- -
+  h             conventional                                     <- -
+  k_B           conventional                                     <- -
+  e             conventional                                     <- -
+  alpha         independent              0.00729735              <- -
+  sin2_thetaW   independent              0.22305                 <- -
+  alpha_s       independent              0.118                   <- -
+  m_e           independent              0.510999 MeV            <- -
+  m_mu          independent              105.658 MeV             <- -
+  m_tau         independent              1776.86 MeV             <- -
+  m_u           independent              2.16 MeV                <- -
+  m_d           independent              4.67 MeV                <- -
+  m_s           independent              93.4 MeV                <- -
+  m_c           independent              1270 MeV                <- -
+  m_b           independent              4180 MeV                <- -
+  m_t           independent              172690 MeV              <- -
+  theta12_CKM   independent              13.04 deg               <- -
+  theta23_CKM   independent              2.38 deg                <- -
+  theta13_CKM   independent              0.201 deg               <- -
+  delta_CKM     independent              65.5 deg                <- -
+  v_higgs       independent                                      <- -
+  m_H           independent              125.25 GeV              <- -
+  theta_QCD     independent                                      <- -
+  m_nu1         independent                                      <- -
+  m_nu2         independent                                      <- -
+  m_nu3         independent                                      <- -
+  theta12_PMNS  independent                                      <- -
+  theta23_PMNS  independent                                      <- -
+  theta13_PMNS  independent                                      <- -
+  delta_PMNS    independent                                      <- -
+  G             independent              6.6743e-11 m^3 kg^-1 s^-2<- -
+  Lambda_cosmo  independent                                      <- -
+  G_F           derived      definition  1.16638e-05 GeV^-2      <- v_higgs
+  M_Z           derived      relation                            <- alpha,sin2_thetaW,v_higgs
+  M_W           derived      relation    0.88145 GeV             <- M_Z,sin2_thetaW
+  y_e           derived      relabelling                         <- m_e,v_higgs
+  y_mu          derived      relabelling                         <- m_mu,v_higgs
+  y_tau         derived      relabelling                         <- m_tau,v_higgs
+  y_u           derived      relabelling                         <- m_u,v_higgs
+  y_d           derived      relabelling                         <- m_d,v_higgs
+  y_s           derived      relabelling                         <- m_s,v_higgs
+  y_c           derived      relabelling                         <- m_c,v_higgs
+  y_b           derived      relabelling                         <- m_b,v_higgs
+  y_t           derived      relabelling                         <- m_t,v_higgs
+  hbar          derived      definition  1.05457e-34 J s         <- h
+  epsilon_0     derived      relation    8.85419e-12 F m^-1      <- alpha,e,h,c
+  mu_0          derived      relation    1.25664e-06 N A^-2      <- alpha,e,h,c
+  R_inf         derived      relation    1.09737e+07 m^-1        <- alpha,m_e,h,c
+  a_0           derived      relation    5.29177e-11 m           <- alpha,m_e,h,c
+  E_h           derived      relation    27.2114 eV              <- alpha,m_e,c
+  r_e           derived      relation    2.81794e-15 m           <- alpha,m_e,h,c
+  lambda_C      derived      definition  2.42631e-12 m           <- m_e,h,c
+  mu_B          derived      definition  9.27401e-24 J T^-1      <- e,h,m_e
+  sigma_SB      derived      relation    5.67037e-08 W m^-2 K^-4 <- k_B,h,c
+  g_e           derived      relation    -2.00232                <- alpha
+  m_p           derived      relation    938.272 MeV             <- alpha_s,m_u,m_d,m_s,m_c,m_b,m_t
+  m_n           derived      relation    939.565 MeV             <- alpha_s,m_u,m_d,m_s,m_c,m_b,m_t,alpha
+  mu_pe         derived      definition  1836.15                 <- m_p,m_e
+  m_Planck      derived      definition                          <- h,c,G
