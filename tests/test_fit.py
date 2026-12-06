@@ -39,3 +39,12 @@ def test_kepler_third_law_is_recovered_from_planetary_data():
     sp = fit.build(a, leaves=("n", 1, 2, 3, 4), max_leaves=4)
     res = fit.search(sp, T, "scale", n_null=50, null="matched")
     assert fit.same_shape(sp, res.row, a ** 1.5)
+
+
+def test_mdl_mode_prefers_the_shorter_of_two_equally_good_shapes():
+    import numpy as np
+    from seed import fit
+    n = np.array([1, 2, 3, 4, 5, 6.0])
+    sp = fit.build(n, leaves=("n", 1, 2, 3, 4), max_leaves=4)
+    res = fit.search(sp, 3.7 * n**2 * (1 + 1e-3 * np.array([1, -1, 1, -1, 1, -1])), "mdl", n_null=20, null="matched")
+    assert fit.same_shape(sp, res.row, n**2)

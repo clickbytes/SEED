@@ -71,6 +71,7 @@ search space, null, evidence budget, tries, best result, verdict.
 | 060 | control | explore | Moseley's law from K-alpha energies (values recalled, unsourced) | shapes over Z = 12..30 (91,234) | monotone matched, 300 | n/a | 91,234 | winner 4 + n^3/(n+3), 0.19% max deviation; (Z-1)^2 gives 1.03% | gate passed but winner is an interpolant: gate design failure |
 | 061 | control | explore | MDL ranking (bits = P log2 rms + 4(2L-1)) on Balmer, Kepler, Moseley | all shapes <= 5 leaves | n/a | n/a | 3 data sets | textbook ranks 1 for Balmer and Kepler (margins 35 and 40 bits); Moseley: textbook rank 7, winner n^(2-1/n) | exact laws win; approximate laws need a shifted grammar |
 | 062 | control | explore | free-shift power law (Z - s)^p on Moseley and Kepler | grid s, p; A solved | n/a | n/a | grid 300 x 200 | Moseley s = 0.31, p = 2.07, rms 0.02% (p = 2: s = 0.93, rms 0.25%); Kepler s = 0, p = 1.5 | Moseley gate failed: s and p degenerate; Kepler pass |
+| 063 | control | explore | planted-law recall, MDL ranking against maximum-error ranking | 12 shapes x 10 repeats x 3 noise levels, 6 points | n/a | n/a | 360 searches x 2 rankings | strict recall MDL 92/71/23% against 74/42/13%; longer-shape picks 0-1% against 26-87% | gate passed; generator and prior both prefer short shapes |
 
 Sources: `experiments/2026-12-06-baseline/` and
 `experiments/2026-12-06-directions/` (numbers are copied from the output files
