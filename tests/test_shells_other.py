@@ -41,3 +41,10 @@ def test_top_gap_criterion_hits_the_real_seven_at_a_recorded_grid_point():
         if cum <= 140:
             gaps.append((b.energy(k, mu) - a.energy(k, mu), cum))
     assert {c for _, c in sorted(gaps, reverse=True)[:7]} == set(shells.REAL_MAGIC)
+
+
+def test_diatomics_bond_order_and_magnetism():
+    known = {3: (1, False), 4: (0, False), 5: (1, True), 6: (2, False),
+             7: (3, False), 8: (2, True), 9: (1, False), 10: (0, False)}
+    for Z, expected in known.items():
+        assert shells.diatomic(Z) == expected, Z

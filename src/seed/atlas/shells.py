@@ -145,3 +145,23 @@ def unpaired(occ):
 
 def ground_multiplicity(Z: int) -> int:
     return unpaired(madelung_fill(Z)) + 1
+
+
+# --- homonuclear diatomics Li2..Ne2 from valence MO filling (iteration 3, 3N4) ---
+# The pi-before-sigma ordering for Z <= 7 is an INPUT from spectroscopy, not derived.
+def diatomic(Z: int) -> tuple[float, bool]:
+    """Return (bond order, paramagnetic) for the homonuclear diatomic of atomic number Z (3..10)."""
+    pi_first = Z <= 7
+    sig_s, sig_s_a = (1, +1), (1, -1)
+    pi, pi_a, sg, sg_a = (2, +1), (2, -1), (1, +1), (1, -1)
+    order = [sig_s, sig_s_a, pi, sg, pi_a, sg_a] if pi_first else [sig_s, sig_s_a, sg, pi, pi_a, sg_a]
+    left, bond, anti, unpaired_e = 2 * (Z - 2), 0, 0, 0
+    for g, sign in order:
+        k = min(left, 2 * g)
+        left -= k
+        unpaired_e += k if k <= g else 2 * g - k
+        if sign > 0:
+            bond += k
+        else:
+            anti += k
+    return (bond - anti) / 2, unpaired_e > 0
