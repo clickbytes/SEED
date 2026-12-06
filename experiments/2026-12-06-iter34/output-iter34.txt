@@ -1,0 +1,4 @@
+K-alpha1: Z=20..80  rms 0.095%  s 0.76  b 2.15e-05
+K-beta1: Z=20..80  rms 0.043%  s 1.32  b 2.15e-05
+b ratio (larger/smaller) = 1.00; each vs 2.2e-05: 0.98, 0.98
+gate: pass
