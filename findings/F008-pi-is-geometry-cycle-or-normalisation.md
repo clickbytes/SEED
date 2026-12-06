@@ -20,6 +20,10 @@ The table holds both the 3-sphere area (`4 pi r^2`) and the circle (`2 pi r`, li
 
 **Untestable:** the mechanical parse of the Wikipedia equation lists leaves no pi nodes among the 66 equations that survive its filters, and the external dimension map (114 symbols) annotates 2 equations. F008 has not been tested outside the project's corpora.
 
+## Check with the authors' units (iteration 99)
+
+On the Feynman and bonus formulas with dimensions from `units.csv`: 41 pi nodes, 56% explained by the registered rules (geometric 12, cycle 8, normalisation 3), coefficient-companion permutation p = 0.0019. Holds with units that are not mine; still not tested on a second equation set.
+
 ## What would withdraw it
 
 A second independent corpus where the coefficient-companion association is absent, or where the rules explain well below 51%.
