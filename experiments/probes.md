@@ -79,6 +79,8 @@ search space, null, evidence budget, tries, best result, verdict.
 | 068 | control | explore | profile of the free-shift Moseley fit against rounding noise | p scan 1.8..2.3, s scan 0..3 | rounding noise of 4-digit data | uniform | 26 | sharp minimum at p = 2.06-2.07, s = 0.3-0.4 (3.2 x noise); (1, 2) at 23.6 x noise | retracts the 'degenerate' reading of probe 062; values recalled, unsourced |
 | 069 | control | explore | leave-one-out of the free-shift Moseley fit | 19 refits, grid 0.01 | n/a | n/a | 19 | s = 0.31, p = 2.07 in every refit | not driven by a single recalled value; systematic errors not excluded |
 | 070 | control | explore | profile of the Kepler fit against rounding noise | p scan 1.40..1.60, s scan 0..0.38 | rounding noise of printed digits | uniform | 11 | minimum at p = 1.50, s = 0, 1.2 x noise; neighbours 30-63 x | pass; calibrates the profile method |
+| 071 | ATLAS | confirm | frozen ionisation-drop rule on the actinide row, Z = 86..103 | iter-6 rule unchanged | random drops, 20,000 | n/a | 18 | 14/18 = 78%, baseline 95th pct 72% | fail the 80% gate; above chance |
+| 072 | ATLAS | explore | pooled Z = 54..103 | same rule | random drops | n/a | 50 | 36/50 = 72%, baseline 95th pct 70% | marginal |
 
 Sources: `experiments/2026-12-06-baseline/` and
 `experiments/2026-12-06-directions/` (numbers are copied from the output files

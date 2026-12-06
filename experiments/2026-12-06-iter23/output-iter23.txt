@@ -1,0 +1,7 @@
+18 transitions (Z = 86..103); actual drops 6, predicted 4; accuracy 14/18 = 78%
+baseline mean 59%, 95th percentile 72%
+  Z 90 -> 91: actual drop True, predicted False
+  Z 93 -> 94: actual drop True, predicted False
+  Z 94 -> 95: actual drop True, predicted False
+  Z 95 -> 96: actual drop False, predicted True
+23K2 FAIL
