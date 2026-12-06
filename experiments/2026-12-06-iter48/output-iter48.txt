@@ -1,0 +1,26 @@
+real: 1257 tokens -> 960 tokens with 38 dictionary entries; bits 8841 -> 7105; saved 1736 bits (19.6%)
+first entries (net tokens saved = (size-1)(count-1)-1):
+  x6, size 12: 1/sqrt(1 - v**2/c**2)
+  x20, size 3: 1/pi
+  x3, size 16: 1/(exp(D1*h*omega/(2*T*kb)) - 1)
+  x12, size 3: 1/epsilon
+  x9, size 3: 1/T
+  x9, size 3: 1/kb
+  x8, size 3: c**(-2)
+  x6, size 3: 1/d
+  x2, size 10: 1/sqrt(-D6*u**2 + 1)
+  x2, size 10: 1/(1 - v/c)
+null (popularity-preserving relabelling, 100 runs): saved mean 432 bits, 95% [321, 564]; fraction 5.0%; entries mean 38.2
+real saved 1736 bits; above the 97.5th percentile: True; z = +20.1
+
+reading (b): dictionary entries must have at least 4 nodes (no bare reciprocals or squares of one symbol)
+real: 1257 -> 1121 tokens with 11 entries; saved 826 bits (9.3%)
+  x6, size 12: 1/sqrt(1 - v**2/c**2)
+  x3, size 18: 1/(exp(h*omega/(2*pi*T*kb)) - 1)
+  x2, size 12: 1/sqrt(1 - u**2/c**2)
+  x2, size 10: 1/(1 - v/c)
+  x2, size 9: B*mom/(T*kb)
+  x2, size 8: 1/(-alpha*n/3 + 1)
+  x2, size 7: (-x1 + x2)**2
+  x2, size 7: (-y1 + y2)**2
+null: saved mean 4, 95% [1, 23]; real above 97.5th: True; z = +112.8
