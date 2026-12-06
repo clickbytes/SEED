@@ -40,6 +40,10 @@ search space, null, evidence budget, tries, best result, verdict.
 | 029 | ATLAS | explore | ground-state multiplicity Z=1..36 | Madelung order + Hund, no parameters | n/a | n/a | 1 | 35/36; Cr wrong | pass; Cu right for the wrong reason |
 | 030 | ATLAS | explore | nuclear closures v2: 7 largest gaps | (kappa, mu) grid, 3,111 points, no threshold | n/a | n/a | 3,111 | 19 points (0.61%) give exactly the real seven | weak pass: k = 7 leaks the target |
 | 031 | H1 | explore | exponent vocabulary of power-law forms | all exponents of the 166-equation corpus and 31-equation null corpus | uniform multiples of 1/6 | uniform draw | 1 | 98.5% integer/half-integer; exponent 1 is 59% | description only; null is naive |
+| 032 | ATLAS | explore | nuclear closures without k | gap >= c x median gap, c = 2/3/4 pre-registered 3; (kappa, mu) grid | n/a | n/a | 3 x 3,111 | exact set at 0 points; best c = 3 gives 6 of 7 | fail; withdraws the 2B2 pass |
+| 033 | ATLAS | explore | Madelung configurations vs experiment | Z <= 36 | n/a | n/a | 1 | 34/36 (Cr, Cu), exceptions entered by hand | bookkeeping, not a test |
+| 034 | H1 | explore | exponent vocabulary vs dimensional-structure null | 5,172 random consistent monomials | registry subsets | random | 1 | null 92.3% integer/half-integer, corpus 98.5%; +-1: 35% vs 72% (not like for like) | vocabulary is mostly dimensional structure |
+| 035 | ATLAS | explore | diatomics Li2..Ne2 bond order and magnetism | MO filling, pi-before-sigma for Z <= 7 as input | n/a | n/a | 8 | 8/8 | pass, one external input |
 
 Sources: `experiments/2026-12-06-baseline/` and
 `experiments/2026-12-06-directions/` (numbers are copied from the output files

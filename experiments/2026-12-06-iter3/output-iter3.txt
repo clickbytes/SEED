@@ -1,0 +1,37 @@
+
+==============================================================================
+3N1 - nuclear closures without k: gap >= c x median gap
+==============================================================================
+c = 2: exact in 0/3111 (0.00%); best (0.04, 0.66) -> [2, 8, 20, 28, 40, 50, 82, 126]
+c = 3: exact in 0/3111 (0.00%); best (0.06, 0.54) -> [2, 8, 20, 28, 50, 82]  <- pre-registered
+c = 4: exact in 0/3111 (0.00%); best (0.0625, 0.46) -> [2, 8, 20, 50, 82]
+3N1 gate (c = 3 exact somewhere): see the line above
+
+==============================================================================
+3N2 - full configurations: Madelung vs experiment
+==============================================================================
+configurations correct: 34/36 (the only known deviations in Z <= 36 are Cr and Cu)
+  Cr: Madelung ends ...['4s2', '3d4']; real valence 3d5 4s1
+  Cu: Madelung ends ...['4s2', '3d9']; real valence 3d10 4s1
+3N2 is bookkeeping: the exception list (Cr, Cu) is entered by hand from the literature, so 34/36 is a statement, not a test.
+
+==============================================================================
+3N3 - is the exponent vocabulary just dimensional structure?
+==============================================================================
+null: 5172 random monomials from the registry; 13772 exponents
+  integer or half-integer share: 92.3%;  exactly +-1: 34.7%
+corpus: 268 exponents; integer or half-integer 98.5%; exactly +-1 71.6%
+
+==============================================================================
+3N4 - homonuclear diatomics from valence MO filling
+==============================================================================
+  Li2  valence e  2: bond order 1 (real 1), paramagnetic False (real False)  ok
+  Be2  valence e  4: bond order 0 (real 0), paramagnetic False (real False)  ok
+  B2   valence e  6: bond order 1 (real 1), paramagnetic True (real True)  ok
+  C2   valence e  8: bond order 2 (real 2), paramagnetic False (real False)  ok
+  N2   valence e 10: bond order 3 (real 3), paramagnetic False (real False)  ok
+  O2   valence e 12: bond order 2 (real 2), paramagnetic True (real True)  ok
+  F2   valence e 14: bond order 1 (real 1), paramagnetic False (real False)  ok
+  Ne2  valence e 16: bond order 0 (real 0), paramagnetic False (real False)  ok
+3N4 8/8  PASS
+note: the pi-before-sigma ordering for B2, C2, N2 is an input taken from spectroscopy, not derived.

@@ -25,6 +25,12 @@ of laws fixed by units, against 19% in a small chemistry/biology/economics
 corpus), and atoms yield integer closures from a zero-parameter composition
 rule while a two-parameter nuclear model does not.
 
+## Update after iterations 2-3
+
+- Instrument: adequate for precise single-variable data (noise <= 1e-3, tie-aware recall 100%); at noise >= 1e-2 it can name a family, not a law.
+- Exponent vocabulary: random dimensionally consistent monomials already give 92% integer or half-integer exponents (corpus 98.5%), so the vocabulary is not evidence of structure.
+- ATLAS: level-filling operators (atoms 35/36 multiplicities, diatomics 8/8) work given the level order as input; nuclear magic numbers are not reproduced leak-free (iter-3 3N1).
+
 ## Analogy classes and their known explanations
 
 Attribution is by the author of this repository and has not been checked
