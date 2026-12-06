@@ -1,0 +1,18 @@
+A. R rows 18: confirmed 44% (8/18); others 56: confirmed 61%
+   R classes: {'gate_failed': 7, 'confirmed': 8, 'corrected': 3}
+   permutation P(share <= observed) = 0.1743
+B. errors 22; median lag 0.5; found within 1 iteration: 15 of 22
+   audit_script       n= 1 lags [1]  median 1
+   held_out           n= 1 lags [6]  median 6
+   independent_data   n= 2 lags [16, 45]  median 30.5
+   null_or_control    n= 4 lags [0, 1, 24, 43]  median 12.5
+   rereading_output   n=14 lags [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 3, 5]  median 0.0
+   lag > 5: [('E05', '24', 'null_or_control'), ('E06', '43', 'null_or_control'), ('E07', '45', 'independent_data'), ('E08', '16', 'independent_data'), ('E09', '6', 'held_out')]
+C. block 1-36: 17 of 32 gate_failed+corrected = 53%; confirmed 11
+C. block 37-72: 9 of 27 gate_failed+corrected = 33%; confirmed 17
+C. block 73-108: 6 of 24 gate_failed+corrected = 25%; confirmed 14
+D. confirmed rows with null word: 20/29 survive unchanged; without: 6/13; Fisher p = 0.187
+E. corrected rows: [3, 11, 18, 21, 24, 44, 46, 53, 82, 94]
+   previous iteration: {'confirmed': 5, 'negative': 1, 'gate_failed': 2, 'infrastructure': 2}
+   three before: {'gate_failed': 6, 'confirmed': 11, 'negative': 3, 'infrastructure': 6, 'corrected': 3}
+   overall frequencies: {'gate_failed': 0.2, 'confirmed': 0.39, 'corrected': 0.09, 'negative': 0.08, 'infrastructure': 0.17, 'descriptive': 0.06, 'none': 0.01}
