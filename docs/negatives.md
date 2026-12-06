@@ -53,3 +53,5 @@ Everything that failed, was withdrawn, or turned out to be an artefact. Probe nu
 | iter 91 | the pi census (F008) can be repeated on an external source | 1 pi node among 58 parsed equations: untestable | parse filters drop the pi equations; to be widened by registered rules |
 | iter 91 (erratum) | exact limit links and power-law share replicate on an external source of 66 parsed Wikipedia equations | A 5 against null max 5; C 52 against 97.5th percentile 53 after the parser fix (the first run, with E and I read as constants, had said both met) | not met; first result retracted |
 | iter 94 | an external dimension map from the Wikipedia unit tables lets dimension-dependent tests run on external equations | 2 annotated equations out of 66 | untestable: tables sparse and common symbols conflict |
+
+- Iteration 102 (probe 137): no independent Lagrangian list or second unit-annotated equation set found on GitHub or Hugging Face; the largest Lagrangian dataset (JoseEliel/lagrangian_generation) is machine-generated EFT strings with random charges, not laws of physics.
