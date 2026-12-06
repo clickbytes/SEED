@@ -16,7 +16,7 @@ Prediction (at least 3 classes with p < 0.05): **confirmed** (4 of 26; 2 survive
 
 ## Reading
 
-- The concentration found in iteration 24 comes from a few classes, and they have mundane explanations: products and quantity-times-square laws are the common templates of definitions and kinematics (mechanics and electromagnetism supply most members), and the Lorentz-factor shape lives in relativity, where it was introduced. Nothing here points to a cross-domain structure.
+- The concentration found in iteration 24 comes from a few classes (membership checked): the product class has 10 mechanics and 8 electromagnetism laws out of 20; the quantity-times-square class 7 mechanics and 3 electromagnetism out of 11; the `(1 - P)` class has 7 of its 11 members in relativity (a second class with the same label has 1 each in three domains); the Lorentz-factor shape is 3 of 3 in relativity. These reflect how the corpus was assembled (the textbook mechanics and electromagnetism laws dominate) and where the Lorentz factor lives. Nothing here points to a cross-domain structure.
 - Classes spanning many domains (`y = C x^(1)` with 16 laws over 9 domains, `x^(-1, 1)` with 11 over 7) are the plain proportionality classes with p of 0.7 to 0.8, i.e. exactly what random labels would give; they are the least informative classes, as expected.
 - Together with iteration 24: the corpus shows domain-specific templates, and the generic classes are generic. The analogy engine's useful output is the list of the *non-generic* classes, which is short and explained.
 
