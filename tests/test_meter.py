@@ -29,3 +29,12 @@ def test_formula_cost_is_charged():
     cal = meter.calibrate(6 * math.pi**5, 1e-10, levels, n_null=300)
     row = [s for s in cal.sizes if s.leaves == 3][0]
     assert row.bits_paid == 5 * meter.BITS_PER_TOKEN
+
+
+def test_near_integer_target_loses_its_false_significance_with_a_matched_null():
+    from seed import meter
+    target = 1.999008                               # deuteron/proton mass ratio, near 2 for nuclear reasons
+    levels = meter.enumerate_levels([target], 4)
+    plain = meter.calibrate(target, 4e-12, levels, n_null=400)
+    matched = meter.calibrate(target, 4e-12, levels, n_null=400, match_integer=True)
+    assert plain.corrected_p < 0.05 < matched.corrected_p
