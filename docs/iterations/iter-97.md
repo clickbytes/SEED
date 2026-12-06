@@ -1,0 +1,3 @@
+# Iteration 97 plan (2026-12-06): look for an external per-equation unit annotation
+
+Aim: validate the project-assigned dimensions of the Feynman equations against a source that annotates units per equation (the AI Feynman release has a `units.csv`), and use it for the dimension-dependent tests of F005-F008 on a set where I did not assign the dimensions. Search paths fixed now: the AI Feynman GitHub repository tree, the MIT mirror, the SRSD benchmark repository (`omron-sinicx/srsd-benchmark`), a GitHub code search for `units.csv`. If none yields a machine-readable unit annotation per variable, the result is "not available" and the leads graph keeps the open item.
