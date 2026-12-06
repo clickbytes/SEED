@@ -1,0 +1,53 @@
+== A. counts ==
+  n=1: brute force DAGs 1, formula 1; one-source brute 1, formula 1 OK
+  n=2: brute force DAGs 3, formula 3; one-source brute 2, formula 2 OK
+  n=3: brute force DAGs 25, formula 25; one-source brute 15, formula 15 OK
+  n=4: brute force DAGs 543, formula 543; one-source brute 316, formula 316 OK
+  GATE A (brute force n<=4 equals recurrences): met
+  n= 5: n! = 10^2.1;  labelled DAGs = 10^4.5;  with exactly one source = 10^4.2  (share 5.77e-01)
+  n=10: n! = 10^6.6;  labelled DAGs = 10^18.6;  with exactly one source = 10^18.4  (share 5.74e-01)
+  n=28: n! = 10^29.5;  labelled DAGs = 10^138.7;  with exactly one source = 10^138.4  (share 5.74e-01)
+  n=59: n! = 10^80.1;  labelled DAGs = 10^585.3;  with exactly one source = 10^585.0  (share 5.74e-01)
+  n=28: mean number of sources over all DAGs = 1.49; observed ledger has 28 roots among 53 nodes
+
+== B. number of equivalent seed choices ==
+  atomic block: 11 quantities, rank 2; pairs from which all others follow: 45 of 55
+  electroweak + Yukawa sector: 24 quantities, 12 relations; sets of 12 inputs from which all follow (relations all invertible), by determinant threshold: seed 1 {1e-12: np.int64(21504), 1e-09: np.int64(21504), 1e-06: np.int64(20002), 0.0001: np.int64(11322)}; seed 2 {1e-12: np.int64(21504), 1e-09: np.int64(21504), 1e-06: np.int64(21497), 0.0001: np.int64(16275)}
+  same sector with M_Z and M_W one-way (computed from their parents, never an input): [{1e-12: np.int64(3328), 1e-09: np.int64(3328), 1e-06: np.int64(3324), 0.0001: np.int64(2728)}, {1e-12: np.int64(3328), 1e-09: np.int64(3327), 1e-06: np.int64(2238), 0.0001: np.int64(1089)}, {1e-12: np.int64(3328), 1e-09: np.int64(3328), 1e-06: np.int64(3317), 0.0001: np.int64(2140)}]
+
+== C. shape of the ledger graph vs random graphs with the same in-degrees ==
+  size of the space of random graphs with these in-degrees: 10^81.1
+  all edges (as in the ledger), registered null (parents from any node): 55 nodes, 25 derived, observed {'longest': 2, 'maxout': 11, 'dangling': 16, 'top5': 0.6181818181818182, 'edges': 55, 'roots': 30}
+    accepted 10000 of 26447 random graphs
+    longest   observed 2.000  null mean 6.590  [2.5%, 97.5%] = [4.000, 11.000]  P(null >= obs) = 1.0000  P(null <= obs) = 0.0000
+    maxout    observed 11.000  null mean 3.771  [2.5%, 97.5%] = [3.000, 5.000]  P(null >= obs) = 0.0000  P(null <= obs) = 1.0000
+    dangling  observed 16.000  null mean 9.946  [2.5%, 97.5%] = [6.000, 14.000]  P(null >= obs) = 0.0044  P(null <= obs) = 0.9988
+    top5      observed 0.618  null mean 0.271  [2.5%, 97.5%] = [0.200, 0.327]  P(null >= obs) = 0.0000  P(null <= obs) = 1.0000
+  size of the space of random graphs with these in-degrees: 10^38.1
+  relations only, registered null: 40 nodes, 11 derived, observed {'longest': 2, 'maxout': 9, 'dangling': 18, 'top5': 0.6129032258064516, 'edges': 31, 'roots': 29}
+    accepted 10000 of 14652 random graphs
+    longest   observed 2.000  null mean 3.745  [2.5%, 97.5%] = [2.000, 6.000]  P(null >= obs) = 0.9999  P(null <= obs) = 0.0877
+    maxout    observed 9.000  null mean 2.969  [2.5%, 97.5%] = [2.000, 4.000]  P(null >= obs) = 0.0000  P(null <= obs) = 1.0000
+    dangling  observed 18.000  null mean 12.126  [2.5%, 97.5%] = [9.000, 16.000]  P(null >= obs) = 0.0014  P(null <= obs) = 0.9998
+    top5      observed 0.613  null mean 0.371  [2.5%, 97.5%] = [0.323, 0.452]  P(null >= obs) = 0.0000  P(null <= obs) = 1.0000
+  size of the space of random graphs with these in-degrees: 10^66.6
+  [added after seeing the first run] all edges, parents drawn from inputs only: 55 nodes, 25 derived, observed {'longest': 2, 'maxout': 11, 'dangling': 16, 'top5': 0.6181818181818182, 'edges': 55, 'roots': 30}
+    accepted 10000 of 10000 random graphs
+    longest   observed 2.000  null mean 1.000  [2.5%, 97.5%] = [1.000, 1.000]  P(null >= obs) = 0.0000  P(null <= obs) = 1.0000
+    maxout    observed 11.000  null mean 4.845  [2.5%, 97.5%] = [4.000, 7.000]  P(null >= obs) = 0.0000  P(null <= obs) = 1.0000
+    dangling  observed 16.000  null mean 4.278  [2.5%, 97.5%] = [1.000, 7.000]  P(null >= obs) = 0.0000  P(null <= obs) = 1.0000
+    top5      observed 0.618  null mean 0.348  [2.5%, 97.5%] = [0.291, 0.418]  P(null >= obs) = 0.0000  P(null <= obs) = 1.0000
+  size of the space of random graphs with these in-degrees: 10^33.8
+  [added after seeing the first run] relations only, parents from inputs only: 40 nodes, 11 derived, observed {'longest': 2, 'maxout': 9, 'dangling': 18, 'top5': 0.6129032258064516, 'edges': 31, 'roots': 29}
+    accepted 10000 of 10000 random graphs
+    longest   observed 2.000  null mean 1.000  [2.5%, 97.5%] = [1.000, 1.000]  P(null >= obs) = 0.0000  P(null <= obs) = 1.0000
+    maxout    observed 9.000  null mean 3.332  [2.5%, 97.5%] = [2.000, 5.000]  P(null >= obs) = 0.0000  P(null <= obs) = 1.0000
+    dangling  observed 18.000  null mean 8.998  [2.5%, 97.5%] = [6.000, 12.000]  P(null >= obs) = 0.0000  P(null <= obs) = 1.0000
+    top5      observed 0.613  null mean 0.407  [2.5%, 97.5%] = [0.323, 0.516]  P(null >= obs) = 0.0001  P(null <= obs) = 1.0000
+  size of the space of random graphs with these in-degrees: 10^20.1
+  [added after seeing the first run] dynamical relations only (M_Z, M_W, g_e, m_p, m_n), parents from inputs only: 33 nodes, 5 derived, observed {'longest': 2, 'maxout': 3, 'dangling': 18, 'top5': 0.5238095238095238, 'edges': 21, 'roots': 28}
+    accepted 10000 of 10000 random graphs
+    longest   observed 2.000  null mean 1.000  [2.5%, 97.5%] = [1.000, 1.000]  P(null >= obs) = 0.0000  P(null <= obs) = 1.0000
+    maxout    observed 3.000  null mean 2.497  [2.5%, 97.5%] = [2.000, 4.000]  P(null >= obs) = 0.4661  P(null <= obs) = 0.9697
+    dangling  observed 18.000  null mean 11.988  [2.5%, 97.5%] = [9.000, 15.000]  P(null >= obs) = 0.0000  P(null <= obs) = 1.0000
+    top5      observed 0.524  null mean 0.465  [2.5%, 97.5%] = [0.333, 0.571]  P(null >= obs) = 0.2480  P(null <= obs) = 0.9487
