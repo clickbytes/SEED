@@ -94,6 +94,7 @@ search space, null, evidence budget, tries, best result, verdict.
 | 083 | control | explore | relativistic coefficient b for L-beta1, Z = 40..80 | same grids as probe 082 | none | log-uniform | 1 line | b 4.71e-05 (7x the L-alpha1 value); free power law 0.437% vs 0.039% | gate fail; b is line-specific; no transferable constant |
 | 084 | control | confirm | subsample control for b of K-alpha1 and K-beta1 | 30 random half-subsets of Z = 20..80; log grid 100 points | resampling | n/a | 60 fits | b range 2.21e-05 (single grid point) and 2.10-2.21e-05 | gate pass; agreement of iteration 34 exceeds method resolution; one compilation caveat |
 | 085 | control | confirm | relativistic coefficient b for K-alpha2, Z = 20..80 | same grids as probe 081 | none | log-uniform | 1 line | b 1.63e-05 (0.76 x K-alpha1) | gate pass; K lines agree within about 25%, not 5% |
+| 086 | control | confirm | out-of-sample extrapolation, K-alpha1 and K-beta1: train Z=20..50, predict 51..80 | frozen parameters; relativistic model vs free power law | none | n/a | 2 lines | relativistic 0.505% / 0.102%; power law 2.59% / 1.98% | gate fail on 0.3% for K-alpha1; model beats power law 5-20x |
 
 Sources: `experiments/2026-12-06-baseline/` and
 `experiments/2026-12-06-directions/` (numbers are copied from the output files
