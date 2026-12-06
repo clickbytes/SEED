@@ -1,0 +1,16 @@
+(a) as given: n=100 real unit-fixed share 26.0% (k=0 0.0%); null share 40.2% (k=0 12.6%); corpus-level null 2.5-97.5% [31.4%, 50.0%]; real minus null mean -14.2 points; within 5 points: False; above 97.5th pct: False
+(b) constants set to 1: n=100 real unit-fixed share 26.0% (k=0 0.0%); null share 42.6% (k=0 13.8%); corpus-level null 2.5-97.5% [31.4%, 50.0%]; real minus null mean -14.2 points; within 5 points: False; above 97.5th pct: False
+(c) as given, without FREE equations: n=94 real unit-fixed share 27.7% (k=0 0.0%); null share 41.4% (k=0 12.1%); corpus-level null 2.5-97.5% [29.6%, 48.8%]; real minus null mean -11.5 points; within 5 points: False; above 97.5th pct: False
+(c) constants set to 1, without FREE equations: n=94 real unit-fixed share 27.7% (k=0 0.0%); null share 40.0% (k=0 10.9%); corpus-level null 2.5-97.5% [30.8%, 48.2%]; real minus null mean -11.6 points; within 5 points: False; above 97.5th pct: False
+
+by number of quantities n: real (fixed/total), null share of k=1 among k>=1
+  n= 2: real 0/1 = 0%; null 90%
+  n= 3: real 9/15 = 60%; null 75%
+  n= 4: real 11/36 = 31%; null 59%
+  n= 5: real 6/27 = 22%; null 34%
+  n= 6: real 0/13 = 0%; null 8%
+  n= 7: real 0/6 = 0%; null 0%
+  n= 9: real 0/1 = 0%; null 0%
+  n=10: real 0/1 = 0%; null 0%
+
+mean quantities per law: Feynman 4.65 (own corpus: 3.75)

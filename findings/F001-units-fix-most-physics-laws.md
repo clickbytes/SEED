@@ -1,4 +1,6 @@
-# F001: units fix most physics laws, far fewer outside physics
+# F001: ~~units fix most physics laws~~ (withdrawn 2026-12-06, iteration 46)
+
+> **Withdrawn as stated.** On an independent corpus (the 100 Feynman equations, `iterations/iter-46-report.md`) the unit-fixed share is 26%, below a vocabulary null of 40% (95% interval 31-50%) and below it at every number of quantities where the null is nonzero (n = 3 to 6). The 61% below reflects the short, curated laws of this repository's own corpus. What remains: the share depends on law length and vocabulary, and textbook laws are less unit-fixed than random combinations of quantities. The original text is kept for the record.
 
 **Status:** finding, **narrowed on 2026-12-06 (iteration 44)**: the share is a property of the vocabulary of physical quantities, not of the laws (see "Narrowing" below). Sources: probe 014, iteration 1, iteration 43 (`experiments/2026-12-06-iter43/output-iter43.txt`).
 
