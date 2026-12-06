@@ -1,0 +1,4 @@
+31 equations, 3 domains; real: 6 classes, 5 cross-domain, concentration ratio 0.778
+shuffled: cross-domain mean 4.72 sd 1.03; ratio mean 0.774 sd 0.093
+real count minus shuffled mean: +0.28 (+0.3 sd); real ratio minus shuffled mean: +0.003 (+0.0 sd)
+prediction: confirmed
