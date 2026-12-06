@@ -189,6 +189,38 @@ def cmd_ledger(args) -> int:
     return 0
 
 
+def _experiments_root():
+    from pathlib import Path
+    return Path(__file__).resolve().parents[2] / "experiments"
+
+
+def _experiment_scripts():
+    """{name: path}: every ``*.py`` under a dated experiment folder, named ``folder/file``."""
+    root = _experiments_root()
+    out = {}
+    for folder in sorted(p for p in root.iterdir() if p.is_dir()):
+        for script in sorted(folder.glob("*.py")):
+            out[f"{folder.name}/{script.stem}"] = script
+    return out
+
+
+def cmd_experiments(args) -> int:
+    import subprocess
+    import sys
+
+    scripts = _experiment_scripts()
+    if args.action == "list" or not args.name:
+        for name in scripts:
+            print(name)
+        return 0
+    matches = [n for n in scripts if n == args.name or n.endswith("/" + args.name)]
+    if len(matches) != 1:
+        print(f"no unique experiment {args.name!r}; try `seed experiments list`", file=sys.stderr)
+        return 2
+    path = scripts[matches[0]]
+    return subprocess.call([sys.executable, str(path), *args.extra], cwd=path.parent)
+
+
 def cmd_report(args) -> int:
     rc = cmd_validate(args)
     _print("\n" + "=" * 72 + "\nrecurring shapes\n" + "=" * 72)
@@ -254,6 +286,12 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--nodes", action="store_true")
     p.add_argument("--codata", default=str(codata_mod.DEFAULT_PATH))
     p.set_defaults(func=cmd_ledger)
+
+    p = sub.add_parser("experiments", help="list or run the dated experiment scripts")
+    p.add_argument("action", choices=["list", "run"])
+    p.add_argument("name", nargs="?", help="folder/script or a unique script name, e.g. iter14")
+    p.add_argument("extra", nargs="*", help="arguments passed to the script")
+    p.set_defaults(func=cmd_experiments)
 
     p = sub.add_parser("report", help="everything above, in one pass")
     p.set_defaults(func=cmd_report)

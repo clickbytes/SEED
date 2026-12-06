@@ -1,0 +1,25 @@
+smoke (exact data a^1.5): winner (n^(3/2))
+
+Balmer (1/lambda, up to a constant): P = 4, 136,758 shapes
+  (1-(4/(n*n)))                    leaves 4  rms 3.36e-06  total    -44.7 bits
+  n                                leaves 1  rms 9.18e-02  total     -9.8 bits
+  (n+2)                            leaves 2  rms 5.10e-02  total     -5.2 bits
+  (n+3)                            leaves 2  rms 5.64e-02  total     -4.6 bits
+  textbook (1-(4/(n*n)))            leaves 4  rms 3.36e-06  total    -44.7 bits  rank 1
+  MDL winner is the textbook shape: True
+
+Kepler (T against a): P = 7, 87,964 shapes
+  (n^(3/2))                        leaves 3  rms 5.63e-04  total    -55.6 bits
+  (n^((1+4)^(1/4)))                leaves 5  rms 5.85e-03  total    -15.9 bits
+  (n^(4^((2/3)^3)))                leaves 5  rms 1.11e-02  total     -9.5 bits
+  (n^(3^(3/(4+4))))                leaves 5  rms 1.35e-02  total     -7.5 bits
+  textbook (n^(3/2))                leaves 3  rms 5.63e-04  total    -55.6 bits  rank 1
+  MDL winner is the textbook shape: True
+
+Moseley (K-alpha, values recalled, unsourced): P = 19, 91,234 shapes
+  (n^(2-(1/n)))                    leaves 4  rms 1.05e-03  total   -160.1 bits
+  (4+((n^3)/(n+3)))                leaves 5  rms 9.59e-04  total   -154.5 bits
+  (n+((n^3)/(n+4)))                leaves 5  rms 1.01e-03  total   -152.9 bits
+  (3+(n*((n-3)/4)))                leaves 5  rms 1.21e-03  total   -148.0 bits
+  textbook ((n-1)^2)                leaves 3  rms 3.46e-03  total   -135.3 bits  rank 7
+  MDL winner is the textbook shape: False
