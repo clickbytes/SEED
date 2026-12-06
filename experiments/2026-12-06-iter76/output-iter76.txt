@@ -1,0 +1,5 @@
+limits of constants: 2 links, 0 cross-corpus (1s)
+   ('F', 'II.21.32', 'c', 'oo', ('F', 'II.4.23'))
+   ('O', 'rel.kinetic_energy', 'c', 'oo', ('O', 'mech.kinetic_energy'))
+control (random non-constant variables, matched counts): [1, 5, 2, 3, 2, 2, 4, 1, 3, 3]; mean 2.6; max 5
+gate (real above control max): False
