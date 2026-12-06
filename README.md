@@ -1,6 +1,6 @@
 # SEED: what physical formulas have in common, measured
 
-**A computational research notebook. Evidence through iteration 106 (2026-12-07).**
+**A computational research notebook. Evidence through iteration 107 (2026-12-07).**
 
 > **The question.** Do the laws of physics share a hidden mathematical structure, something beyond what is already in textbooks?
 >
@@ -58,7 +58,7 @@ Taking a quantity to zero or infinity in one formula reproduces another formula 
 
 ### The negatives
 - **F001, withdrawn.** On the project's own curated corpus, 61% of laws looked fixed by their units up to one number. On an independent corpus the share is 26%, *below* random sets of the same quantities (47.6% with the authors' units). The 61% was a property of short curated laws, not of physics.
-- **F003.** No formula of up to four symbols over `1…9, π, e` matches a precise CODATA mass ratio within 3σ. The search's recall was measured first, so this is a negative with known power.
+- **F003.** No formula of up to five symbols over `1…9, π, e` matches any of the 22 CODATA ratios known to 10⁻⁹ or better, and none of up to six matches the six known to 1.5·10⁻¹⁰ or better (a CUDA enumeration of 25 million level-five values, equal to the CPU version at four symbols). Each extra symbol costs about two orders of magnitude of usable precision, so for less precise constants the statement is “could not have been found”.
 - **F004.** Identical forms across domains occur no more often than chance predicts once labels are shuffled.
 
 ## Constants: what follows from what
