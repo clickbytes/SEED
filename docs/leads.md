@@ -1,5 +1,8 @@
 # Leads (2026-12-06): the list written with the owner, each with its failure criterion
 
+> **Status (2026-12-07):** The leads list of iteration 78 era; outcomes in [summary.md](summary.md) items 18 to 27 and [limit-tree.md](limit-tree.md). The external-data leads (9, 11, 14) stayed only partly tested; see [iteration 102](iterations/iter-102-report.md).
+
+
 Status tags: [known] known physics, [spec] speculation, [data] testable on current data, [ext] needs data from outside.
 
 | # | lead | status | fails if |

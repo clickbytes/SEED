@@ -1,5 +1,8 @@
 # Research strategy
 
+> **Status (2026-12-07):** Adopted before iteration 1 and executed once; the line of work actually followed is in [critical-review.md](critical-review.md) section 6 and [definitions.md](definitions.md). Current state: [summary.md](summary.md).
+
+
 **Status:** adopted 2026-12-06 and executed once (`plan.md`, `verdicts.md`). It was a proposal when written. Supersedes the framing in
 `concept.md` §8 ("main hypothesis") where they differ; `concept.md` is kept as
 the historical statement.

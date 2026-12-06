@@ -1,0 +1,34 @@
+# Documentation index
+
+Start with the top-level [README](../README.md) for the findings, then this page for everything else. Grouped by what you need.
+
+## Where the project stands now
+| page | what it is |
+|---|---|
+| [summary.md](summary.md) | numbered list of everything established (28 items), updated each consolidation |
+| [../findings/README.md](../findings/README.md) | the eight findings with scope, controls, caveats and withdrawals |
+| [timeline.md](timeline.md) | the history in phases, with turning points |
+| [constants-map.md](constants-map.md) | which constants follow from which, and whether the relation closes |
+| [limit-tree.md](limit-tree.md) | limits connecting theories |
+| [owner-checkpoint.md](owner-checkpoint.md) | plain-language status and open decisions for the owner |
+| [lessons.md](lessons.md) | what the history says about how results got better (written in iteration 111) |
+| [negatives.md](negatives.md) | everything that failed, was withdrawn or turned out to be an artefact |
+| [CHANGELOG.md](CHANGELOG.md) | what each tag added |
+
+## Method
+| page | what it is |
+|---|---|
+| [definitions.md](definitions.md) | what "shared structure" means (description length against a stated control) |
+| [methodology.md](methodology.md) | the rules the code and the human enforce |
+| [critical-review.md](critical-review.md) | the review after 43 iterations that set the line of work |
+| [prior-art.md](prior-art.md) | literature notes (first pass, not systematic) |
+| [leads.md](leads.md) | the list of leads, each with its failure criterion |
+
+## Historical planning pages (kept as the record; each carries a status banner)
+[concept.md](concept.md), [research-strategy.md](research-strategy.md), [plan.md](plan.md), [next-steps.md](next-steps.md), [directions.md](directions.md), [roadmap.md](roadmap.md), [verdicts.md](verdicts.md).
+
+## Iterations
+[iterations/](iterations/) holds one plan and one report for most iterations (iterations 25, 29, 39, 42-44, 50, 57, 63, 69, 73, 77, 86, 89, 90 have a report or none, no separate plan; see [timeline.md](timeline.md)). Every search is a row in [../experiments/probes.md](../experiments/probes.md); scripts and saved outputs are under [../experiments/](../experiments/README.md).
+
+## Data and code
+[../data/README.md](../data/README.md) lists every data source with provenance; `src/seed/` is the Python package; `tests/` the checks; `scripts/audit_docs.py` checks the documentation (probe ids, plan and report pairs, links, and that every page above is listed here).

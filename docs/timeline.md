@@ -1,0 +1,30 @@
+# Timeline: what was done, in which order, and what came of it
+
+Written in iteration 108 (2026-12-07) from the iteration plans, reports, changelog and the negatives table. The whole record spans 107 iterations between 2026-12-06 15:58 and 2026-12-07 00:25 (about 8.5 hours of wall clock; the iterations are small). Numbers for each iteration are in [`iterations/`](iterations/), the searches in [`../experiments/probes.md`](../experiments/probes.md), what failed in [`negatives.md`](negatives.md).
+
+| phase | iterations | question | what came of it |
+|---|---|---|---|
+| 1. Controls and numerology | 1-14 | Can the instruments recover known things (integers, Koide, atomic filling), and is there a short formula for the CODATA ratios? | Filling operators work when the level order is given; numerology on ratios negative up to 4 leaves; the near-integer null criterion had a flaw (found in iteration 11, corrected). Koide's relation is the one survivor, with no theory. |
+| 2. Description length and censuses | 15-29 | Is description length a better ranking? What numbers are left in laws? Does the analogy engine mean anything? | MDL ranking helps short laws only; leftover numbers are 1, small fractions, or pi from geometry; the count of cross-domain forms is the same after shuffling domain labels (a null that removed the apparent result). |
+| 3. Moseley thread | 30-41 | Does a relativistic term fix the exponent of Moseley's law? | Improves extrapolation 3 to 20 times but misses its registered accuracy; thread closed until a primary table exists. Several registered gates failed here. |
+| 4. Critical review, independent corpus | 42-46 | Is the project asking the right question? | The review said the project studied strings of solved formulas with too many directions. The 100 Feynman equations as an independent corpus **withdrew F001** (unit-fixed share 26%, below its vocabulary null). |
+| 5. Shared sub-structure | 47-57 | Do independent formulas share pieces beyond chance? | F005: a dictionary of 11 pieces saves 9.3%; narrowed in 53 (no transfer by name to other books), partly restored in 55 (shape-level pieces transfer). Units pay for little in bits (56). |
+| 6. Limits between theories | 58-63 | Can limits among formulas be found mechanically? | F006: recall 20 of 21 planted; 3 relations in 120 independent formulas against 0 in the null; sparse. |
+| 7. Symmetries and pi | 64-86 | Do symmetries and geometry explain the leftover structure? | F007 (exchange, scaling beyond units, weak but above strong nulls); Noether finders work on hand-written Lagrangians; F008 (pi is sphere, cycle or normalisation). Several registered gates failed (75, 76, 78) and one design flaw was recorded (78). |
+| 8. External data | 87-102 | Do F005 to F008 survive on sources I did not write? | A parser bug (erratum, iteration 91) reversed the first external result; on 66 Wikipedia equations F006 and F007 were **not confirmed**; the Lagrangian parser admitted 3 of 19 formulas. The authors' own units file was found in iteration 98 and F007 and F008 held with it (99); F001's withdrawal held (101). No second independent unit-annotated set exists in the places searched (97, 102). |
+| 9. Constants and compute | 103-107 | Do constants follow from one another, and does the shape of pi encode space? | Constants map with closure (103), running of alpha and the failed unification in the Standard Model (104), pi as a fingerprint of three dimensions (105), 28 independent inputs (106), a CUDA meter that extends the F003 negative to 5 and 6 leaves (107). |
+| 10. Retrospective | 108-111 | What in the history made results better? | See [`lessons.md`](lessons.md) when iteration 111 is done. |
+
+## Turning points
+
+- **Iteration 11:** the near-integer null criterion was wrong for every target above 20 (relative 5% rather than absolute). First recorded correction by a control.
+- **Iteration 24:** the shuffled-domain null erased the headline of the analogy engine.
+- **Iteration 44 and 46:** the vocabulary null, then the independent corpus, withdrew the 61% unit-fixed share (F001).
+- **Iteration 53:** the 20 bonus formulas showed that the shared pieces do not transfer by name.
+- **Iteration 91:** a parser bug (`E` and `I` read as constants) produced a favourable external result that was retracted after the fix.
+- **Iteration 98:** the owner said he did not know where the units file was; the search found it, and the dimension objection to F007 and F008 was answered.
+- **Iteration 107:** compute (a GPU) changed what a negative result covers, without changing the physics.
+
+## Counts (as of iteration 108)
+
+142 probe rows; 8 findings (F001 withdrawn, F002 uninformative, F003 to F008); 101 tests; 28 items in [`summary.md`](summary.md); tags v0.1 to v0.17.

@@ -1,7 +1,10 @@
 # Changelog
 
-## v0.17 (2026-12-07, iterations 103-107)
-- Constants map, PDG 2024 values, running of alpha and unification test, pi in n dimensions, count of independent inputs (iterations 103-106); CUDA numerology meter and F003 extended to 6 leaves (iteration 107). `meter.make_nulls` factored out of `calibrate`.
+## v0.17 (2026-12-07, iteration 107)
+- CUDA numerology meter and F003 extended to 6 leaves (iteration 107). `meter.make_nulls` factored out of `calibrate`.
+
+## v0.16 (2026-12-07, iterations 101-106)
+- F001 check with the authors' units (101); one more source search (102); constants map, PDG 2024 values, running of alpha, unification test, pi in n dimensions, count of independent inputs (103-106); README rewritten around the findings.
 
 ## v0.15 (2026-12-06, iterations 97-100)
 - `data/feynman-units/` (the authors' units.csv, third-party copy), iterations 98-99: my dimensions agree in 96%, F007 and F008 hold with the authors' units; summary item 24.
