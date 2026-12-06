@@ -1,0 +1,18 @@
+120 formulas; no hit in 4000 draws: 4 (3%); p <= 0.25 (>= 2 bits): 68%
+bits explained by units per formula (lower bound 12 for zero hits): median 4.0, quartiles 0.0 / 6.8, total >= 504
+raw cost of choosing the distinct variables: 3197 bits (pool 115 pairs); units explain at least 15.8% of it
+prediction (at least 90% of formulas explain >= 2 bits): False
+per number of distinct variables (median bits, lower bound):
+  1: 1 formulas, median 2.6
+  2: 15 formulas, median 0.0
+  3: 37 formulas, median 2.5
+  4: 33 formulas, median 4.0
+  5: 19 formulas, median 6.2
+  6: 10 formulas, median 10.6
+  7: 3 formulas, median 6.6
+  8: 1 formulas, median 8.4
+  9: 1 formulas, median 12.0
+
+real	0m46.991s
+user	0m0.000s
+sys	0m0.015s

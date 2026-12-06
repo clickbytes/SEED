@@ -1,0 +1,5 @@
+# Iteration 56 plan (2026-12-06): what units pay for, in bits, formula by formula
+
+Layer 1 expressed in the project's single currency. For each of the 120 formulas, keep the tree shape and the numbers, and redraw the variables: each distinct variable of the formula is replaced by a distinct draw from the corpus pool of (name, dimension) pairs, in proportion to use (as in the vocabulary nulls). The fraction p of draws under which the formula is dimensionally homogeneous (summands equal, function arguments dimensionless, no dimensional exponents) is estimated from 4,000 draws. **Bits explained by units for that formula = -log2(p)**; with zero hits the value is reported as ">= 12" (log2 4,000).
+
+Pre-registered prediction: for at least 90% of the 120 formulas, p <= 0.25 (at least 2 bits). Report the distribution (median, quartiles), the share of formulas with no hit in 4,000 draws, the total bits, and their relation to the raw cost of choosing the variables (leaves x log2 of the pool size) and to the 874 bits saved by the typed dictionary (iteration 51) on the 100.
