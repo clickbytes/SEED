@@ -1,0 +1,19 @@
+(a: all non-leaf subtrees) nodes 477, distinct 307, compression 0.356; null mean 0.135 sd 0.008, 95% [0.122, 0.149]; above 97.5th: True; z = +28.3
+(b: constants-only subtrees excluded) nodes 395, distinct 291, compression 0.263; null mean 0.090 sd 0.009, 95% [0.074, 0.111]; above 97.5th: True; z = +19.6
+top repeated subexpressions in (b):
+  x12: 1/T
+  x7: v**2
+  x6: 1/sqrt(1 - v**2/c**2)
+  x6: 1 - v**2/c**2
+  x6: -v**2/c**2
+  x6: 1/d
+  x6: cos(theta)
+  x5: 1/m
+  x4: r**(-2)
+  x4: sin(theta)
+  x4: omega**2
+  x4: Ef**2
+
+popularity-preserving null (names drawn in proportion to the number of laws using them):
+(a) real 0.356; null mean 0.182 sd 0.009, 95% [0.164, 0.201]; above 97.5th: True; z = +18.4
+(b) real 0.263; null mean 0.115 sd 0.011, 95% [0.096, 0.136]; above 97.5th: True; z = +13.6
