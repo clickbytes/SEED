@@ -1,6 +1,6 @@
 # F001: units fix most physics laws, far fewer outside physics
 
-**Status:** finding (2026-12-06). Sources: probe 014, iteration 1, iteration 43 (`experiments/2026-12-06-iter43/output-iter43.txt`).
+**Status:** finding, **narrowed on 2026-12-06 (iteration 44)**: the share is a property of the vocabulary of physical quantities, not of the laws (see "Narrowing" below). Sources: probe 014, iteration 1, iteration 43 (`experiments/2026-12-06-iter43/output-iter43.txt`).
 
 ## Statement
 
@@ -17,6 +17,10 @@ In the 166-equation physics corpus, 102 laws (61%) have exactly one dimensionles
 ## Mechanism
 
 Both corpora use the same number of quantities per law (mean 3.75 against 3.81), but outside physics the quantities share dimensions more often (mean dimension rank 2.26 against 1.61; biology 0.67): concentrations, counts, populations and money are dimensionless or share one unit, so units constrain less. The gap is a property of how many independent dimensions a field's quantities carry.
+
+## Narrowing (iteration 44, probes 089-090)
+
+Random sets of symbols drawn from the physics corpus's own vocabulary, with the same sizes as the laws, have exactly one dimensionless group 60.2% of the time (among sets that admit any group); real laws 61.4%. So laws are not more unit-fixed than arbitrary consistent combinations of physical quantities. What stands: (a) the difference between fields is a difference between their vocabularies of quantities; (b) outside physics real laws are less unit-fixed than their vocabulary gives (19% against 40%); (c) dimensional constants are not the cause (share unchanged with constants set to 1). The headline "units fix most physics laws" remains true as a description and carries no information about laws beyond the vocabulary.
 
 ## Caveats
 

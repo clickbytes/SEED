@@ -1,0 +1,18 @@
+physics: vocabulary 151 symbols, 166 laws
+   real   k=0  0.0%  k=1 61.4%  k=2 31.3%  k>=3  7.2%
+   random k=0 25.2%  k=1 45.0%  k=2 23.1%  k>=3  6.7%   (same sizes, symbols drawn from the field's own vocabulary)
+   k=1 share among sets with k>=1: real 61.4%, random 60.2%
+physics: dimensional constants in use: {'c': 39, 'G': 25, 'epsilon_0': 13, 'hbar': 12, 'k_B': 12, 'm_e': 9, 'e': 8, 'h': 6}
+   fixed laws 102; containing a dimensional constant 49 (48%); all laws containing one 88/166
+   natural-unit recount (each law's constants set to 1): k=0  0.0%  k=1 61.4%  k=2 30.7%  k>=3  7.2%  empty 1
+   laws with no dimensional constant: 78; fixed among them 53 (68%)
+
+other sciences: vocabulary 87 symbols, 31 laws
+   real   k=0  0.0%  k=1 19.4%  k=2 51.6%  k>=3 29.0%
+   random k=0 13.4%  k=1 35.0%  k=2 35.2%  k>=3 16.5%   (same sizes, symbols drawn from the field's own vocabulary)
+   k=1 share among sets with k>=1: real 19.4%, random 40.4%
+other sciences: dimensional constants in use: {}
+   fixed laws 6; containing a dimensional constant 0 (0%); all laws containing one 0/31
+   natural-unit recount (each law's constants set to 1): k=0  0.0%  k=1 19.4%  k=2 51.6%  k>=3 29.0%  empty 0
+   laws with no dimensional constant: 31; fixed among them 6 (19%)
+
