@@ -135,12 +135,26 @@ def calibrate(
     n_null: int = 4000,
     seed: int = 20261206,
     spread: float = 0.2,
+    match_integer: bool = False,
 ) -> Calibration:
-    """Best formula per size, and how often chance does as well."""
+    """Best formula per size, and how often chance does as well.
+
+    ``match_integer``: if the target lies within 5% of an integer, each null
+    target is built at the same relative distance from a random nearby
+    integer, so near-integer targets are compared with near-integer junk
+    (iteration 9 found the plain null optimistic for them).
+    """
     rng = random.Random(seed)
     cal = Calibration(target, rel_uncertainty)
     lo, hi = target * math.exp(-WINDOW), target * math.exp(WINDOW)
     nulls = [target * math.exp(rng.uniform(-spread, spread)) for _ in range(n_null)]
+    nearest = round(target)
+    if match_integer and nearest >= 1 and abs(target - nearest) / target < 0.05:
+        offset = target / nearest - 1.0
+        nulls = []
+        for _ in range(n_null):
+            k = max(1, round(nearest * math.exp(rng.uniform(-spread, spread))))
+            nulls.append(k * (1.0 + offset))
     pool: list[tuple[float, str]] = []
     null_p: list[list[float]] = []
     max_leaves = max(levels)

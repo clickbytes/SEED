@@ -59,6 +59,8 @@ search space, null, evidence budget, tries, best result, verdict.
 | 048 | meter | explore | recall curve of the numerology meter | 20 planted 3-leaf values x 5 measurement errors; 40 random targets | 1,000 nulls per target | n/a | 300 calibrations | detection 0/5/25/70/100% at u = 1e-2..1e-6; false alarms 5% | meter blind above ~1e-5 |
 | 049 | H1 | explore | exponent shares, each distinct vector once | 37 vectors | iter-4 matched null | n/a | 1 | +-1 51%, integer/half-integer 95% | excess shrinks, residue ~10 points |
 | 050 | H3 | explore | numerology meter on 28 dimensionless CODATA 2022 ratios | 4 leaves, 194,650 values near targets | calibrated nulls, 1,000 each | uniform +-20% in log | 28 | 4 of 22 precise targets have corrected p < 0.05 (expected ~1); all four are 10 to 1e6 sigma off; no match within uncertainty | negative; predicted <= 5% hits violated (18%); near-integer defect of the null recorded |
+| 051 | H3 | confirm | meter v2 (near-integer matched null, sigma rule) on 22 precise CODATA ratios | 4 leaves, 171,532 values near targets | 1,000 nulls, integer-matched | matched | 22 | near-integer hits vanish (p 0.004 -> 1.0); two nominal hits (0.031, 0.021) both 1e1+ sigma off; none within 3 sigma | prediction confirmed; negative |
+| 052 | H3 | explore | pairwise products/quotients/squares of six precise constants | same | same | matched | 28 | 0 with p < 0.05, 0 within 3 sigma | negative |
 
 Sources: `experiments/2026-12-06-baseline/` and
 `experiments/2026-12-06-directions/` (numbers are copied from the output files

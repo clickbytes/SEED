@@ -1,0 +1,66 @@
+10W1 precise ratios (<= 1e-6): 22 targets; levels {1: 11, 2: 246, 3: 9809, 4: 171532}
+
+target                                                value  rel.unc  p plain   p v2  closest formula (sigma)
+deuteron-proton mass ratio                         1.999008  4.2e-12    0.004  1.000  (2-(3/(pi^7))) (9e+04)
+deuteron-electron mass ratio                    3670.482968  1.7e-11    0.315  0.410  (8*(7+(7^pi))) (3e+05)
+electron-proton mass ratio                      1836.152673  1.7e-11    0.038  0.031  (6*(pi^5)) (1e+06)
+alpha particle-proton mass ratio                   3.972600  1.8e-11    0.106  1.000  (4-(1/(pi^pi))) (4e+05)
+helion-proton mass ratio                           2.993153  2.3e-11    0.091  0.952  (7-(pi+(e/pi))) (2e+04)
+triton-proton mass ratio                           2.993717  3.3e-11    0.094  0.952  (e+((e/pi)/pi)) (2e+05)
+fine-structure constant                          137.035999  1.5e-10    0.540  0.345  (6+((5/e)^8)) (2e+05)
+proton mag. mom. to nuclear magneton ratio         2.792847  2.9e-10    0.292  0.292  (e+(e/(pi^pi))) (2e+04)
+proton mag. mom. to Bohr magneton ratio          657.448277  3.0e-10    0.623  0.600  (5^((5/pi)^3)) (4e+04)
+neutron-electron mass ratio                     1838.683662  4.0e-10    0.265  0.311  (e+(6*(pi^5))) (2e+05)
+electron to shielded helion mag. mom. ratio      864.058240  8.1e-10    0.165  0.338  (6+((2*6)^e)) (6e+03)
+triton mag. mom. to Bohr magneton ratio          616.373216  2.0e-09    0.186  0.095  (pi^(6-(e/7))) (9e+02)
+triton mag. mom. to nuclear magneton ratio         2.978962  2.0e-09    0.027  0.952  ((2+pi)^(2/3)) (9e+01)
+deuteron mag. mom. to Bohr magneton ratio       2141.440167  2.6e-09    0.412  0.426  ((9*(2+pi))^2) (2e+04)
+deuteron-proton mag. mom. ratio                    3.257199  2.6e-09    0.377  0.377  (5/(e^(3/7))) (5e+02)
+shielded proton mag. mom. to nuclear magneton      2.792776  3.9e-09    0.079  0.079  ((6+(5/pi))/e) (6e+01)
+shielded proton mag. mom. to Bohr magneton ra    657.465155  4.1e-09    0.845  0.814  (5^((5/pi)^3)) (9e+03)
+muon-proton mass ratio                             8.880243  2.2e-08    0.403  0.589  (((7*8)-e)/6) (2e+02)
+muon-neutron mass ratio                            8.892484  2.2e-08    0.368  0.391  ((8+(pi^pi))/5) (3e+02)
+muon-electron mass ratio                         206.768283  2.2e-08    0.845  0.680  (6*((pi^pi)-2)) (1e+03)
+electron-muon mag. mom. ratio                    206.766988  2.2e-08    0.850  0.680  (6*((pi^pi)-2)) (1e+03)
+neutron-electron mag. mom. ratio                 960.920479  2.3e-07    0.021  0.021  (2+((8/3)^7)) (1e+01)
+
+10W1 precise ratios (<= 1e-6): corrected p < 0.05 (v2): 2/22; formulas within 3 sigma: 0
+
+base: {'1/alpha': (137.035999, '1.5e-10'), 'm_p/m_e': (1836.152673, '1.7e-11'), 'm_mu/m_e': (206.768283, '2.2e-08'), 'mu_p/mu_N': (2.792847, '2.9e-10'), 'mu_n/mu_N': (1.913043, '2.4e-07'), 'm_n/m_p': (1.001378, '4.0e-10')}
+10W3 pairwise relations: 28 targets; levels {1: 11, 2: 246, 3: 9809, 4: 241879}
+
+target                                                value  rel.unc  p plain   p v2  closest formula (sigma)
+1/alpha / m_p/m_e                                 13.399053  1.5e-10    0.797  0.252  ((pi-(e/5))^e) (5e+04)
+1/alpha / m_mu/m_e                                 1.508861  2.2e-08    0.692  0.692  (8/(5+(e/9))) (2e+02)
+1/alpha * mu_p/mu_N                              382.720626  3.3e-10    0.779  0.741  (6+((4^5)/e)) (1e+05)
+1/alpha / mu_p/mu_N                               49.066770  3.3e-10    0.146  0.213  (3+(7*(2^e))) (4e+04)
+1/alpha * mu_n/mu_N                              262.155726  2.4e-07    0.839  0.916  ((4/(5/8))^3) (2e+02)
+1/alpha / mu_n/mu_N                               71.632481  2.4e-07    0.382  0.540  ((8*9)-(1/e)) (2e+01)
+1/alpha * m_n/m_p                                137.224892  4.3e-10    0.895  0.922  (8*((1+pi)^2)) (4e+04)
+1/alpha / m_n/m_p                                136.847366  4.3e-10    0.343  0.510  (2+((8/3)^5)) (6e+03)
+m_p/m_e / m_mu/m_e                                 8.880243  2.2e-08    0.403  0.589  (((7*8)-e)/6) (2e+02)
+m_p/m_e / mu_p/mu_N                              657.448277  2.9e-10    0.623  0.600  (5^((5/pi)^3)) (4e+04)
+m_p/m_e * mu_n/mu_N                             3512.638578  2.4e-07    0.174  0.178  ((5^(9-e))/7) (1e+01)
+m_p/m_e / mu_n/mu_N                              959.807440  2.4e-07    0.081  0.097  (((pi^7)-5)/pi) (4e+01)
+m_p/m_e * m_n/m_p                               1838.683662  4.0e-10    0.265  0.311  (e+(6*(pi^5))) (2e+05)
+m_p/m_e / m_n/m_p                               1833.625169  4.0e-10    0.349  0.180  ((4^(3+pi))/e) (1e+04)
+m_mu/m_e * mu_p/mu_N                             577.472249  2.2e-08    0.950  0.978  ((6*(pi^4))-7) (1e+03)
+m_mu/m_e / mu_p/mu_N                              74.034939  2.2e-08    0.829  0.782  ((3+(7^e))/e) (6e+02)
+m_mu/m_e * mu_n/mu_N                             395.556566  2.4e-07    0.032  0.075  (3+(9^e)) (2e+01)
+m_mu/m_e / mu_n/mu_N                             108.083461  2.4e-07    0.872  0.978  (2+(7*(e^e))) (1e+02)
+m_mu/m_e * m_n/m_p                               207.053296  2.2e-08    0.471  0.712  (9*((pi^3)-8)) (7e+02)
+m_mu/m_e / m_n/m_p                               206.483662  2.2e-08    0.763  0.467  (8*(6+(3^e))) (4e+03)
+mu_p/mu_N * mu_n/mu_N                              5.342836  2.4e-07    0.652  0.652  ((2*(pi/e))^2) (1e+01)
+mu_p/mu_N / mu_n/mu_N                              1.459898  2.4e-07    0.549  0.549  ((7/e)^(2/5)) (1e+01)
+mu_p/mu_N * m_n/m_p                                2.796697  5.0e-10    0.856  0.856  (e+((pi/8)/5)) (9e+04)
+mu_p/mu_N / m_n/m_p                                2.789003  5.0e-10    0.831  0.831  (e+(2/(9*pi))) (1e+04)
+mu_n/mu_N * m_n/m_p                                1.915680  2.4e-07    0.651  1.000  ((3+(6/e))/e) (7e+01)
+mu_n/mu_N / m_n/m_p                                1.910409  2.4e-07    0.103  1.000  (2^(2/(pi-1))) (8e+00)
+(mu_p/mu_N)^2                                      7.799996  5.9e-10    0.003  0.672  (6+(9/5)) (8e+02)
+(mu_n/mu_N)^2                                      3.659733  4.7e-07    0.161  0.161  (pi/(4-pi)) (3e+01)
+
+10W3 pairwise relations: corrected p < 0.05 (v2): 0/28; formulas within 3 sigma: 0
+
+real	0m5.116s
+user	0m0.000s
+sys	0m0.031s
