@@ -1,0 +1,42 @@
+
+==============================================================================
+7T1 - Slater-rule magnitudes of the first ionisation energy, Z = 1..54 -- as registered
+==============================================================================
+Spearman rank correlation: 0.688; median relative error 308%; worst 1216% at Z = 29
+sign-of-change accuracy on 53 transitions: Slater 83%, iter-6 filling rule 83%
+7T1 FAIL
+
+==============================================================================
+7T1 - Slater-rule magnitudes of the first ionisation energy, Z = 1..54 -- AMENDED: outermost = highest n, then highest l (the registered rule picked 3d over 4s for Cu)
+==============================================================================
+Spearman rank correlation: 0.851; median relative error 99%; worst 440% at Z = 10
+sign-of-change accuracy on 53 transitions: Slater 79%, iter-6 filling rule 83%
+7T1 FAIL
+
+==============================================================================
+7T2 - pooled sign test, IE_k for k = 1..6
+==============================================================================
+268 transitions; actual drops 70, predicted 85; accuracy 79%
+baseline mean 59%, 95th percentile 63%
+7T2 FAIL
+  k = 1: 53 transitions, accuracy 83%
+  k = 2: 52 transitions, accuracy 79%
+  k = 3: 51 transitions, accuracy 78%
+  k = 4: 41 transitions, accuracy 78%
+  k = 5: 37 transitions, accuracy 76%
+  k = 6: 34 transitions, accuracy 76%
+
+==============================================================================
+7T3 - configurations where Madelung order differs from experiment, Z <= 54
+==============================================================================
+El    Z  Madelung  real        half/full-shell reached by the move
+Cr   24  3d4 4s2   3d5 4s1     d5 (half-filled)
+Cu   29  3d9 4s2   3d10 4s1    d10 (filled)
+Nb   41  4d3 5s2   4d4 5s1     d4 (neither)
+Mo   42  4d4 5s2   4d5 5s1     d5 (half-filled)
+Ru   44  4d6 5s2   4d7 5s1     d7 (neither)
+Rh   45  4d7 5s2   4d8 5s1     d8 (neither)
+Pd   46  4d8 5s2   4d10 5s0    d10 (filled)
+Ag   47  4d9 5s2   4d10 5s1    d10 (filled)
+8 exceptions; the move s -> d reaches a half-filled or filled d in 4 (Cr, Mo, Cu, Ag, Pd = 5 incl. Pd);
+it reaches neither in Nb, Ru, Rh. A stabilisation rule explains 5 of 8; the other 3 need a different cause.
