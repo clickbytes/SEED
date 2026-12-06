@@ -1,0 +1,21 @@
+formulas 100; template classes 75
+after dropping subsumed formulas: 74
+all 100: 100 formulas, 1257 tokens; 11 entries, saved 826 bits (9.3%); null mean 4, 95% [1, 18]; above 97.5th: True; z = +123.6
+     x6, size 12: 1/sqrt(1 - v**2/c**2)
+     x3, size 18: 1/(exp(h*omega/(2*pi*T*kb)) - 1)
+     x2, size 12: 1/sqrt(1 - u**2/c**2)
+     x2, size 10: 1/(1 - v/c)
+(A) template representatives: 75 formulas, 1005 tokens; 10 entries, saved 472 bits (6.8%); null mean 7, 95% [5, 13]; above 97.5th: True; z = +269.0
+     x3, size 18: 1/(exp(h*omega/(2*pi*T*kb)) - 1)
+     x2, size 12: 1/sqrt(1 - v**2/c**2)
+     x2, size 12: 1/sqrt(1 - u**2/c**2)
+     x2, size 9: B*mom/(T*kb)
+(B) A without subsumed formulas: 74 formulas, 987 tokens; 10 entries, saved 355 bits (5.2%); null mean 8, 95% [6, 16]; above 97.5th: True; z = +104.6
+     x2, size 18: 1/(exp(h*omega/(2*pi*T*kb)) - 1)
+     x2, size 12: 1/sqrt(1 - v**2/c**2)
+     x2, size 12: 1/sqrt(1 - u**2/c**2)
+     x2, size 9: B*mom/(T*kb)
+
+real	0m8.879s
+user	0m0.000s
+sys	0m0.015s
