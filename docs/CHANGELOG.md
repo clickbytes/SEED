@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.11 (2026-12-06, iterations 78-86)
+- F008; `docs/leads.md`; experiments for iterations 78-85; summary item 20.
+
 ## v0.10 (2026-12-06, iterations 74-77)
 - F007 replication on the own corpus; cross-corpus limit patterns (negative); summary item 19.
 
