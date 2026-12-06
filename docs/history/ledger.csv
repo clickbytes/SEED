@@ -1,0 +1,109 @@
+iter,title,commit_time,outcome,trigger,catcher,claim_survives,gate,null,independent,planted,post_hoc,erratum
+1,"Iteration 1: positive controls, split, audit, integers",2026-12-06T17:03,gate_failed,plan,,,True,True,True,True,True,True
+2,"Iteration 2 plan (2026-12-06): fix the instrument, then spin and exponents",2026-12-06T16:26,confirmed,failure,,narrowed,True,True,True,True,False,True
+3,"Iteration 3 plan (2026-12-06): remove the leaks, test configurations, molecules",2026-12-06T16:28,corrected,failure,rereading_output,,True,True,True,False,False,False
+4,Iteration 4 plan (2026-12-06): where does the level order come from?,2026-12-06T16:30,gate_failed,plan,,,True,True,True,False,False,False
+5,"Iteration 5 plan (2026-12-06): a prediction nobody tuned, and the 28",2026-12-06T16:34,confirmed,plan,,narrowed,True,False,True,True,True,False
+6,"Iteration 6 plan (2026-12-06): frozen rule on new atoms, and a second observable",2026-12-06T16:35,gate_failed,plan,,,True,False,True,True,False,True
+7,"Iteration 7 plan (2026-12-06): magnitudes, pooled signs, documentation pass",2026-12-06T16:36,gate_failed,plan,,,True,True,True,True,True,False
+8,"Iteration 8 plan (2026-12-06): rows 55-86, and a recall curve for the meter",2026-12-06T16:38,gate_failed,plan,,,True,True,True,True,False,True
+9,Iteration 9 plan (2026-12-06): the meter on every dimensionless CODATA ratio,2026-12-06T16:39,negative,plan,,,True,True,True,True,False,False
+10,Iteration 10 plan (2026-12-06): meter v2 and relations between constants,2026-12-06T16:44,negative,plan,,,True,True,True,True,False,True
+11,"Iteration 11 plan (2026-12-06): 4-leaf recall, and Koide with sigmas",2026-12-06T16:44,corrected,failure,null_or_control,,True,True,True,True,False,True
+12,"Iteration 12 plan (2026-12-06): look-elsewhere for Koide, fraction-matched null",2026-12-06T16:45,negative,plan,,,True,True,False,True,False,False
+13,"Iteration 13 plan (2026-12-06): Koide relation for quark triples, with the power of the test stated",2026-12-06T16:47,negative,plan,,,True,False,True,False,False,True
+14,Iteration 14 plan (2026-12-06): two historical laws as positive controls on real data,2026-12-06T16:48,confirmed,plan,,narrowed,True,True,True,True,False,True
+15,Iteration 15 plan (2026-12-06): description length instead of maximum error; one command for every experiment,2026-12-06T16:50,infrastructure,plan,,,True,False,False,False,False,True
+16,Iteration 16 plan (2026-12-06): a free shift for approximate laws; do the scripts still run?,2026-12-06T17:01,gate_failed,plan,,,True,False,False,True,False,True
+17,Iteration 17 plan (2026-12-06): does description length improve recall of planted laws?,2026-12-06T17:03,confirmed,plan,,narrowed,True,True,False,True,False,False
+18,Iteration 18 plan (2026-12-06): the MDL ranking against long laws; its false-alarm rate,2026-12-06T17:04,corrected,plan,null_or_control,,True,True,False,True,False,False
+19,Iteration 19 plan (2026-12-06): a census of the pure numbers in physical laws,2026-12-06T17:05,confirmed,plan,,narrowed,True,True,False,False,False,False
+20,Iteration 20 plan (2026-12-06): where do the pi's come from?,2026-12-06T17:06,confirmed,plan,,yes,True,False,False,False,False,False
+21,Iteration 21 plan (2026-12-06): audit of the iteration-16 claim that s and p are degenerate,2026-12-06T17:14,corrected,failure,rereading_output,,True,False,False,True,False,True
+22,Iteration 22 plan (2026-12-06): robustness of the free-shift results,2026-12-06T17:08,confirmed,plan,,narrowed,True,False,True,True,False,False
+23,Iteration 23 plan (2026-12-06): the frozen ionisation-sign rule on the actinide row,2026-12-06T17:09,gate_failed,plan,,,True,False,True,False,False,False
+24,Iteration 24 plan (2026-12-06): a shuffled-domain null for the analogy result,2026-12-06T17:10,corrected,plan,null_or_control,,True,True,False,False,False,False
+25,Iteration 25 report (2026-12-06),2026-12-06T17:10,infrastructure,failure,,,True,True,False,False,False,False
+26,Iteration 26 plan (2026-12-06): which analogy classes are domain-concentrated beyond chance?,2026-12-06T17:11,confirmed,plan,,yes,True,True,False,False,False,False
+27,Iteration 27 plan (2026-12-06): domain-balanced corpus,2026-12-06T17:12,confirmed,plan,,yes,True,True,False,False,False,False
+28,"Iteration 28 plan (2026-12-06): the same controls on the chemistry, biology and economics corpus",2026-12-06T17:12,descriptive,plan,,,True,True,False,False,False,False
+29,Iteration 29 report (2026-12-06),2026-12-06T17:13,infrastructure,plan,,,False,False,False,False,False,False
+30,Iteration 30 plan (2026-12-06): Moseley profile with sourced K-alpha energies,2026-12-06T17:14,confirmed,failure,,narrowed,True,False,False,True,False,False
+31,Iteration 31 plan (2026-12-06): does the Moseley exponent drift with Z?,2026-12-06T17:15,gate_failed,plan,,,True,False,False,False,False,False
+32,Iteration 32 plan (2026-12-06): does a relativistic term restore p = 2?,2026-12-06T17:15,gate_failed,plan,,,True,False,False,False,False,False
+33,Iteration 33 plan (2026-12-06): refine the b grid of iteration 32,2026-12-06T17:16,gate_failed,plan,,,True,False,True,False,False,False
+34,Iteration 34 plan (2026-12-06): does the relativistic coefficient transfer to K-beta1?,2026-12-06T17:17,confirmed,plan,,narrowed,True,False,True,False,False,False
+35,Iteration 35 plan (2026-12-06): does the relativistic coefficient transfer to L-alpha1?,2026-12-06T17:18,gate_failed,plan,,,True,False,False,False,False,False
+36,Iteration 36 plan (2026-12-06): L-beta1 against L-alpha1,2026-12-06T17:18,gate_failed,plan,,,True,False,False,False,False,False
+37,Iteration 37 plan (2026-12-06): how well is b determined? Subsample control for iteration 34,2026-12-06T17:19,confirmed,plan,,narrowed,True,False,False,False,False,False
+38,Iteration 38 plan (2026-12-06): K-alpha2 as a third K line,2026-12-06T17:20,confirmed,plan,,narrowed,True,False,True,False,False,False
+39,,2026-12-06T17:20,none,plan,,,False,False,False,False,False,False
+40,Iteration 40 plan (2026-12-06): out-of-sample test of the K-line relativistic model,2026-12-06T17:21,gate_failed,plan,,,True,False,True,False,False,False
+41,Iteration 41 plan (2026-12-06): reverse extrapolation of the K-line model,2026-12-06T17:22,gate_failed,plan,,,True,False,True,False,False,False
+42,Iteration 42 report (2026-12-06),2026-12-06T17:22,infrastructure,plan,,,False,False,False,False,False,False
+43,Iteration 43 report (2026-12-06): which result is strongest? A findings folder,2026-12-06T18:44,infrastructure,plan,,,True,False,True,False,False,False
+44,Iteration 44 report (2026-12-06): critical review; F001 narrowed by a vocabulary null,2026-12-06T19:21,corrected,owner,null_or_control,,True,True,True,False,False,False
+45,Iteration 45 plan (2026-12-06): an independent corpus,2026-12-06T19:50,confirmed,review,,yes,True,True,True,False,False,True
+46,Iteration 46 plan (2026-12-06): layer 1 (units) on the independent corpus,2026-12-06T19:51,corrected,plan,independent_data,,True,True,True,False,False,False
+47,"Iteration 47 plan (2026-12-06): shared sub-structure as description length, on the independent corpus",2026-12-06T19:52,confirmed,plan,,narrowed,True,True,True,False,False,False
+48,"Iteration 48 plan (2026-12-06): a dictionary of shared pieces, in bits",2026-12-06T19:54,confirmed,plan,,narrowed,True,True,True,False,False,False
+49,Iteration 49 plan (2026-12-06): is the sharing only duplication? Independent templates,2026-12-06T19:55,confirmed,plan,,narrowed,True,True,True,False,False,False
+50,Iteration 50 report (2026-12-06): consolidation,2026-12-06T19:56,infrastructure,plan,,,True,True,True,False,False,False
+51,Iteration 51 plan (2026-12-06): a dimension-typed dictionary,2026-12-06T19:57,negative,plan,,,True,True,True,False,False,True
+52,Iteration 52 plan (2026-12-06): the same pipeline on a second corpus,2026-12-06T19:58,gate_failed,plan,,,True,True,True,False,False,False
+53,Iteration 53 plan (2026-12-06): the 20 bonus equations as held-out data,2026-12-06T20:00,corrected,plan,held_out,,True,True,True,False,False,True
+54,Iteration 54 plan (2026-12-06): form-level pieces,2026-12-06T20:01,confirmed,plan,,narrowed,True,True,True,False,False,False
+55,Iteration 55 plan (2026-12-06): transfer of the Feynman shape-level pieces to the repository's own corpus,2026-12-06T20:02,confirmed,plan,,yes,True,True,True,False,False,False
+56,"Iteration 56 plan (2026-12-06): what units pay for, in bits, formula by formula",2026-12-06T20:04,descriptive,plan,,,True,True,True,False,False,False
+57,Iteration 57 report (2026-12-06),2026-12-06T20:04,infrastructure,plan,,,True,True,False,False,False,True
+58,Iteration 58 plan (2026-12-06): limits between theories,2026-12-06T20:06,gate_failed,plan,,,True,False,True,False,True,False
+59,Iteration 59 plan (2026-12-06): limit-parent links in a corpus that holds families of laws,2026-12-06T20:07,gate_failed,plan,,,True,False,True,True,True,True
+60,"Iteration 60 plan (2026-12-06): a family corpus, and recall of the limit finder against it",2026-12-06T20:09,confirmed,plan,,yes,True,True,True,True,False,True
+61,"Iteration 61 plan (2026-12-06): parent-child links among the Feynman formulas, all variables, against a relabe",2026-12-06T20:11,confirmed,plan,,yes,True,True,True,True,False,False
+62,Iteration 62 plan (2026-12-06): regime parameters and natural scales,2026-12-06T20:13,gate_failed,plan,,,True,True,True,False,True,False
+63,Iteration 63 report (2026-12-06): consolidation,2026-12-06T20:13,infrastructure,plan,,,True,True,True,False,False,False
+64,Iteration 64 plan (2026-12-06): how much of the shared structure is one family?,2026-12-06T20:14,confirmed,owner,,yes,True,True,False,False,False,False
+65,Iteration 65 plan (2026-12-06): documentation audit as code,2026-12-06T20:15,infrastructure,owner,,,False,True,False,False,False,False
+66,Iteration 66 plan (2026-12-06): exchange symmetry of the formulas,2026-12-06T20:26,confirmed,owner,,yes,True,True,True,False,False,False
+67,Iteration 67 plan (2026-12-06): dose-response of the exchange-symmetry null,2026-12-06T20:27,confirmed,owner,,yes,True,True,False,False,False,False
+68,Iteration 68 plan (2026-12-06): scaling symmetry in one variable,2026-12-06T20:29,confirmed,owner,,yes,True,True,False,False,False,False
+69,Iteration 69 report (2026-12-06): consolidation,2026-12-06T20:29,infrastructure,owner,,,False,True,True,False,False,False
+70,Iteration 70 plan (2026-12-06): symmetry finder on a hand-written Lagrangian corpus,2026-12-06T20:30,confirmed,owner,,yes,True,False,False,True,False,False
+71,Iteration 71 plan (2026-12-06): rotation generator in Cartesian Lagrangians,2026-12-06T20:30,confirmed,owner,,yes,True,False,False,False,False,False
+72,Iteration 72 plan (2026-12-06): symmetries up to a total derivative,2026-12-06T20:31,confirmed,owner,,yes,True,True,True,False,False,False
+73,Iteration 73 report (2026-12-06): consolidation,2026-12-06T20:31,infrastructure,owner,,,False,True,True,False,False,False
+74,Iteration 74 plan (2026-12-06): F007 repeated on the repository's own corpus,2026-12-06T21:01,confirmed,owner,,yes,True,True,True,False,False,False
+75,Iteration 75 plan (2026-12-06): cross-corpus limit links with a name-invariant match,2026-12-06T21:02,gate_failed,owner,,,True,True,True,False,False,False
+76,Iteration 76 plan (2026-12-06): dimension-typed pattern for cross-corpus limit links,2026-12-06T21:03,gate_failed,failure,,,True,False,False,False,False,False
+77,Iteration 77 report (2026-12-06): consolidation,2026-12-06T21:03,infrastructure,owner,,,False,True,True,False,False,False
+78,Iteration 78 plan (2026-12-06): is the number of conserved momenta in the Lagrangian corpus above a redraw nul,2026-12-06T21:23,gate_failed,owner,,,True,True,True,False,True,True
+79,Iteration 79 plan (2026-12-06): scaling symmetries beyond units,2026-12-06T21:58,confirmed,owner,,yes,True,True,True,False,False,False
+80,Iteration 80 plan (2026-12-06): does the numeric prefactor of pi match the geometry of the length power?,2026-12-06T22:03,confirmed,owner,,yes,True,True,True,False,True,False
+81,"Iteration 81 plan (2026-12-06): census of every pi in both corpora, by rules written first",2026-12-06T22:49,confirmed,owner,,yes,True,True,True,False,True,False
+82,"Iteration 82 plan (2026-12-06): is the sphere's 4 pi hidden in epsilon and G, and the cycle's 2 pi in h?",2026-12-06T22:50,corrected,owner,rereading_output,,True,False,True,False,True,True
+83,"Iteration 83 plan (2026-12-06): lead 10, time-reversal parity as a second grading",2026-12-06T22:57,negative,owner,,,True,False,False,False,False,False
+84,"Iteration 84 plan (2026-12-06): lead 7, which pi vanish with hbar",2026-12-06T22:57,confirmed,owner,,yes,True,True,False,False,False,False
+85,"Iteration 85 plan (2026-12-06): lead 2, how many base dimensions do the formulas need?",2026-12-06T22:58,descriptive,owner,,,True,True,True,False,False,False
+86,Iteration 86 report (2026-12-06): synthesis of the leads graph,2026-12-06T22:59,infrastructure,owner,,,False,True,True,False,False,True
+87,"Iteration 87 plan (2026-12-06): second formula set with line and plane sources (leads 1, 14)",2026-12-06T23:00,confirmed,hook,,yes,True,False,True,False,False,False
+88,"Iteration 88 plan (2026-12-06): node 9, new Lagrangians for the Noether finder, predictions written first",2026-12-06T23:01,confirmed,hook,,yes,True,False,False,True,False,False
+89,"Iteration 89 report (2026-12-06): node 11, the tree of limits",2026-12-06T23:01,descriptive,hook,,,False,False,False,True,False,False
+90,"Iteration 90 report (2026-12-06): consolidation, graph closed",2026-12-06T23:02,infrastructure,hook,,,False,False,True,False,False,False
+91,"Iteration 91 plan (2026-12-06): an external source, Wikipedia's ""List of equations"" pages",2026-12-06T23:08,confirmed,hook,,withdrawn,True,True,True,False,False,True
+92,Iteration 92 plan (2026-12-06): Lagrangians from an external source,2026-12-06T23:06,confirmed,hook,,narrowed,True,False,True,True,False,False
+93,"Iteration 93: consolidation (summary item 22, CHANGELOG v0.13); tag v0.13 after merge.",,infrastructure,hook,,,False,False,False,False,False,False
+94,Iteration 94 plan (2026-12-06): dimensions from the external source itself,2026-12-06T23:08,corrected,hook,rereading_output,,True,True,True,False,False,True
+95,Iteration 95 plan (2026-12-06): a Lagrangian parser with selection rules written first,2026-12-06T23:10,gate_failed,hook,,,True,True,True,False,False,True
+96,"Iteration 96: consolidation (summary item 23, CHANGELOG v0.14); tag v0.14 after merge.",,infrastructure,hook,,,False,False,False,False,False,False
+97,Iteration 97 plan (2026-12-06): look for an external per-equation unit annotation,2026-12-06T23:11,negative,hook,,,False,False,True,False,False,False
+98,Iteration 98 plan (2026-12-06): the authors' own units for the Feynman equations,2026-12-06T23:18,confirmed,owner,,yes,True,True,True,False,False,False
+99,Iteration 99 plan (2026-12-06): dimension-dependent tests with the authors' units,,confirmed,hook,,yes,True,True,True,False,False,True
+100,Iteration 100: changelog entry for v0.15 (documentation only).,2026-12-06T23:18,infrastructure,hook,,,False,False,False,False,False,False
+101,Iteration 101 plan (2026-12-06): F001 and the vocabulary null with the authors' dimensions,2026-12-06T23:20,confirmed,hook,,yes,True,True,True,False,False,False
+102,Iteration 102 plan (2026-12-06): one more search for an independent Lagrangian or unit-annotated equation sour,2026-12-06T23:21,negative,hook,,,True,False,True,False,False,False
+103,"Iteration 103 plan (2026-12-06): map of dependencies among constants, with closure",2026-12-07T00:03,descriptive,owner,,,True,False,True,False,False,False
+104,Iteration 104 plan (2026-12-06): constants that run with energy; do the three forces meet?,2026-12-06T23:58,confirmed,owner,,yes,True,False,True,False,False,False
+105,Iteration 105 plan (2026-12-06): pi in n dimensions; is the pi of formulas a trace of three-dimensional space?,2026-12-07T00:01,confirmed,owner,,yes,True,True,True,False,True,False
+106,"Iteration 106 plan (2026-12-06): how many numbers are independent, and where dependencies do not close",2026-12-07T00:03,descriptive,owner,,,True,False,True,False,False,False
+107,Iteration 107 plan (2026-12-07): CUDA numerology meter; F003 beyond four leaves,2026-12-07T00:25,negative,owner,,,True,True,False,False,False,False
+108,Iteration 108 plan (2026-12-07): documentation consolidation before the retrospective,2026-12-07T00:31,infrastructure,owner,,,True,False,False,False,False,False
