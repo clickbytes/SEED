@@ -1,0 +1,12 @@
+physics all        n=166 fixed 102 ( 61%) laws-only 79/132 ( 60%) mean q 3.75 mean rank 2.26 {'power': 30, 'fixed': 102, 'function': 34}
+physics train      n=113 fixed  72 ( 64%) laws-only 55/91 ( 60%) mean q 3.76 mean rank 2.33 {'power': 16, 'fixed': 72, 'function': 25}
+physics held-out   n= 53 fixed  30 ( 57%) laws-only 24/41 ( 59%) mean q 3.72 mean rank 2.11 {'fixed': 30, 'power': 14, 'function': 9}
+chemistry          n= 13 fixed   4 ( 31%) laws-only 4/13 ( 31%) mean q 4.38 mean rank 2.62 {'function': 8, 'power': 1, 'fixed': 4}
+biology            n=  9 fixed   1 ( 11%) laws-only 1/7 ( 14%) mean q 3.22 mean rank 0.67 {'function': 6, 'fixed': 1, 'power': 2}
+economics          n=  9 fixed   1 ( 11%) laws-only 1/7 ( 14%) mean q 3.56 mean rank 1.11 {'function': 4, 'power': 4, 'fixed': 1}
+other combined     n= 31 fixed   6 ( 19%) laws-only 6/27 ( 22%) mean q 3.81 mean rank 1.61 {'function': 18, 'power': 7, 'fixed': 6}
+one-sided hypergeometric p (physics fixed share > other): 1.38e-05
+physics (fixed, total) by #quantities: {2: (5, 6), 3: (57, 73), 4: (34, 57), 5: (6, 20), 6: (0, 7), 7: (0, 3)}
+other   (fixed, total) by #quantities: {2: (1, 3), 3: (2, 8), 4: (2, 15), 5: (1, 3), 6: (0, 1), 7: (0, 1)}
+physics (fixed, total) by dimension rank: {0: (0, 2), 1: (5, 26), 2: (57, 75), 3: (34, 53), 4: (6, 10)}
+other   (fixed, total) by dimension rank: {0: (0, 6), 1: (1, 9), 2: (2, 10), 3: (2, 3), 4: (1, 3)}

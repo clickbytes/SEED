@@ -96,7 +96,7 @@ search space, null, evidence budget, tries, best result, verdict.
 | 085 | control | confirm | relativistic coefficient b for K-alpha2, Z = 20..80 | same grids as probe 081 | none | log-uniform | 1 line | b 1.63e-05 (0.76 x K-alpha1) | gate pass; K lines agree within about 25%, not 5% |
 | 086 | control | confirm | out-of-sample extrapolation, K-alpha1 and K-beta1: train Z=20..50, predict 51..80 | frozen parameters; relativistic model vs free power law | none | n/a | 2 lines | relativistic 0.505% / 0.102%; power law 2.59% / 1.98% | gate fail on 0.3% for K-alpha1; model beats power law 5-20x |
 | 087 | control | confirm | reverse extrapolation, K-alpha1 and K-beta1: train Z=51..80, predict 20..50 | frozen parameters | none | n/a | 2 lines | relativistic 1.51% / 1.06%; power law 5.12% / 3.98% | gate fail (0.5%); model 3-4x better than power law |
-
+| 088 | baseline | confirm | robustness of the physics-vs-other determinacy contrast | frozen split, laws only, strata by number of quantities and by rank | hypergeometric | n/a | 197 | train 64%, held-out 57%, laws-only 60% vs 22%; p = 1.4e-05; physics higher in every quantity stratum; mean rank 2.26 vs 1.61 at equal mean quantities | holds; mechanism is shared dimensions outside physics; promoted to findings/F001 |
 Sources: `experiments/2026-12-06-baseline/` and
 `experiments/2026-12-06-directions/` (numbers are copied from the output files
 there, which are the record).
