@@ -1,0 +1,8 @@
+Moseley (values recalled, unsourced): s = 0.31 (95% bootstrap 0.31..0.31), p = 2.07 (2.07..2.07), A = 0.00773 keV, rms 0.02%
+  textbook (s = 1, p = 2): A = 0.01026, 3/4 Ry = 0.01020 keV
+  gate: s in [0.5, 1.5] and p in [1.8, 2.2]: FAIL
+Kepler: s = 0.000, p = 1.500, rms 0.06%  (gate: s within 0.1 of 0 and p within 0.05 of 1.5: PASS)
+
+real	1m35.817s
+user	0m0.000s
+sys	0m0.015s

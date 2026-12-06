@@ -1,0 +1,23 @@
+script                                                exit  seconds
+2026-12-06-directions/composite_parameters               1        0  |V_us|, quark masses, the full Standard Model prediction for M_W.
+2026-12-06-directions/constant_patterns                  1        0  to show the shape of each test and not good enough to quote.
+2026-12-06-directions/determinacy                        0        1  
+2026-12-06-directions/numerology_meter                   0        1  
+2026-12-06-iter1-controls/controls                       0      287  
+2026-12-06-iter1-controls/followups                      0        2  
+2026-12-06-iter10/iter10                                 0        6  
+2026-12-06-iter11/iter11                                 0       10  
+2026-12-06-iter12/iter12                                 0        7  
+2026-12-06-iter13/iter13                                 0        1  
+2026-12-06-iter14/iter14                                 0       18  
+2026-12-06-iter15/iter15                                 0       18  
+2026-12-06-iter2/iter2                                   0      100  
+2026-12-06-iter3/iter3                                   0        4  
+2026-12-06-iter4/iter4                                   0       36  
+2026-12-06-iter5/iter5                                   0      134  
+2026-12-06-iter6/iter6                                   0        1  
+2026-12-06-iter7/iter7                                   0        1  
+2026-12-06-iter8/iter8                                   0       15  
+2026-12-06-iter9/iter9                                   0        3  
+
+20 scripts, 2 with a non-zero exit

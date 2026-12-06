@@ -70,6 +70,7 @@ search space, null, evidence budget, tries, best result, verdict.
 | 059 | control | explore | Kepler's third law from planetary data | shapes over a (<= 5 leaves, 87,964), scale fit; Neptune held out | monotone matched, 300 | n/a | 87,964 | n^(3/2), 0.10%, p = 0.0033; Neptune 0.06% | pass, meaningful |
 | 060 | control | explore | Moseley's law from K-alpha energies (values recalled, unsourced) | shapes over Z = 12..30 (91,234) | monotone matched, 300 | n/a | 91,234 | winner 4 + n^3/(n+3), 0.19% max deviation; (Z-1)^2 gives 1.03% | gate passed but winner is an interpolant: gate design failure |
 | 061 | control | explore | MDL ranking (bits = P log2 rms + 4(2L-1)) on Balmer, Kepler, Moseley | all shapes <= 5 leaves | n/a | n/a | 3 data sets | textbook ranks 1 for Balmer and Kepler (margins 35 and 40 bits); Moseley: textbook rank 7, winner n^(2-1/n) | exact laws win; approximate laws need a shifted grammar |
+| 062 | control | explore | free-shift power law (Z - s)^p on Moseley and Kepler | grid s, p; A solved | n/a | n/a | grid 300 x 200 | Moseley s = 0.31, p = 2.07, rms 0.02% (p = 2: s = 0.93, rms 0.25%); Kepler s = 0, p = 1.5 | Moseley gate failed: s and p degenerate; Kepler pass |
 
 Sources: `experiments/2026-12-06-baseline/` and
 `experiments/2026-12-06-directions/` (numbers are copied from the output files
