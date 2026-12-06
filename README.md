@@ -1,109 +1,149 @@
-# seed
+# SEED: what physical formulas have in common, measured
 
-Searching for shared mathematical structure across physical laws.
+**A computational research notebook. Evidence through iteration 102 (2026-12-06).**
 
-**Status: research scaffolding. No physical claim is made or supported here.**
+> **The question.** Do the laws of physics share a hidden mathematical structure, something beyond what is already in textbooks?
+>
+> **The answer so far.** They share structure, and it can be measured, but every piece found so far is known physics: geometry, cycles, units, limits between theories, and a handful of reusable textbook fragments. Each was counted against random formulas built from the same ingredients. **No new law and no unexplained common generator were found.** The proposals that looked like more than that were tested and withdrawn, and the withdrawals stay on record.
 
-Three lines of work, after the stages in [`docs/concept.md`](docs/concept.md):
+## Findings at a glance
 
-- **SEED** — do physical constants and parameters share an origin?
-- **ZIP** — can many laws be compressed onto a shared structure?
-- **ATLAS** — is there one scalable representation of a physical object?
+| | Finding | Key number | Control | Standing |
+|---|---|---|---|---|
+| **F005** | Laws are built from shared pieces | 11 pieces save **9.3%** (826 bits) | relabelled corpora: 4 bits | holds within one source |
+| **F008** | π in a formula is a sphere, a cycle or a Gaussian | **56%** of π nodes explained by rules written first | permutation p = 0.0019 | holds with the authors' units |
+| **F007** | Formulas have simple symmetries | exchange symmetry **23 / 57** | shuffled formulas: 9.9 | holds with the authors' units; weak |
+| **F006** | Theories are linked by exact limits | 4 links, 3 relations; finder recall **20 / 21** | relabelled copies: 0 | not confirmed on Wikipedia |
+| **F003** | No short numerical formula for mass ratios | 0 matches within 3σ | planted recall 95% | negative, with measured power |
+| **F004** | Shared forms are domain-specific | 25 cross-domain classes | label shuffle: same count | negative |
+| **F001** | ~~Units fix most laws~~ | Feynman **26%** unit-fixed | random sets of quantities: 47.6% | **withdrawn** |
 
-What this repository currently contains is a measuring instrument and a set of
-baselines, built so that a candidate structure can be tested and, more
-importantly, falsified. Everything it reports today is level-I (notation)
-compression of a 166-equation corpus, which is not a discovery and is labelled
-as such everywhere it appears.
+Full statements, caveats and withdrawal reasons: [findings/](findings/README.md).
 
-## Install
+## A picture of the result
+
+```mermaid
+flowchart TD
+    L[A law of physics] --> U[Units<br/>fix less than chance: F001 withdrawn]
+    L --> P[Shared pieces<br/>Lorentz, Planck, Doppler factors: F005]
+    L --> N[The leftover number<br/>π from sphere, cycle or Gaussian: F008]
+    L --> S[Simple symmetries<br/>exchange and scaling: F007]
+    L --> X[Exact limits to other laws<br/>relativity to Newton: F006]
+    P --> K[All known physics]
+    N --> K
+    S --> K
+    X --> K
+    K --> R[No unexplained common generator found]
+```
+
+*Figure 1. Each arrow is a measured claim with a control. All of them point to known principles.*
+
+## The findings in plain words
+
+### F005. Laws are made of reusable pieces
+Written as expression trees, the 100 formulas of the Feynman benchmark repeat the same sub-expressions much more often than random formulas with the same shapes and the same quantities do. A dictionary of 11 pieces, among them the Lorentz factor `1/sqrt(1 - v²/c²)`, the Planck occupation factor `1/(e^x - 1)` and the Doppler factor, shortens the whole set by 9.3%. Relabelled copies of the corpus compress by almost nothing. With duplicate templates removed, 355 bits are still saved on 74 formulas.
+*Limit:* the dictionary does not carry over by name to formulas from other books, so this holds within one source. [F005](findings/F005-laws-are-compressible-by-shared-pieces.md)
+
+### F008. Where π comes from
+Every π in the formulas was classified by rules written before the count. Most come from one of three places: the surface or volume of a sphere or circle (`4πr²`, `2πr`), a full cycle (`2π` that disappears when `h` is replaced by `ħ = h/2π`), or the normalisation of a Gaussian (`√π`). The number in front of π is tied to the quantity next to it (a `4` goes with `r²`, a `2` with a single length or with a time), far beyond chance. In 11 of 14 formulas that contain π and Planck's constant, writing `h = 2πħ` removes every π.
+*Limit:* still untested on a second equation set. [F008](findings/F008-pi-is-geometry-cycle-or-normalisation.md)
+
+### F007. Formulas have simple symmetries
+Many formulas stay the same when two quantities of the same kind are swapped (two masses, two charges), and many allow a scaling that units alone do not explain. Both happen more often than in shuffled formulas, and both results hold when the dimensions come from the dataset's authors instead of this project.
+*Limit:* weak effects, one family of textbook formulas. [F007](findings/F007-simple-structural-symmetries.md)
+
+### F006. Theories are connected by exact limits
+Taking a quantity to zero or infinity in one formula reproduces another formula exactly, as when relativistic energy at small speed becomes Newtonian kinetic energy. The finder recovers 20 of 21 planted pairs, and the links are sparse. A map of these limits between theories is in [docs/limit-tree.md](docs/limit-tree.md).
+*Limit:* not confirmed on 66 equations parsed from Wikipedia. [F006](findings/F006-limit-relations-between-laws.md)
+
+### The negatives
+- **F001, withdrawn.** On the project's own curated corpus, 61% of laws looked fixed by their units up to one number. On an independent corpus the share is 26%, *below* random sets of the same quantities (47.6% with the authors' units). The 61% was a property of short curated laws, not of physics.
+- **F003.** No formula of up to four symbols over `1…9, π, e` matches a precise CODATA mass ratio within 3σ. The search's recall was measured first, so this is a negative with known power.
+- **F004.** Identical forms across domains occur no more often than chance predicts once labels are shuffled.
+
+## What was already known
+
+Most of these results have a long history. What this repository adds is measurement: specific counts on specific corpora, each against a stated random baseline.
+
+| Result here | Earlier work |
+|---|---|
+| units constrain the form of laws | Buckingham (1914), Bridgman (1922): dimensional analysis |
+| formulas have symmetries, separability and compositional structure | Udrescu and Tegmark, *AI Feynman* ([arXiv 1905.11481](https://arxiv.org/abs/1905.11481)), whose benchmark is used here |
+| statistics of what formulas are made of | Guimerà et al. (2020), the "Bayesian machine scientist", priors learned from Wikipedia formulas |
+| exact limits between theories | Bohr's correspondence principle; the "cube of theories" over c, ħ and G (Bronstein, Okun) |
+| symmetries and conservation laws | Noether (1918) |
+| 2π as the natural constant of cycles | Palais, "π is wrong!" (2001), and the τ debate |
+| how many units are fundamental | Duff, Okun and Veneziano, *Trialogue on the number of fundamental constants* ([arXiv physics/0110060](https://arxiv.org/abs/physics/0110060)) |
+| chance in numerical coincidences | Eddington and Dirac's numerology; Amir, Lemeshko and Tokieda ([arXiv 1603.00299](https://arxiv.org/abs/1603.00299)) |
+
+References without a link are cited from general knowledge and were not rechecked for this page. The searched notes are in [docs/prior-art.md](docs/prior-art.md), a first pass and not a systematic review.
+
+## How the work is done
+
+```mermaid
+flowchart LR
+    A[Formula corpora and constants] --> B[Dimensions, canonical forms]
+    B --> C[Pieces, limits, symmetries]
+    C --> D[Random baselines, planted examples, held-out sets]
+    D --> E[Findings with scope, or withdrawals]
+    E --> F[Test on a second source]
+```
+
+- **Plan first.** Every test has its gate and its random baseline written down before it is run ([docs/iterations/](docs/iterations/)).
+- **Every search is logged**, including failures, in the [probe log](experiments/probes.md) and the [negative-results ledger](docs/negatives.md).
+- **A finding needs scope, a survived control and its caveats.** Otherwise it stays in the iteration reports.
+- **Structure means description length saved against a stated control.** Exact dimension vectors and Buckingham–Pi groups show what units already fix. Pieces, limits and symmetries are measured on top of that. Definitions are in [docs/definitions.md](docs/definitions.md) and [docs/methodology.md](docs/methodology.md).
+
+## Data
+
+| Material | Role and limits |
+|---|---|
+| Own corpus: 166 equations, 12 domains | Written by the project; used for development and a frozen held-out split, not as independent evidence |
+| AI Feynman: 100 + 20 formulas | Assembled by others; the main test set. Dimensions come from the authors' unit table, a third-party copy, which agrees with the project's own assignments in 96% of entries |
+| Wikipedia: 66 parsed equations | Second source; no usable units; limit and scaling tests did not meet their gates there |
+| CODATA 2022 | Numerical searches |
+
+The open gap is a **second independent set of formulas with units**, and a machine-readable list of Lagrangians written by others. The last search found neither ([iteration 102](docs/iterations/iter-102-report.md)).
+
+## Limitations
+
+The corpora are finite and textbook-oriented, and several formulas may encode one principle. Results depend on grammar, tokenisation and the choice of random baseline. P-values are local to each reported test, not a significance level for the whole programme. Negative search results are bounded by measured recall and precision. Earlier documents keep their historical interpretations next to later corrections; see the [critical review](docs/critical-review.md).
+
+## Reproduce
+
+Python 3.11+, SymPy and NumPy; pytest for checks. From the repository root, in PowerShell:
 
 ```powershell
 python -m venv .venv
-.venv\Scripts\python.exe -m pip install -e ".[dev]"
-```
-
-## Use
-
-```powershell
-.venv\Scripts\python.exe -m seed.cli validate          # load and check the corpus
-.venv\Scripts\python.exe -m seed.cli pi G M r c         # dimensionless groups
-.venv\Scripts\python.exe -m seed.cli mine --top 15      # recurring expression shapes
-.venv\Scripts\python.exe -m seed.cli rewrite "G*M/(r*c**2)" --name Xi_g
-.venv\Scripts\python.exe -m seed.cli atlas              # composition baseline
-.venv\Scripts\python.exe -m seed.cli determinacy --list   # how much of each law is units
-.venv\Scripts\python.exe -m seed.cli analogy --members --shuffle 100   # shared forms, with the shuffled-domain control
-.venv\Scripts\python.exe -m seed.cli meter                # chance-calibrated formula search
-.venv\Scripts\python.exe -m seed.cli ledger --nodes       # independent inputs, dependency graph
-.venv\Scripts\python.exe -m seed.cli report             # validate, mine, rewrite, atlas in one pass
-```
-
-## Layout
-
-```
-src/seed/
-  dimensions.py     SI dimension vectors with exact rational exponents
-  symbols.py        symbol registry: dimension, value, uncertainty, source
-  dimcheck.py       dimensional consistency of sympy expressions
-  equations.py      corpus entries: expression + kind + regime + source
-  corpus/           domain modules; load() validates every entry
-  canonical.py      canonical forms; shapes modulo coefficient, power, inversion
-  buckingham.py     Buckingham-Pi groups (the baseline to beat)
-  mining.py         recurring shapes across the corpus (same symbols)
-  determinacy.py    how much of each law is fixed by its units
-  analogy.py        shared functional forms across domains
-  meter.py          numerology meter: chance-calibrated formula search
-  fit.py            one-variable law search with chance nulls (Balmer-style data)
-  split.py          frozen train / held-out split of the corpus
-  ledger.py         independent parameters and dependency graph
-  codata.py         reader for the CODATA listing in data/
-  metrics.py        coverage P and cost reduction K, definitions charged
-  atlas/            object signatures, composition operators, control set
-  cli.py            command line
-docs/
-  concept.md        the concept note, with its own corrections
-  methodology.md    rules, data hygiene, metrics, what would falsify this
-  roadmap.md        12 stages with honest status
-  research-strategy.md  how to steer: hypothesis ladder, probe protocol, repo changes
-  directions.md     directions the concept note missed, ranked, with first measurements
-  plan.md           execution graph for pass one (done)
-  next-steps.md     graph of possibilities for pass two, with gates and kill rules
-  iterations/       one plan and one report per iteration (pre-registered gates)
-  negatives.md      every failed or withdrawn result in one table
-  summary.md        one-page current state
-  CHANGELOG.md      what each release contains
-  owner-checkpoint.md  decisions waiting for the owner
-  prior-art.md      first literature pass (abstracts only)
-  verdicts.md       what the evidence supports, per hypothesis rung
-data/               external data, kept exactly as retrieved (CODATA 2022)
-experiments/        dated runs and probes.md, the log of every search for structure
-tests/
-```
-
-## Ground rules
-
-Read [`docs/methodology.md`](docs/methodology.md) before adding anything. The
-three that bite most often:
-
-- an algebraically equivalent formula, an inverse, or a definition is **not** a
-  new law — `seed.canonical` and the test suite enforce this;
-- `L_after` always includes the cost of every definition introduced, so
-  renaming cannot look like compression;
-- if the goal is to predict a property, that property must not be an input —
-  `seed.atlas.signature` refuses schemas that leak.
-
-Registry constants are CODATA 2022 (`data/`). Quark masses, mixing parameters
-and the ATLAS control set are orientation values, marked unsourced; replace
-them from the PDG before quoting any number.
-
-## Tests
-
-```powershell
+.venv\Scripts\python.exe -m pip install -e '.[dev]'
+.venv\Scripts\python.exe -m seed.cli validate
 .venv\Scripts\python.exe -m pytest -q
+.venv\Scripts\python.exe scripts/audit_docs.py
 ```
 
-## Findings
+Current state: 101 tests pass; validation loads 155 symbols and 166 dimensionally consistent equations. These checks verify the code, not the hypotheses.
 
-Results that survived a control are in [`findings/`](findings/README.md), with a ranked list of leads.
+```powershell
+.venv\Scripts\python.exe -m seed.cli pi G M r c
+.venv\Scripts\python.exe -m seed.cli determinacy --list
+.venv\Scripts\python.exe -m seed.cli analogy --members --shuffle 100
+.venv\Scripts\python.exe -m seed.cli meter
+.venv\Scripts\python.exe -m seed.cli ledger --nodes
+.venv\Scripts\python.exe -m seed.cli atlas
+```
 
-The measures and rules the project works by are on one page: [`docs/definitions.md`](docs/definitions.md); the critical review of the whole approach is [`docs/critical-review.md`](docs/critical-review.md).
+Each claim links to an iteration report, which points to its dated script and saved output in `experiments/`.
+
+## Repository map
+
+| Location | Purpose |
+|---|---|
+| [findings/](findings/README.md) | Results with scope, controls, caveats and withdrawals |
+| [docs/summary.md](docs/summary.md) | Numbered summary of everything established |
+| [docs/iterations/](docs/iterations/) | Plans and reports, one pair per iteration |
+| [experiments/probes.md](experiments/probes.md) | Every search, including failures |
+| [docs/negatives.md](docs/negatives.md) / [docs/critical-review.md](docs/critical-review.md) | Negative results and methodological reassessment |
+| [docs/limit-tree.md](docs/limit-tree.md) | Limits connecting theories |
+| [docs/prior-art.md](docs/prior-art.md) | Literature notes |
+| `src/seed/` | Python package: dimensions, canonical forms, Buckingham–Pi, mining, meter, ATLAS |
+| `data/` | Source snapshots with provenance ([data/README.md](data/README.md)) |
