@@ -22,3 +22,4 @@ Everything that failed, was withdrawn, or turned out to be an artefact. Probe nu
 | iter 7, 7T2 | pooled sign rule, k = 1..6, gate 80% | 79% (baseline 95th pct 63%) | missed the gate by one point |
 | iter 8, 8U2 | frozen ionisation-drop rule on Z = 54..85 | 69%, below chance's 95th percentile (75%); lanthanide and 5d errors | the rule has no demonstrated content past Z = 54 |
 | iter 8, 8U3 | the numerology meter can find a planted 3-leaf formula | only at relative precision <= 1e-5 (70%) or 1e-6 (100%) | earlier "no formula found" for coarse constants means "could not have found" |
+| iter 9, 9V1 | some dimensionless CODATA ratio equals a short formula | none within uncertainty (closest 10 sigma, median 1e3 sigma at precision <= 1e-6); the meter's own p-values flag 4 of 22, all refuted by the sigma rule | cleanest numerology negative; meter null defect near integers |

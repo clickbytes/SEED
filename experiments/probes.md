@@ -58,6 +58,7 @@ search space, null, evidence budget, tries, best result, verdict.
 | 047 | ATLAS | confirm | frozen ionisation-drop rule on Z = 54..85 | iter-6 rule unchanged | random drops, 20,000 | n/a | 32 | 22/32 = 69%, baseline 95th pct 75% | fail; lanthanide and 5d errors |
 | 048 | meter | explore | recall curve of the numerology meter | 20 planted 3-leaf values x 5 measurement errors; 40 random targets | 1,000 nulls per target | n/a | 300 calibrations | detection 0/5/25/70/100% at u = 1e-2..1e-6; false alarms 5% | meter blind above ~1e-5 |
 | 049 | H1 | explore | exponent shares, each distinct vector once | 37 vectors | iter-4 matched null | n/a | 1 | +-1 51%, integer/half-integer 95% | excess shrinks, residue ~10 points |
+| 050 | H3 | explore | numerology meter on 28 dimensionless CODATA 2022 ratios | 4 leaves, 194,650 values near targets | calibrated nulls, 1,000 each | uniform +-20% in log | 28 | 4 of 22 precise targets have corrected p < 0.05 (expected ~1); all four are 10 to 1e6 sigma off; no match within uncertainty | negative; predicted <= 5% hits violated (18%); near-integer defect of the null recorded |
 
 Sources: `experiments/2026-12-06-baseline/` and
 `experiments/2026-12-06-directions/` (numbers are copied from the output files

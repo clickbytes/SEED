@@ -1,0 +1,35 @@
+38 dimensionless ratios in [1.2, 5000]; 28 after removing numerical duplicates
+levels: {1: 11, 2: 246, 3: 9809, 4: 194650}
+
+ratio                                                    value   rel.unc   p_corr  best formula (size, rel.err)
+deuteron-proton mass ratio                            1.999008   4.2e-12    0.004  (2-(3/(pi^7))) (3.9e-07; 9e+04 sigma)  <--
+deuteron-electron mass ratio                       3670.482968   1.7e-11    0.315  (8*(7+(7^pi))) (5.4e-06; 3e+05 sigma)
+electron-proton mass ratio                         1836.152673   1.7e-11    0.038  (6*(pi^5)) (1.9e-05; 1e+06 sigma)  <--
+alpha particle-proton mass ratio                      3.972600   1.8e-11    0.106  (4-(1/(pi^pi))) (6.4e-06; 4e+05 sigma)
+helion-proton mass ratio                              2.993153   2.3e-11    0.091  (7-(pi+(e/pi))) (4.4e-07; 2e+04 sigma)
+triton-proton mass ratio                              2.993717   3.3e-11    0.094  (e+((e/pi)/pi)) (5.2e-06; 2e+05 sigma)
+fine-structure constant                             137.035999   1.5e-10    0.540  (6+((5/e)^8)) (3.0e-05; 2e+05 sigma)
+proton mag. mom. to nuclear magneton ratio            2.792847   2.9e-10    0.292  (e+(e/(pi^pi))) (5.3e-06; 2e+04 sigma)
+proton mag. mom. to Bohr magneton ratio             657.448277   3.0e-10    0.623  (5^((5/pi)^3)) (1.1e-05; 4e+04 sigma)
+neutron-electron mass ratio                        1838.683662   4.0e-10    0.265  (e+(6*(pi^5))) (8.3e-05; 2e+05 sigma)
+electron to shielded helion mag. mom. ratio         864.058240   8.1e-10    0.165  (6+((2*6)^e)) (4.6e-06; 6e+03 sigma)
+triton mag. mom. to Bohr magneton ratio             616.373216   2.0e-09    0.186  (pi^(6-(e/7))) (1.7e-06; 9e+02 sigma)
+triton mag. mom. to nuclear magneton ratio            2.978962   2.0e-09    0.027  ((2+pi)^(2/3)) (1.8e-07; 9e+01 sigma)  <--
+deuteron mag. mom. to Bohr magneton ratio          2141.440167   2.6e-09    0.412  ((9*(2+pi))^2) (5.9e-05; 2e+04 sigma)
+deuteron-proton mag. mom. ratio                       3.257199   2.6e-09    0.377  (5/(e^(3/7))) (1.3e-06; 5e+02 sigma)
+shielded proton mag. mom. to nuclear magneton r       2.792776   3.9e-09    0.079  ((6+(5/pi))/e) (2.5e-07; 6e+01 sigma)
+shielded proton mag. mom. to Bohr magneton rati     657.465155   4.1e-09    0.845  (5^((5/pi)^3)) (3.6e-05; 9e+03 sigma)
+muon-proton mass ratio                                8.880243   2.2e-08    0.403  (((7*8)-e)/6) (4.8e-06; 2e+02 sigma)
+muon-neutron mass ratio                               8.892484   2.2e-08    0.368  ((8+(pi^pi))/5) (5.9e-06; 3e+02 sigma)
+muon-electron mass ratio                            206.768283   2.2e-08    0.845  (6*((pi^pi)-2)) (2.3e-05; 1e+03 sigma)
+electron-muon mag. mom. ratio                       206.766988   2.2e-08    0.850  (6*((pi^pi)-2)) (2.9e-05; 1e+03 sigma)
+neutron-electron mag. mom. ratio                    960.920479   2.3e-07    0.021  (2+((8/3)^7)) (3.4e-06; 1e+01 sigma)  <--
+tau-muon mass ratio                                  16.817000   6.5e-05    0.691  (5*(4-(2/pi))) (5.9e-06; 9e-02 sigma)
+electron-tau mass ratio                            3477.232818   6.6e-05    0.473  (((e^e)^3)-3) (9.0e-06; 1e-01 sigma)
+muon-tau mass ratio                                  16.817039   6.7e-05    0.757  (5*(4-(2/pi))) (8.2e-06; 1e-01 sigma)
+neutron-tau mass ratio                                1.891149   6.8e-05    0.761  (6-(8^(e/4))) (3.5e-05; 5e-01 sigma)
+proton-tau mass ratio                                 1.893756   6.8e-05    0.748  (6-(3^(9/7))) (1.5e-05; 2e-01 sigma)
+tau-proton mass ratio                                 1.893760   6.9e-05    0.751  (6-(3^(9/7))) (1.4e-05; 2e-01 sigma)
+
+targets with relative uncertainty <= 1e-6: 22; corrected p < 0.05 among them: 4 (18%); expected by chance about 5%
+closest formula per target, error in units of the measurement uncertainty: min 9e-02, median 1e+03; targets matched within 3 sigma: 6
