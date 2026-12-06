@@ -124,6 +124,7 @@ search space, null, evidence budget, tries, best result, verdict.
 | 113 | H1 | confirm | rotation generator on 8 Cartesian Lagrangians | strict invariance dL = 0 under rotation of positions and velocities | c1 x^2 added to 4 invariant cases | n/a | 8 | 8/8 classified as written; controls 0/4 | targets met; misses symmetry up to a total derivative (Landau gauge); corpus written with answer in view |
 | 114 | H1 | confirm | rotation symmetry up to a total derivative (extension of probe 113) | dL linear in velocities with zero curl | c1 x^2 added to 5 symmetric cases | n/a | 8 | 8/8 as registered, Landau gauge now found; controls 0/5 | targets met; F depends on positions only; answer in view |
 | 115 | H1 | confirm | F007 replication on the own 166-equation corpus (exchange symmetry; power-law scaling) | as probes 109 and 111, registry dimensions | occurrence-level reshuffle within dimension, 100 runs | n/a | 166 | exchange 7 vs 3.0 [0, 5] (30 eligible); power-law 150 vs 145.1 [140, 148]; pairs 371 vs 359.7 | gates met; small margins; not independent |
+| 116 | H1 | confirm | cross-corpus limit links with name-erased patterns (5+ nodes) over 286 formulas | limits of constants c, h, hbar, kb, epsilon, G; pattern equality | limits of random non-constant variables, matched counts, 10 runs | n/a | 286 | 6 links vs control mean 9.0 (max 14) | gate not met; 1 of 6 true; patterns too coarse |
 Sources: `experiments/2026-12-06-baseline/` and
 `experiments/2026-12-06-directions/` (numbers are copied from the output files
 there, which are the record).
