@@ -1,5 +1,7 @@
 # Iteration 21 report (2026-12-06)
 
+> **Update (iteration 30):** the K-alpha values used below were recalled; the result replicates with xraydb-tabulated energies (best p = 2.065, s about 0.36; textbook pair 310 x noise). See [iter-30-report.md](iter-30-report.md).
+
 Plan: [`iter-21.md`](iter-21.md). Output: `experiments/2026-12-06-iter21/output-iter21.txt`. Probe 068.
 
 ## Result: the iteration-16 statement "s and p are degenerate" is retracted
