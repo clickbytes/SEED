@@ -1,5 +1,7 @@
 # Iteration 16 report (2026-12-06)
 
+> **Erratum (iteration 21):** the statement below that s and p are degenerate is retracted. A profile of the fit shows a sharp minimum near p = 2.06-2.07, s = 0.3-0.4; the textbook pair (1, 2) is 23.6 times the rounding noise of the data. See [iter-21-report.md](iter-21-report.md).
+
 Plan: [`iter-16.md`](iter-16.md). Outputs: `experiments/2026-12-06-iter16/output-iter16.txt`, `output-iter16-p2.txt`, `output-smoke.txt`. Probes 062-063.
 
 ## 16C1: a free shift, E = A (Z - s)^p
