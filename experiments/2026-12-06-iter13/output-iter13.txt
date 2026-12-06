@@ -1,0 +1,14 @@
+triple      Q (median)   sigma_Q   (Q-2/3)/sigma   verdict     chance of passing
+uct             0.8487    0.0014          126.90      fail                 0.0%
+dsb             0.7293    0.0044           14.13      fail                 0.0%
+cbt             0.6696    0.0011            2.68      pass                55.6%
+scb             0.4578    0.0020         -104.53      fail                 0.0%
+
+chance of passing = share of random triples (each mass log-uniform over its own +-3 sigma range) whose Q falls in 2/3 +- 3 sigma_Q;
+a pass is evidence only if that share is below 5%.
+
+AMENDED power (the registered definition conditions on the observed masses, so it is almost 100% for any triple near 2/3 and says nothing):
+random triples with each mass log-uniform within a factor F of its central value; share with Q in 2/3 +- 3 sigma_Q
+  F =  3: uct 0.0%, dsb 9.3%, cbt 2.7%, scb 0.0%
+  F = 10: uct 1.0%, dsb 5.3%, cbt 1.3%, scb 1.3%
+look-elsewhere for four triples tested: multiply by 4 (upper bound for the cbt pass).
