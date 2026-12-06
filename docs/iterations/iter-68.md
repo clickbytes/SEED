@@ -1,0 +1,3 @@
+# Iteration 68 plan (2026-12-06): scaling symmetry in one variable
+
+Question: in how many of the 120 formulas does rescaling a single variable x -> lambda x multiply the whole expression by a pure power lambda^k (k an exact rational read from lambda = 2, checked at lambda = 3 and 5 and at three random points)? These are the laws with a power-law dependence on x (inverse square, linear, Gaussian excluded). Count formulas with at least one such variable, and the number of such (formula, variable) pairs. Null: occurrence-level redraw within dimension as in iteration 66 (100 runs; step null, p = 1). Gate: real count of formulas above the null 97.5th percentile. Report the distribution of exponents k.

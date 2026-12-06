@@ -1,0 +1,4 @@
+formulas with at least one power-law variable: 92 of 120; (formula, variable) pairs: 223
+exponents: {'1': 134, '-1': 42, '2': 21, '-2': 14, '-5': 3, '-3': 2, '1/2': 2, '-1/2': 2, '4': 2, '3/2': 1}
+null formulas: mean 84.8, 95% [81, 90]; real 92; above: True
+null pairs: mean 204.4, 95% [194, 215]; real 223; above: True
