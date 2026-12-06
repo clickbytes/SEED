@@ -1,6 +1,6 @@
 # SEED: what physical formulas have in common, measured
 
-**A computational research notebook. Evidence through iteration 107 (2026-12-07).**
+**A computational research notebook. Evidence through iteration 111 (2026-12-07).**
 
 > **The question.** Do the laws of physics share a hidden mathematical structure, something beyond what is already in textbooks?
 >
@@ -101,6 +101,7 @@ flowchart LR
 - **Plan first.** Every test has its gate and its random baseline written down before it is run ([docs/iterations/](docs/iterations/)).
 - **Every search is logged**, including failures, in the [probe log](experiments/probes.md) and the [negative-results ledger](docs/negatives.md).
 - **A finding needs scope, a survived control and its caveats.** Otherwise it stays in the iteration reports.
+- **Outside information ends slow errors.** In the project's own ledger of 108 iterations, errors that lived more than five iterations were all ended by a null, a corpus the project did not write, or a held-out source ([lessons](docs/lessons.md)).
 - **Structure means description length saved against a stated control.** Exact dimension vectors and Buckingham–Pi groups show what units already fix. Pieces, limits and symmetries are measured on top of that. Definitions are in [docs/definitions.md](docs/definitions.md) and [docs/methodology.md](docs/methodology.md).
 
 ## Data
