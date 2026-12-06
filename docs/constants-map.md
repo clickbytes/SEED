@@ -32,3 +32,7 @@ flowchart TD
 | alpha-hat(M_Z) | alpha(0), lepton masses (computed), hadronic vacuum polarisation (measured) | closes ([iteration 104](iterations/iter-104-report.md)) | 127.931 vs 127.930 ± 0.008 |
 | alpha_s | alpha, sin^2 theta_W via running to a common scale | **does not close in the SM** (Delta -4.9, 77 sigma); proposed with supersymmetry at 1-3 TeV (Delta -0.05 to +0.36) | requires alpha_s 0.075 (SM) vs 0.1180 measured |
 | m_p | alpha_s and quark masses (lattice QCD) | closes at the percent level (literature, not recomputed) | |
+
+## Count and non-closures (iteration 106)
+
+28 inputs (27 pure numbers once a unit mass is chosen); 25 if Koide, the Cabibbo relation and supersymmetric unification all held. Non-closures computed here: alpha Rb vs Cs (5.5 sigma), M_W CDF II (4.5 sigma), the muon anomaly in the 2024 evaluation (3.2 sigma), gauge couplings in the SM (77 sigma). Closure without theory: Koide (0.9 sigma). Details: [iteration 106](iterations/iter-106-report.md).

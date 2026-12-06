@@ -260,10 +260,11 @@ def build() -> Ledger:
 def _with_proposals(L: Ledger) -> Ledger:
     """Attach hypotheses: nodes that would stop being inputs if the claim held."""
     props = {
-        "m_tau": (("m_e", "m_mu"), "Koide: Q = (sum m)/(sum sqrt m)^2 = 2/3; holds to 1e-5, no theory"),
+        "m_tau": (("m_e", "m_mu"), "Koide: Q = (sum m)/(sum sqrt m)^2 = 2/3; with CODATA 2022 masses Q = 0.6666605, predicted m_tau 1776.97 MeV vs 1776.86 +- 0.12 (0.9 sigma, iteration 103); no theory"),
         "theta12_CKM": (("m_d", "m_s"), "Cabibbo angle ~ sqrt(m_d/m_s); holds within ~5% (uncertainty-limited)"),
-        "alpha_s": (("alpha", "sin2_thetaW"), "gauge unification; fails ~10% with known particles, "
-                                              "~0.1% with supersymmetric content (not observed)"),
+        "alpha_s": (("alpha", "sin2_thetaW"), "gauge unification (iteration 104, PDG 2024 inputs): with known particles the "
+                                              "couplings miss by 4.9 in alpha^-1 (would need alpha_s ~0.075 vs 0.1180); with "
+                                              "supersymmetric partners at 1-3 TeV (not observed) they meet, alpha_s 0.117-0.121"),
     }
     out = Ledger()
     for n in L:
