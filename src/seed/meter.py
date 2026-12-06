@@ -24,6 +24,7 @@ LEAVES: tuple[tuple[str, float], ...] = tuple(
 ALPHABET = len(LEAVES) + 5            # leaves + five binary operators
 BITS_PER_TOKEN = math.log2(ALPHABET)
 LO, HI = 1e-9, 1e12
+NEAR_INTEGER = 0.02                   # |target - nearest integer| below this counts as near-integer
 WINDOW = 0.35                         # final level kept within exp(+-WINDOW) of a target
 
 
@@ -139,22 +140,24 @@ def calibrate(
 ) -> Calibration:
     """Best formula per size, and how often chance does as well.
 
-    ``match_integer``: if the target lies within 5% of an integer, each null
-    target is built at the same relative distance from a random nearby
-    integer, so near-integer targets are compared with near-integer junk
-    (iteration 9 found the plain null optimistic for them).
+    ``match_integer``: if the target lies within ``NEAR_INTEGER`` (absolute) of an
+    integer, each null target is built at the same absolute distance from a random
+    nearby integer, so near-integer targets are compared with near-integer junk
+    (iteration 9 found the plain null optimistic for them). The first version of
+    this option used a relative 5% criterion that every target above ~20
+    satisfied; erratum in iteration 11.
     """
     rng = random.Random(seed)
     cal = Calibration(target, rel_uncertainty)
     lo, hi = target * math.exp(-WINDOW), target * math.exp(WINDOW)
     nulls = [target * math.exp(rng.uniform(-spread, spread)) for _ in range(n_null)]
     nearest = round(target)
-    if match_integer and nearest >= 1 and abs(target - nearest) / target < 0.05:
-        offset = target / nearest - 1.0
+    if match_integer and nearest >= 1 and abs(target - nearest) < NEAR_INTEGER:
+        offset = target - nearest               # absolute distance from the integer, kept in the nulls
         nulls = []
         for _ in range(n_null):
             k = max(1, round(nearest * math.exp(rng.uniform(-spread, spread))))
-            nulls.append(k * (1.0 + offset))
+            nulls.append(k + offset)
     pool: list[tuple[float, str]] = []
     null_p: list[list[float]] = []
     max_leaves = max(levels)
