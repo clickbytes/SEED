@@ -42,12 +42,10 @@ def a2():
     E = np.array([1.254, 1.487, 1.740, 2.014, 2.308, 2.622, 2.957, 3.314, 3.692, 4.091,
                   4.511, 4.952, 5.415, 5.899, 6.404, 6.930, 7.478, 8.048, 8.639])
     sp, res, scale = run(Z, E, "Z = 12..30")
-    ok = res.p_chance < 0.01
-    sp2 = fit.build(Z, leaves=("n", 1, 2, 3, 4), max_leaves=3)
     shape = (Z - 1.0) ** 2
     dev = np.abs(E / (np.mean(E / shape) * shape) - 1)
     print(f"  for reference, (Z - 1)^2 with one fitted scale: max deviation {dev.max():.2%}, median {np.median(dev):.2%}")
-    ok = ok and np.abs(E / (scale * sp.values[res.row]) - 1).max() < 0.03
+    ok = res.p_chance < 0.01 and np.abs(E / (scale * sp.values[res.row]) - 1).max() < 0.03
     print(f"14A2 {'PASS' if ok else 'FAIL'}")
 
 
