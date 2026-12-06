@@ -33,3 +33,7 @@ Random sets of symbols drawn from the physics corpus's own vocabulary, with the 
 ## What would withdraw it
 
 The 61% / 19% gap shrinking below a factor of 2 on an equation list assembled independently of this repository.
+
+## Check with the authors' units (iteration 101)
+
+With dimensions from `units.csv` instead of mine, the Feynman unit-fixed share is 26.0% against a vocabulary null of 47.6% [38.5, 57.1] (22.5% vs 44.4% with the bonus formulas). The withdrawal does not depend on my dimension assignments.
