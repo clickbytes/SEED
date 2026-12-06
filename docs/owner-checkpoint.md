@@ -20,5 +20,10 @@ For the project owner, in plain terms. Detail: `summary.md`, `verdicts.md`, `neg
 - Three errors of my own were found and corrected by controls (meter near-integer criterion, Moseley degeneracy, the cross-domain count), all recorded in `negatives.md`.
 - The repository is on GitHub (private) with 28 pull requests (this one included), tags v0.1, v0.2, v0.3, iter-01.
 
+## Since iteration 29 (iterations 30-38)
+- Moseley with sourced energies (xraydb): the free-shift exponent is 2.065 for Z = 12..30 and drifts to 2.225 up to Z = 80; a fixed exponent 2 plus one extra term fits all windows better; its coefficient agrees within about 25% across three K lines and does not transfer to the L lines (iterations 35-36). It is an effective fit parameter, not a constant.
+- All of this is one compilation; a primary table is the open item. Several registered gates failed (31, 32, 33 partly, 35, 36) and are recorded in `negatives.md`.
+- Tags v0.4, v0.5; 37 pull requests.
+
 ## What I would do next without further input
 Continue with a free-shift grammar for law search, a clean-venv smoke run of all experiment scripts, a documentation consistency audit, then stop adding experiments until a decision on points 1-3.
