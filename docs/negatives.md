@@ -15,3 +15,5 @@ Everything that failed, was withdrawn, or turned out to be an artefact. Probe nu
 | iter 2, 2E1 | exponent vocabulary is tiny, hence structure | random dimensional monomials give 92% already (iter 3); like for like 94% (iter 4) | description, not evidence |
 | iter 3, 3N2 | configurations 34/36 | bookkeeping: exceptions entered by hand | not a test, labelled so |
 | iter 4, 4Q2 | Woods-Saxon + spin-orbit, closure by relative gap | best 6 of 7 (28 missing) at C = 33; no exact set | a realistic well with literature parameters and one scanned strength does not give all seven |
+| iter 5, 5R1 | filling operator predicts first-ionisation-energy drops (gate 85%) | 74% (baseline 52%); over-predicts s-pairing drops; d block wrong; post hoc 86% is not a test | partial success, honest fail on the gate |
+| iter 5, 5R2 | Woods-Saxon with r0, a, C scanned | no exact set in 189 points; 28 always missing | stable six-of-seven |
