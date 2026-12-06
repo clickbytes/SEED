@@ -1,0 +1,4 @@
+  noise  strict: max-err  strict: MDL   longer shape picked (max-err)   (MDL)
+  1e-03              74%          92%                             26%      0%
+  1e-02              42%          71%                             57%      1%
+  3e-02              13%          23%                             87%      1%

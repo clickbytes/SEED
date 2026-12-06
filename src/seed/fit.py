@@ -164,6 +164,13 @@ def _errors(space: Space, y: np.ndarray, mode: str) -> np.ndarray:
             resid = yc - B[:, None] * fc
             err = np.abs(resid / y[None, :]).max(axis=1)
             err[var <= 0] = np.inf
+        elif mode == "mdl":
+            # description length in bits: P log2(rms relative residual) + 4 bits per token (2L - 1 tokens)
+            r = y[None, :] / F
+            m = r.mean(axis=1, keepdims=True)
+            rms = np.sqrt(np.mean((r / m - 1) ** 2, axis=1))
+            err = len(y) * np.log2(np.maximum(rms, 1e-12)) + 4.0 * (2 * space.leaf_count - 1)
+            err[(m[:, 0] <= 0)] = np.inf
         else:
             raise ValueError(mode)
     err[~np.isfinite(err)] = np.inf
@@ -193,7 +200,9 @@ def _is_monotone(y: np.ndarray) -> int:
 
 def search(space: Space, y, mode: str = "scale", n_null: int = 200, jitter: float = 0.5,
            seed: int = 20261206, top: int = 4, null: str = "jitter") -> FitResult:
-    """``null="jitter"``: multiply ``y`` by random factors (breaks smoothness).
+    """``mode="mdl"`` ranks by description length in bits (lower is better; ``error`` then holds bits).
+
+    ``null="jitter"``: multiply ``y`` by random factors (breaks smoothness).
 
     ``null="matched"``: if ``y`` is monotone, draw random *monotone* sequences
     log-uniform over the same range, so smooth data is compared with smooth

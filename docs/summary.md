@@ -8,7 +8,7 @@ One page. Details: `verdicts.md`, `negatives.md`, `iterations/`, `experiments/pr
 
 ## What the evidence says so far
 1. **One seed behind all laws (H4): not supported.** 61% of physics laws are fixed up to one number by units alone; shared forms map onto known principles; chemistry/biology/economics fix far less by units (19% in a small sample).
-2. **Instrument limits are known.** Adequate for precise one-variable data (tie-aware recall 100% at noise <= 1e-3); at noise >= 1e-2 it names a family, not a law; blind multi-number relations at the 0.5% level are invisible.
+2. **Instrument limits are known, and one improved.** Description-length ranking (`fit.search(mode="mdl")`) lifts strict recall of planted laws from 74% to 92% at noise 1e-3 and removes most longer-shape overfits (generator and prior both prefer short shapes). Adequate for precise one-variable data (tie-aware recall 100% at noise <= 1e-3); at noise >= 1e-2 it names a family, not a law; blind multi-number relations at the 0.5% level are invisible.
 3. **Filling operators work where the level order is given.** Atoms: 35/36 ground-state multiplicities; diatomics 8/8 (one external input); the level order is a one-parameter family n + alpha*l (window (2/3, 1)); ionisation-energy drops predicted with 74-86% accuracy against 52-59% by chance, but the pre-registered held-out gates (iter 5, 6, 7) were missed by 1-10 points.
 4. **Nuclear magic numbers are not reproduced** without supplying the answer, in three model families (best: six of seven, 28 missing).
 5. **Magnitudes are not predicted** by a Slater-rule model (rank correlation 0.69-0.85).
