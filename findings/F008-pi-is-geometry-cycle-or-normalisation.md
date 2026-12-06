@@ -24,6 +24,10 @@ The table holds both the 3-sphere area (`4 pi r^2`) and the circle (`2 pi r`, li
 
 On the Feynman and bonus formulas with dimensions from `units.csv`: 41 pi nodes, 56% explained by the registered rules (geometric 12, cycle 8, normalisation 3), coefficient-companion permutation p = 0.0019. Holds with units that are not mine; still not tested on a second equation set.
 
+## Dimension of space (iteration 105)
+
+The geometric class is, more exactly, the geometry of three-dimensional space. Exact n-dimensional forms: the sphere factor 4 pi becomes 2 pi^(n/2)/Gamma(n/2); sqrt(pi) in the Maxwell distribution exists only for odd n; pi^2/15 in the black-body law exists only because n + 1 is even (zeta(4) = pi^4/90). In the 120 Feynman and bonus formulas, 12 of the 15 template-fitting pi nodes fit n = 3 (sphere) or n = 2 (circle), against a permutation null of 4.6 (p < 0.0001); the other 3 are one-variable Gaussians; none needs n >= 4.
+
 ## What would withdraw it
 
 A second independent corpus where the coefficient-companion association is absent, or where the rules explain well below 51%.

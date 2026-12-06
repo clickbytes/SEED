@@ -1,0 +1,8 @@
+# Iteration 105 plan (2026-12-06): pi in n dimensions; is the pi of formulas a trace of three-dimensional space?
+
+Nodes D and F of the goal graph. Extends F008.
+
+1. **Templates in n dimensions (symbolic, n = 1..6).** Unit-sphere surface S_{n-1} = 2 pi^{n/2} / Gamma(n/2) (with r^{n-1}); ball volume V_n = pi^{n/2} / Gamma(n/2 + 1) (with r^n); Gauss-law potential (n-2) S_{n-1} (with r^{n-2}); Gaussian normalisation pi^{n/2}; Maxwell speed distribution S_{n-1} (m / 2 pi k T)^{n/2}; photon mode density (n-1) S_{n-1} / (2 pi)^n; black-body energy density (n-1) S_{n-1} Gamma(n+1) zeta(n+1) / (2 pi)^n. Printed as rational times a power of pi where possible. Question: which features of familiar formulas (4 pi, sqrt(pi), pi^2/15) exist only because n = 3?
+2. **Corpus test.** The pi nodes of the 120 Feynman and bonus formulas (as in iteration 99, authors' units; length power from the authors' dimensions). For each node: the set of n in 1..6 for which it equals a template (coefficient, power of pi and length power all equal; reciprocal allowed). Nodes that fit no template, or only the cycle rule (2 pi with time, no length), are reported and excluded from the dimension count.
+   - Hypothesis written now: every node that fits a template fits it at n = 3, or at n = 2 (a circle: planar orbit, cross-section, cylinder); nodes that fit only n = 1 or n >= 4 count against it.
+   - Null: the coefficients q are permuted among the nodes (keeping the power of pi and the length power), 10,000 times; statistic: number of nodes fitting a template at n in {2, 3}. Gate: real count above the null's 97.5th percentile.
