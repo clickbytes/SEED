@@ -6,6 +6,7 @@ Data for the retrospective of iterations 110 and 111. Rubric and limits: [`../it
 |---|---|
 | [ledger.csv](ledger.csv) | one row per iteration 1 to 108: title, outcome class, trigger, catcher, claim survival, and six mechanical text features (gate, null, independent, planted, post_hoc, erratum) |
 | [errors.csv](errors.csv) | 22 error events: where introduced, where found, lag in iterations, what caught it |
+| [../iterations/iter-110-report.md](../iterations/iter-110-report.md) | the analysis of the ledger (iteration 110) |
 
 Built by `experiments/2026-12-07-iter109/` (`build_ledger.py` for mechanical fields, `classify.py` for the hand classification, `check_ledger.py` for the checks). Read these cautions before using any column:
 
