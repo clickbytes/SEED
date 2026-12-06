@@ -36,3 +36,4 @@ Everything that failed, was withdrawn, or turned out to be an artefact. Probe nu
 | iter 27, 27P1 | domain imbalance explains the concentration of analogy classes | no: with 4 equations per domain the classes are still more domain-concentrated than shuffled labels (96% of 200 subsamples) | forms are domain-specific in this corpus |
 | iter 31, 31W2 | one free-shift exponent describes Moseley's law over Z = 12..80 | p drifts 2.065 to 2.225 across four windows; shift hits grid edge 0 | p = 2.065 holds only for Z = 12..30 |
 | iter 35, 35 | the K-line relativistic coefficient b transfers to L-alpha1 | b is 0.31 x the K value (gate factor 3); free power law fits better | holds between K-alpha1 and K-beta1 only |
+| iter 36, 36 | b is a property of the shell (L-beta1 near L-alpha1) | L-beta1 b is 7x the L-alpha1 value | b is line-specific; only the two K lines agree |

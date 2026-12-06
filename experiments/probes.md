@@ -91,6 +91,7 @@ search space, null, evidence budget, tries, best result, verdict.
 | 080 | control | explore | Moseley p = 2 with relativistic term, refined log grid for b | b 1e-7..1e-3 (200 points), s in [0,3] | none | log-uniform | 5 windows | full range 0.106%; b 2.0-3.0e-05 across windows (max/min 1.5) | gate part 1 fail narrowly (0.106% vs 0.1%), part 2 pass; b/alpha^2 about 0.4 noted post hoc, untested |
 | 081 | control | confirm | relativistic coefficient b for K-alpha1 and K-beta1, Z = 20..80 | log grid for b, s in [0,5] | none | log-uniform | 2 lines | b 2.15e-05 for both (grid step about 4.7%); s 0.76 and 1.32 | gate pass; same compilation, three parameters per line |
 | 082 | control | explore | relativistic coefficient b for L-alpha1, Z = 40..80 | log grid for b, s in [0,15] | none | log-uniform | 1 line | b 6.75e-06 (0.31 x the K value); free power law fits better (0.056% vs 0.075%) | gate fail (marginal); coefficient does not transfer from K to L |
+| 083 | control | explore | relativistic coefficient b for L-beta1, Z = 40..80 | same grids as probe 082 | none | log-uniform | 1 line | b 4.71e-05 (7x the L-alpha1 value); free power law 0.437% vs 0.039% | gate fail; b is line-specific; no transferable constant |
 
 Sources: `experiments/2026-12-06-baseline/` and
 `experiments/2026-12-06-directions/` (numbers are copied from the output files

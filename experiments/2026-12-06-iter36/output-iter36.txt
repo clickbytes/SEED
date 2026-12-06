@@ -1,0 +1,4 @@
+L-beta1, Z = 40..80 (41 points): rms 0.039%  s 5.40  b 4.71e-05
+free power law: rms 0.437%  s 0.00  p 2.47
+b = 4.71e-05; |log(b/6.75e-06)| = 1.94; |log(b/2.2e-05)| = 0.76
+gate (closer to L-alpha value and within factor 2): fail
