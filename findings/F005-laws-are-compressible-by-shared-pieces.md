@@ -21,6 +21,8 @@ Two relabelling nulls (uniform; popularity-preserving), a stricter dictionary ru
 - Repeated pieces reflect derivation relationships among laws as well as common mechanisms; the de-duplication is a proxy, not a derivation graph.
 - This says that laws are made of reusable pieces. It does not say the pieces are anything other than the known principles of physics.
 
+- Second corpus (iteration 52, the repository's own 166 short equations, not independent): the saving is 4.1% against 9.3%, essentially one piece (the Lorentz factor), above its null in the whole corpus and the train half, and unmeasurable in the 53-formula held-out half. So the result is not yet replicated on held-out data.
+
 ## What would withdraw it
 
 The compression falling inside the relabelling null on a second independent corpus (for example a list of equations from a different textbook series).

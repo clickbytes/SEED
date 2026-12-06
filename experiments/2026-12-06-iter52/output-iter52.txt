@@ -1,0 +1,16 @@
+whole corpus: 166 formulas, 1326 tokens; 4 entries; saved 399 bits (4.1%); null mean 19, 95% [0, 114]; above 97.5th: True
+     x6, size 10: 1 - v**2/c**2
+     x2, size 12: -2*G*M/(c**2*r) + 1
+     x2, size 6: Lambda*c**2/3
+     x2, size 5: v/c
+held-out half: 53 formulas, 396 tokens; 0 entries; saved 0 bits (0.0%); null mean 0, 95% [0, 0]; above 97.5th: False
+train half: 113 formulas, 930 tokens; 3 entries; saved 364 bits (5.6%); null mean 13, 95% [0, 86]; above 97.5th: True
+     x6, size 10: 1 - v**2/c**2
+     x2, size 12: -2*G*M/(c**2*r) + 1
+     x2, size 5: v/c
+
+cross-corpus transfer (counts of own-corpus right-hand sides containing the piece):
+  Lorentz factor 1/sqrt(1 - X^2/c^2): 7 formulas ['grav.redshift_static', 'rel.lorentz_factor', 'rel.total_energy', 'rel.relativistic_momentum', 'rel.time_dilation', 'rel.doppler_recession', 'rel.kinetic_energy']
+  1 - X^2/c^2: 10 formulas ['grav.time_dilation_static', 'grav.redshift_static', 'rel.lorentz_factor', 'rel.total_energy', 'rel.relativistic_momentum', 'rel.time_dilation', 'rel.length_contraction', 'rel.doppler_recession']
+  Doppler 1/(1 - X/c): 1 formulas ['rel.velocity_addition']
+  Bose factor 1/(exp(hbar W/(k_B T)) - 1): 0 formulas []
