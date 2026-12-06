@@ -1,4 +1,6 @@
-# F005: the laws of an independent corpus are compressible by a small dictionary of shared pieces
+# F005: the laws of an independent corpus are compressible by a small dictionary of shared pieces (within source)
+
+> **Narrowed (iteration 53):** a dictionary learned on these 100 formulas saves nothing on the 20 bonus formulas from other books (0 of 488 nodes; null 0). The result holds within the Feynman-Lectures set only.
 
 **Status:** finding (2026-12-06). Sources: probes 093-095; iterations 47-49; corpus: the 100 Feynman equations (`data/feynman/`), not written by this project.
 

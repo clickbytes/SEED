@@ -10,6 +10,7 @@ assignments are the analyst's, the equations and their selection are not.
 from __future__ import annotations
 
 import csv
+import re
 from fractions import Fraction
 from pathlib import Path
 
@@ -31,14 +32,15 @@ _W = {
     "ndens": "L-3", "chdens": "T1 I1 L-3", "surfch": "T1 I1 L-2", "pol": "T1 I1 L-2",
     "magn": "I1 L-1", "jdens": "I1 L-2", "vecpot": "M1 L1 T-2 I-1", "radiance": "M1 T-2",
     "alphavol": "L3",
+    "qG": "M1/2 L3/2 T-1", "EG": "M1/2 L-1/2 T-1", "potG": "M1/2 L1/2 T-1", "kG": "M1 L3 T-2",
 }
 
 
 def dim(spec: str) -> tuple[Fraction, ...]:
     exps = dict.fromkeys(BASES, Fraction(0))
     for token in _W[spec].split():
-        base = token.rstrip("-0123456789")
-        exps[base] = Fraction(token[len(base):])
+        m = re.fullmatch(r"([A-Za-z]+)(-?[0-9]+(?:/[0-9]+)?)", token)
+        exps[m.group(1)] = Fraction(m.group(2))
     return tuple(exps[b] for b in BASES)
 
 
@@ -230,3 +232,41 @@ def check(eq: dict) -> tuple[bool, str]:
     if rhs != table[eq["output"]]:
         return False, f"lhs {table[eq['output']]} != rhs {rhs}"
     return True, "ok"
+
+
+# The 20 "bonus" equations (Udrescu and Tegmark 2020, Table VI), transcribed from the arXiv version.
+# (id, output, formula, {variable: word}); Jackson's equations are in Gaussian units.
+BONUS = [
+    ("B.Rutherford", "A", "(Z1*Z2*alpha*hbar*c/(4*E*sin(theta/2)**2))**2", {"A": "area", "Z1": "1", "Z2": "1", "alpha": "1", "hbar": "h", "c": "vel", "E": "energy", "theta": "1"}),
+    ("B.Friedman", "H", "sqrt(8*pi*G/3*rho - k_f*c**2/a_f**2)", {"H": "freq", "G": "G", "rho": "rho", "k_f": "1", "c": "vel", "a_f": "len"}),
+    ("B.Compton", "U", "E/(1+E/(m*c**2)*(1-cos(theta)))", {"U": "energy", "E": "energy", "m": "mass", "c": "vel", "theta": "1"}),
+    ("B.GWpower", "P", "-32/5*G**4/c**5*(m1*m2)**2*(m1+m2)/r**5", {"P": "power", "G": "G", "c": "vel", "m1": "mass", "m2": "mass", "r": "len"}),
+    ("B.aberration", "theta1", "acos((cos(theta2)-v/c)/(1-v/c*cos(theta2)))", {"theta1": "1", "theta2": "1", "v": "vel", "c": "vel"}),
+    ("B.Nslit", "I", "I_0*(sin(alpha/2)/(alpha/2)*sin(N*delta/2)/sin(delta/2))**2", {"I": "1", "I_0": "1", "alpha": "1", "N": "1", "delta": "1"}),
+    ("B.Goldstein3.16", "v", "sqrt(2/m*(E-U-L**2/(2*m*r**2)))", {"v": "vel", "m": "mass", "E": "energy", "U": "energy", "L": "angmom", "r": "len"}),
+    ("B.Goldstein3.55", "k", "m*k_G/L**2*(1+sqrt(1+2*E*L**2/(m*k_G**2))*cos(theta1-theta2))", {"k": "wavenum", "m": "mass", "k_G": "kG", "L": "angmom", "E": "energy", "theta1": "1", "theta2": "1"}),
+    ("B.Goldstein3.64", "r", "d*(1-alpha**2)/(1+alpha*cos(theta1-theta2))", {"r": "len", "d": "len", "alpha": "1", "theta1": "1", "theta2": "1"}),
+    ("B.Goldstein3.74", "t", "2*pi*d**(sp.Rational(3, 2))/sqrt(G*(m1+m2))", {"t": "time", "d": "len", "G": "G", "m1": "mass", "m2": "mass"}),
+    ("B.Goldstein3.99", "alpha", "sqrt(1+2*epsilon**2*E*L**2/(m*(Z1*Z2*q**2)**2))", {"alpha": "1", "epsilon": "1", "E": "energy", "L": "angmom", "m": "mass", "Z1": "1", "Z2": "1", "q": "qG"}),
+    ("B.Goldstein8.56", "E", "sqrt((p-q*A_vec)**2*c**2+m**2*c**4)+q*V_e", {"E": "energy", "p": "mom", "q": "charge", "A_vec": "vecpot", "c": "vel", "m": "mass", "V_e": "pot"}),
+    ("B.Goldstein12.80", "E", "1/(2*m)*(p**2+m**2*omega**2*x**2*(1+alpha*x/y))", {"E": "energy", "m": "mass", "p": "mom", "omega": "freq", "x": "len", "alpha": "1", "y": "len"}),
+    ("B.Jackson2.11", "F", "q/(4*pi*epsilon*y**2)*(4*pi*epsilon*V_e*d-q*d*y**3/(y**2-d**2)**2)", {"F": "force", "q": "charge", "epsilon": "eps", "y": "len", "V_e": "pot", "d": "len"}),
+    ("B.Jackson3.45", "V_e", "q/sqrt(r**2+d**2-2*d*r*cos(alpha))", {"V_e": "potG", "q": "qG", "r": "len", "d": "len", "alpha": "1"}),
+    ("B.Jackson4.60", "V_e", "E_f*cos(theta)*((alpha-1)/(alpha+2)*d**3/r**2-r)", {"V_e": "potG", "E_f": "EG", "theta": "1", "alpha": "1", "d": "len", "r": "len"}),
+    ("B.Jackson11.38", "omega_0", "sqrt(1-v**2/c**2)/(1+v/c*cos(theta))*omega", {"omega_0": "freq", "v": "vel", "c": "vel", "theta": "1", "omega": "freq"}),
+    ("B.Weinberg15.2.1", "rho", "3/(8*pi*G)*(c**2*k_f/a_f**2+H**2)", {"rho": "rho", "G": "G", "c": "vel", "k_f": "1", "a_f": "len", "H": "freq"}),
+    ("B.Weinberg15.2.2", "p_f", "-1/(8*pi*G)*(c**4*k_f/a_f**2+c**2*H**2*(1-2*alpha))", {"p_f": "press", "G": "G", "c": "vel", "k_f": "1", "a_f": "len", "H": "freq", "alpha": "1"}),
+    ("B.KleinNishina", "A", "pi*alpha**2*hbar**2/(m**2*c**2)*(omega_0/omega)**2*(omega_0/omega+omega/omega_0-sin(theta)**2)", {"A": "area", "alpha": "1", "hbar": "h", "m": "mass", "c": "vel", "omega_0": "freq", "omega": "freq", "theta": "1"}),
+]
+
+
+def load_bonus() -> list[dict]:
+    out = []
+    ns = dict(_NS, acos=sp.acos, sp=sp)
+    for eid, output, formula, assign in BONUS:
+        ASSIGN[eid] = assign
+        local = {n: sp.Symbol(n, positive=True) for n in assign}
+        variables = [n for n in assign if n != output]
+        out.append({"id": eid, "output": output, "variables": variables, "formula": formula,
+                    "expr": sp.sympify(formula, locals={**ns, **local})})
+    return out
