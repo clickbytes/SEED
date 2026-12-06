@@ -87,6 +87,7 @@ search space, null, evidence budget, tries, best result, verdict.
 | 076 | H1 | explore | shuffled-domain controls on the 31-equation non-physics corpus | 1,000 label shuffles | label shuffle | n/a | 1,000 | cross-domain 5 vs 4.72 +- 1.03; concentration 0.778 vs 0.774 +- 0.093 | no power at this size; behaves like the physics control |
 | 077 | control | confirm | Moseley free-shift profile with sourced K-alpha energies (xraydb) | same grid as probe 068; Ka1 and weighted Ka | rounding noise | uniform | 2 x 2 grids | best (0.36, 2.065) / (0.355, 2.065); textbook (1, 2) 310-320 x noise | replication holds; recalled values were good |
 | 078 | control | explore | Moseley free-shift fit in four Z windows, K-alpha1 (xraydb) | s in [0,4], p in [1.8,2.6] | rounding / textbook comparison | uniform | 4 windows | best p 2.065, 2.095, 2.135, 2.225; shift reaches 0 for Z >= 46 | exponent drifts with Z; registered gate violated (textbook ratio 8.0 < 10 in window 1) |
+| 079 | control | explore | Moseley p = 2 with relativistic term E = A(Z-s)^2(1+b(Z-s)^2) vs free power law, five windows | b grid 0..2e-3 step 2e-5 (too coarse: every fit hit 2e-5) | none | uniform | 5 windows | full range 0.170% vs 0.932%; windows 2-4 better than power law, window 1 worse | gate fail (0.170% > 0.1%); grid defect recorded |
 
 Sources: `experiments/2026-12-06-baseline/` and
 `experiments/2026-12-06-directions/` (numbers are copied from the output files
