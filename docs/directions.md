@@ -85,7 +85,7 @@ and the question moves to D11.
 
 `seed.mining` matches sub-expressions only when the symbols are identical, so
 it cannot see that Newton's and Coulomb's laws are one form. It found zero
-cross-domain shapes. With symbols abstracted away, the same corpus gives:
+cross-domain shapes. (Correction, iteration 24: the count of cross-domain classes is the same under shuffled domain labels, so it carries no evidence about domains; see `iterations/iter-24-report.md`.) With symbols abstracted away, the same corpus gives:
 
 - `y ∝ x₁x₂ / x₃²` — Newtonian gravity and Coulomb force;
 - `y ∝ x₁ / x₂²` — gravitational and electric field strength;

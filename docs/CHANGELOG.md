@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased (iterations 21-25)
+- Retraction of the Moseley degeneracy claim (21); leave-one-out and Kepler profile (22); actinide row for the ionisation rule (23); shuffled-domain null for analogy classes (24), added to the package and CLI (`analogy --shuffle N`); pointers to the correction (25).
+
 ## v0.2 (2026-12-06, iterations 1-20)
 
 **Instrument**

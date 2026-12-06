@@ -155,3 +155,25 @@ def analyse(corpus: Corpus, min_size: int = 2, constants=CONSTANTS) -> AnalogyRe
         skeleton_classes=classes(skel, lambda k: k),
         inner_sums=classes(inner, lambda k: k),
     )
+
+
+def shuffled_cross_domain_counts(corpus: Corpus, n: int = 200, seed: int = 20261224) -> list[int]:
+    """Number of cross-domain classes when domain labels are permuted over the equations.
+
+    The first pass counted cross-domain classes without this control; iteration 24
+    showed the count is the same under shuffled labels (25.0 +- 0.9 against 25).
+    """
+    import dataclasses
+    import random
+
+    rng = random.Random(seed)
+    eqs = list(corpus)
+    labels = [e.domain for e in eqs]
+    out = []
+    for _ in range(n):
+        perm = labels[:]
+        rng.shuffle(perm)
+        shuffled = [dataclasses.replace(e, domain=d) for e, d in zip(eqs, perm)]
+        out.append(len(analyse(Corpus(shuffled, corpus.registry)).cross_domain()))
+    return out
+
