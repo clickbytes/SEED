@@ -14,7 +14,7 @@ Plan: [`iter-17.md`](iter-17.md). Output: `experiments/2026-12-06-iter17/output-
 
 ## What this does and does not say
 
-- It is the largest single improvement to the law search found in the project: strict recall at noise 1e-3 goes from 74% to 92% (the 80% recall target registered in iteration 1 is now met under the strict metric, but under a different ranking than was registered, so P3 stays recorded as failed).
+- It is the largest single improvement to the law search found in the project: strict recall at noise 1e-3 goes from 74% to 92% (iteration 1 asked for 80% recall at noise <= 1e-3; 1e-4 was not rerun here and the 12 planted shapes are a different random draw, so P3 stays recorded as failed).
 - **The comparison is generous to MDL.** The planted shapes have 2 to 4 leaves and the leaf cost prefers short shapes, so the generator and the prior agree. For true laws that are long (5 or more leaves) the leaf penalty would hurt; this was not tested. Moseley, whose best description needed more than the textbook's leaves, is the real-data example where the MDL prior favoured a 4-leaf interpolant over the 3-leaf textbook shape (iteration 15).
 - `fit.search(..., mode="mdl")` is added with a test. The p-value in that mode compares the best description length of the data with the best of nulls of the same size; it was not calibrated separately here.
 
