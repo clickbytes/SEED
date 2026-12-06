@@ -1,0 +1,21 @@
+I.34.27            pi before 1 after 0 | h*omega/(2*pi) -> hb_new*omega
+I.38.12            pi before 1 after 1 | epsilon*h**2/(pi*m*q**2) -> 4*pi*epsilon*hb_new**2/(m*q**2)
+I.41.16            pi before 1 after 1 | h*omega**3/(2*pi**3*c**2*(exp(h*omega/(2*pi*T*kb)) - 1) -> hb_new*omega**3/(pi**2*c**2*(exp(hb_new*omega/(T*kb)) -
+II.34.29a          pi before 1 after 0 | h*q/(4*pi*m) -> hb_new*q/(2*m)
+II.34.29b          pi before 1 after 0 | 2*pi*B*Jz*g_*mom/h -> B*Jz*g_*mom/hb_new
+III.4.32           pi before 1 after 0 | 1/(exp(h*omega/(2*pi*T*kb)) - 1) -> 1/(exp(hb_new*omega/(T*kb)) - 1)
+III.4.33           pi before 1 after 0 | h*omega/(2*pi*(exp(h*omega/(2*pi*T*kb)) - 1)) -> hb_new*omega/(exp(hb_new*omega/(T*kb)) - 1)
+III.7.38           pi before 1 after 0 | 4*pi*B*mom/h -> 2*B*mom/hb_new
+III.8.54           pi before 1 after 0 | sin(2*pi*E_n*t/h)**2 -> sin(E_n*t/hb_new)**2
+III.9.52           pi before 1 after 0 | 8*pi*Ef*p_d*sin(t*(omega - omega_0)/2)**2/(h*t*(omega - -> 4*Ef*p_d*sin(t*(omega - omega_0)/2)**2/(hb_new*t*(omega
+III.12.43          pi before 1 after 0 | h*n/(2*pi) -> hb_new*n
+III.13.18          pi before 1 after 0 | 4*pi*E_n*d**2*k/h -> 2*E_n*d**2*k/hb_new
+III.15.14          pi before 1 after 0 | h**2/(8*pi**2*E_n*d**2) -> hb_new**2/(2*E_n*d**2)
+III.19.51          pi before 0 after 1 | -m*q**4/(8*epsilon**2*h**2*n**2) -> -m*q**4/(32*pi**2*epsilon**2*hb_new**2*n**2)
+qm.de_broglie      pi before 0 after 1 | h/p -> 2*pi*hb_new/p
+qm.compton_wavelength pi before 0 after 1 | h/(c*m) -> 2*pi*hb_new/(c*m)
+qm.thermal_wavelength pi before 1 after 1 | sqrt(2)*h/(2*sqrt(pi)*sqrt(T)*sqrt(k_B)*sqrt(m)) -> sqrt(2)*sqrt(pi)*hb_new/(sqrt(T)*sqrt(k_B)*sqrt(m))
+qm.photon_energy_nu pi before 0 after 1 | h*nu -> 2*pi*hb_new*nu
+qm.compton_shift   pi before 0 after 1 | h*(1 - cos(theta_1))/(c*m_e) -> 2*pi*hb_new*(1 - cos(theta_1))/(c*m_e)
+qm.photoelectric   pi before 0 after 1 | h*nu - phi_work -> 2*pi*hb_new*nu - phi_work
+formulas with h: 20; with pi before: 14; with pi after: 9; lose every pi: 11; gain pi: 6
