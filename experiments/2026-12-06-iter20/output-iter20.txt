@@ -1,0 +1,5 @@
+laws with epsilon_0 or mu_0: 11, containing pi: 4 (36%)
+all other FIXED laws:        91, containing pi: 15 (16%)
+pi-containing laws in total: 19; of them with epsilon_0/mu_0: 4
+the others: ['grav.kepler_third', 'grav.friedmann_critical_density', 'grav.hydrostatic_scale', 'qm.thermal_wavelength', 'mech.pendulum_period', 'mech.stokes_drag', 'wave.intensity_spherical', 'thermo.mean_speed', 'qm.fermi_energy', 'nuc.geometric_cross_section', 'astro.stellar_luminosity', 'astro.flux', 'astro.jeans_length', 'astro.free_fall_time', 'cosmo.lambda_density']
+prediction (at least 2x): confirmed
