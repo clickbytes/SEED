@@ -12,7 +12,7 @@ Prediction written before the run (near-integer hits lose significance; no relat
 ## Reading
 
 - The false positives of iteration 9 were an artefact of the null, as suspected; the meter v2 removes them. The honest residue is two nominal hits at p ~ 0.02-0.03 among 22 tests, with formulas 1e1 to 1e6 sigma away from the data. That is a number the meter would report on pure noise.
-- No simple product or quotient of the proton/electron/muon/neutron masses, magnetic moments and alpha reproduces a four-leaf formula either. If a closed-form relation between these constants existed with at most four symbols from {1..9, pi, e}, the meter would have found it (recall 100% at these precisions, probe 048).
+- No simple product or quotient of the proton/electron/muon/neutron masses, magnetic moments and alpha reproduces a four-leaf formula either. If a closed-form relation between these constants existed with at most four symbols from {1..9, pi, e}, the meter would very likely have found it (probe 048 measured recall 100% at 1e-6 for planted *3-leaf* formulas; recall for planted 4-leaf formulas was not measured and is queued as 11X1).
 - Scope of the negative: the grammar (4 leaves, five operators, constants 1..9, pi, e), the dimensionless CODATA ratios of nucleons and leptons, and pairwise products. It says nothing about longer formulas (5+ leaves, which at this precision need more than 20 bits of budget each), or about quantities with larger uncertainty (quark masses, mixing angles, the cosmological constant).
 
 ## Next
