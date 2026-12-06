@@ -1,0 +1,18 @@
+1. alpha from 0 to M_Z
+   lepton e  : m = 0.000510999 GeV, contribution 0.017435
+   lepton mu : m = 0.105658 GeV, contribution 0.009178
+   lepton tau: m = 1.77686 GeV, contribution 0.004808
+   Delta alpha_lep (one loop) = 0.031421; Delta alpha_had (measured) = 0.02783
+   on-shell alpha(M_Z)^-1 = 128.916;  MS-bar alpha-hat(M_Z)^-1 = 127.931  vs PDG 127.930 +- 0.008: diff +0.001; gate |diff| < 0.05: True
+   share of the change 137.036 -> 127.93 due to leptons 47%, hadrons 42%, scheme 11%
+
+2. Unification test: gap Delta = alpha_3^-1 - alpha_1^-1 where alpha_1 = alpha_2
+   inputs at M_Z: alpha_1^-1, alpha_2^-1, alpha_3^-1 = [59.005 29.589  8.475]
+   SM, one-loop                          : alpha_1 = alpha_2 at 1.01e+13 GeV (alpha^-1 = 42.41); Delta = -5.597 +- 0.067 (-83.1 sigma) -> miss
+   SM, two-loop                          : alpha_1 = alpha_2 at 1.07e+13 GeV (alpha^-1 = 42.18); Delta = -4.924 +- 0.064 (-77.0 sigma) -> miss
+   MSSM (M_S = 1000 GeV), one-loop       : alpha_1 = alpha_2 at 9.64e+15 GeV (alpha^-1 = 26.04); Delta = -0.620 +- 0.067 (-9.2 sigma) -> near miss
+   MSSM (M_S = 500 GeV), one-loop        : alpha_1 = alpha_2 at 1.19e+16 GeV (alpha^-1 = 25.54); Delta = -0.470 +- 0.064 (-7.3 sigma) -> near miss
+   MSSM (M_S = 3000 GeV), one-loop       : alpha_1 = alpha_2 at 6.95e+15 GeV (alpha^-1 = 26.82); Delta = -0.858 +- 0.066 (-13.0 sigma) -> near miss
+   MSSM (M_S = 1000 GeV), two-loop       : alpha_1 = alpha_2 at 1.45e+16 GeV (alpha^-1 = 25.03); Delta = +0.198 +- 0.063 (+3.1 sigma) -> near miss
+   MSSM (M_S = 500 GeV), two-loop        : alpha_1 = alpha_2 at 1.82e+16 GeV (alpha^-1 = 24.49); Delta = +0.357 +- 0.062 (+5.7 sigma) -> near miss
+   MSSM (M_S = 3000 GeV), two-loop       : alpha_1 = alpha_2 at 1.02e+16 GeV (alpha^-1 = 25.88); Delta = -0.051 +- 0.058 (-0.9 sigma) -> meet

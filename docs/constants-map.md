@@ -9,13 +9,13 @@ flowchart TD
     ME[m_e] --> AT
     A -.->|Rb vs Cs recoil: 5.5 sigma<br/>does not close| A
     A --> GE[electron g-factor<br/>QED: tension 2.2 to 3.9 sigma with recoil values]
-    A --> RUN[alpha at M_Z<br/>running, iteration 104]
+    A --> RUN[alpha at M_Z = 1/127.93<br/>closes: leptons computed, hadrons measured]
     AS[alpha_s] --> MP[proton mass ~99% from QCD dynamics<br/>lattice QCD, percent level]
     SW[sin2 theta_W] --> MW[M_W from SM fit<br/>closes without CDF II; CDF II 4.5 sigma]
     A --> MW
     ME --> K[m_tau from Koide<br/>closes 0.9 sigma, no theory]
     MM[m_mu] --> K
-    A -.->|unification test, iteration 104| AS
+    A -.->|SM: does not close, 77 sigma<br/>SUSY 1-3 TeV: would close| AS
     SW -.-> AS
 ```
 
@@ -29,4 +29,6 @@ flowchart TD
 | M_W | M_Z, alpha, G_F, m_t, M_H via SM fit | closes without CDF II; tension with CDF II | 0.9 / 4.5 sigma |
 | muon anomaly | SM with hadronic input | tension in PDG 2024; agreement with the 2025 lattice-based prediction | 3.2 sigma (2024) |
 | m_tau | m_e, m_mu (Koide) | proposed, closes | 0.9 sigma |
+| alpha-hat(M_Z) | alpha(0), lepton masses (computed), hadronic vacuum polarisation (measured) | closes ([iteration 104](iterations/iter-104-report.md)) | 127.931 vs 127.930 ± 0.008 |
+| alpha_s | alpha, sin^2 theta_W via running to a common scale | **does not close in the SM** (Delta -4.9, 77 sigma); proposed with supersymmetry at 1-3 TeV (Delta -0.05 to +0.36) | requires alpha_s 0.075 (SM) vs 0.1180 measured |
 | m_p | alpha_s and quark masses (lattice QCD) | closes at the percent level (literature, not recomputed) | |
