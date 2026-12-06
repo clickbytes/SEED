@@ -100,6 +100,7 @@ search space, null, evidence budget, tries, best result, verdict.
 | 089 | baseline | explore | vocabulary null for the unit-fixed share (F001) | random symbol sets, same sizes, from each corpus's own vocabulary, 20 draws per law | vocabulary shuffle | n/a | 3,940 | physics real 61.4% vs random 60.2% (among sets with a group); other 19.4% vs 40.4% | the 61% is a property of the vocabulary, not of laws; F001 narrowed |
 | 090 | baseline | explore | constants-as-quantities confound of F001 | constants set to 1 per law; laws without constants | none | n/a | 197 | share unchanged (61.4%); laws without constants 68% fixed | confound ruled out |
 | 091 | baseline | confirm | the 100 Feynman equations with assigned dimensions: homogeneity check and mutation control | gate: at least 95 of 100 homogeneous | one random reassignment per equation, 20 rounds | n/a | 100 | 100/100 homogeneous; 4/2000 mutated assignments pass | pass; assignments are mine (units tarball unreachable) |
+| 092 | baseline | confirm | unit-fixed share of the 100 Feynman equations against a vocabulary null written first | k = 1 among variables and output; 400 corpus-level null draws; four readings; stratified by n | vocabulary draw | n/a | 100 | real 26.0% vs null 40.2% [31.4, 50.0]; below null at n = 3..6; own corpus 61% | prediction violated (opposite direction); F001 headline withdrawn |
 Sources: `experiments/2026-12-06-baseline/` and
 `experiments/2026-12-06-directions/` (numbers are copied from the output files
 there, which are the record).
