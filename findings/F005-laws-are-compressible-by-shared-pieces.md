@@ -27,6 +27,8 @@ Two relabelling nulls (uniform; popularity-preserving), a stricter dictionary ru
 
 - Shape-level view (iteration 54): with every variable replaced by one placeholder the 100 formulas compress by 20.8% of their nodes (null 107 of 1,257 nodes against 261). The pieces that transfer to the 20 bonus formulas (24 nodes against a null of 1.8) are generic algebraic idioms (a difference, a ratio, a difference of squares); the null shuffles operators and so also breaks such idioms, so this transfer does not show shared physics.
 
+- Cross-source (iteration 55): the 19 shape-level pieces learned on the 100 formulas, applied unchanged to the repository's own 166 equations, save 190 nodes (null 69 [52, 94]); in the frozen held-out half 49 nodes (null 28 [17, 38]). Pieces that occur include the quadratic-energy shape `1/2 S S^2` (8 formulas) and, in the whole corpus, the Lorentz-factor shape (5). Both corpora are textbook physics, so this is transfer within textbook sources.
+
 ## What would withdraw it
 
 The compression falling inside the relabelling null on a second independent corpus (for example a list of equations from a different textbook series).
