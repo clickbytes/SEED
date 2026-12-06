@@ -1,0 +1,5 @@
+own corpus: 166 formulas; eligible (two same-dimension variables) 30; exchange-symmetric 7
+exchange null: mean 3.0, 95% [0, 5]; above: True
+power-law in one variable: 150 of 166 formulas; pairs 371; exponents {'1': 204, '-1': 63, '2': 36, '-1/2': 19, '-2': 17, '1/2': 15, '4': 5, '3': 3}
+scaling null formulas: mean 145.1, 95% [140, 148]; above: True
+scaling null pairs: mean 359.7, 95% [351, 367]; above: True

@@ -6,6 +6,10 @@
 
 In the 120 Feynman and bonus formulas: (a) 21 of the 66 formulas with two same-dimension variables are invariant under swapping a pair, against a null mean of about 9 (95% interval 5-14) when leaves are redrawn within dimension; (b) 92 of 120 formulas are a pure power of at least one variable (223 variable-pairs), against a null of 84.8 (interval 81-90), and 95% of the exponents are in {1, -1, 2, -2}.
 
+## Replication
+
+Iteration 74, own 166-equation corpus (registry dimensions): exchange symmetry 7 of 30 eligible against null 3.0 [0, 5]; power law in one variable 150 of 166 against 145.1 [140, 148]; exponents 86% in {1, -1, 2, -2}. Same direction, same small margins; not an independent source.
+
 ## Caveats
 
 - The nulls are strong and step-like (iteration 67: the exchange null is about 9 at every redraw probability), so the margin is not a calibrated effect size.
