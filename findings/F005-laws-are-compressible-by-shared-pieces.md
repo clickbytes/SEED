@@ -29,6 +29,8 @@ Two relabelling nulls (uniform; popularity-preserving), a stricter dictionary ru
 
 - Cross-source (iteration 55): the 19 shape-level pieces learned on the 100 formulas, applied unchanged to the repository's own 166 equations, save 190 nodes (null 69 [52, 94]); in the frozen held-out half 49 nodes (null 28 [17, 38]). Pieces that occur include the quadratic-energy shape `1/2 S S^2` (8 formulas) and, in the whole corpus, the Lorentz-factor shape (5). Both corpora are textbook physics, so this is transfer within textbook sources.
 
+- Leave-family-out (iteration 64): removing the 6 formulas with the Lorentz factor costs 44% of the bits (826 to 460); after removing the formulas of the six largest pieces (17 formulas) the remaining 83 still save 74 bits against a null of at most 17. The sharing is concentrated (relativity, thermal radiation) with a long tail.
+
 ## What would withdraw it
 
 The compression falling inside the relabelling null on a second independent corpus (for example a list of equations from a different textbook series).
