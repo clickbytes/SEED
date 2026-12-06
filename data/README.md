@@ -24,3 +24,7 @@ Quark masses (MeV/c^2) from the property table of the English Wikipedia article 
 ## xray/kalpha-energies.json
 
 K-alpha1 and K-alpha2 energies (eV) and relative intensities for Z = 12..30 from the PyPI package `xraydb` 4.6.2 (Elam, Ravel, Sieber 2002 tables; energies originate in Deslattes et al. and NIST compilations), retrieved 2026-12-06 with `xraydb.xray_lines(symbol, "K")`. A secondary packaging of primary compilations; better than recalled values, not a primary reference.
+
+## feynman/FeynmanEquations.csv
+
+The 100 equations of the Feynman symbolic-regression set (Udrescu and Tegmark, arXiv:1905.11481), retrieved 2026-12-06 from the copy at huggingface.co/spaces/MilesCranmer/PySR (datasets/FeynmanEquations.csv, 9,433 bytes, sha256 starting 988dcad7497c0fcf). The authors' tarball with units (space.mit.edu) was not reachable; variable dimensions are assigned in `src/seed/feynman.py` and checked for homogeneity. Equations and their selection are the original authors'; dimensions are this repository's.

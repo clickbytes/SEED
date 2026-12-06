@@ -1,0 +1,4 @@
+equations 100; homogeneous under the assignments: 100
+variables per equation: mean 3.65; distinct named dimensions used: 45
+equations with a dimensionless-by-assumption quantity (feynman.FREE): 6
+control: one variable per equation reassigned at random, 20 rounds: 4/2000 still homogeneous (0.2%)
