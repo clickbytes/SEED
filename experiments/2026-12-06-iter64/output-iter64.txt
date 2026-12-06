@@ -1,0 +1,12 @@
+step 0: 100 formulas, 11 entries, saved 826 bits
+step 0 (all): 100 formulas; 11 entries; saved 826 bits; null mean 5, 97.5th 34; above: True
+step 1: removed 6 formulas containing entry 1 (1/sqrt(1 - v**2/c**2)): 94 formulas; 10 entries; saved 460 bits; null mean 6, 97.5th 13; above: True
+step 2: removed 3 formulas containing entry 2 (1/(exp(h*omega/(2*pi*T*kb)) - 1)): 91 formulas; 9 entries; saved 242 bits; null mean 7, 97.5th 15; above: True
+step 3: removed 2 formulas containing entry 3 (1/sqrt(1 - u**2/c**2)): 89 formulas; 8 entries; saved 186 bits; null mean 8, 97.5th 15; above: True
+step 4: also entry 4 (1/(1 - v/c)): 87 formulas; 7 entries; saved 142 bits; null mean 8, 97.5th 23; above: True
+step 5: also entry 5 (B*mom/(T*kb)): 85 formulas; 6 entries; saved 105 bits; null mean 10, 97.5th 33; above: True
+step 6: also entry 6 (1/(-alpha*n/3 + 1)): 83 formulas; 5 entries; saved 74 bits; null mean 9, 97.5th 17; above: True
+
+real	0m12.696s
+user	0m0.000s
+sys	0m0.000s
