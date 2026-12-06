@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.6 (2026-12-06, iterations 30-42)
+- Sourced K/L X-ray line data (xraydb) in `data/xray/`; Moseley free-shift and relativistic-term fits, subsample and extrapolation controls; the thread is closed pending a primary table. Seven registered gates failed and are recorded in `negatives.md`.
+
 ## v0.3 (2026-12-06, iterations 21-29)
 - Iterations 26-28: per-class shuffled-domain p-values, domain-balanced subsamples, the same controls on the non-physics corpus; summary and owner checkpoint refreshed (29).
 - Retraction of the Moseley degeneracy claim (21); leave-one-out and Kepler profile (22); actinide row for the ionisation rule (23); shuffled-domain null for analogy classes (24), added to the package and CLI (`analogy --shuffle N`); pointers to the correction (25).
