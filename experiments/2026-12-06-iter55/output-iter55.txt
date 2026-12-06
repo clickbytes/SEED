@@ -1,0 +1,17 @@
+whole own corpus: 166 formulas, 1326 nodes; saved 190; shuffled null mean 68.7, 95% [52, 94]; above 97.5th: True
+   14 occurrences in 14 formulas, 5 nodes: Mul2(Pow2(S, -1), S)
+   8 occurrences in 8 formulas, 6 nodes: Mul3(Pow2(S, 2), S, 1/2)
+   7 occurrences in 7 formulas, 4 nodes: Mul3(S, S, S)
+   5 occurrences in 5 formulas, 12 nodes: Pow2(Add2(Mul3(Pow2(S, -2), Pow2(S, 2), -1), 1), -1/2)
+   1 occurrences in 1 formulas, 9 nodes: Mul4(Pow2(S, -1), Pow2(S, -1), S, S)
+   1 occurrences in 1 formulas, 7 nodes: Mul4(Pow2(S, -1), S, S, S)
+   1 occurrences in 1 formulas, 5 nodes: Add2(Mul2(S, -1), S)
+held-out half: 53 formulas, 396 nodes; saved 49; shuffled null mean 28.0, 95% [17, 38]; above 97.5th: True
+   4 occurrences in 4 formulas, 5 nodes: Mul2(Pow2(S, -1), S)
+   4 occurrences in 4 formulas, 4 nodes: Mul3(S, S, S)
+   3 occurrences in 3 formulas, 6 nodes: Mul3(Pow2(S, 2), S, 1/2)
+   1 occurrences in 1 formulas, 7 nodes: Mul4(Pow2(S, -1), S, S, S)
+
+real	0m1.420s
+user	0m0.000s
+sys	0m0.015s
