@@ -1,0 +1,25 @@
+eligible monomials with pi^(+-1) and exactly one length variable: 20; matching the table: 13
+   MATCH F I.12.2 s -1 q 4 p_L -2 | q1*q2/(4*pi*epsilon*r**2)
+   MATCH F I.12.4 s -1 q 4 p_L -2 | q1/(4*pi*epsilon*r**2)
+   MATCH F II.3.24 s -1 q 4 p_L -2 | Pwr/(4*pi*r**2)
+   miss  F II.4.23 s -1 q 4 p_L -1 | q/(4*pi*epsilon*r)
+   miss  F II.8.7 s -1 q 20/3 p_L -1 | 3*q**2/(20*pi*d*epsilon)
+   MATCH F II.13.17 s -1 q 2 p_L -1 | I/(2*pi*c**2*epsilon*r)
+   MATCH F II.34.2a s -1 q 2 p_L -1 | q*v/(2*pi*r)
+   MATCH F III.13.18 s 1 q 4 p_L 2 | 4*pi*E_n*d**2*k/h
+   miss  F III.15.27 s 1 q 2 p_L -1 | 2*pi*alpha/(d*n)
+   miss  O grav.hydrostatic_scale s -1 q 8/3 p_L -4 | 3*G*M**2/(8*pi*R**4)
+   MATCH O em.coulomb_force s -1 q 4 p_L -2 | q1*q2/(4*pi*epsilon_0*r**2)
+   MATCH O em.point_charge_field s -1 q 4 p_L -2 | q/(4*pi*epsilon_0*r**2)
+   miss  O em.coulomb_energy s -1 q 4 p_L -1 | q1*q2/(4*pi*epsilon_0*r)
+   miss  O mech.pendulum_period s 1 q 2 p_L 1/2 | 2*pi*sqrt(l_len)/sqrt(g)
+   miss  O mech.stokes_drag s 1 q 6 p_L 1 | 6*pi*R*eta_visc*v
+   MATCH O wave.intensity_spherical s -1 q 4 p_L -2 | P_pow/(4*pi*r**2)
+   MATCH O em.wire_field s -1 q 2 p_L -1 | I_cur*mu_0/(2*pi*r)
+   MATCH O nuc.geometric_cross_section s 1 q 1 p_L 2 | pi*R**2
+   MATCH O astro.stellar_luminosity s 1 q 4 p_L 2 | 4*pi*R**2*T_eff**4*sigma_SB
+   MATCH O astro.flux s -1 q 4 p_L -2 | L_lum/(4*pi*d_dist**2)
+null (permuting length exponents): mean 4.8, 95% [2, 8]; real 13; above: True
+
+reading (b), post hoc: the table gains (4, 1), the potential of a point source (integral of the 4 pi r^2 area law); all else unchanged
+real 15 of 20; null mean 8.0, 95% [5, 11]; above: True
