@@ -1,0 +1,9 @@
+limits of constants: 6 links, 5 cross-corpus (1s)
+   ('F', 'II.21.32', 'c', 'oo', ('F', 'II.4.23'))
+   ('F', 'II.36.38', 'c', 'oo', ('O', 'em.gyroradius'))
+   ('F', 'II.36.38', 'epsilon', 'oo', ('O', 'em.gyroradius'))
+   ('F', 'B.Jackson2.11', 'epsilon', 'oo', ('O', 'grav.newton_force'))
+   ('F', 'B.Weinberg15.2.1', 'c', '0', ('O', 'grav.friedmann_critical_density'))
+   ('O', 'rel.kinetic_energy', 'c', 'oo', ('F', 'I.14.4'))
+control (random non-constant variables, matched counts): [6, 8, 11, 7, 10, 8, 6, 14, 11, 9]; mean 9.0; max 14
+gate (real above control max): False
