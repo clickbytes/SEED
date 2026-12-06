@@ -1,0 +1,13 @@
+reading with at least 5 nodes: limits of constants 264 tried, 0 failed, 1 links; random variables [2, 3, 2, 2, 3, 2, 2, 2, 2, 2] (mean 2.2); real above max: False
+reading with at least 3 nodes: limits of constants 264 tried, 0 failed, 2 links; random variables [5, 4, 2, 4, 2, 3, 2, 3, 1, 4] (mean 3.0); real above max: False
+   rel.relativistic_momentum: c -> oo gives the shape of em.wave_relation: Mul2(S, S)
+   rel.kinetic_energy: c -> oo gives the shape of mech.kinetic_energy: Mul3(Pow2(S, 2), S, 1/2)
+
+reading (c), added after (a) and (b) (post hoc, stricter): the limit equals another formula's right-hand side exactly, variable names included
+exact-match links from constants: 2; random variables [1, 1, 1, 1, 1, 0, 1, 0, 2, 1] (mean 0.9); real above max: False
+   rel.relativistic_momentum: c -> oo equals mech.momentum: m*v
+   rel.kinetic_energy: c -> oo equals mech.kinetic_energy: m*v**2/2
+
+real	0m7.465s
+user	0m0.000s
+sys	0m0.000s
