@@ -1,0 +1,23 @@
+
+==============================================================================
+14A1 - Kepler's third law from planetary data
+==============================================================================
+Mercury..Uranus: 87,964 shapes; best (n^(3/2))  p(chance) = 0.0033; scale 1
+  max deviation 0.10%, median 0.04%
+  runner-ups: (n^((1+4)^(1/4))) (9.10e-03); (n^(4^((2/3)^3))) (1.73e-02); (n^(3^(3/(4+4)))) (2.11e-02)
+  same shape as a^(3/2): True
+  held-out Neptune: a^(3/2) scaled gives 164.9 y, actual 164.8 y, error 0.06%
+14A1 PASS
+
+==============================================================================
+14A2 - Moseley's law from K-alpha energies
+==============================================================================
+Z = 12..30: 91,234 shapes; best (4+((n^3)/(n+3)))  p(chance) = 0.0033; scale 0.010503
+  max deviation 0.19%, median 0.08%
+  runner-ups: (n^(2-(1/n))) (2.15e-03); (n+((n^3)/(n+4))) (2.33e-03); (3+(n*((n-3)/4))) (3.83e-03)
+  for reference, (Z - 1)^2 with one fitted scale: max deviation 1.03%, median 0.21%
+14A2 PASS
+
+real	0m18.431s
+user	0m0.000s
+sys	0m0.015s
