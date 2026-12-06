@@ -38,3 +38,13 @@ def test_near_integer_target_loses_its_false_significance_with_a_matched_null():
     plain = meter.calibrate(target, 4e-12, levels, n_null=400)
     matched = meter.calibrate(target, 4e-12, levels, n_null=400, match_integer=True)
     assert plain.corrected_p < 0.05 < matched.corrected_p
+
+
+def test_integer_matching_does_not_trigger_for_large_non_integer_targets():
+    # regression (iteration 11): the first criterion was a relative 5%, which every target above ~20 satisfied
+    from seed import meter
+    target = 40.87292
+    levels = meter.enumerate_levels([target], 3)
+    plain = meter.calibrate(target, 1e-8, levels, n_null=200)
+    matched = meter.calibrate(target, 1e-8, levels, n_null=200, match_integer=True)
+    assert plain.corrected_p == matched.corrected_p

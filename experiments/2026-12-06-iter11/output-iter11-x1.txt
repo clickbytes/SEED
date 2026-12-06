@@ -1,0 +1,11 @@
+
+==============================================================================
+11X1 - recall curve for planted four-leaf formulas
+==============================================================================
+levels: {1: 11, 2: 246, 3: 9809, 4: 272756}  (planted values are 4-leaf and not reachable with fewer)
+
+       u   detection (p<.05)   planted value among 5 closest    false alarms
+   1e-04                 10%                             55%            5.0%
+   1e-06                 55%                            100%            5.0%
+   1e-08                 95%                            100%            5.0%
+   1e-10                 95%                            100%            5.0%

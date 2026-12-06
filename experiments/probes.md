@@ -61,6 +61,9 @@ search space, null, evidence budget, tries, best result, verdict.
 | 050 | H3 | explore | numerology meter on 28 dimensionless CODATA 2022 ratios | 4 leaves, 194,650 values near targets | calibrated nulls, 1,000 each | uniform +-20% in log | 28 | 4 of 22 precise targets have corrected p < 0.05 (expected ~1); all four are 10 to 1e6 sigma off; no match within uncertainty | negative; predicted <= 5% hits violated (18%); near-integer defect of the null recorded |
 | 051 | H3 | confirm | meter v2 (near-integer matched null, sigma rule) on 22 precise CODATA ratios | 4 leaves, 171,532 values near targets | 1,000 nulls, integer-matched | matched | 22 | near-integer hits vanish (p 0.004 -> 1.0); two nominal hits (0.031, 0.021) both 1e1+ sigma off; none within 3 sigma | prediction confirmed; negative |
 | 052 | H3 | explore | pairwise products/quotients/squares of six precise constants | same | same | matched | 28 | 0 with p < 0.05, 0 within 3 sigma | negative |
+| 053 | meter | explore | recall of planted 4-leaf formulas (corrected meter) | 20 plants x 4 precisions, 1,000 nulls | integer-matched | matched | 80 + 40 | detection 10/55/95/95% at u = 1e-4/1e-6/1e-8/1e-10; false alarms 5% | iter 9-10 negatives informative at <= 1e-8 |
+| 054 | H3 | explore | erratum: iter 10 rerun with the repaired meter | as probe 051-052 | integer-matched (absolute 0.02) | matched | 50 | 3/22 and 2/28 nominal hits, 0 within 3 sigma; near-simple-fraction artefact (7.8) noted | supersedes the iter-10 counts |
+| 055 | H3 | confirm | Koide relation Q = 2/3 for e, mu, tau, CODATA 2022 | registered hypothesis, uncertainties propagated | n/a | n/a | 1 | Q = 0.66666056 +- 6.6e-6, -0.92 sigma; m_tau predicted 1776.969 vs 1776.861 MeV | pass; look-elsewhere unquantified |
 
 Sources: `experiments/2026-12-06-baseline/` and
 `experiments/2026-12-06-directions/` (numbers are copied from the output files

@@ -1,0 +1,24 @@
+
+==============================================================================
+11X5 - Koide relation with propagated uncertainties
+==============================================================================
+m_mu/m_e = 206.768283 +- 4.60e-06;  m_tau/m_e = 3477.230 +- 0.230
+Q = 0.66666056 +- 6.64e-06;  2/3 = 0.66666667;  deviation -0.92 sigma  (relative -9.2e-06)
+predicted m_tau/m_e from Q = 2/3: 3477.442 +- 0.000;  measured 3477.230 +- 0.230;  difference -0.92 sigma
+in MeV (m_e = 0.510999): predicted 1776.969, measured 1776.861
+11X5 PASS
+
+==============================================================================
+11X1 - recall curve for planted four-leaf formulas
+==============================================================================
+levels: {1: 11, 2: 246, 3: 9809, 4: 272756}  (planted values are 4-leaf and not reachable with fewer)
+
+       u   detection (p<.05)   planted value among 5 closest    false alarms
+   1e-04                 15%                             55%            5.0%
+   1e-06                 20%                            100%            5.0%
+   1e-08                 40%                            100%            5.0%
+   1e-10                 35%                            100%            5.0%
+
+real	0m9.060s
+user	0m0.000s
+sys	0m0.000s

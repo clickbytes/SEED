@@ -1,5 +1,7 @@
 # Iteration 10 report (2026-12-06)
 
+> **Erratum (iteration 11):** the near-integer criterion used here fired for every target above ~20 and a duplicate of the old null block remained. Corrected counts: 3 of 22 and 2 of 28 nominal hits, still 0 within 3 sigma. See [iter-11-report.md](iter-11-report.md). The qualitative conclusion stands; the numbers below marked v2 are superseded.
+
 Plan: [`iter-10.md`](iter-10.md). Output: `experiments/2026-12-06-iter10/output-iter10.txt`. Probes 051-052.
 
 | Node | Result |
