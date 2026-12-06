@@ -218,7 +218,10 @@ def cmd_experiments(args) -> int:
         print(f"no unique experiment {args.name!r}; try `seed experiments list`", file=sys.stderr)
         return 2
     path = scripts[matches[0]]
-    return subprocess.call([sys.executable, str(path), *args.extra], cwd=path.parent)
+    extra = list(args.extra)
+    if not extra and "allascii.txt" in path.read_text(encoding="utf-8")[:3000]:
+        extra = [str(codata_mod.DEFAULT_PATH)]          # scripts that document a CODATA path argument
+    return subprocess.call([sys.executable, str(path), *extra], cwd=path.parent)
 
 
 def cmd_report(args) -> int:
