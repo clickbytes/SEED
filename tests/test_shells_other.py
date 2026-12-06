@@ -31,6 +31,13 @@ def test_hund_multiplicity_matches_35_of_36_and_fails_on_chromium():
     assert wrong == [24]           # Cr; reported, not patched
 
 
-def test_top_gap_criterion_finds_real_magic_numbers_in_a_small_share_of_the_plane():
-    # recorded: 19 of 3111 grid points (0.6%); the rule uses k = 7 which is read from the target
-    assert shells.REAL_MAGIC == (2, 8, 20, 28, 50, 82, 126)
+def test_top_gap_criterion_hits_the_real_seven_at_a_recorded_grid_point():
+    # recorded in probe 030; the rule uses k = 7, read from the target (a leak)
+    k, mu = 0.055, 0.46
+    ls = sorted(shells.levels(), key=lambda lv: lv.energy(k, mu))
+    cum, gaps = 0, []
+    for a, b in zip(ls, ls[1:]):
+        cum += a.degeneracy
+        if cum <= 140:
+            gaps.append((b.energy(k, mu) - a.energy(k, mu), cum))
+    assert {c for _, c in sorted(gaps, reverse=True)[:7]} == set(shells.REAL_MAGIC)
