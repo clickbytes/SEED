@@ -61,7 +61,8 @@ Iteration **156**, probe **195**, lead **49**, envelope row **E12**. A review is
 - Work happens in the worktree `D:/Git/seed-wt-lambda`. Every git command there needs `export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=safe.directory GIT_CONFIG_VALUE_0=D:/Git/seed-wt-lambda`; never edit the global git config.
 - Start every branch with `git fetch` and then `git checkout -B <branch> origin/master`.
 - Use the project's Python: `D:/Git/seed/.venv/Scripts/python.exe` (the system Python lacks sympy).
-- Before every merge: `scripts/audit_docs.py` must be clean and `pytest` must pass (109 tests now).
+- For many runs of the Standard Model couplings use the GPU engine `seed.rgegpu` ([`docs/compute.md`](docs/compute.md)): build `src/seed/rgegpu/build.bat` once; float32 and mixed runs are a search, records are recomputed in float64.
+- Before every merge: `scripts/audit_docs.py` must be clean and `pytest` must pass (117 tests now).
 - The owner's standing instruction: merge each run's pull request after the audit and the tests, without waiting. When only owner decisions remain, say so in one line and stop.
 - Write regexes and LaTeX with a file editor, not a bash heredoc (backslashes are halved).
 - To check that a mermaid graph renders: headless Edge with the mermaid script, as done for the plan graph.

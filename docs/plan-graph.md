@@ -76,7 +76,7 @@ flowchart LR
 | node | what | done when | records it writes | who |
 |---|---|---|---|---|
 | S1 | read critical Higgs inflation (Hamada, Kawai, Oda and Park 2014 and later) for the relation between the top pole mass and r. If one is given, seal it as one row naming both numbers, and compute the bits it would earn | a row is sealed, or the literature shows that no joint relation exists | plan, report, row E12 or a negative | session |
-| S2 | census of the 32 inputs: "special value" defined first (zero, a fixed point of a symmetry, a critical boundary, with a tolerance); null: the same census on inputs drawn from their measured ranges | the excess over the null is computed | plan, script, report, lead 48 status | session |
+| S2 | census of the 32 inputs: "special value" defined first (zero, a fixed point of a symmetry, a critical boundary, with a tolerance); null: the same census on inputs drawn from their measured ranges; runs that need the couplings at high scale use `seed.rgegpu` ([`compute.md`](compute.md)) | the excess over the null is computed | plan, script, report, lead 48 status | session |
 | S3 | NuFIT 6.0 table 1: compare δ and the octant with E6, E7 and E8 | outcome lines under the rows | outcome lines, probe | session |
 | S4 | the spectral seed (iteration 131 plan) against one modulus τ, by the bit rule of iteration 155 | net bits for both | plan, report | owner says "run" |
 | S5 | the form of SEED-10 | owner accepts, changes or rejects it | `lambda-verdict.md` §3 | owner |

@@ -13,5 +13,6 @@ out/
 *.exe
 *.exp
 *.lib
+*.dll
 experiments/**/in-*.bin
 experiments/**/out-*.bin
