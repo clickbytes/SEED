@@ -1,0 +1,10 @@
+masses (MeV) and relative uncertainties: {'e': (0.511, '3.1e-10'), 'mu': (105.6584, '2.2e-08'), 'tau': (1776.86, '6.8e-05'), 'u': (2.16, '7.0e-02'), 'd': (4.67, '7.0e-02'), 's': (93.4, '8.0e-02'), 'c': (1270.0, '2.0e-02'), 'b': (4180.0, '1.0e-02'), 't': (172690.0, '2.0e-03')}
+
+observed: S1 (triples within 2 sigma of 2/3) = 4; S2 best z = 0.99 for ['e', 'mu', 'tau'] (Q = 0.666661 +- 6.2e-06)
+   closest 6 triples (z, triple, Q, sigma_Q): [(np.float64(0.85), ['e', 'mu', 'tau'], 0.6667, '7.2e-06'), (np.float64(1.06), ['tau', 'u', 's'], 0.6594, '6.9e-03'), (np.float64(1.65), ['e', 'tau', 's'], 0.6779, '6.8e-03'), (np.float64(1.7), ['e', 'u', 's'], 0.6843, '1.0e-02'), (np.float64(2.58), ['c', 'b', 't'], 0.6694, '1.1e-03'), (np.float64(3.07), ['e', 's', 'c'], 0.6441, '7.3e-03')]
+S3 Cabibbo: smallest pair deviation 0.0062; for (d, s): sqrt(m_d/m_s) = 0.2236 -> deviation 0.0062
+
+null (2000 sets): S1 mean 2.19, 97.5th pct 7; best z median 0.78, 2.5th pct 0.03; Cabibbo pair deviation median 0.0410, 2.5th pct 0.0018
+GATE E1 (S1 above the 97.5th percentile): observed 4 vs 7 -> not met; share of null with S1 >= observed: 0.232
+GATE E2 (best z below the 2.5th percentile): observed 0.99 vs 0.03 -> not met; share of null with best z <= observed: 0.5680
+GATE E3 (Cabibbo (d,s) deviation below the 2.5th percentile of the smallest pair deviation): observed 0.0062 vs 0.0018 -> not met
