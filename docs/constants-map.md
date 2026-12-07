@@ -35,7 +35,7 @@ flowchart TD
 
 ## Sensitivities (iteration 123)
 
-Exponents d ln O / d ln x at the real values, others fixed (inputs defined at M_Z; see [iteration 123](iterations/iter-123-report.md) for limits). Hydrogen binding energy: alpha 2, y_e 1, v/M_Pl 1. Proton mass: alpha_s 5.9, v/M_Pl 1.1, any quark Yukawa at most 0.07. Neutron minus proton: y_d +3.1, y_u -1.4, alpha -0.9, alpha_s -3.9. Neutron decay rate: alpha_s -19.5, y_d +15.3, y_u -7.2. Hydrogen stays stable until alpha x 2.01 (m_p fixed) or x 1.63 (m_p following M_Z); until the quark mass difference falls to x 0.60.
+Exponents d ln O / d ln x at the real values, others fixed (inputs defined at M_Z; see [iteration 123](iterations/iter-123-report.md) for limits). Hydrogen binding energy: alpha 2, y_e 1, v/M_Pl 1. Proton mass: alpha_s 5.4, v/M_Pl 1.0, any quark Yukawa at most 0.07. Neutron minus proton: y_d +3.1, y_u -1.4, alpha -0.9, alpha_s -3.9. Neutron decay rate (with phase space): alpha_s -21.8, y_d +18.6, y_u -8.8, y_e -1.1. Hydrogen stays stable until alpha x 2.01 (m_p fixed) or x 1.65 (m_p following M_Z; model margin 29% too large); until the quark mass difference falls to x 0.60.
 
 ## Count and non-closures (iteration 106)
 

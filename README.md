@@ -80,7 +80,7 @@ A second line of work asks whether the constants themselves follow from one anot
 |---|---|---|---|
 | [112](docs/iterations/iter-112-report.md) | How many dependency graphs are possible? Is a hub real? | about 10^139 graphs on 28 nodes; 45 of 55 atomic seed pairs valid; hubs vanish without definitions | descriptive |
 | [113](docs/iterations/iter-113-report.md) | Is π a universe-independent starting point? | 43% of 120 formulas name no constant; π travels with h (94%) and ε (68%); expectation of ≥50% constant-free π **not met** (15%) | lead not supported as registered |
-| [114](docs/iterations/iter-114-report.md) | What is forced? What do constants set? Dark matter? | charges 2/3, −1/3, −1 and neutral atoms forced; Z < 1/α = 137; hydrogen lost at α × 1.6–2; no cosmic coincidence beyond chance | forced numbers computed; coincidences negative |
+| [114](docs/iterations/iter-114-report.md) | What is forced? What do constants set? Dark matter? | charges 2/3, −1/3, −1 and neutral atoms forced; Z < 1/α = 137; hydrogen lost at α × 2.01 (proton mass fixed) or × 1.65 (proton mass following M_Z), from a model that overstates the margin by 29% ([iteration 123](docs/iterations/iter-123-report.md)); no cosmic coincidence beyond chance | forced numbers computed; coincidences negative |
 | [115](docs/iterations/iter-115-report.md) | Is the number of colours forced? | every odd N_c passes anomaly cancellation with Witten's condition; generations not fixed | not forced |
 | [116](docs/iterations/iter-116-report.md) | Can one node close two holes (axion)? | free inputs are **33**, not 28; axion net 0; the one on-paper economy (SU(5)-type) is contradicted by iteration 104 | explanation costs inputs |
 | [117](docs/iterations/iter-117-report.md) | Does π avoid boost-type formulas? | 1 of 13 against 36% (p = 0.036); domain-matched control p = 0.15 | marginal, confounded |
@@ -89,7 +89,7 @@ A second line of work asks whether the constants themselves follow from one anot
 | [120](docs/iterations/iter-120-report.md) | A second independent source (Wikidata, web)? | none meets the rule | negative; decision open |
 | [121](docs/iterations/iter-121-report.md) | Is there a second source outside the dataset indexes? | QUDT units vocabulary: 371 definitions holding an equation, 144 fully dimensioned; adequate for two tests, borderline for two, useless for the pi census | feasible; replication not yet run |
 | [122](docs/iterations/iter-122-report.md) | Do F005 to F007 hold on the QUDT definitions? | F005 transfers (322 of 803 nodes, 292 of them the ratio shape); **F006 fails** (0 links, 5.1 expected, power 0.96); F007 undecided (three tests under 0.80 power) | mixed; F006 narrowed to one corpus |
-| [123](docs/iterations/iter-123-report.md) | Which of the 32 numbers do atoms, nuclei and stars depend on? | 22 observables: atoms on alpha, y_e, v/M_Pl; proton mass on alpha_s (exponent 5.9), quark masses at most 0.07; 14 inputs silent, rank 14; both gates not met; hydrogen lost at alpha x 1.6 to 2.0 depending on convention | bookkeeping; decoupling holds in part |
+| [123](docs/iterations/iter-123-report.md) | Which of the 32 numbers do atoms, nuclei and stars depend on? | 22 observables: atoms on alpha, y_e, v/M_Pl; proton mass on alpha_s (exponent 5.9), quark masses at most 0.07; 14 inputs silent, rank 14; both gates not met; hydrogen thresholds alpha x 2.01 or x 1.65 depending on what is held fixed; revised after an external review (proton-mass scaling, neutron phase space) | bookkeeping; decoupling holds in part |
 
 ## What was already known
 
