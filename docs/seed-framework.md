@@ -1,0 +1,63 @@
+# The seed framework: what we look for, how it is scored, in what order
+
+Written 2026-12-07 at the owner's question "what framework should we set for searching for what we want?". It does not replace [`methodology.md`](methodology.md) (the hard rules, levels I to III, explore and confirm); it narrows them to the one question of the programme: **is there a short rule from which the free numbers of physics follow?** Everything here is drawn from what iterations 1 to 148 taught; nothing is new physics.
+
+## 1. What counts as found
+
+A seed candidate is a rule R that outputs k of the free numbers. It is **found** only when all three hold:
+
+1. **Net gain in bits.** gain = (bits of the k numbers it reproduces, at their measured precision) − (bits needed to write R, its family and its parameters) − log2(number of rules tried in the same family, from `experiments/probes.md`). The gain must exceed 10 bits (p below about 1e-3 after the look-elsewhere charge), measured against a null built like the target.
+2. **A sealed prediction that came true.** R named a number in [`predictions.md`](predictions.md) before it was measured, and the measurement agreed. This is the step an outside reader cannot discount.
+3. **Robust to the uncertainty checklist.** The agreement survives the nine kinds of [`uncertainty-sources.md`](uncertainty-sources.md), above all definition (which mass), scheme (pole or running) and scale (where the rule holds and how the numbers run to it).
+
+One or two of the three make a **lead**, never a finding. Level III of `methodology.md` also asks for a mechanism (section 3).
+
+## 2. What to aim at (targets ranked by reach)
+
+| tier | numbers | why |
+|---|---|---|
+| core | α, y_e, sin²θ_W, α_s, v/M_Pl | felt by 5 to 8 fields each ([`candidates-by-scale.md`](candidates-by-scale.md)); a rule for one of them reaches everything from molecules to stars |
+| precise specialists | m_μ/m_e, m_τ/m_e, the CKM numbers | many bits each, so a rule can earn a large gain, but each is felt by one field |
+| open specialists | the seven neutrino numbers, the six cosmological ones | few measured bits now; the place for sealed predictions (JUNO, DUNE, Hyper-K, surveys) |
+| unknown scale | the Planck-scale boundary values (λ, β_λ, the bare mass) | not measured; reached only through the running, so they are tested through their low-energy consequences (lead 43) |
+
+## 3. Where a rule may come from (classes by mechanism, cheapest to dearest)
+
+| class | what it is | examples in the repository | status |
+|---|---|---|---|
+| M1 consistency | numbers forced by symmetry and anomaly cancellation | hypercharges, three colours (iterations 114, 115, 132) | done: fixes the structure, never the values (lead 33) |
+| M2 dynamics | fixed points and flows of the running couplings | unification (SEED-03), reduction of couplings | not supported in the Standard Model (iterations 143, 145; Λ5 by citation) |
+| M3 boundary conditions | a condition at one scale, such as λ(M_Pl) = 0 | iterations 134, 140, 141, 144, 146 | one lives (lead 43, top mass 170.97 ± 0.48 GeV); the others are excluded or disfavoured |
+| M4 spectra and geometry | the numbers as eigenvalues of one operator, extra dimensions | lead 42 (the owner's spectral seed) | planned, not run (the owner's decision) |
+| M5 selection | the numbers lie in a window that allows observers, or were selected by a process | anthropic windows (prior art), Smolin's cosmological natural selection | explains ranges, not values; literature first if opened |
+| M6 pure numbers | formulas fitted to values with no mechanism | iterations up to 126 | closed by the stopping rule (no number of tries pays back) |
+
+The class sets the price in section 1: M1 to M3 come with a mechanism and few free choices, so their rules are cheap to write; M6 pays for every formula it tried.
+
+## 4. Three kinds of test, in order of strength
+
+1. **Sealed prediction** (strongest): written in `predictions.md` before the measurement. Costs nothing to write and cannot be tuned.
+2. **Registered test on known numbers**: plan, gates and null committed before the run; a planted control that the instrument must find; every try counted in `probes.md`.
+3. **Description** (weakest): bookkeeping, figures, literature. It may suggest where to test and never counts as evidence.
+
+## 5. The step, every time
+
+literature first → plan with gates and kill condition, committed → instrument control (a planted case it must find) → null built like the target → run → record (probe row, report, `negatives.md` for every failure) → if the rule lives: a row in `predictions.md` → audit and tests → merge.
+
+## 6. The scoreboard today (numbers from the records only)
+
+| lead | class | best registered evidence | sealed prediction | state |
+|---|---|---|---|---|
+| 41 near-criticality (λ and β small at M_Pl) | M3 | p = 0.0012 and 0.00025 under two priors (about 10 to 12 bits, not blind; iteration 134) | — | lead; the strong form excluded at 4.4 σ (iteration 140) |
+| 43 λ(M_Pl) = 0 | M3 | T = 2.12, 2.01, 1.68 against three top-mass definitions (iteration 146) | E1, E2: top pole mass 170.97 ± 0.48 GeV | lead, waiting for a top-threshold measurement |
+| 31 Koide lepton triple | M6 (no mechanism known) | post hoc only (iteration 119) | E3: m_τ = 1776.969 MeV | lead; prior art from 1981 |
+| several Planck conditions at once | M3 | p = 0.040 and 0.033, gate 0.01 not met (iteration 141) | — | inconclusive |
+| one-seed integer family for nine masses | M6 | p = 0.434 (iteration 142) | — | not supported |
+| gauge unification in the Standard Model | M2 | D_min 0.077, 6.9 times the supersymmetric control (iterations 143, 145) | — | not supported |
+| 42 spectral seed | M4 | — | — | not run |
+
+No candidate meets all three conditions of section 1. The one that could is lead 43, and only a measurement can move it.
+
+## 7. What this framework rules out
+
+Searching more formulas on the same numbers (M6) without a mechanism; counting a fit without its number of tries; reading a threshold set after seeing the value as a registered result; calling a lead a finding before a sealed prediction came true.
