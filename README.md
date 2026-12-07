@@ -173,6 +173,7 @@ Each claim links to an iteration report, which points to its dated script and sa
 | [findings/](findings/README.md) | Results with scope, controls, caveats and withdrawals |
 | [docs/summary.md](docs/summary.md) | Numbered summary of everything established |
 | [docs/synthesis.md](docs/synthesis.md) | Analytic map: what is measured, derived, from memory or hypothesis; hypotheses and candidate tests |
+| [docs/plan-tree.md](docs/plan-tree.md) | The plan of the remaining work as a tree, with decision points and closed branches |
 | [docs/analysis-120.md](docs/analysis-120.md) | Every direction graded (run, hold, watch, stop), what is forced and what is free, the programme and the watch list |
 | [docs/lessons.md](docs/lessons.md) / [docs/history/](docs/history/README.md) | The ledger of 108 iterations and the two rules drawn from it |
 | [docs/constants-map.md](docs/constants-map.md) | Dependencies among constants, with closure and non-closure |
