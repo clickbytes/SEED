@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Iteration 148 (`experiments/2026-12-07-iter148/`), probe 188: `docs/candidates-by-scale.md` and `docs/figures/candidates-by-scale.svg`, every free input by field and energy scale (a shared core of five inputs felt by most fields; 21 of 32 felt by one field; counts peak at the nuclear and flavour scales; all trends already in the literature).
 - Iteration 147 (`experiments/2026-12-07-iter147/`), probe 187: `docs/predictions.md`, the sealed envelope of predictions (top pole mass 170.97 ± 0.48 GeV, α_s reading of the same condition, Koide m_τ 1776.969 MeV, no lead on neutrinos); `docs/uncertainty-sources.md`, the nine kinds of uncertainty with the budget of lead 43.
 - Iteration 146 (`experiments/2026-12-07-iter146/`), probe 186: the critical top mass with the matching fits of Buttazzo et al. is 170.97 ± 0.48 GeV (watch list); the earlier 170.81 stands within its error; lead 43 alive (T 2.12, 2.01, 1.68).
 - Branch Λ (plan `docs/plan-lambda.md`) and iteration 140 (steps Λ1 to Λ3, `experiments/2026-12-07-iter140/`), probe 180 (provisional id), lead 43: the Higgs quartic does not set the other couplings; weak criticality alive at 1.9 to 2.3 sigma; strong form excluded at 4.4 sigma.

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="584" viewBox="0 0 1000 584" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1000" height="584" fill="#ffffff"/>
+<text x="24" y="34" font-size="20" fill="#191919" font-weight="600">How many of the 32 free inputs each field of physics feels</text>
+<text x="24" y="58" font-size="13" fill="#666666">Fields from the highest energy (top) to the lowest. Counts: exponent table of iteration 123 (|exponent| &gt; 0.1) plus inputs felt by definition.</text>
+<text x="24" y="76" font-size="13" fill="#666666">Light part of the cosmology bar: inputs that enter only because the vacuum energy is measured in proton units.</text>
+<line x1="330.0" x2="330.0" y1="90" y2="514" stroke="#e6e6e6" stroke-width="1"/>
+<text x="330.0" y="534" font-size="12" fill="#666666" text-anchor="middle">0</text>
+<line x1="415.7" x2="415.7" y1="90" y2="514" stroke="#e6e6e6" stroke-width="1"/>
+<text x="415.7" y="534" font-size="12" fill="#666666" text-anchor="middle">2</text>
+<line x1="501.4" x2="501.4" y1="90" y2="514" stroke="#e6e6e6" stroke-width="1"/>
+<text x="501.4" y="534" font-size="12" fill="#666666" text-anchor="middle">4</text>
+<line x1="587.1" x2="587.1" y1="90" y2="514" stroke="#e6e6e6" stroke-width="1"/>
+<text x="587.1" y="534" font-size="12" fill="#666666" text-anchor="middle">6</text>
+<line x1="672.9" x2="672.9" y1="90" y2="514" stroke="#e6e6e6" stroke-width="1"/>
+<text x="672.9" y="534" font-size="12" fill="#666666" text-anchor="middle">8</text>
+<line x1="758.6" x2="758.6" y1="90" y2="514" stroke="#e6e6e6" stroke-width="1"/>
+<text x="758.6" y="534" font-size="12" fill="#666666" text-anchor="middle">10</text>
+<line x1="844.3" x2="844.3" y1="90" y2="514" stroke="#e6e6e6" stroke-width="1"/>
+<text x="844.3" y="534" font-size="12" fill="#666666" text-anchor="middle">12</text>
+<line x1="930.0" x2="930.0" y1="90" y2="514" stroke="#e6e6e6" stroke-width="1"/>
+<text x="930.0" y="534" font-size="12" fill="#666666" text-anchor="middle">14</text>
+<text x="630.0" y="566" font-size="13" fill="#191919" text-anchor="middle">number of free inputs that matter for the field</text>
+<text x="24" y="120.0" font-size="14" fill="#191919">Planck scale</text>
+<text x="318" y="120.0" font-size="12" fill="#666666" text-anchor="end">1.2 x 10^28 eV</text>
+<text x="338.0" y="120.0" font-size="13" fill="#191919">0 (no observable; G sets the unit)</text>
+<rect x="16" y="138" width="968" height="30" fill="#f2f2f2"/>
+<text x="24" y="158.0" font-size="13" fill="#666666">no measured physics from about 200 GeV up to the Planck scale (17 decades)</text>
+<text x="24" y="196.0" font-size="14" fill="#191919">electroweak and top</text>
+<text x="318" y="196.0" font-size="12" fill="#666666" text-anchor="end">10^11 eV</text>
+<g><title>electroweak and top: 5 inputs (alpha, s2w, y_t, mH_v, v_MPl)</title>
+<rect x="330" y="182.0" width="213.3" height="18" rx="4" fill="#257de0"/>
+</g>
+<text x="552.3" y="196.0" font-size="13" fill="#191919">5</text>
+<text x="24" y="234.0" font-size="14" fill="#191919">flavour and tau</text>
+<text x="318" y="234.0" font-size="12" fill="#666666" text-anchor="end">2.0 x 10^9 eV</text>
+<g><title>flavour and tau: 11 inputs (y_e, r_tau, y_s, y_c, y_b, CKM_s12, CKM_s23, CKM_s13, CKM_delta, theta_QCD, v_MPl)</title>
+<rect x="330" y="220.0" width="470.4" height="18" rx="4" fill="#257de0"/>
+</g>
+<text x="809.4" y="234.0" font-size="13" fill="#191919">11</text>
+<text x="24" y="272.0" font-size="14" fill="#191919">hadrons and muon</text>
+<text x="318" y="272.0" font-size="12" fill="#666666" text-anchor="end">3.0 x 10^8 eV</text>
+<g><title>hadrons and muon: 8 inputs (alpha, y_e, s2w, alpha_s, r_mu, y_u, y_d, v_MPl)</title>
+<rect x="330" y="258.0" width="341.9" height="18" rx="4" fill="#257de0"/>
+</g>
+<text x="680.9" y="272.0" font-size="13" fill="#191919">8</text>
+<text x="24" y="310.0" font-size="14" fill="#191919">nuclear</text>
+<text x="318" y="310.0" font-size="12" fill="#666666" text-anchor="end">10^6 eV</text>
+<g><title>nuclear: 11 inputs (alpha, y_e, s2w, alpha_s, y_u, y_d, y_s, y_c, y_b, CKM_s12, v_MPl)</title>
+<rect x="330" y="296.0" width="470.4" height="18" rx="4" fill="#257de0"/>
+</g>
+<text x="809.4" y="310.0" font-size="13" fill="#191919">11</text>
+<text x="24" y="348.0" font-size="14" fill="#191919">stars</text>
+<text x="318" y="348.0" font-size="12" fill="#666666" text-anchor="end">10^3 eV</text>
+<g><title>stars: 6 inputs (alpha, s2w, alpha_s, y_c, y_b, v_MPl)</title>
+<rect x="330" y="334.0" width="256.1" height="18" rx="4" fill="#257de0"/>
+</g>
+<text x="595.1" y="348.0" font-size="13" fill="#191919">6</text>
+<text x="24" y="386.0" font-size="14" fill="#191919">atoms and chemistry</text>
+<text x="318" y="386.0" font-size="12" fill="#666666" text-anchor="end">10^1 eV</text>
+<g><title>atoms and chemistry: 5 inputs (alpha, y_e, s2w, alpha_s, v_MPl)</title>
+<rect x="330" y="372.0" width="213.3" height="18" rx="4" fill="#257de0"/>
+</g>
+<text x="552.3" y="386.0" font-size="13" fill="#191919">5</text>
+<text x="24" y="424.0" font-size="14" fill="#191919">neutrinos</text>
+<text x="318" y="424.0" font-size="12" fill="#666666" text-anchor="end">5.0 x 10^-2 eV</text>
+<g><title>neutrinos: 7 inputs (m_nu, dm21, dm31, PMNS_s12sq, PMNS_s23sq, PMNS_s13sq, PMNS_delta)</title>
+<rect x="330" y="410.0" width="299.0" height="18" rx="4" fill="#257de0"/>
+</g>
+<text x="638.0" y="424.0" font-size="13" fill="#191919">7</text>
+<text x="24" y="462.0" font-size="14" fill="#191919">cosmology</text>
+<text x="318" y="462.0" font-size="12" fill="#666666" text-anchor="end">2.3 x 10^-3 eV</text>
+<g><title>cosmology: 14 inputs (alpha, s2w, alpha_s, y_d, y_s, y_c, y_b, v_MPl, rho_L, Omega_b, Omega_c, tau, A_s, n_s)</title>
+<rect x="330" y="448.0" width="256.1" height="18" rx="4" fill="#257de0"/>
+<rect x="588.1" y="448.0" width="341.9" height="18" rx="4" fill="#a8cbf3"/>
+</g>
+<text x="938.0" y="462.0" font-size="13" fill="#191919">14</text>
+<text x="24" y="500.0" font-size="14" fill="#191919">molecules and hyperfine</text>
+<text x="318" y="500.0" font-size="12" fill="#666666" text-anchor="end">10^-4 eV</text>
+<g><title>molecules and hyperfine: 5 inputs (alpha, y_e, s2w, alpha_s, v_MPl)</title>
+<rect x="330" y="486.0" width="213.3" height="18" rx="4" fill="#257de0"/>
+</g>
+<text x="552.3" y="500.0" font-size="13" fill="#191919">5</text>
+</svg>
