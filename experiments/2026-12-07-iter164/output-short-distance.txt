@@ -1,0 +1,40 @@
+device: gpu float64: NVIDIA GeForce RTX 3070 Ti, 48 SMs, 8.6 GB, sm_86
+four-loop beta coefficients (a = alpha_s/pi, n_f = 5): 1.9167 2.4167 2.8267 18.8522
+
+== G0 (engine) ==
+   lambda(M_Pl) at the reference point -0.01436 (paper -0.0143, tolerance 0.0010)
+   M_crit(3) at M_h 125.2, alpha_s 0.118, M_W 80.3692: 170.972 GeV (iteration 146: 170.97, tolerance 0.02)
+   G0: PASS
+
+== G1 (conversion) ==
+   M 173.513, a fixed 0.1088, four loops -> m = 163.6450 GeV (163.643 +- 0.003)
+   alpha_s^(6)(163.643) from alpha_s(M_Z) 0.1185 = 0.10885 (0.1088 +- 0.0003)
+   G1: PASS
+
+== G2 (four-loop shift of the critical pole mass) ==
+   dy_t(4) at M_crit: -0.00103
+   M_crit(4) = 171.151 GeV; shift +0.179 GeV (Bednyakov et al. +0.20 +- 0.05): PASS
+   m_crit(3) = 161.446 GeV (three-loop chain); m_crit(4) = 161.435 GeV (four-loop chain)
+   dm/dM at M_crit: 0.9532
+
+== error budget (half-shifts through the full chain) ==
+   lambda +-0.0003    pole 0.070 GeV | m_t(m_t) 0.067 GeV
+   y_t +-0.0005       pole 0.087 GeV | m_t(m_t) 0.083 GeV
+   alpha_s +-0.0009   pole 0.363 GeV | m_t(m_t) 0.260 GeV
+   M_h +-0.11         pole 0.053 GeV | m_t(m_t) 0.051 GeV
+   M_W +-0.0133       pole 0.001 GeV | m_t(m_t) 0.001 GeV
+   x_m = 0.107, x_in = 0.265, s = 0.011 -> sigma_pred = 0.286 GeV
+
+== statistic ==
+   m_t(m_t) at lambda(M_Pl) = 0: 161.44 +- 0.29 GeV
+   described: pole mass at a threshold scan, renormalon term only: 171.15 +- 0.40 GeV
+   E1's width in MS-bar units: 0.48 x 0.9532 = 0.458 GeV
+
+== bits (iteration 155 rule; described) ==
+   E1: 6.93 bits; best case with 14 rows 9.22
+   E14: R_m = 143.0 GeV, 7.56 bits; best case with 14 rows 9.85
+   (not in the plan) alpha_s +-0.0001: sigma_pred 0.122 GeV, 8.50 bits, best case 10.79
+
+== reading (fixed in the plan) ==
+   sigma_pred 0.286 < 0.458: seal E14: m_t(m_t) = 161.44 +- 0.29 GeV
+   outcome line under E1: the four-loop QCD term moves the pole-scheme value by +0.18 GeV

@@ -1,4 +1,4 @@
-# Owner checkpoint (2026-12-07, updated after iteration 163)
+# Owner checkpoint (2026-12-07, updated after iteration 164)
 
 For the project owner, in plain terms. Detail: [summary.md](summary.md), [timeline.md](timeline.md), [negatives.md](negatives.md), [findings](../findings/README.md). The older version of this page is in the git history (last refreshed after iteration 63).
 
@@ -28,6 +28,7 @@ For the project owner, in plain terms. Detail: [summary.md](summary.md), [timeli
 - **The neutrino rules against the newest global fit (iteration 161).** None is ruled out. The rule with the inverted ordering (E6) hits the fitted CP phase almost exactly, but that ordering is now disfavoured when atmospheric neutrinos are included. The rule tied to the matter surplus (E8) has lost ground: one of its two windows is outside the 3σ range of that analysis. JUNO, DUNE and Hyper-K will decide.
 - **Why is the electroweak scale so small? (iteration 162).** The one published idea aimed at it, relaxation, explains why a small value is natural, but the value itself is put in by hand, and the idea only works up to about 10⁹ GeV, far below the Planck scale.
 - **Nature near critical points (iteration 163).** Counting how many of our numbers sit near special values cannot settle this. The answer depends entirely on how one weighs possible values, and the people who proposed the mechanism say no such weighting is known. The idea does make one sharp prediction instead (row E13): inflation was gentle, so no primordial gravitational waves will be seen. R², Higgs and SMASH inflation predict waves that the next satellites can see. One measurement decides.
+- **Removing the definition error of the top mass (iteration 164, your question).** Part of the error on our top-mass prediction (0.3 GeV) came from how the "pole mass" is defined, not from physics. Stated for the short-distance mass that a future threshold scan measures, the same condition gives 161.44 ± 0.29 GeV, 40% sharper, and is sealed as E14. If the coming measurements land on its centre, the best case rises to +9.85 bits; with α_s measured nine times better (a future electron-positron collider) it would reach 10.8, past the bar of 10. That needs better measurements, not a faster computer.
 - **Next for the session:** nothing it can run alone; the measurements W1 to W5 will open iterations when they arrive. **Waiting for you:** unchanged (lead 42, SEED-10 with the conditions of iteration 160, iteration 139, name, visibility, QUDT); the census of S2 can still be run if you name the priors.
 
 ## Decisions waiting for you

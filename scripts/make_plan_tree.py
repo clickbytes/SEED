@@ -10,8 +10,8 @@ import json
 import sys
 from pathlib import Path
 
-ROOT = "Is there a short rule behind the free numbers of physics?\nNot found yet: no candidate passes (it. 163)"
-TITLE = "SEED: the whole plan (after iteration 163)"
+ROOT = "Is there a short rule behind the free numbers of physics?\nNot found yet: no candidate passes (it. 164)"
+TITLE = "SEED: the whole plan (after iteration 164)"
 SUMMARY = ("One question, eight branches. Most branches are answered: formulas share only known physics, "
            "numerology is closed, and symmetry fixes the structure, not the values. What lives: λ = 0 at the "
            "Planck scale (top mass 170.97 ± 0.48 GeV), inflation, and the modulus τ for the neutrinos. Each now "
@@ -50,6 +50,7 @@ BRANCHES = [
         ("✗ several Planck conditions (it. 141)", "closed"),
         ("✗ bare Higgs mass zero: T 4.45 (it. 144)", "closed"),
         ("λ = 0 at M_Pl: top 170.97 ± 0.48 (it. 146)", "live"),
+        ("same for m_t(m_t): 161.44 ± 0.29 (E14, it. 164)", "live"),
         ("2009 Higgs mass came true (it. 150)", "done"),
         ("✗ S1 joint top mass and r: none (it. 156)", "closed")]),
     ("Seed families", "SEED-01 to 10", [
@@ -77,12 +78,13 @@ BRANCHES = [
         ("SMASH: one scale 1e11 GeV, five problems (E12)", "live"),
         ("criticality from inflation: r ~ 1e-8 (E13)", "live")]),
     ("Envelope", "what decides it", [
-        ("W1 top threshold scan: E1, E2, E5", "live"),
+        ("W1 top threshold scan: E1, E2, E5, E14", "live"),
         ("W2 r, LiteBIRD, CMB-S4: E9, E10, E12, E13", "live"),
         ("W3 DESI, Euclid dark energy: E6 to E8", "live"),
         ("W4 JUNO, DUNE, Hyper-K: E6 to E8", "live"),
         ("W5 axion searches 50–200 μeV: E12", "live"),
-        ("+9.3 bits if top, r, δ land on centre (13 rows)", "live"),
+        ("+9.85 bits if top, r, δ land on centre (14 rows)", "live"),
+        ("10.8 bits if α_s is also known to ± 0.0001", "live"),
         ("✗ S10 rows not one picture: E8 clashes (it. 160)", "closed")]),
     ("Process", "your decisions", [
         ("framework core, review 156, plan graph", "done"),

@@ -1,4 +1,4 @@
-# Plan graph (2026-12-07, after iteration 163): the only live plan
+# Plan graph (2026-12-07, after iteration 164): the only live plan
 
 Grown from [review 156](review-156.md) at the owner's request ("from this a graph plan, a tree, should grow"). It follows the process of [`framework-core.md`](framework-core.md). It replaces `plan.md`, `plan-tree.md`, `roadmap.md` and `next-steps.md`, which are kept as history. After every merge, the node that changed gets its new status here (framework core, step 10).
 
@@ -34,6 +34,8 @@ flowchart LR
 
   A5 --> S1["S1 joint prediction of top mass and r<br/>none in print, it. 156"]:::closed
   B1 --> S1
+  A5 --> S11["S11 short-distance top mass<br/>E14: m_t(m_t) 161.44 ± 0.29, it. 164"]:::done
+  S11 --> W1
   A5 --> W1["W1 top threshold scan"]:::watch
   B1 --> W2["W2 r: LiteBIRD, CMB-S4"]:::watch
 
@@ -87,14 +89,15 @@ flowchart LR
 | S2 | **closed by citation (iteration 163)**: no census with a null exists in print and none can decide the lead (no measure on parameter space; the prior sets the verdict); not run. The testable form, self-organised localisation, is sealed as E13 (r ≈ 10⁻⁸), exclusive with E9, E10, E12 on r (W2) | done | iteration 163, probe 202, E13, negative | session; the owner may still ask for the census under named priors |
 | S3 | **done (iteration 161)**: no neutrino row killed; E6's δ on the inverted-ordering best fit, its ordering disfavoured (Δχ² 6.1) with the atmospheric data; E7 fits that analysis; E8's window [5°, 40°] outside 3σ with it, [320°, 355°] outside 1σ | done | iteration 161, probe 200, outcome lines | session |
 | S4 | the spectral seed (iteration 131 plan) against one modulus τ, by the bit rule of iteration 155 | net bits for both | plan, report | owner says "run" |
-| S5 | the form of SEED-10; since iteration 160 it must name Higgs inflation (not R²) and carry E8's correction to E1 | owner accepts, changes or rejects it | `lambda-verdict.md` §3 | owner |
+| S5 | the form of SEED-10; since iteration 160 it must name Higgs inflation (not R²) and carry E8's correction to E1; since iteration 164 E14 can stand in for E1 (the same condition, 40% sharper) | owner accepts, changes or rejects it | `lambda-verdict.md` §3 | owner |
 | S6 | rerun the F005 nulls with 5,000 draws | the F005 row of `report.md` has a p-value | report | owner says "run" |
 | S7 | **closed by citation (iteration 162)**: relaxation takes v as an input (free parameters, one chosen to give 246 GeV) and stops below about 10⁹ GeV, so it does not address v/M_Pl | done | iteration 162, probe 201, negative | session |
 | S8 | **closed by citation (iteration 158)**: asymptotic safety fixes one relation (λ ≈ β_λ ≈ 0: rows E5, E1); the hypercharge coupling and the bottom mass are fitted, the top mass is not converged | done | iteration 158, probe 197, negative | session |
 | S9 | **closed (iteration 159)**: SMASH sealed as row E12 (axion 50 to 200 μeV, n_s 0.962 to 0.966, r ≳ 0.004, ΔN_eff ≈ 0.03); the instability scale at today's inputs is 4.5 × 10¹⁰ GeV, inside SMASH's window by the model's construction (v_σ fitted to dark matter, stability threshold free); W1 decides E1, not SMASH | done | iteration 159, probe 198, E12, negative | session |
 | S10 | **closed by citation (iteration 160)**: E8 × E9 excluded as written (reheating), E8 × E10 marginal, E8 × E12 exclusive; E8 lowers E1's top mass by at least 0.02 to 0.40 GeV; the swampland link excludes every Majorana row; E1 × E12 compatible. SEED-10 holds together only with Higgs inflation at high reheating and E1 corrected for E8 | done | iteration 160, probe 199, consistency note in `predictions.md`, negative | session |
+| S11 | **done (iteration 164, the owner's question)**: the condition of E1 stated for the MS-bar mass m_t(m_t), without the 0.3 GeV measured-to-pole term: 161.44 ± 0.29 GeV, sealed as E14; best case +9.85 bits with 14 rows, 10.79 if α_s is known to ± 0.0001 | done | iteration 164, probe 203, E14, outcome line under E1 | session |
 | W1 to W5 | measurements that decide sealed rows | an outcome line under a row | `predictions.md` | world |
 
 ## Order
 
-S1 is closed (iteration 156): no joint relation exists in print, so the envelope stays at most +9.6 bits. S8 is closed (iteration 158): asymptotic safety gives one relation, already rows E5 and E1. S9 is closed (iteration 159): SMASH sealed as E12; the coincidence of scales is an input. S10 is closed (iteration 160): the rows do not form one picture; with 12 rows the best case is +9.4 bits. S3 is done (iteration 161): outcome lines under E6 to E8, no row killed. S7 is closed (iteration 162): relaxation takes v as an input. S2 is closed (iteration 163): a census cannot decide lead 48; its testable form is sealed as E13. **No node is left that the session can run alone**: S4 to S6 wait for the owner, W1 to W5 for measurements. S4 to S6 wait for the owner. S7 is cheap and can run any time. The W nodes need no work until a result appears; when one does, it opens one iteration, plan first.
+S1 is closed (iteration 156): no joint relation exists in print, so the envelope stays at most +9.6 bits. S8 is closed (iteration 158): asymptotic safety gives one relation, already rows E5 and E1. S9 is closed (iteration 159): SMASH sealed as E12; the coincidence of scales is an input. S10 is closed (iteration 160): the rows do not form one picture; with 12 rows the best case is +9.4 bits. S3 is done (iteration 161): outcome lines under E6 to E8, no row killed. S7 is closed (iteration 162): relaxation takes v as an input. S2 is closed (iteration 163): a census cannot decide lead 48; its testable form is sealed as E13. S11 is done (iteration 164, the owner's question): the condition of E1 stated for m_t(m_t) is 40% sharper and sealed as E14; with 14 rows the best case is +9.85 bits, and a better α_s would carry it past 10. **No node is left that the session can run alone**: S4 to S6 wait for the owner, W1 to W5 for measurements. The W nodes need no work until a result appears; when one does, it opens one iteration, plan first.
