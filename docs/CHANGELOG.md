@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- README: new top figure `docs/figures/seed-function.svg` (the seed as an inverse problem, curves computed from the iteration-134 profile) and `docs/seed-function.md`; the former header moves to the constants section.
 - `research/electron-proton-seed/`: the owner's independent notes translated into English, scripts re-run (probe 179).
 
 ## v0.26 (iterations 127 to 138, 2026-12-07)

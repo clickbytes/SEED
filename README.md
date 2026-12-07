@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/figures/header.svg" width="100%" alt="SEED header: the Standard Model Lagrangian; the seed as the set S of 28 inputs, with observables O_k = F_k(S); the Higgs quartic lambda with V(H) = -mu^2|H|^2 + lambda|H|^4 and the criticality condition lambda = beta_lambda = 0 at the Planck scale, which would remove one input; measured lambda(M_Pl) = -0.0106, needing a top pole mass of 170.8 GeV; p = 0.0012."></p>
+<p align="center"><img src="docs/figures/seed-function.svg" width="100%" alt="SEED as an inverse problem: is there one initialising parameter lambda behind the constants of physics? The question as equations O_k = F_k(lambda; K) and (lambda*, F*) = argmin [chi^2 + a C(F) + b R(F)]; the dimensionless outputs; what the repository has measured; the tree-level dependency graph; the mass hyperbola r_s/l_Pl = 2x, lambda_C/l_Pl = 1/x, alpha_G = x^2; running couplings; the Higgs quartic and its critical point; the one-loop criticality relation; ten families of seed functions; interactions as one kernel."></p>
 
 # SEED: what physical formulas have in common, measured
 
@@ -7,6 +7,8 @@
 > **The question.** Do the laws of physics share a hidden mathematical structure, something beyond what is already in textbooks?
 >
 > **The answer so far.** They share structure, and it can be measured, but every piece found so far is known physics: geometry, cycles, units, limits between theories, and a handful of reusable textbook fragments. Each was counted against random formulas built from the same ingredients. **No new law and no unexplained common generator were found.** The proposals that looked like more than that were tested and withdrawn, and the withdrawals stay on record.
+
+**The figure above** sets out the seed question as an inverse problem: the measured constants are outputs, and the question is whether a short decoder F and one initialising parameter λ reproduce them, tested out of sample against random controls. Every curve in it is computed from the repository's data; the equations, the dependency graph and ten families of seed functions are explained in [docs/seed-function.md](docs/seed-function.md). It is a programme, not a result: no seed has passed such a test.
 
 ## Findings at a glance
 
@@ -64,6 +66,8 @@ Taking a quantity to zero or infinity in one formula reproduces another formula 
 - **F004.** Identical forms across domains occur no more often than chance predicts once labels are shuffled.
 
 ## Constants: what follows from what
+
+<p align="center"><img src="docs/figures/header.svg" width="100%" alt="SEED header: the Standard Model Lagrangian; the seed as the set S of 28 inputs, with observables O_k = F_k(S); the Higgs quartic lambda with V(H) = -mu^2|H|^2 + lambda|H|^4 and the criticality condition lambda = beta_lambda = 0 at the Planck scale, which would remove one input; measured lambda(M_Pl) = -0.0106, needing a top pole mass of 170.8 GeV; p = 0.0012."></p>
 
 A second line of work asks whether the constants themselves follow from one another ([map](docs/constants-map.md), iterations 103-106), and then what the structure of the free numbers looks like (iterations 112-120; the analytic map with every statement tagged measured, derived, memory or hypothesis is [docs/synthesis.md](docs/synthesis.md)).
 
@@ -214,5 +218,6 @@ Each claim links to an iteration report, which points to its dated script and sa
 | `src/seed/` | Python package: dimensions, canonical forms, Buckingham–Pi, mining, meter, ATLAS |
 | `data/` | Source snapshots with provenance ([data/README.md](data/README.md)) |
 | [research/electron-proton-seed/](research/electron-proton-seed/README.md) | The owner's independent notes (translated): m_e/m_p as a seed coordinate, c, a varying Hubble rate, and A4 / U(2)^3 texture microtests against masses and CKM; scripts re-run, not registered iterations |
-| `docs/figures/`, `scripts/make_figures.py` | README figures: header and ladder (SVG, drawn by the script without dependencies) and the iteration-134 infographic (PNG, from `experiments/2026-12-07-iter134/figure134.py`) |
+| `docs/figures/`, `scripts/make_figures.py`, `scripts/make_seed_function_figure.py` | README figures: the seed-function figure at the top (SVG, matplotlib, computed from the iteration-134 profile and CODATA/PDG masses), header and ladder (SVG, drawn by the script without dependencies) and the iteration-134 infographic (PNG, from `experiments/2026-12-07-iter134/figure134.py`) |
+| [docs/seed-function.md](docs/seed-function.md) | The seed as an inverse problem: equations, what is already derived, the mass hyperbola, reduction of couplings, Higgs criticality as a template, ten families of seed functions, what would count |
 | [docs/classification.md](docs/classification.md) / [docs/review-packet-139.md](docs/review-packet-139.md) | Classification of inputs and symbols; what to give an outside reader |
