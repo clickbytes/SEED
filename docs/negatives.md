@@ -105,3 +105,9 @@ No second independent source with units or Lagrangians: Wikidata has 13 statemen
 - **The look-elsewhere rule in the header of the probe log was never applied**, and the nulls of F006 (15 copies) and F007 (100 redraws) cannot resolve p-values below 0.06 and 0.01.
 - **Early stored outputs are snapshots**: of 40 script and output pairs rerun, 33 agree in content, but iterations 10 and 11 (meter changed later) and `determinacy.py` (corpus grew) do not reproduce from the present tree, and the nulls of iteration 99 change from run to run despite the seed, with the observed values and the gates unchanged ([`review-128.md`](review-128.md), section 6).
 - Rule added: a result about "other universes" or about the content of the Standard Model needs a prior-art search **before** its plan is written, not after its report.
+
+## Iteration 129: the published windows
+
+- **Reading gate not met as written**: the plan asked for agreement within 0.02 with numbers that the papers print to two digits (1.18 against 1.2, 1.37 against 1.4). All values agree at the printed precision. A tolerance must not be tighter than the precision of the number it checks.
+- **A condition missed in iterations 125 and 127**: the weak decay of the deuteron, in the literature since 1997. The upper edge of iteration 127 was the second deuteron condition to fail, not the first.
+- **Sources disagree on the upper edge by a factor of two**, and iteration 127 quoted one side.
