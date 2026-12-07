@@ -1,4 +1,4 @@
-# Handoff: where we stopped (2026-12-07, after iteration 164)
+# Handoff: where we stopped (2026-12-07, after iteration 165)
 
 For whoever picks this up next, a person or a session. The owner speaks Polish in chat; everything in the repository is in English. Read this page first, then [`docs/framework-core.md`](docs/framework-core.md) (how the work runs) and [`docs/plan-graph.md`](docs/plan-graph.md) (what to do next).
 
@@ -10,7 +10,7 @@ For whoever picks this up next, a person or a session. The owner speaks Polish i
 4. **The best combined candidate does not pay for its choices** (λ = 0 at M_Pl, the Higgs as the inflaton, one modulus τ for the neutrinos). It scores −8.15 bits in the best case (iteration 155). Known numbers cannot change this. If the sealed rows hit (top mass, r, δ), they would earn +9.6 bits net, below the bar; no rule ties two of them together (iteration 156).
 5. **Everything is merged.** No open pull request. The GPU engine (PR #173) and iteration 156 (PR #174) came after the first version of this page.
 
-## 2. What the last session did (iterations 144 to 164, PRs #159 to #183)
+## 2. What the last session did (iterations 144 to 165, PRs #159 to #184)
 
 | iteration or page | result |
 |---|---|
@@ -37,6 +37,7 @@ For whoever picks this up next, a person or a session. The owner speaks Polish i
 | 162 | S7 closed by citation: relaxation takes v as an input and stops below about 10⁹ GeV; v/M_Pl not addressed |
 | 163 | S2 closed by citation: a census of special points cannot decide lead 48 (no measure; the prior sets the verdict); its testable form, self-organised localisation, sealed as E13 (r ≈ 10⁻⁸, exclusive with E9, E10, E12); no session node left |
 | 164 | the owner's question (S11): the condition of E1 stated for the short-distance MS-bar mass, without the 0.3 GeV measured-to-pole term: m_t(m_t) = 161.44 ± 0.29 GeV, sealed as E14 (40% narrower than E1); the four-loop QCD term moves E1's pole value by +0.18 GeV (outcome line); best case +9.85 bits with 14 rows, 10.79 with α_s to ± 0.0001 |
+| 165 | the owner's question: the desert as the shared assumption of the λ rows; charter of project DESERT (`docs/desert-project.md`): one budget (B = 0.0019 in λ), the top mass as its meter (+0.009 ± 0.005 today, the sign of bosons), work packages P1 to P8, two rules (no rescue; the sum rule); lead 49; nothing run |
 
 ## 3. Where everything lives
 
@@ -68,7 +69,7 @@ Every step follows [`docs/framework-core.md`](docs/framework-core.md) section 2:
 
 ## 6. Numbers to take next
 
-Iteration **165**, probe **204**, lead **49**, envelope row **E15**. A review is named after the last iteration it follows. Take numbers from `master` after `git fetch`; another session may have taken them.
+Iteration **166**, probe **205**, lead **50**, envelope row **E15** (reserved for the νMSM list, package P5). A review is named after the last iteration it follows. Take numbers from `master` after `git fetch`; another session may have taken them.
 
 ## 7. Working on this machine
 
