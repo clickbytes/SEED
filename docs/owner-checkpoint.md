@@ -1,4 +1,4 @@
-# Owner checkpoint (2026-12-07, updated after iteration 161)
+# Owner checkpoint (2026-12-07, updated after iteration 162)
 
 For the project owner, in plain terms. Detail: [summary.md](summary.md), [timeline.md](timeline.md), [negatives.md](negatives.md), [findings](../findings/README.md). The older version of this page is in the git history (last refreshed after iteration 63).
 
@@ -26,6 +26,7 @@ For the project owner, in plain terms. Detail: [summary.md](summary.md), [timeli
 - **The intermediate scale (iteration 159).** At today's top mass the Higgs potential turns over at about 4.5 × 10¹⁰ GeV (computed on the graphics card). SMASH, a published model, puts the axion, the heavy neutrinos and inflation right there, and its predictions are now sealed as row E12: an axion of 50 to 200 μeV, r of at least 0.004. The match of the two scales is built into the model, not predicted by it, and its n_s is already 2.4 to 3.6σ from the newest data.
 - **Do the dots form one picture? (iteration 160).** Not quite. The rule that ties the neutrinos to the matter surplus (E8) needs a very hot early universe (above 10¹³ GeV). R² inflation is far too cool for it, SMASH puts the heavy neutrinos elsewhere, and Higgs inflation is just about hot enough. The same heavy neutrinos lower our top-mass prediction (E1) a little further from the measured value. The swampland idea, if true, forbids all our neutrino rules at once. Your candidate SEED-10 survives only in that narrow corner; this is a condition for your decision S5.
 - **The neutrino rules against the newest global fit (iteration 161).** None is ruled out. The rule with the inverted ordering (E6) hits the fitted CP phase almost exactly, but that ordering is now disfavoured when atmospheric neutrinos are included. The rule tied to the matter surplus (E8) has lost ground: one of its two windows is outside the 3σ range of that analysis. JUNO, DUNE and Hyper-K will decide.
+- **Why is the electroweak scale so small? (iteration 162).** The one published idea aimed at it, relaxation, explains why a small value is natural, but the value itself is put in by hand, and the idea only works up to about 10⁹ GeV, far below the Planck scale.
 - **Next for the session:** S2 (census of symmetric points, run on the graphics card). **Waiting for you:** unchanged (lead 42, SEED-10, iteration 139, name, visibility, QUDT).
 
 ## Decisions waiting for you
