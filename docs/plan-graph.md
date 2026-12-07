@@ -2,6 +2,8 @@
 
 Grown from [review 156](review-156.md) at the owner's request ("from this a graph plan, a tree, should grow"). It follows the process of [`framework-core.md`](framework-core.md). It replaces `plan.md`, `plan-tree.md`, `roadmap.md` and `next-steps.md`, which are kept as history. After every merge, the node that changed gets its new status here (framework core, step 10).
 
+The whole plan, history included, as one generated tree: [`plan-tree-full.md`](plan-tree-full.md).
+
 Legend: green done · blue live (a lead or a sealed row waiting) · yellow next step the session can run · orange the owner's decision · grey waiting for a measurement · red closed.
 
 ```mermaid
