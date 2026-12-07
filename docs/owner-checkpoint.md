@@ -15,4 +15,4 @@ For the project owner, in plain terms. Detail: [summary.md](summary.md), [timeli
 4. **Visibility.** The repository is on GitHub; check its visibility setting before sharing.
 
 ## Housekeeping
-Tags v0.1 to v0.24; 156 probe rows; 108 tests; `python scripts/audit_docs.py` must be clean before every merge. The goal-hook feedback of earlier sessions about "external data" is resolved by decision 1: until a source exists the branch stays recorded as partly tested.
+Tags v0.1 to v0.24; 158 probe rows; 108 tests; `python scripts/audit_docs.py` must be clean before every merge. The goal-hook feedback of earlier sessions about "external data" is resolved by decision 1: until a source exists the branch stays recorded as partly tested.
