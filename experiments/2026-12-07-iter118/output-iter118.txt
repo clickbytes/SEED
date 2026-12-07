@@ -1,0 +1,28 @@
+33 items (the plan counts 33 inputs: 28 + 5; the Higgs quartic is the same number as m_H already in the ledger, so it replaces one of the two Higgs-sector entries; see report)
+
+== ranking by smallness (decades) ==
+    123.0  relevant     cosmological term / M_Pl^4  H0 = 67.4, Omega_L = 0.685 (Planck 2018 from search summary)
+     38.2  irrelevant_G Newton's constant: (m_p/M_Pl)^2  
+     34.0  relevant     Higgs mu^2 / M_Pl^2  
+     12.7  neutrino     neutrino mass 1 / v (0.05 eV placeholder)  (m)
+     12.7  neutrino     neutrino mass 2 / v (0.05 eV placeholder)  (m)
+     12.7  neutrino     neutrino mass 3 / v (0.05 eV placeholder)  (m)
+     10.0  marginal     theta_QCD (lower bound)  neutron dipole bound (m)
+      8.7  initial      A_s  (m) for tau, A_s, n_s
+      5.5  marginal     Yukawa e  
+      4.9  marginal     Yukawa u  
+      4.6  marginal     Yukawa d  
+      3.3  marginal     Yukawa s  
+
+== GATE D: relevant parameters in the ranking ==
+  main (no G, neutrinos as Dirac Yukawas)      : n = 32, ranks of the two relevant numbers [2, 1], exact p = 0.0020
+  no G, no neutrino masses                     : n = 29, ranks of the two relevant numbers [2, 1], exact p = 0.0025
+  with G, neutrinos as Dirac Yukawas           : n = 33, ranks of the two relevant numbers [3, 1], exact p = 0.0038
+  with G, no neutrino masses                   : n = 30, ranks of the two relevant numbers [3, 1], exact p = 0.0046
+
+== C. dimensional transmutation (one loop) ==
+  alpha_s^-1 at m_t = 9.25; at the Planck mass = 52.5  (alpha_s = 0.0191)
+  one-loop Lambda_QCD (5 flavours) = 0.088 GeV (two-loop MS-bar value is about 0.2 GeV, memory)
+  ln(M_Pl/Lambda_QCD) = 46.4; (Lambda/M_Pl)^2 = 10^-40.3; proton: (m_p/M_Pl)^2 = 10^-38.2
+  a change of alpha_s^-1 at the Planck scale by 1% (0.52) changes Lambda_QCD by a factor 1.60
+  contrast: the Higgs and cosmological terms are additive: a relative cancellation to 1e-34 and 1e-123 would be needed

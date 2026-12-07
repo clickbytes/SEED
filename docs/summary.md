@@ -1,10 +1,10 @@
-# Where the project stands (updated after iteration 117, 2026-12-07)
+# Where the project stands (updated after iteration 118, 2026-12-07)
 
 One page. Details: `verdicts.md`, `negatives.md`, `iterations/`, `experiments/probes.md`; index of all pages: `README.md`; history: `timeline.md`.
 
 ## What exists
 - An instrument set (`src/seed`): dimension and Buckingham-Pi tools, a 166-equation corpus with a frozen train/held-out split, determinacy and analogy analyses, a numerology meter with chance nulls, a one-variable law search (`fit`), a parameter ledger, and small atom/nucleus/molecule operators (`atlas.shells`), and a CUDA version of the meter (iteration 107). 101 tests.
-- A probe log (`experiments/probes.md`, 150 rows), a `findings/` folder (F001 withdrawn, F002 uninformative, F003-F008), and a one-page `definitions.md` and a negatives table.
+- A probe log (`experiments/probes.md`, 151 rows), a `findings/` folder (F001 withdrawn, F002 uninformative, F003-F008), and a one-page `definitions.md` and a negatives table.
 
 ## What the evidence says so far
 1. **One seed behind all laws (H4): not supported.** the unit-fixed share of physics laws (61% in this repository's own corpus) is a property of its short curated laws and of the vocabulary of physical quantities, not of laws in general (26% on an independent corpus, below its vocabulary null; iterations 44 and 46); shared forms map onto known principles, and the count of cross-domain classes (25) is the same when domain labels are shuffled (iteration 24), so it carries no evidence of cross-domain unity; chemistry/biology/economics fix far less by units (19% in a small sample, below their own vocabulary null).
@@ -50,6 +50,8 @@ One page. Details: `verdicts.md`, `negatives.md`, `iterations/`, `experiments/pr
 35. **One node for two holes (iteration 116).** The count of free inputs is 33, not 28, once the cosmological abundances, optical depth and primordial amplitude and tilt are included. The axion removes theta_QCD and the dark-matter abundance as inputs and adds its decay constant (3e11 to 9e11 GeV needed) and an initial angle: net 0. Supersymmetry costs about 105 parameters; the one candidate that is an economy on paper (SU(5)-type, -1) is contradicted by the non-meeting of the Standard-Model couplings (iteration 104). Explanation costs inputs ([`iterations/iter-116-report.md`](iterations/iter-116-report.md)).
 
 36. **H-conic (iteration 117).** Boost-type formulas (c with a velocity) contain pi in 1 of 13 cases against 36% of the others (p = 0.036, gate met marginally) and against 56% of other formulas with c; the one exception, the moving-charge potential, takes its pi from the Coulomb sphere. A domain-matched check inside mechanics-type formulas is not significant (0 of 8 against 23%, p = 0.15, post hoc). The compact side cannot be tested by this proxy ([`iterations/iter-117-report.md`](iterations/iter-117-report.md)).
+
+37. **Operator dimension of the inputs (iteration 118).** Ranking the 33 free inputs by smallness in decades, the two positive-dimension parameters (the cosmological term, 123 decades, and the Higgs mu^2, 34) are first and second (exact p = 0.002); no dimensionless parameter exceeds 10 decades and the charged fermions 5.5. Gravity's weakness (38 decades from the proton) follows from alpha_s^-1 of about 52 at the Planck scale through an exponential, not from a cancellation. Analytic bookkeeping on memory values of decades, with a measure that favours dimensionful parameters ([`iterations/iter-118-report.md`](iterations/iter-118-report.md)).
 
 ## What this is not
 No new law, no numerology claim, no evidence for a universal structure. The first sixty-three iterations produced five retractions or narrowings (the near-integer meter criterion, the Moseley degeneracy claim, the cross-domain count, the 61% unit-fixed share, the cross-source reach of the shared pieces) found by the project's own controls. The positive results are all at the level of formulas: shared pieces, limit relations, regime parameters, each equal to known textbook structure; the layers where the explanation was expected to lie (symmetry, equations of motion) remain unmeasured. The supported content is: a toolkit, honest limits, and a set of well-recorded negatives. Whether to continue is the owner's decision (`verdicts.md`).
