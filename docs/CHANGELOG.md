@@ -1,6 +1,7 @@
 # Changelog
 
-## Unreleased (iterations 127 to 130)
+## Unreleased (iterations 127 to 132)
+- Iteration 132: exact count of operators allowed by symmetry (`experiments/2026-12-07-iter132/`), summary item 51, probe 172; lead 33 made exact.
 - Iteration 130: larger nulls for F006 to F008 and one table of 21 gated tests with corrections (`experiments/2026-12-07-iter130/`), summary item 50, probes 170 and 171.
 - Iteration 129: published Higgs-vev windows read and set next to iteration 127 (`experiments/2026-12-07-iter129/`), summary item 49, probe 169; upper edge of iteration 127 corrected; Geng and Marshak (1989) read in full.
 - Iteration 128: review of the whole project (`docs/review-128.md`, `experiments/2026-12-07-review128/`), summary item 48, lead 40, probes 166 to 168; lead 33 and the count of inputs narrowed.

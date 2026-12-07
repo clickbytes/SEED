@@ -1,6 +1,6 @@
 # SEED: what physical formulas have in common, measured
 
-**A computational research notebook. Evidence through iteration 130 (2026-12-07). Whole-project report: [docs/report.md](docs/report.md).**
+**A computational research notebook. Evidence through iteration 132 (2026-12-07). Whole-project report: [docs/report.md](docs/report.md).**
 
 > **The question.** Do the laws of physics share a hidden mathematical structure, something beyond what is already in textbooks?
 >
@@ -96,6 +96,7 @@ A second line of work asks whether the constants themselves follow from one anot
 | [128](docs/review-128.md) | What did the project overlook, and where to look? | prior art for the Higgs-vev window (published 0.39 to 1.64 against our 0.50 to 2.4, different criteria); no project-wide statistics; lead 33 and the count of inputs narrowed; post hoc: the Z6 quotient leaves only the observed skeleton among the sets of iteration 124 | review |
 | [129](docs/iterations/iter-129-report.md) | Do the published Higgs-vev windows agree with iteration 127? | lower edge: yes, one input differs (0.39 against 0.50 to 0.53); upper edge: no, a stable deuteron is lost at 1.3 to 1.9 times the vev (a condition iteration 127 did not ask), and published edges disagree by a factor of two | post hoc; iteration 127 corrected |
 | [130](docs/iterations/iter-130-report.md) | Do the null-based results survive nulls large enough to resolve them, and a correction for the number of probes? | F006, F007, F008: yes, p = 0.001 to 0.002 with 1,000 to 100,000 draws; in a table of 21 tests 4 pass a correction over all 169 probes; F005 rows are limited by 100-draw nulls and need a rerun | confirm, post hoc table |
+| [132](docs/iterations/iter-132-report.md) | How many operators does symmetry allow, exactly? | published counts reproduced (2, 84, 30, 993; 12, 3,045); renormalisable level: 13 operators for one generation, 61 for three, of which the theta term of QCD is one and is absent | count |
 
 ## What was already known
 

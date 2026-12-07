@@ -1,0 +1,30 @@
+### python hilbert132.py 8 1
+generations 1; derivatives on; grids Lorentz 11x11, SU(3) 12x12, SU(2) 11, U(1) 33; time 117 s
+   dimension 1: -0.000000   (imaginary part 6.0e-17)
+   dimension 2: 1.000000   (imaginary part 1.7e-15)
+   dimension 3: -0.000000   (imaginary part 7.0e-17)
+   dimension 4: 10.000000   (imaginary part 6.8e-15)
+   dimension 5: 2.000000   (imaginary part 2.5e-15)
+   dimension 6: 84.000000   (imaginary part 1.0e-13)
+   dimension 7: 30.000000   (imaginary part 1.3e-14)
+   dimension 8: 993.000000   (imaginary part 2.9e-13)
+### python hilbert132.py 6 3
+generations 3; derivatives on; grids Lorentz 9x9, SU(3) 10x10, SU(2) 9, U(1) 25; time 23 s
+   dimension 1: 0.000000   (imaginary part 7.0e-18)
+   dimension 2: 1.000000   (imaginary part 8.0e-16)
+   dimension 3: -0.000000   (imaginary part 1.9e-15)
+   dimension 4: 18.000000   (imaginary part 9.1e-15)
+   dimension 5: 12.000000   (imaginary part 7.1e-15)
+   dimension 6: 3045.000000   (imaginary part 1.8e-12)
+### python hilbert132.py 4 1 D0
+generations 1; derivatives off; grids Lorentz 7x7, SU(3) 8x8, SU(2) 7, U(1) 17; time 2 s
+   dimension 1: 0.000000   (imaginary part 1.3e-17)
+   dimension 2: 1.000000   (imaginary part 4.5e-16)
+   dimension 3: -0.000000   (imaginary part 1.1e-16)
+   dimension 4: 13.000000   (imaginary part 9.4e-15)
+### python hilbert132.py 4 3 D0
+generations 3; derivatives off; grids Lorentz 7x7, SU(3) 8x8, SU(2) 7, U(1) 17; time 2 s
+   dimension 1: 0.000000   (imaginary part 1.3e-17)
+   dimension 2: 1.000000   (imaginary part 4.5e-16)
+   dimension 3: -0.000000   (imaginary part 4.1e-15)
+   dimension 4: 61.000000   (imaginary part 4.7e-14)
