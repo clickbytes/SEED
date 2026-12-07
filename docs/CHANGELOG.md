@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.21 (2026-12-07, iteration 114)
+- Iteration 114: anomaly-forced charges, thresholds set by alpha and masses, dark-matter and cosmic coincidences with the meter (`experiments/2026-12-07-iter114/`); `data/cosmology/values.md`; leads 24-26; negatives entry for rounded inputs.
+
 ## v0.20 (2026-12-07, iteration 113)
 - Iteration 113: the universal skeleton and where pi travels (120 formulas, six named constants, association with h and epsilon); F008 extended; lead 23 recorded (`experiments/2026-12-07-iter113/`).
 

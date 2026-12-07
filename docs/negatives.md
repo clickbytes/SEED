@@ -55,3 +55,7 @@ Everything that failed, was withdrawn, or turned out to be an artefact. Probe nu
 | iter 94 | an external dimension map from the Wikipedia unit tables lets dimension-dependent tests run on external equations | 2 annotated equations out of 66 | untestable: tables sparse and common symbols conflict |
 
 - Iteration 102 (probe 137): no independent Lagrangian list or second unit-annotated equation set found on GitHub or Hugging Face; the largest Lagrangian dataset (JoseEliel/lagrangian_generation) is machine-generated EFT strings with random charges, not laws of physics.
+
+## Iteration 114: a coincidence from rounded inputs
+
+Omega_Lambda / Omega_m = (1 - 0.315)/0.315 = 137/63 exactly, because Omega_m is given to three decimals; the meter, whose nulls are real numbers, marked it beyond chance (corrected p = 0.000). A rounding-matched null (Omega_m 0.290 to 0.340 in steps of 0.001) gives 0.14. Rule: when a target is built from rounded inputs, the null must be built from equally rounded inputs. Also: the liquid-drop fission limit with remembered coefficients failed its sanity gate (Z 147 against 100-130).
