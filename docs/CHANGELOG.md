@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.20 (2026-12-07, iteration 113)
+- Iteration 113: the universal skeleton and where pi travels (120 formulas, six named constants, association with h and epsilon); F008 extended; lead 23 recorded (`experiments/2026-12-07-iter113/`).
+
 ## v0.19 (2026-12-07, iteration 112 and the synthesis note)
 - Iteration 112: counts of dependency graphs, equivalent seed choices, shape of the ledger graph against random graphs; side answer on mass scales (`experiments/2026-12-07-iter112/`). `docs/synthesis.md`: analytical map with candidate tests (`experiments/2026-12-07-synthesis/`). Leads 16 to 22 added for the owner's questions. No new finding.
 

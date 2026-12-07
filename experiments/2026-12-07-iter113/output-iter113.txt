@@ -1,0 +1,28 @@
+formulas: 120 (100 Feynman + 20 bonus)
+
+1. formulas with at least one named universal constant: 69 of 120 (57%)
+   per constant: {'c': 29, 'epsilon': 22, 'h': 15, 'kb': 14, 'G': 7, 'hbar': 1}
+   distinct constants used: 6 of the 7 listed; by physics: speed of light, Newton G, Planck, Boltzmann, electric constant = 5 of the 28 inputs/conventions
+   formulas by number of named constants: {0: 51, 1: 52, 2: 15, 3: 2}
+
+2. formulas with pi: 39; of them without any named constant: 6 (15%)  [registered expectation: at least 50%]
+
+3. does pi go with the named constants?
+   full list (eps, el_ct, G, h, hbar)     pi with constant 32/43 = 74%; pi without 7/77 = 9%; one-sided Fisher p = 0.0000
+   control (c, kb)                        pi with constant 12/41 = 29%; pi without 27/79 = 34%; one-sided Fisher p = 0.7722
+4. convention check:
+   without eps and el_ct (G, h, hbar)     pi with constant 19/23 = 83%; pi without 20/97 = 21%; one-sided Fisher p = 0.0000
+   electric constants only                pi with constant 15/22 = 68%; pi without 24/98 = 24%; one-sided Fisher p = 0.0002
+   G only                                 pi with constant 4/7 = 57%; pi without 35/113 = 31%; one-sided Fisher p = 0.1540
+   h, hbar only                           pi with constant 15/16 = 94%; pi without 24/104 = 23%; one-sided Fisher p = 0.0000
+
+formulas with pi and no constant (first 12): ['I.6.2a', 'I.6.2', 'I.6.2b', 'II.3.24', 'II.34.2a', 'III.15.27']
+
+Analytic: sphere surface in n dimensions = 2 pi^(n/2) / Gamma(n/2)
+   n=2: 6.283185 (closed form 6.283185); power of pi = 1.0
+   n=3: 12.566371 (closed form 12.566371); power of pi = 1.5
+   n=4: 19.739209 (closed form 19.739209); power of pi = 2.0
+   n=5: 26.318945 (closed form 26.318945); power of pi = 2.5
+   curvature k=0.0: circumference/radius = 6.283185 (flat value 6.283185): pi unchanged, ratio changes
+   curvature k=1e-06: circumference/radius = 6.283185 (flat value 6.283185): pi unchanged, ratio changes
+   curvature k=1.0: circumference/radius = 5.782484 (flat value 6.283185): pi unchanged, ratio changes
