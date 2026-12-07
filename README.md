@@ -63,7 +63,7 @@ Taking a quantity to zero or infinity in one formula reproduces another formula 
 
 ## Constants: what follows from what
 
-A second line of work asks whether the constants themselves follow from one another ([map](docs/constants-map.md), iterations 103-106).
+A second line of work asks whether the constants themselves follow from one another ([map](docs/constants-map.md), iterations 103-106), and then what the structure of the free numbers looks like (iterations 112-120; the analytic map with every statement tagged measured, derived, memory or hypothesis is [docs/synthesis.md](docs/synthesis.md)).
 
 - **Many do.** Eight atomic constants (Rydberg, Bohr radius, Hartree energy and others) are the fine-structure constant, the electron mass and SI conventions rewritten. The fine-structure constant at 91 GeV, 1/127.93, follows from its value at rest, 1/137.036, and the masses of the charged particles (computed 127.931 against 127.930 ± 0.008).
 - **The forces do not meet.** Run up in energy, the electromagnetic, weak and strong couplings of the Standard Model miss a common point by 77 standard deviations. They would meet if supersymmetric partners existed at 1-3 TeV, which have not been found.
@@ -72,6 +72,20 @@ A second line of work asks whether the constants themselves follow from one anot
 - **The most extreme numbers are the ones sensitive to every scale.** Of 33 free numbers, the two with positive mass dimension (the cosmological term, 123 decades from its natural size, and the Higgs mass term, 34) are the smallest, and the third, the weakness of gravity, comes out of a strong coupling of about 1/50 at the Planck scale through an exponential ([iteration 118](docs/iterations/iter-118-report.md)). Among the flavour numbers only the lepton Koide relation survives a look-elsewhere over all nine masses ([iteration 119](docs/iterations/iter-119-report.md)). A second independent source of formulas with units has now been searched through four routes without result ([iteration 120](docs/iterations/iter-120-report.md)).
 - **π is three-dimensional.** The 4π of Coulomb's law, the √π of the Maxwell distribution and the π²/15 of black-body radiation are what three dimensions give; in other dimensions all three change ([iteration 105](docs/iterations/iter-105-report.md)).
 - **The dependencies form a graph, and its direction is not given.** There are about 10^139 possible dependency graphs on 28 inputs; which numbers count as the "seed" is a convention for invertible relations (45 of 55 pairs of atomic constants work), and the apparent hubs vanish once definitions are removed ([iteration 112](docs/iterations/iter-112-report.md)). The analytic map of what is measured, derived and open is [docs/synthesis.md](docs/synthesis.md).
+
+**Results of iterations 112 to 120.** None of these is a finding in the sense of `findings/` (they are counts, analytic bookkeeping or tests on one source); each has a gate or a null written before the run.
+
+| Iteration | Question | Result | Standing |
+|---|---|---|---|
+| [112](docs/iterations/iter-112-report.md) | How many dependency graphs are possible? Is a hub real? | about 10^139 graphs on 28 nodes; 45 of 55 atomic seed pairs valid; hubs vanish without definitions | descriptive |
+| [113](docs/iterations/iter-113-report.md) | Is π a universe-independent starting point? | 43% of 120 formulas name no constant; π travels with h (94%) and ε (68%); expectation of ≥50% constant-free π **not met** (15%) | lead not supported as registered |
+| [114](docs/iterations/iter-114-report.md) | What is forced? What do constants set? Dark matter? | charges 2/3, −1/3, −1 and neutral atoms forced; Z < 1/α = 137; hydrogen lost at α × 1.6–2; no cosmic coincidence beyond chance | forced numbers computed; coincidences negative |
+| [115](docs/iterations/iter-115-report.md) | Is the number of colours forced? | every odd N_c passes anomaly cancellation with Witten's condition; generations not fixed | not forced |
+| [116](docs/iterations/iter-116-report.md) | Can one node close two holes (axion)? | free inputs are **33**, not 28; axion net 0; the one on-paper economy (SU(5)-type) is contradicted by iteration 104 | explanation costs inputs |
+| [117](docs/iterations/iter-117-report.md) | Does π avoid boost-type formulas? | 1 of 13 against 36% (p = 0.036); domain-matched control p = 0.15 | marginal, confounded |
+| [118](docs/iterations/iter-118-report.md) | Are the mysterious numbers the relevant ones? | cosmological term (123 decades) and Higgs μ² (34) are ranks 1–2 (p = 0.002); gravity's weakness follows from α_s⁻¹ ≈ 52 | supported as bookkeeping |
+| [119](docs/iterations/iter-119-report.md) | Any flavour pattern beyond Koide? | registered gates not met; post hoc, only the lepton triple survives a look-elsewhere (0.14%) | one relation, no mechanism |
+| [120](docs/iterations/iter-120-report.md) | A second independent source (Wikidata, web)? | none meets the rule | negative; decision open |
 
 ## What was already known
 
@@ -115,8 +129,10 @@ flowchart LR
 | AI Feynman: 100 + 20 formulas | Assembled by others; the main test set. Dimensions come from the authors' unit table, a third-party copy, which agrees with the project's own assignments in 96% of entries |
 | Wikipedia: 66 parsed equations | Second source; no usable units; limit and scaling tests did not meet their gates there |
 | CODATA 2022 | Numerical searches |
+| PDG 2024 values; Planck 2018 and SPARC values | Running couplings, unification, dark-matter and cosmic ratios (`data/pdg-2024/`, `data/cosmology/`); read from reviews and search summaries, section numbers recorded |
+| Wikidata (probe) | 13 per-symbol-annotated formula statements and 126 physical-quantity formulas; not usable as a source ([iteration 120](docs/iterations/iter-120-report.md)) |
 
-The open gap is a **second independent set of formulas with units**, and a machine-readable list of Lagrangians written by others. The last search found neither ([iteration 102](docs/iterations/iter-102-report.md)).
+The open gap is a **second independent set of formulas with units**, and a machine-readable list of Lagrangians written by others. Four routes (GitHub, the Hugging Face index, the web, Wikidata) found neither ([iteration 102](docs/iterations/iter-102-report.md)).
 
 ## Limitations
 
@@ -145,7 +161,7 @@ Current state: 101 tests pass; validation loads 155 symbols and 166 dimensionall
 .venv\Scripts\python.exe -m seed.cli atlas
 ```
 
-Each claim links to an iteration report, which points to its dated script and saved output in `experiments/`.
+Each claim links to an iteration report, which points to its dated script and saved output in `experiments/`. To rerun a recent result, for example iteration 118: `.venv\Scripts\python.exe experiments/2026-12-07-iter118/operators118.py` (the CUDA meter of iteration 107 needs `experiments/2026-12-07-iter107/build.bat`, an NVIDIA GPU and MSVC).
 
 ## Repository map
 
@@ -153,6 +169,10 @@ Each claim links to an iteration report, which points to its dated script and sa
 |---|---|
 | [findings/](findings/README.md) | Results with scope, controls, caveats and withdrawals |
 | [docs/summary.md](docs/summary.md) | Numbered summary of everything established |
+| [docs/synthesis.md](docs/synthesis.md) | Analytic map: what is measured, derived, from memory or hypothesis; hypotheses and candidate tests |
+| [docs/lessons.md](docs/lessons.md) / [docs/history/](docs/history/README.md) | The ledger of 108 iterations and the two rules drawn from it |
+| [docs/constants-map.md](docs/constants-map.md) | Dependencies among constants, with closure and non-closure |
+| [docs/leads.md](docs/leads.md) / [docs/owner-checkpoint.md](docs/owner-checkpoint.md) | Leads with failure criteria; decisions waiting for the owner |
 | [docs/iterations/](docs/iterations/) | Plans and reports, one pair per iteration |
 | [experiments/probes.md](experiments/probes.md) | Every search, including failures |
 | [docs/negatives.md](docs/negatives.md) / [docs/critical-review.md](docs/critical-review.md) | Negative results and methodological reassessment |
