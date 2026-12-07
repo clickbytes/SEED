@@ -26,7 +26,7 @@ Iteration 142 ran a registered test for SEED-01 and SEED-02; for the others no n
 |---|---|---|
 | SEED-01 powers of λ | **not supported** (iteration 142: one seed with integer charges fits random masses as well as the nine real ones, p = 0.434) | F003; closed branches X.1, X.2 |
 | SEED-02 exponentials A_i exp(-B_i/λ) | real for one scale (Λ_QCD); in the form with integer B_i, the same test as SEED-01 (iteration 142, p = 0.434) | `seed-function.md` section 7; X.2 reopens only with quark masses known to 4.6e-4 |
-| SEED-03 one common energy scale | not met in the Standard Model: the gauge couplings approach but do not meet | `seed-function.md` section 4; lead 21 (non-closures) |
+| SEED-03 one common energy scale | the Standard Model gauge couplings approach but do not meet (described in iteration 143: spread 7.7 % at best, crossings from 1e13 to 3e16 GeV); the registered test missed its own control gate (0.0112 against 0.01), so no verdict | `seed-function.md` section 4; iteration 143 |
 | SEED-04 RG invariants, reduction of couplings | **closed for the Standard Model**: every published reduction misses 125 GeV and uses α_s as primary | Λ5, this branch |
 | SEED-05 common critical point | **the one family with a standing, marginal result**: λ(M_Pl) = 0 at 1.9 to 2.3 σ; the strong form excluded at 4.4 σ; no second condition met | iterations 140, 141; lead 43 |
 | SEED-06 eigenvalues of one operator | held: the plan (iteration 131, lead 42) was stopped by the owner and has not been run | lead 42 |
@@ -41,4 +41,4 @@ Iteration 142 ran a registered test for SEED-01 and SEED-02; for the others no n
 
 - Λ0.1: the appendix of Holthausen et al. was read (the formulas of C2, C3, C5 of iteration 141 match theirs, eqs. A3, A11, 3); the two-loop bare-mass formulas of Hamada et al. remain unread.
 - Hamada et al.'s condition (bare Higgs mass zero at M_Pl for M_t = 169.8 GeV) is not transcribed; it would refine C2 of iteration 141.
-- Numbers 140 to 142 and probes 180 to 182 are provisional against the other session.
+- Numbers 140 to 143 and probes 180 to 183 are provisional against the other session.

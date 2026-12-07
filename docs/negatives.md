@@ -138,3 +138,7 @@ No second independent source with units or Lagrangians: Wikidata has 13 statemen
 ## Iteration 142: seed families SEED-01/02
 
 - **An integer-charge family with one seed does not describe the nine charged-fermion masses beyond chance** (gate S-G1 not met, p = 0.434; planted control recovered 20 of 20): the family fits random masses over the same span as well as the real ones.
+
+## Iteration 143: SEED-03, unification of the gauge couplings
+
+- **Instrument gate missed, no verdict**: the one-loop MSSM control reached the right scale (1.5e16 GeV) but its D_min was 0.0112 against the registered 0.01; the Standard Model result (D_min 0.0767) is described and not read. The threshold was too tight for a one-loop control, a mistake of the plan.
