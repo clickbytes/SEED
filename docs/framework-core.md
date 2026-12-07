@@ -9,7 +9,7 @@ Written 2026-12-07 at the owner's request: "we can have a separate framework, a 
 | L0 question | is there a short rule from which the free numbers of physics follow? | [`concept.md`](concept.md) (history), [`seed-function.md`](seed-function.md) (the question as written) |
 | L1 core (this page) | how one step of work runs, who decides, where every result is written | `framework-core.md` |
 | L2 domain frameworks | what counts as evidence in one domain | [`methodology.md`](methodology.md) (hard rules, levels I to III); [`seed-framework.md`](seed-framework.md) (what counts as a seed, the bit rule, classes M1 to M7); [`uncertainty-sources.md`](uncertainty-sources.md) (ten kinds of uncertainty); [`classification.md`](classification.md) (conventions) |
-| L3 plan | what to do next, in order | [`plan-graph.md`](plan-graph.md), the only live plan |
+| L3 plan | what to do next, in order | [`plan-graph.md`](plan-graph.md), the only live plan; [`plan-tree-full.md`](plan-tree-full.md), the whole plan as one generated tree |
 | L4 state | where the project stands | [`report.md`](report.md) (whole project), the latest full review ([`review-156.md`](review-156.md)), [`owner-checkpoint.md`](owner-checkpoint.md) (in plain words) |
 | L5 records | what was done and found, append-only | `experiments/probes.md`, [`negatives.md`](negatives.md), [`leads.md`](leads.md), [`predictions.md`](predictions.md), `iterations/`, [`CHANGELOG.md`](CHANGELOG.md), `findings/` |
 
