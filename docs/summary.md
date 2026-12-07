@@ -1,10 +1,10 @@
-# Where the project stands (updated after iteration 112 and the synthesis note, 2026-12-07)
+# Where the project stands (updated after iteration 113, 2026-12-07)
 
 One page. Details: `verdicts.md`, `negatives.md`, `iterations/`, `experiments/probes.md`; index of all pages: `README.md`; history: `timeline.md`.
 
 ## What exists
 - An instrument set (`src/seed`): dimension and Buckingham-Pi tools, a 166-equation corpus with a frozen train/held-out split, determinacy and analogy analyses, a numerology meter with chance nulls, a one-variable law search (`fit`), a parameter ledger, and small atom/nucleus/molecule operators (`atlas.shells`), and a CUDA version of the meter (iteration 107). 101 tests.
-- A probe log (`experiments/probes.md`, 145 rows), a `findings/` folder (F001 withdrawn, F002 uninformative, F003-F008), and a one-page `definitions.md` and a negatives table.
+- A probe log (`experiments/probes.md`, 146 rows), a `findings/` folder (F001 withdrawn, F002 uninformative, F003-F008), and a one-page `definitions.md` and a negatives table.
 
 ## What the evidence says so far
 1. **One seed behind all laws (H4): not supported.** the unit-fixed share of physics laws (61% in this repository's own corpus) is a property of its short curated laws and of the vocabulary of physical quantities, not of laws in general (26% on an independent corpus, below its vocabulary null; iterations 44 and 46); shared forms map onto known principles, and the count of cross-domain classes (25) is the same when domain labels are shuffled (iteration 24), so it carries no evidence of cross-domain unity; chemistry/biology/economics fix far less by units (19% in a small sample, below their own vocabulary null).
@@ -40,6 +40,8 @@ One page. Details: `verdicts.md`, `negatives.md`, `iterations/`, `experiments/pr
 
 30. **Dependency graph (iteration 112).** About 10^139 labelled DAGs on 28 nodes (57% with one source); the choice of "seed numbers" is not unique (45 of 55 atomic pairs; 21,504 input sets in the electroweak block, 3,328 if M_Z and M_W are one-way), so the direction of an invertible arrow is a convention. The hubs of the hand-built ledger vanish when only dynamical relations are kept. Eighteen of 28 inputs feed none of them. A side answer: no constant marks the mass where a black hole becomes a quasar (feeding rate; Eddington luminosity 1.26e31 W per solar mass). See [`iterations/iter-112-report.md`](iterations/iter-112-report.md).
 31. **Analytical synthesis (note after iteration 112).** One frame, law = (symmetry group, extremal principle, inputs), with the conic trichotomy, maximum-entropy distributions, scale transfer and decoupling, the flavour sector (20 of 28 inputs) as the largest hole, a table of eight hypotheses and six candidate tests; every statement tagged measured, derived, memory or hypothesis ([`synthesis.md`](synthesis.md)).
+
+32. **The universal skeleton (iteration 113).** 43% of 120 textbook formulas contain no named universal constant, and the laws name only six (c, h, k_B exact by SI; epsilon from alpha; G the only independent input named directly). pi is the same in every universe and its power n/2 measures the dimension of space (mathematics), but in these laws it travels with h (94%) and epsilon (68%), where units place it; only 6 of 39 pi-formulas are constant-free (Gaussian, sphere flux, cycle). The registered lead (most pi independent of constants) was not met ([`iterations/iter-113-report.md`](iterations/iter-113-report.md)).
 
 ## What this is not
 No new law, no numerology claim, no evidence for a universal structure. The first sixty-three iterations produced five retractions or narrowings (the near-integer meter criterion, the Moseley degeneracy claim, the cross-domain count, the 61% unit-fixed share, the cross-source reach of the shared pieces) found by the project's own controls. The positive results are all at the level of formulas: shared pieces, limit relations, regime parameters, each equal to known textbook structure; the layers where the explanation was expected to lie (symmetry, equations of motion) remain unmeasured. The supported content is: a toolkit, honest limits, and a set of well-recorded negatives. Whether to continue is the owner's decision (`verdicts.md`).
