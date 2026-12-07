@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.23 (2026-12-07, iterations 118-120)
+- Iteration 118: operator dimension of the 33 free inputs against their smallness. Iteration 119: flavour sector, Koide-type look-elsewhere over nine masses. Iteration 120: second independent source, Wikidata and web, negative. Leads 30-31, summary items 37-39, negatives entry, synthesis section 11 (`experiments/2026-12-07-iter118/`, `iter119/`, `iter120/`).
+
 ## v0.22 (2026-12-07, iterations 115-117)
 - Iteration 115: anomaly cancellation against the number of colours and generations. Iteration 116: recount of free inputs with cosmology (33), axion bookkeeping, economy table. Iteration 117: H-conic on boost-type formulas. Leads 27-29; summary items 34-36; synthesis section 10 (`experiments/2026-12-07-iter115/`, `iter116/`, `iter117/`).
 
