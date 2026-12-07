@@ -1,6 +1,7 @@
 # Changelog
 
-## Unreleased (iterations 122 and 123)
+## Unreleased (iterations 122 to 124)
+- Iteration 124: enumeration of anomaly-free chiral sets (`experiments/2026-12-07-iter124/`), summary item 44, lead 37, probes 159 and 160; prior-art note.
 - Iteration 123: scale sensitivity table (`experiments/2026-12-07-iter123/`), summary item 43, lead 36, probe 156. Erratum to iterations 114 and 115 after an external review (`experiments/2026-12-07-erratum115/`, notes in both reports, README wording narrowed).
 - Replication of F005 to F007 on the QUDT quantity-kind definitions: `src/seed/qudt.py` (reader, gloss mapping, dimension conversion), `tests/test_qudt.py` (planted recovery, 7 tests), `experiments/2026-12-07-iter122/`, constants vocabulary in `data/qudt/`, optional dependency `latex` (antlr4 4.11.1) in `pyproject.toml`. Results in `findings/` (F005 transfers, F006 not reproduced, F007 undecided), summary item 42, lead 35, negatives entry, probe 155.
 
