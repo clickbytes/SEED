@@ -1,0 +1,25 @@
+device: gpu float64: NVIDIA GeForce RTX 3070 Ti, 48 SMs, 8.6 GB, sm_86
+
+== gate: reference point of Buttazzo et al. (M_t 173.34, M_h 125.15, alpha_s 0.1184, M_W 80.384) ==
+   lambda(M_Pl) = -0.014361; required within 0.0010 of -0.0143: PASS
+
+== 1. instability scale against the top mass (M_h 125.20, alpha_s 0.1180, M_W 80.3692) ==
+   M_t (GeV) | lambda(M_Pl) | Lambda_I (GeV), 800 steps | 6400 steps | log10
+      170.97 | +0.00001 | 2.450e+16 | 2.450e+16 | 16.39
+      171.50 | -0.00338 | 1.052e+13 | 1.052e+13 | 13.02
+      172.00 | -0.00660 | 4.785e+11 | 4.785e+11 | 11.68
+      172.40 | -0.00918 | 8.383e+10 | 8.383e+10 | 10.92
+      172.57 | -0.01028 | 4.490e+10 | 4.490e+10 | 10.65
+      173.20 | -0.01437 | 6.620e+09 | 6.620e+09 | 9.82
+
+== 2. 1,000,000 Gaussian draws of all inputs per case (float64, three loops, 800 steps) ==
+   case A: 172.57 +- 0.29 (Monte Carlo mass) with 0.3 added for the pole relation
+      log10 Lambda_I / GeV: 16% 9.93, 50% 10.65, 84% 11.63; finite-only median 10.65
+      stable up to M_Pl: 0.0018
+      inside SMASH's v_sigma window 3e10 to 1.2e11 GeV: 0.2699
+      below the lightest heavy neutrino of E8 (1.5e13 GeV): 0.9778
+   case B: 172.4 +- 0.7 (pole mass from the cross-section)
+      log10 Lambda_I / GeV: 16% 9.85, 50% 10.92, 84% 12.65; finite-only median 10.87
+      stable up to M_Pl: 0.0326
+      inside SMASH's v_sigma window 3e10 to 1.2e11 GeV: 0.1891
+      below the lightest heavy neutrino of E8 (1.5e13 GeV): 0.8844

@@ -164,3 +164,7 @@ No second independent source with units or Lagrangians: Wikidata has 13 statemen
 ## Iteration 158: asymptotic safety gives one relation, not a joint rule
 
 - **No joint prediction of several Standard Model numbers with stated errors** (closed by citation, nine papers). The robust relation is λ ≈ β_λ ≈ 0 near the Planck scale (rows E5 and E1). The hypercharge coupling and the bottom mass are what the two free gravitational parameters are fitted to. The top mass, the one remaining output, moves from 171 to 182 GeV (and about 193 GeV at summary level) with the approximation, with no stated error.
+
+## Iteration 159: the intermediate scale
+
+- **The closeness of SMASH's scale to the Standard Model instability scale is not an output of the model** (closed by citation, with a run). The scale v_σ is fitted to the dark-matter density, and the Higgs potential is made stable by a free threshold; the authors call the closeness "extremely suggestive" but do not derive it. At today's inputs the instability scale is 4.5 × 10¹⁰ GeV, inside the window, and half a GeV of top mass moves it by more than a decade.
