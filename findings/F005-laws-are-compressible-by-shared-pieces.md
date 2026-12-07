@@ -31,6 +31,10 @@ Two relabelling nulls (uniform; popularity-preserving), a stricter dictionary ru
 
 - Leave-family-out (iteration 64): removing the 6 formulas with the Lorentz factor costs 44% of the bits (826 to 460); after removing the formulas of the six largest pieces (17 formulas) the remaining 83 still save 74 bits against a null of at most 17. The sharing is concentrated (relativity, thermal radiation) with a long tail.
 
+## Second independent source (iteration 122)
+
+On the QUDT definitions of quantities (153 parsed equations, 803 nodes) the 19 shape-level pieces learned on the 100 Feynman formulas save 322 nodes against a null of 87.4 [60, 119]. The test was gated with power 1.00: **pass**. But 292 of the 322 nodes come from one piece, the quotient of two quantities, which is in 48% of the QUDT formulas and in 5% of the Feynman formulas; without it the transfer is 30 nodes against 20.2 [11, 29] (post hoc, above the 97.5th percentile by one node). So the result holds in a second source in the sense that a ratio is a shared piece; the specific physical pieces (Lorentz, Planck, Doppler factors) do not occur in definitions of quantities. The population is definitions, not laws. Report: [`iter-122-report.md`](../docs/iterations/iter-122-report.md).
+
 ## What would withdraw it
 
 The compression falling inside the relabelling null on a second independent corpus (for example a list of equations from a different textbook series).

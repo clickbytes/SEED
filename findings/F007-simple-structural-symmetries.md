@@ -32,6 +32,10 @@ With dimensions from the Udrescu-Tegmark `units.csv` (a third-party copy) instea
 
 At the rate of the first source (76.7%) the Wikipedia set of 66 equations was expected to give 50.6 power laws; the gate "above 53" had power 0.20 and 52 were observed. The run could not have confirmed the finding. Sizes for 80% power: 33 formulas for exchange symmetry, 136 for scaling beyond units, 246 for the power-law share (`experiments/2026-12-07-analysis120/power.py`).
 
+## Second independent source (iteration 122): undecided
+
+On the QUDT definitions the three tests were run and were all under the power threshold fixed before the run, so none can pass or fail: exchange symmetry 2 of 12 eligible against a null of 1.0 [0, 2] (power 0.78); power law in some variable 135 of 153 (88%) against a leaf-shuffle null of 96.7 [86, 107], and 73 of 83 against a dimension-class null of 68.8 [66, 72] on the dimensioned list (power 0.64); scaling beyond units 19 of 83 against 13.9 [11, 17] (power 0.69). The direction is that of the first source in all three; the high power-law share is expected in a population of products and quotients. F007 stays supported by one source of laws. Report: [`iter-122-report.md`](../docs/iterations/iter-122-report.md).
+
 ## What would withdraw it
 
 A second independent corpus with no excess over the same nulls.

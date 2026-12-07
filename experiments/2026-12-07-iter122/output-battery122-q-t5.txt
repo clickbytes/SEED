@@ -1,0 +1,5 @@
+T5 scaling beyond units (F007): 83 equations; frozen decision: NOT GATED (power 0.69): can neither pass nor fail
+   formulas with a result: 83
+   scaling beyond units: real 19; null mean 13.9, 95% [11, 17]; share of null draws at or above the real value 0.00; above the 97.5th percentile: True
+   reading: not gated; reported with its power, neither passes nor fails
+   (10 s)

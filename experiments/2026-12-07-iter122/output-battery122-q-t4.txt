@@ -1,0 +1,6 @@
+T4 power law in some variable (F007): 153 formulas; frozen decision: NOT GATED (power 0.64): can neither pass nor fail
+   power law, leaf null (the null fixed in the plan): real 135; null mean 96.7, 95% [86, 107]; share of null draws at or above the real value 0.00; above the 97.5th percentile: True
+   reading: not gated; reported with its power, neither passes nor fails
+SECONDARY (not gated, labelled so): list H only, with the dimension-class null of iterations 66 to 68
+   power law on H, dimension-class null: real 73; null mean 68.8, 95% [66, 72]; share of null draws at or above the real value 0.02; above the 97.5th percentile: True
+   (17 s)

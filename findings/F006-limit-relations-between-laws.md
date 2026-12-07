@@ -1,6 +1,6 @@
 # F006: exact limit relations between laws exist in an independent corpus, and are sparse
 
-**Status:** finding (2026-12-06). Sources: probes 103-106; iterations 58-61.
+**Status:** finding for one corpus (2026-12-06); **not replicated** on a second source (iteration 122). Sources: probes 103-106 and 155; iterations 58-61 and 122.
 
 ## Statement
 
@@ -25,6 +25,10 @@ The finder (sympy limits plus exact lookup) recovers 20 of 21 planted limit rela
 
 At the rate of the first source (4 links in 120 formulas) the Wikipedia set of 66 equations was expected to give 2.2 links, and the gate "above the null maximum of 5" had power 0.025. The run could not have confirmed the finding; it is open in both directions. A source needs 48 to 237 formulas, depending on the null it produces (`experiments/2026-12-07-analysis120/power.py`).
 
+## Second independent source (iteration 122): not replicated
+
+On the 153 parsed QUDT definitions the finder found **0 exact limit links**; the 15 relabelled copies gave at most 1 (the gate "above the null maximum" was applied because the null maximum was 2 or less). The first source's rate (4 links in 120 formulas) predicts 5.1 links in 153; the gate had power 0.96 and the probability of 0 links at that rate is 0.006. The result is a failed gated replication. A possible cause, not tested: a definition of a quantity is rarely the limit of another definition, so the population has almost no parent and child pairs. F006 stands as a description of one corpus of laws and is not a statement about laws in general. Report: [`iter-122-report.md`](../docs/iterations/iter-122-report.md).
+
 ## What would withdraw it
 
-A second independent corpus giving no more links than its relabelled null.
+A second independent corpus giving no more links than its relabelled null. **Met in iteration 122 for the QUDT definitions** (see above); the finding is kept as a description of the Feynman and bonus formulas only.

@@ -1,0 +1,5 @@
+T1 exchange symmetry (F007): list H has 83 equations; frozen decision: NOT GATED (12 eligible, power 0.78): can neither pass nor fail
+   eligible: 12
+   exchange symmetry: real 2; null mean 1.0, 95% [0, 2]; share of null draws at or above the real value 0.23; above the 97.5th percentile: False
+   reading: not gated; reported with its power, neither passes nor fails
+   (4 s)
