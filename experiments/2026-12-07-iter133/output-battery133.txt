@@ -1,0 +1,20 @@
+frozen nulls verified (sha256 f6521216fa09841f...)
+
+T2 shape-level transfer of the Feynman dictionary (not gated: power 0.75 below 0.80 for the pooled corpus)
+   Wiki       nodes saved   60; null mean   26.1, 99th  42.0, max 51; draws at or above: 0 of 1000; p = 0.0010
+      most saving entry: Mul3(S, S, S) (18 of 60 nodes counted per entry before overlaps)
+   Inflation  nodes saved  196; null mean   40.5, 99th  68.0, max 80; draws at or above: 0 of 1000; p = 0.0010
+      most saving entry: Mul2(Pow2(S, -1), S) (184 of 196 nodes counted per entry before overlaps)
+   pooled     nodes saved  256; null mean   66.3, 99th  97.0, max 110; draws at or above: 0 of 1000; p = 0.0010
+      most saving entry: Mul2(Pow2(S, -1), S) (200 of 256 nodes counted per entry before overlaps)
+
+T3 exact limit links within the pooled corpus (gated: power 0.86; gate: more links than the null maximum)
+   real links: 2; null (300 relabellings) distribution {0: 298, 1: 2}, maximum 1
+   gate (links > 1): met; p = 0.0033
+   NOTE: the real count (2) was seen once before the freeze run (disclosed in the plan amendment)
+      ('Wiki:Wiki_8:128', 'n', '0', 'Wiki:Wiki_7:127', 'A*exp(-Ea/(R*T))')
+      ('Wiki:Wiki_20:140', 'v', '0', 'Wiki:Wiki_19:139', 'z + p/(g*rho)')
+
+Secondary (c), not gated: reverse transfer - dictionary learned on each new corpus applied to the 100 Feynman formulas
+   Wiki       entries 9; nodes saved on the Feynman formulas 47; shuffled null mean 19.4, 97.5th 34
+   Inflation  entries 21; nodes saved on the Feynman formulas 40; shuffled null mean 13.2, 97.5th 26

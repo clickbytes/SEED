@@ -1,0 +1,15 @@
+corpora: Wiki 41 formulas, Inflation 64; dictionary from the 100 Feynman formulas: 19 entries
+T2 nulls...
+T3 null (slow)...
+nulls written; sha256 f6521216fa09841f3dbcad74e5865f77fde031de4fd4a0532bd8602766907875; time 1712 s
+
+T2 shape-level transfer (nodes saved by the Feynman dictionary)
+corpus      nodes  null mean  null 99th  power at 4.9% of nodes  power at half
+Wiki          580     26.13      42.0                  0.01          0.00
+Inflation    1544     40.52      68.0                  0.80          0.00
+pooled       2124     66.25      97.0                  0.75          0.00
+
+T3 limit links: null (300 relabellings of the pooled corpus, 105 formulas): distribution {0: 298, 1: 2}; maximum 1
+expected links at the Feynman rate (4 per 120 formulas): 3.50; power of 'more links than the null maximum 1': 0.86; at half the rate: 0.52
+
+Decision rule: gated if power at the first source's effect is at least 0.80

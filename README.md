@@ -1,6 +1,6 @@
 # SEED: what physical formulas have in common, measured
 
-**A computational research notebook. Evidence through iteration 132 (2026-12-07). Whole-project report: [docs/report.md](docs/report.md).**
+**A computational research notebook. Evidence through iteration 133 (2026-12-07). Whole-project report: [docs/report.md](docs/report.md).**
 
 > **The question.** Do the laws of physics share a hidden mathematical structure, something beyond what is already in textbooks?
 >
@@ -13,7 +13,7 @@
 | **F005** | Laws are built from shared pieces | 11 pieces save **9.3%** (826 bits) | relabelled corpora: 4 bits | holds in two sources; the transfer is mostly one ratio shape |
 | **F008** | π in a formula is a sphere, a cycle or a Gaussian | **56%** of π nodes explained by rules written first | permutation p = 0.0019 | holds with the authors' units |
 | **F007** | Formulas have simple symmetries | exchange symmetry **23 / 57** | shuffled formulas: 9.9 | holds with the authors' units; weak; undecided on QUDT |
-| **F006** | Theories are linked by exact limits | 4 links, 3 relations; finder recall **20 / 21** | relabelled copies: 0 | **not reproduced** on QUDT (0 links, 5.1 expected) |
+| **F006** | Theories are linked by exact limits | 4 links, 3 relations; finder recall **20 / 21** | relabelled copies: 0 | **not reproduced** on QUDT (0 links, 5.1 expected); reproduced weakly on the Wikipedia list of Constantin et al. (2 links, both a law and its generalisation) |
 | **F003** | No short numerical formula for mass ratios | 0 matches within 3σ | planted recall 95% | negative, with measured power |
 | **F004** | Shared forms are domain-specific | 25 cross-domain classes | label shuffle: same count | negative |
 | **F001** | ~~Units fix most laws~~ | Feynman **26%** unit-fixed | random sets of quantities: 47.6% | **withdrawn** |
@@ -97,6 +97,7 @@ A second line of work asks whether the constants themselves follow from one anot
 | [129](docs/iterations/iter-129-report.md) | Do the published Higgs-vev windows agree with iteration 127? | lower edge: yes, one input differs (0.39 against 0.50 to 0.53); upper edge: no, a stable deuteron is lost at 1.3 to 1.9 times the vev (a condition iteration 127 did not ask), and published edges disagree by a factor of two | post hoc; iteration 127 corrected |
 | [130](docs/iterations/iter-130-report.md) | Do the null-based results survive nulls large enough to resolve them, and a correction for the number of probes? | F006, F007, F008: yes, p = 0.001 to 0.002 with 1,000 to 100,000 draws; in a table of 21 tests 4 pass a correction over all 169 probes; F005 rows are limited by 100-draw nulls and need a rerun | confirm, post hoc table |
 | [132](docs/iterations/iter-132-report.md) | How many operators does symmetry allow, exactly? | published counts reproduced (2, 84, 30, 993; 12, 3,045); renormalisable level: 13 operators for one generation, 61 for three, of which the theta term of QCD is one and is absent | count |
+| [133](docs/iterations/iter-133-report.md) | Do F005 and F006 hold on corpora that other people assembled? | F006: 2 exact limit links against a null maximum of 1 (gate met), both a law beside its generalisation; F005: not gated for power, transfer is the ratio shape again | replicate |
 
 ## What was already known
 
