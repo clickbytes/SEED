@@ -1,4 +1,4 @@
-# Plan graph (2026-12-07, after iteration 159): the only live plan
+# Plan graph (2026-12-07, after iteration 160): the only live plan
 
 Grown from [review 156](review-156.md) at the owner's request ("from this a graph plan, a tree, should grow"). It follows the process of [`framework-core.md`](framework-core.md). It replaces `plan.md`, `plan-tree.md`, `roadmap.md` and `next-steps.md`, which are kept as history. After every merge, the node that changed gets its new status here (framework core, step 10).
 
@@ -48,7 +48,8 @@ flowchart LR
   D --> D2["lead 45 Σm and dark energy"]:::live
   D1 --> W4
   D2 --> W3["W3 DESI, Euclid<br/>is dark energy constant?"]:::watch
-  D --> S10["S10 consistency of sealed rows<br/>reheating vs leptogenesis; swampland vs τ"]:::todo
+  D --> S10["S10 consistency of sealed rows<br/>not one picture, it. 160"]:::closed
+  S10 --> S5
 
   E --> E1["core five, three shapes<br/>it. 148, 152"]:::done
   E --> S7["S7 relaxation for v/M_Pl<br/>literature only"]:::todo
@@ -85,14 +86,14 @@ flowchart LR
 | S2 | census of the 32 inputs: "special value" defined first (zero, a fixed point of a symmetry, a critical boundary, with a tolerance); null: the same census on inputs drawn from their measured ranges; runs that need the couplings at high scale use `seed.rgegpu` ([`compute.md`](compute.md)) | the excess over the null is computed | plan, script, report, lead 48 status | session |
 | S3 | NuFIT 6.0 table 1: compare δ and the octant with E6, E7 and E8 | outcome lines under the rows | outcome lines, probe | session |
 | S4 | the spectral seed (iteration 131 plan) against one modulus τ, by the bit rule of iteration 155 | net bits for both | plan, report | owner says "run" |
-| S5 | the form of SEED-10 | owner accepts, changes or rejects it | `lambda-verdict.md` §3 | owner |
+| S5 | the form of SEED-10; since iteration 160 it must name Higgs inflation (not R²) and carry E8's correction to E1 | owner accepts, changes or rejects it | `lambda-verdict.md` §3 | owner |
 | S6 | rerun the F005 nulls with 5,000 draws | the F005 row of `report.md` has a p-value | report | owner says "run" |
 | S7 | relaxation (M7): what it predicts for v/M_Pl, read first | closed by citation or a plan | review note | session |
 | S8 | **closed by citation (iteration 158)**: asymptotic safety fixes one relation (λ ≈ β_λ ≈ 0: rows E5, E1); the hypercharge coupling and the bottom mass are fitted, the top mass is not converged | done | iteration 158, probe 197, negative | session |
 | S9 | **closed (iteration 159)**: SMASH sealed as row E12 (axion 50 to 200 μeV, n_s 0.962 to 0.966, r ≳ 0.004, ΔN_eff ≈ 0.03); the instability scale at today's inputs is 4.5 × 10¹⁰ GeV, inside SMASH's window by the model's construction (v_σ fitted to dark matter, stability threshold free); W1 decides E1, not SMASH | done | iteration 159, probe 198, E12, negative | session |
-| S10 | consistency of the sealed rows: does the reheating of R² and Higgs inflation (E9, E10) allow the leptogenesis of E8? Does the swampland bound on the lightest neutrino (lead 45) contradict E6 to E8? Does E1 (the Standard Model alone up to the Planck scale) survive E8's heavy neutrinos above 10¹³ GeV? E8 against E12 (two seesaw scales)? | each pair consistent, or one row excluded by another | review note, outcome lines | session |
+| S10 | **closed by citation (iteration 160)**: E8 × E9 excluded as written (reheating), E8 × E10 marginal, E8 × E12 exclusive; E8 lowers E1's top mass by at least 0.02 to 0.40 GeV; the swampland link excludes every Majorana row; E1 × E12 compatible. SEED-10 holds together only with Higgs inflation at high reheating and E1 corrected for E8 | done | iteration 160, probe 199, consistency note in `predictions.md`, negative | session |
 | W1 to W5 | measurements that decide sealed rows | an outcome line under a row | `predictions.md` | world |
 
 ## Order
 
-S1 is closed (iteration 156): no joint relation exists in print, so the envelope stays at most +9.6 bits. S8 is closed (iteration 158): asymptotic safety gives one relation, already rows E5 and E1. S9 is closed (iteration 159): SMASH sealed as E12; the coincidence of scales is an input. Next S10 (literature), S3 (small), then S2 (with the GPU engine of [`compute.md`](compute.md)). S4 to S6 wait for the owner. S7 is cheap and can run any time. The W nodes need no work until a result appears; when one does, it opens one iteration, plan first.
+S1 is closed (iteration 156): no joint relation exists in print, so the envelope stays at most +9.6 bits. S8 is closed (iteration 158): asymptotic safety gives one relation, already rows E5 and E1. S9 is closed (iteration 159): SMASH sealed as E12; the coincidence of scales is an input. S10 is closed (iteration 160): the rows do not form one picture; with 12 rows the best case is +9.4 bits. Next S3 (small), then S2 (with the GPU engine of [`compute.md`](compute.md)). S4 to S6 wait for the owner. S7 is cheap and can run any time. The W nodes need no work until a result appears; when one does, it opens one iteration, plan first.
