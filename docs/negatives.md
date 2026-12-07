@@ -160,3 +160,7 @@ No second independent source with units or Lagrangians: Wikidata has 13 statemen
 - **A law of electromagnetism that changes with scale (H3) is excluded where tested** (closed by citation): Coulomb's exponent is 2 within 3 × 10⁻¹⁶ (Williams, Faller and Hill 1971) and the photon mass is below 10⁻¹⁸ eV out to Pluto's orbit (Particle Data Group 2026); the only scale dependence is the known running of α.
 - **The fractals that electromagnetism makes are not electromagnetic in origin:** viscous fingering, where no field acts, has the dimension of diffusion-limited aggregation (Måløy, Feder and Jøssang 1985).
 - **The prototype F(x, t, s) predicts nothing as written:** every term has a free function of the scale (F004 already negative for shared forms across domains).
+
+## Iteration 158: asymptotic safety gives one relation, not a joint rule
+
+- **No joint prediction of several Standard Model numbers with stated errors** (closed by citation, nine papers). The robust relation is λ ≈ β_λ ≈ 0 near the Planck scale (rows E5 and E1). The hypercharge coupling and the bottom mass are what the two free gravitational parameters are fitted to. The top mass, the one remaining output, moves from 171 to 182 GeV (and about 193 GeV at summary level) with the approximation, with no stated error.

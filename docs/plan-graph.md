@@ -1,4 +1,4 @@
-# Plan graph (2026-12-07, after iteration 157): the only live plan
+# Plan graph (2026-12-07, after iteration 158): the only live plan
 
 Grown from [review 156](review-156.md) at the owner's request ("from this a graph plan, a tree, should grow"). It follows the process of [`framework-core.md`](framework-core.md). It replaces `plan.md`, `plan-tree.md`, `roadmap.md` and `next-steps.md`, which are kept as history. After every merge, the node that changed gets its new status here (framework core, step 10).
 
@@ -25,6 +25,9 @@ flowchart LR
   A --> A4["bare Higgs mass zero<br/>T 4.45, it. 144"]:::closed
   A --> A5["λ = 0 at M_Pl, lead 43<br/>E1: top 170.97 ± 0.48 GeV, it. 146"]:::live
   A --> A6["asymptotic safety 2009<br/>E5 came true, it. 150"]:::done
+  A6 --> S8["S8 asymptotic safety as one rule<br/>one relation only, it. 158"]:::closed
+  A5 --> S9["S9 intermediate scale ~1e11 GeV<br/>SMASH: axion, seesaw, leptogenesis"]:::todo
+  D1 --> S9
 
   B --> B1["R² and Higgs inflation<br/>E9, E10 came true, strained 2σ, it. 154"]:::live
 
@@ -44,6 +47,7 @@ flowchart LR
   D --> D2["lead 45 Σm and dark energy"]:::live
   D1 --> W4
   D2 --> W3["W3 DESI, Euclid<br/>is dark energy constant?"]:::watch
+  D --> S10["S10 consistency of sealed rows<br/>reheating vs leptogenesis; swampland vs τ"]:::todo
 
   E --> E1["core five, three shapes<br/>it. 148, 152"]:::done
   E --> S7["S7 relaxation for v/M_Pl<br/>literature only"]:::todo
@@ -83,8 +87,11 @@ flowchart LR
 | S5 | the form of SEED-10 | owner accepts, changes or rejects it | `lambda-verdict.md` §3 | owner |
 | S6 | rerun the F005 nulls with 5,000 draws | the F005 row of `report.md` has a p-value | report | owner says "run" |
 | S7 | relaxation (M7): what it predicts for v/M_Pl, read first | closed by citation or a plan | review note | session |
+| S8 | **closed by citation (iteration 158)**: asymptotic safety fixes one relation (λ ≈ β_λ ≈ 0: rows E5, E1); the hypercharge coupling and the bottom mass are fitted, the top mass is not converged | done | iteration 158, probe 197, negative | session |
+| S9 | the intermediate scale: at the measured top mass the Higgs potential turns negative near 10¹⁰ to 10¹² GeV (a quick look with `seed.rgegpu`, not a record), where the seesaw, leptogenesis and axion dark matter also point. Read SMASH (Ballesteros, Redondo, Ringwald and Tamarit 2016) and its successors; if it states predictions with errors (axion mass, r, n_s), seal them as one row. The top mass decides between this picture and λ(M_Pl) = 0 (W1). A coincidence of scales alone is not evidence | a row is sealed, or the literature shows none can be | plan, report, row or negative | session |
+| S10 | consistency of the sealed rows: does the reheating of R² and Higgs inflation (E9, E10) allow the leptogenesis of E8? Does the swampland bound on the lightest neutrino (lead 45) contradict E6 to E8? | each pair consistent, or one row excluded by another | review note, outcome lines | session |
 | W1 to W4 | measurements that decide sealed rows | an outcome line under a row | `predictions.md` | world |
 
 ## Order
 
-S1 is closed (iteration 156): no joint relation exists in print, so the envelope stays at most +9.6 bits. Next S3 (small), then S2 (with the GPU engine of [`compute.md`](compute.md)). S4 to S6 wait for the owner. S7 is cheap and can run any time. The W nodes need no work until a result appears; when one does, it opens one iteration, plan first.
+S1 is closed (iteration 156): no joint relation exists in print, so the envelope stays at most +9.6 bits. S8 is closed (iteration 158): asymptotic safety gives one relation, already rows E5 and E1. Next S9 (literature, then perhaps a row), S10 (literature), S3 (small), then S2 (with the GPU engine of [`compute.md`](compute.md)). S4 to S6 wait for the owner. S7 is cheap and can run any time. The W nodes need no work until a result appears; when one does, it opens one iteration, plan first.
