@@ -49,3 +49,5 @@ No run. The published reductions of the Standard Model couplings (Kubo, Sibold a
 ## Limits
 
 Not blind (the structure of the running was known; near-criticality was known). One analyst, one implementation; matching away from the reference point is tree-level scaled; two of three top-mass inputs and both theory uncertainties are not read at the source; numbers (iteration 140, probe 180) are provisional against the other session. Not done: Λ0.1 (full reading), Λ4 (several conditions at one scale; needs the owner's opening), Λ6 (figure and synthesis).
+
+**Update, same day (iteration 141):** the inputs of definitions B and C were read at the source (Steudtner table 1: 172.52 ± 0.33 and 172.4 ± 0.7, thresholds for absolute stability 171.10 GeV); the 0.3 GeV used as "matching theory" is the non-perturbative uncertainty of Buttazzo et al. (table 2). Eq. 61 of Buttazzo et al. gives 171.04 GeV for the critical top mass at these inputs, against 170.81 here. No number of this report changes.

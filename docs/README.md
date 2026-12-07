@@ -27,6 +27,7 @@ Start with the top-level [README](../README.md) for the findings, then this page
 | [history/README.md](history/README.md) | the ledger of iterations 1-108 (outcomes, triggers, catchers, errors) for the retrospective |
 | [report.md](report.md) | one report of the whole project: three questions, results with strength and scope, negatives and corrections, where each claim lives, stopping rule and watch list |
 | [plan-tree.md](plan-tree.md) | the plan of work after iteration 121 as a tree: branches A (replication on QUDT), B (scale sensitivity), C (content of the Standard Model), D (report), watch list, owner's decisions, closed branches |
+| [lambda-verdict.md](lambda-verdict.md) | verdict of branch Λ (iterations 140 and 141): λ does not generate the other couplings; λ(M_Pl) = 0 alive and marginal (top pole 170.8 GeV); λ = β = 0 excluded; several conditions at once not supported; the other seed families untouched |
 | [plan-lambda.md](plan-lambda.md) | branch Λ (2026-12-07, owner's "λ as the main parameter"): the Higgs quartic as a free input or a Planck-scale boundary condition; hypotheses H-Λ0 to H-Λ4, prior art, steps Λ0 to Λ6 with gates and readings fixed in advance |
 | [analysis-120.md](analysis-120.md) | full analysis after iteration 120: three questions, the ladder of necessity, every direction graded, the programme and the watch list |
 | [synthesis.md](synthesis.md) | analytical synthesis after iteration 112: what is measured, derived and hypothesised; hypotheses with what excludes them; candidate tests |

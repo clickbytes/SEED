@@ -130,3 +130,7 @@ No second independent source with units or Lagrangians: Wikidata has 13 statemen
 - **H-Λ0 (the Higgs quartic sets the other couplings) is not supported** (gate L1-G1 met): setting lambda(M_t) from 0.126 to 0 moves g1, g2, g3 at the Planck scale by 1e-4 % and y_t by 0.13 %; the planted control (a term 5 K lambda g3^2 in the g3 beta function) moves g3 by 3.7 % in the same test, so the instrument can see such a dependence. The other couplings set lambda: +1% in y_t changes lambda(M_Pl) by -100%, +1% in g3 by +47%.
 - **H-Λ2 (lambda = beta = 0 at the Planck scale, Froggatt and Nielsen) is excluded as registered** (gate L3-G1 met): the doubly critical point is M_h = 131.97 GeV at M_t = 174.25; the measured 125.20 is 6.77 GeV below it, 4.4 sigma with an assumed 1.5 GeV theory uncertainty on the predicted Higgs mass.
 - **Process error caught by the gate**: the first run of lambda140.py bisected in the wrong direction (a larger top mass lowers lambda(M_Pl)); gate L-G0(b) failed (critical M_t 200 GeV against 171.0) and the script was corrected before any statistic was read.
+
+## Iteration 141: branch Λ, step Λ4
+
+- **H-Λ3 (several independent Planck-scale conditions hold at once) is not supported**: of the four conditions of Holthausen, Lim and Lindner only λ(M_Pl) = 0 is met at the measured point (Veltman needs M_t 169.25 GeV at the measured M_h, β_λ = 0 and γ_m = 0 are far); gates P-G1/P-G2 not met (p = 0.040, 0.033).
