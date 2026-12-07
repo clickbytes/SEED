@@ -13,6 +13,7 @@ Written 2026-12-07 after the owner asked how long the list of possible uncertain
 | 7 our position | we observe from one place and time, in a universe that allows observers | would the result look different to an observer elsewhere? | the "other universes" branch (review 128) |
 | 8 analysis choices | priors, thresholds, the number of tries | was the threshold fixed before the value was seen? how many forms were tried? | the post hoc gate of iteration 145, stated as such |
 | 9 code | errors in the implementation | is there a control that the code must pass before the result is read? | the sign error caught by gate L-G0 (iteration 140) |
+| 10 disagreement between measurements | two methods of measuring the same input disagree beyond their errors; the average hides it | does the result change if one side of the disagreement is used instead of the average? | neutron lifetime, beam against bottle, about 4 to 5σ; the Hubble constant; n_s from Planck against Planck + ACT (review 154, section 6) |
 
 ## The concrete budget of one result (lead 43, iteration 146)
 
