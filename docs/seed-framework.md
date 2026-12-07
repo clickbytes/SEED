@@ -26,13 +26,15 @@ One or two of the three make a **lead**, never a finding. Level III of `methodol
 | class | what it is | examples in the repository | status |
 |---|---|---|---|
 | M1 consistency | numbers forced by symmetry and anomaly cancellation | hypercharges, three colours (iterations 114, 115, 132) | done: fixes the structure, never the values (lead 33) |
-| M2 dynamics | fixed points and flows of the running couplings | unification (SEED-03), reduction of couplings | not supported in the Standard Model (iterations 143, 145; Λ5 by citation) |
-| M3 boundary conditions | a condition at one scale, such as λ(M_Pl) = 0 | iterations 134, 140, 141, 144, 146 | one lives (lead 43, top mass 170.97 ± 0.48 GeV); the others are excluded or disfavoured |
+| M2 dynamics without gravity | fixed points and flows of the Standard-Model couplings | unification (SEED-03), reduction of couplings | not supported (iterations 143, 145; Λ5 by citation) |
+| M2g dynamics with gravity | fixed points induced by quantum gravity above the Planck scale (asymptotic safety) | outside: the Higgs mass 126 GeV predicted in 2009, the top mass and the top-bottom difference ([`review-149.md`](review-149.md) section 1) | **not tested here**; one published prediction came true; lead 43 is its low-energy reading |
+| M3 boundary conditions | a condition at one scale, such as λ(M_Pl) = 0, taken without its reason | iterations 134, 140, 141, 144, 146 | one lives (lead 43, top mass 170.97 ± 0.48 GeV); the others are excluded or disfavoured; a condition that lives should be traced to M2g or M7 |
 | M4 spectra and geometry | the numbers as eigenvalues of one operator, extra dimensions | lead 42 (the owner's spectral seed) | planned, not run (the owner's decision) |
-| M5 selection | the numbers lie in a window that allows observers, or were selected by a process | anthropic windows (prior art), Smolin's cosmological natural selection | explains ranges, not values; literature first if opened |
-| M6 pure numbers | formulas fitted to values with no mechanism | iterations up to 126 | closed by the stopping rule (no number of tries pays back) |
+| M5 selection | the numbers lie in a window that allows observers, or were selected by a process | anthropic windows (prior art), Weinberg's bound on the cosmological constant (1987), Smolin's cosmological natural selection | predicts distributions, tested by typicality (is the observed value typical in the window?); literature first if opened |
+| M7 relaxation in cosmological time | a field drives a parameter to a special value during the early universe | outside: the relaxion (v/M_Pl), the axion (θ_QCD), self-organised localisation (near-criticality) ([`review-149.md`](review-149.md) section 2) | **not tested here**; the only published class aimed at v/M_Pl |
+| M6 pure numbers | formulas fitted to values with no mechanism | iterations up to 126 | closed by the stopping rule (no number of tries pays back); a relation that acquires a proposed mechanism leaves this class (Koide: Sumino's family symmetry) |
 
-The class sets the price in section 1: M1 to M3 come with a mechanism and few free choices, so their rules are cheap to write; M6 pays for every formula it tried.
+The class sets the price in section 1: M1 to M3, M2g and M7 come with a mechanism and few free choices, so their rules are cheap to write; M6 pays for every formula it tried. M1 was checked with gauge anomalies only; consistency with quantum gravity (the swampland conjectures) claims to bound values as well (review 149, section 5).
 
 ## 4. Three kinds of test, in order of strength
 
@@ -50,13 +52,15 @@ literature first → plan with gates and kill condition, committed → instrumen
 |---|---|---|---|---|
 | 41 near-criticality (λ and β small at M_Pl) | M3 | p = 0.0012 and 0.00025 under two priors (about 10 to 12 bits, not blind; iteration 134) | — | lead; the strong form excluded at 4.4 σ (iteration 140) |
 | 43 λ(M_Pl) = 0 | M3 | T = 2.12, 2.01, 1.68 against three top-mass definitions (iteration 146) | E1, E2: top pole mass 170.97 ± 0.48 GeV | lead, waiting for a top-threshold measurement |
-| 31 Koide lepton triple | M6 (no mechanism known) | post hoc only (iteration 119) | E3: m_τ = 1776.969 MeV | lead; prior art from 1981 |
+| 31 Koide lepton triple | flavour symmetry (Sumino's proposed mechanism; was M6) | post hoc only (iteration 119) | E3: m_τ = 1776.969 MeV | lead; prior art from 1981 |
 | several Planck conditions at once | M3 | p = 0.040 and 0.033, gate 0.01 not met (iteration 141) | — | inconclusive |
 | one-seed integer family for nine masses | M6 | p = 0.434 (iteration 142) | — | not supported |
 | gauge unification in the Standard Model | M2 | D_min 0.077, 6.9 times the supersymmetric control (iterations 143, 145) | — | not supported |
-| 42 spectral seed | M4 | — | — | not run |
+| 42 spectral seed | M4 | — | — | not run; its published relative is the modulus τ of modular flavour symmetry |
+| outside: asymptotic safety (Shaposhnikov and Wetterich 2009) | M2g | — | Higgs mass 126 GeV, a few GeV error, written before the 2012 discovery: **came true** | the strongest outside candidate; under the same top-mass strain as lead 43 |
+| outside: modular flavour symmetry (Feruglio 2017 and later) | flavour symmetry | fits of the lepton sector from one modulus | neutrino ordering, δ, Σm in specific models | waiting for JUNO, DUNE, Hyper-K |
 
-No candidate meets all three conditions of section 1. The one that could is lead 43, and only a measurement can move it.
+No lead of this repository meets all three conditions of section 1. Outside, the 2009 Higgs-mass prediction of asymptotic safety met the second (a sealed prediction came true) and is the same condition as lead 43 seen from the Higgs mass; only a measurement of the top mass can move both. The outside rows were added after review 149 and are read from search summaries.
 
 ## 7. What this framework rules out
 

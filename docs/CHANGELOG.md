@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- `docs/review-149.md`: what the seed search left out and classified wrongly (gravity in the running and the 2009 Higgs-mass prediction of asymptotic safety; relaxation in cosmological time; selection tested by typicality; Sumino's mechanism for Koide; modular flavour symmetry as the relative of lead 42; swampland links of neutrino masses and dark energy; DESI 2025; toponium; JUNO). `seed-framework.md` reclassified (M2g, M7, M5, Koide out of M6; outside rows in the scoreboard); leads 31, 42, 43 annotated; new lead 45; a dated note in `predictions.md`.
 - `docs/seed-framework.md`: the framework for the seed search (what counts as found: net bits after the look-elsewhere charge, a sealed prediction that came true, robustness to the uncertainty checklist; targets by reach; classes of rule by mechanism; three kinds of test; the scoreboard of the leads).
 - Iteration 148 (`experiments/2026-12-07-iter148/`), probe 188: `docs/candidates-by-scale.md` and `docs/figures/candidates-by-scale.svg`, every free input by field and energy scale (a shared core of five inputs felt by most fields; 21 of 32 felt by one field; counts peak at the nuclear and flavour scales; all trends already in the literature).
 - Iteration 147 (`experiments/2026-12-07-iter147/`), probe 187: `docs/predictions.md`, the sealed envelope of predictions (top pole mass 170.97 ± 0.48 GeV, α_s reading of the same condition, Koide m_τ 1776.969 MeV, no lead on neutrinos); `docs/uncertainty-sources.md`, the nine kinds of uncertainty with the budget of lead 43.
