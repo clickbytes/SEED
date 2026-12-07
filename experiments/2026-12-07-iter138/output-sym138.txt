@@ -1,0 +1,92 @@
+ODEBench entries: 63
+
+INSTRUMENT GATE O-G1 (planted systems; expected S, T, Z, R)
+  x' = -x^3              got (1, 0, 1, 0) expected (1, 0, 1, 0)
+  x' = -x abs(x)         got (1, 0, 1, 0) expected (1, 0, 1, 0)
+  x' = x log(x)          got (0, 0, 0, 0) expected (0, 0, 0, 0)
+  harmonic oscillator    got (1, 0, 1, 2) expected (1, 0, 1, 2)
+  pendulum               got (0, 0, 1, 2) expected (0, 0, 1, 2)
+  Lorenz (10, 28, 8/3)   got (0, 0, 1, 0) expected (0, 0, 1, 0)
+  x0' = x1, x1' = -x1    got (1, 1, 1, 0) expected (1, 1, 1, 0)
+  O-G1 -> met
+
+PARSER GATE O-G0 and observed symmetries
+  id 12 duplicate of id 6 (Photons in a laser (simple))
+  id 55 duplicate of id 54 (Lorenz equations in complex periodic regime)
+  id 56 duplicate of id 54 (Lorenz equations standard parameters (chaotic))
+  id 58 duplicate of id 57 (Rössler attractor (periodic))
+  id 59 duplicate of id 57 (Rössler attractor (chaotic))
+  O-G0: 63 of 63 parsed; exclusions: none -> met
+
+  id dim  S T Z R  system
+   1  1   0 0 0 0  RC-circuit (charging capacitor)
+   2  1   1 0 1 0  Population growth (naive)
+   3  1   0 0 0 0  Population growth with carrying capacity
+   4  1   0 0 0 0  RC-circuit with non-linear resistor (charging capacitor)
+   5  1   0 0 0 1  Velocity of a falling object with air resistance
+   6  1   0 0 0 0  Autocatalysis with one fixed abundant chemical
+   7  1   0 0 0 0  Gompertz law for tumor growth
+   8  1   0 0 0 0  Logistic equation with Allee effect
+   9  1   0 0 0 0  Language death model for two languages
+  10  1   0 0 0 0  Refined language death model for two languages
+  11  1   1 0 1 0  Naive critical slowing down (statistical mechanics)
+  13  1   0 0 1 0  Overdamped bead on a rotating hoop
+  14  1   0 0 0 0  Budworm outbreak model with predation
+  15  1   0 0 0 0  Budworm outbreak with predation (dimensionless)
+  16  1   0 0 1 0  Landau equation (typical time scale tau = 1)
+  17  1   0 0 0 0  Logistic equation with harvesting/fishing
+  18  1   0 0 0 0  Improved logistic equation with harvesting/fishing
+  19  1   0 0 0 0  Improved logistic equation with harvesting/fishing (dimensionless)
+  20  1   0 0 0 0  Autocatalytic gene switching (dimensionless)
+  21  1   0 0 0 0  Dimensionally reduced SIR infection model for dead people (dimensionle
+  22  1   0 0 0 0  Hysteretic activation of a protein expression (positive feedback, basa
+  23  1   0 0 0 0  Overdamped pendulum with constant driving torque/fireflies/Josephson j
+  24  2   1 0 1 2  Harmonic oscillator without damping
+  25  2   1 0 1 0  Harmonic oscillator with damping
+  26  2   0 0 0 0  Lotka-Volterra competition model (Strogatz version with sheeps and rab
+  27  2   0 0 0 0  Lotka-Volterra simple (as on Wikipedia)
+  28  2   0 0 1 2  Pendulum without friction
+  29  2   1 0 1 2  Dipole fixed point
+  30  2   0 0 0 0  RNA molecules catalyzing each others replication
+  31  2   0 0 0 0  SIR infection model only for healthy and sick
+  32  2   0 0 1 0  Damped double well oscillator
+  33  2   0 0 0 1  Glider (dimensionless)
+  34  2   0 0 1 2  Frictionless bead on a rotating hoop (dimensionless)
+  35  2   0 0 1 2  Rotational dynamics of an object in a shear flow
+  36  2   0 0 1 0  Pendulum with non-linear damping, no driving (dimensionless)
+  37  2   0 0 1 0  Van der Pol oscillator (standard form)
+  38  2   0 0 1 0  Van der Pol oscillator (simplified form from Strogatz)
+  39  2   0 0 0 0  Glycolytic oscillator, e.g., ADP and F6P in yeast (dimensionless)
+  40  2   0 0 1 0  Duffing equation (weakly non-linear oscillation)
+  41  2   0 0 0 0  Cell cycle model by Tyson for interaction between protein cdc2 and cyc
+  42  2   0 0 0 0  Reduced model for chlorine dioxide-iodine-malonic acid rection (dimens
+  43  2   0 0 0 0  Driven pendulum with linear damping / Josephson junction (dimensionles
+  44  2   0 0 0 0  Driven pendulum with quadratic damping (dimensionless)
+  45  2   0 0 0 0  Isothermal autocatalytic reaction model by Gray and Scott 1985 (dimens
+  46  2   0 0 1 0  Interacting bar magnets
+  47  2   0 0 0 0  Binocular rivalry model (no oscillations)
+  48  2   0 0 0 0  Bacterial respiration model for nutrients and oxygen levels
+  49  2   0 0 0 0  Brusselator: hypothetical chemical oscillation model (dimensionless)
+  50  2   0 0 0 0  Chemical oscillator model by Schnackenberg 1979 (dimensionless)
+  51  2   0 0 0 0  Oscillator death model by Ermentrout and Kopell 1990
+  52  3   0 0 1 0  Maxwell-Bloch equations (laser dynamics)
+  53  3   0 0 0 0  Model for apoptosis (cell death)
+  54  3   0 0 1 0  Lorenz equations in well-behaved periodic regime
+  57  3   0 0 0 0  Rössler attractor (stable fixed point)
+  60  3   0 0 0 0  Aizawa attractor (chaotic)
+  61  3   0 0 3 0  Chen-Lee attractor; system for gyro motion with feedback control of ri
+  62  4   0 0 0 0  Binocular rivalry model with adaptation (oscillations)
+  63  4   0 1 0 0  SEIR infection model (proportions)
+
+  one-dimensional unique systems: 22; with S/T/Z/R >= 1: S 2, T 0, Z 4, R 1 (descriptive)
+  unique systems of dimension >= 2: 36; observed N_S 3, N_T 1, N_Z 15, N_R 6
+
+NULL: 1000 joint relabellings of the variable occurrences (seed 138)
+  N_S: observed 3; null mean 5.18, 2.5/50/97.5/99th pct 3/5/8/9, max 10; upper p = 1.0000 -> no evidence; lower tail p = 0.0969 (descriptive)
+  N_T: observed 1; null mean 5.19, 2.5/50/97.5/99th pct 2/5/9/10, max 11; upper p = 0.9990 -> no evidence; lower tail p = 0.0200 (descriptive)
+  N_Z: observed 15; null mean 13.77, 2.5/50/97.5/99th pct 11/14/17/17, max 18; upper p = 0.2847 -> no evidence; lower tail p = 0.8931 (descriptive)
+  N_R: observed 6; null mean 4.07, 2.5/50/97.5/99th pct 1/4/8/8, max 10; upper p = 0.1788 -> no evidence; lower tail p = 0.9301 (descriptive)
+  systems of dimension >= 2 with S >= 1: 24, 25, 29
+  systems of dimension >= 2 with T >= 1: 63
+  systems of dimension >= 2 with Z >= 1: 24, 25, 28, 29, 32, 34, 35, 36, 37, 38, 40, 46, 52, 54, 61
+  systems of dimension >= 2 with R >= 1: 24, 28, 29, 33, 34, 35

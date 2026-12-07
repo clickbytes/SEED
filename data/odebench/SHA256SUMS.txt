@@ -1,0 +1,2 @@
+06bbb9dae2886a82f0a1d4b0cd062d063241bcfed56c01ef2a3a01d863bcf8b4 *strogatz_equations.py
+c26bd9cacbd31c082b68b999cb99a58e3813c1b3b603090e75c483bb81c56c30 *LICENSE.txt

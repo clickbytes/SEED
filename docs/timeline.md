@@ -24,6 +24,7 @@ Written in iteration 108 (2026-12-07) from the iteration plans, reports, changel
 - **Iteration 53:** the 20 bonus formulas showed that the shared pieces do not transfer by name.
 - **Iteration 91:** a parser bug (`E` and `I` read as constants) produced a favourable external result that was retracted after the fix.
 - **Iteration 98:** the owner said he did not know where the units file was; the search found it, and the dimension objection to F007 and F008 was answered.
+- **Iteration 138:** textbook dynamical systems (ODEBench) are not more symmetric than random placements of their variables; two instrument fixes before the recorded run, disclosed.
 - **Iteration 136:** the Z6 quotient selects the observed fermion content only in the smaller spaces; with SU(2) triplets a set of one generation's size with exotic charges passes too (gate not met; lead 40 narrowed).
 - **Iteration 135:** which equations of motion symmetry allows: Klein-Gordon under Lorentz, nothing with a time derivative for a real scalar under Galilean boosts, Schrodinger once the field carries a phase.
 - **Iteration 134:** the Higgs is unusually close to criticality at the Planck scale (p = 0.0012 and 0.00025 under two priors); lead 41; top pole mass 170.8 GeV on the watch list.
