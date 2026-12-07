@@ -1,4 +1,4 @@
-# Handoff: where we stopped (2026-12-07, after iteration 159)
+# Handoff: where we stopped (2026-12-07, after iteration 160)
 
 For whoever picks this up next, a person or a session. The owner speaks Polish in chat; everything in the repository is in English. Read this page first, then [`docs/framework-core.md`](docs/framework-core.md) (how the work runs) and [`docs/plan-graph.md`](docs/plan-graph.md) (what to do next).
 
@@ -10,7 +10,7 @@ For whoever picks this up next, a person or a session. The owner speaks Polish i
 4. **The best combined candidate does not pay for its choices** (λ = 0 at M_Pl, the Higgs as the inflaton, one modulus τ for the neutrinos). It scores −8.15 bits in the best case (iteration 155). Known numbers cannot change this. If the sealed rows hit (top mass, r, δ), they would earn +9.6 bits net, below the bar; no rule ties two of them together (iteration 156).
 5. **Everything is merged.** No open pull request. The GPU engine (PR #173) and iteration 156 (PR #174) came after the first version of this page.
 
-## 2. What the last session did (iterations 144 to 159, PRs #159 to #178)
+## 2. What the last session did (iterations 144 to 160, PRs #159 to #179)
 
 | iteration or page | result |
 |---|---|
@@ -32,6 +32,7 @@ For whoever picks this up next, a person or a session. The owner speaks Polish i
 | 157 | the owner's "DNA of the Universe" concept checked: confirmed parts are known physics; a scale-dependent law of electromagnetism (H3) excluded where tested; the fractals of discharges come from Laplacian growth; no new lead |
 | 158 | the owner asked where the dots connect; S8 closed by citation: asymptotic safety gives one relation (rows E5, E1), not a joint rule; S9 and S10 added to the plan |
 | 159 | S9: SMASH sealed as row E12 (axion 50 to 200 μeV, n_s 0.962 to 0.966, r ≳ 0.004); the instability scale at today's inputs, computed with `seed.rgegpu`, is 4.5 × 10¹⁰ GeV, inside SMASH's window by construction; W5 added |
+| 160 | S10 closed by citation: the sealed rows do not form one picture (E8 excluded as written with R² inflation, marginal with Higgs inflation, exclusive with SMASH; E8 lowers E1's top mass by ≥ 0.02 to 0.40 GeV; the swampland link excludes every Majorana row); best case +9.4 bits with 12 rows |
 
 ## 3. Where everything lives
 
@@ -47,7 +48,7 @@ For whoever picks this up next, a person or a session. The owner speaks Polish i
 1. ~~S1, the joint prediction of the top mass and r~~: closed by citation in iteration 156. No paper ties r to the top mass alone, because r is set by ξ, which is free near criticality.
 2. ~~S8, asymptotic safety as one rule~~: closed by citation in iteration 158 (one relation only).
 3. ~~S9, the intermediate scale~~: iteration 159, SMASH sealed as E12; the coincidence of scales is an input.
-4. **S10, consistency of the sealed rows** (reheating against leptogenesis; the swampland bound against the τ models; E1 against E8's heavy neutrinos; E8 against E12). Literature.
+4. ~~S10, consistency of the sealed rows~~: iteration 160, not one picture; SEED-10 holds only with Higgs inflation at high reheating and E1 corrected for E8 (a condition for S5).
 5. **S3, NuFIT 6.0 table 1** (arXiv 2410.05380). Compare δ and the octant with E6, E7 and E8, as outcome lines under the rows.
 6. **S2, the census of symmetric points** (lead 48). Define "special" first (zero, a fixed point, a critical boundary, with a tolerance). The null is the same census on inputs drawn from their measured ranges. Plan committed before the run.
 7. **S7, relaxation for v/M_Pl.** Literature only; close by citation, or write a plan.
@@ -63,7 +64,7 @@ Every step follows [`docs/framework-core.md`](docs/framework-core.md) section 2:
 
 ## 6. Numbers to take next
 
-Iteration **160**, probe **199**, lead **49**, envelope row **E13**. A review is named after the last iteration it follows. Take numbers from `master` after `git fetch`; another session may have taken them.
+Iteration **161**, probe **200**, lead **49**, envelope row **E13**. A review is named after the last iteration it follows. Take numbers from `master` after `git fetch`; another session may have taken them.
 
 ## 7. Working on this machine
 

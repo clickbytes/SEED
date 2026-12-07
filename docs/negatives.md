@@ -168,3 +168,7 @@ No second independent source with units or Lagrangians: Wikidata has 13 statemen
 ## Iteration 159: the intermediate scale
 
 - **The closeness of SMASH's scale to the Standard Model instability scale is not an output of the model** (closed by citation, with a run). The scale v_σ is fitted to the dark-matter density, and the Higgs potential is made stable by a free threshold; the authors call the closeness "extremely suggestive" but do not derive it. At today's inputs the instability scale is 4.5 × 10¹⁰ GeV, inside the window, and half a GeV of top mass moves it by more than a decade.
+
+## Iteration 160: the sealed rows do not form one picture
+
+- **The rows that connect the dots cannot all hold together** (closed by citation). E8 (one modulus τ with leptogenesis) needs reheating above about 10¹³ GeV: excluded as written with R² inflation (3.1 × 10⁹ GeV), marginal with Higgs inflation, exclusive with SMASH. Its heavy neutrinos lower E1's top mass by at least 0.02 to 0.40 GeV. Under the swampland conjecture with the Standard Model's light particles, every row with Majorana neutrinos is excluded.
