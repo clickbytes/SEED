@@ -26,7 +26,7 @@ Iteration 142 ran a registered test for SEED-01 and SEED-02; for the others no n
 |---|---|---|
 | SEED-01 powers of λ | **not supported** (iteration 142: one seed with integer charges fits random masses as well as the nine real ones, p = 0.434) | F003; closed branches X.1, X.2 |
 | SEED-02 exponentials A_i exp(-B_i/λ) | real for one scale (Λ_QCD); in the form with integer B_i, the same test as SEED-01 (iteration 142, p = 0.434) | `seed-function.md` section 7; X.2 reopens only with quark masses known to 4.6e-4 |
-| SEED-03 one common energy scale | the Standard Model gauge couplings approach but do not meet (described in iteration 143: spread 7.7 % at best, crossings from 1e13 to 3e16 GeV); the registered test missed its own control gate (0.0112 against 0.01), so no verdict | `seed-function.md` section 4; iteration 143 |
+| SEED-03 one common energy scale | the Standard Model gauge couplings approach but do not meet (described in iteration 143: spread 7.7 % at best, crossings from 1e13 to 3e16 GeV); the registered test missed its own control gate (iteration 145 re-read it with a corrected, post hoc gate: they do not meet, ratio 6.9) (0.0112 against 0.01), so no verdict | `seed-function.md` section 4; iteration 143 |
 | SEED-04 RG invariants, reduction of couplings | **closed for the Standard Model**: every published reduction misses 125 GeV and uses α_s as primary | Λ5, this branch |
 | SEED-05 common critical point | **the one family with a standing, marginal result**: λ(M_Pl) = 0 at 1.9 to 2.3 σ; the strong form excluded at 4.4 σ; no second condition met | iterations 140, 141; lead 43 |
 | SEED-06 eigenvalues of one operator | held: the plan (iteration 131, lead 42) was stopped by the owner and has not been run | lead 42 |

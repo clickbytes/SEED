@@ -146,3 +146,7 @@ No second independent source with units or Lagrangians: Wikidata has 13 statemen
 ## Iteration 144: bare Higgs mass zero at M_Pl
 
 - **The bare-mass condition is disfavoured at the measured top mass** (critical M_t 169.19 GeV, T = 4.45 with the budget of iteration 140); it sits 1.6 GeV from the λ(M_Pl) = 0 critical mass, so the two conditions cannot both hold within the budget.
+
+## Iteration 145: SEED-03 re-read with the corrected control
+
+- **The Standard Model gauge couplings do not meet at one scale** (D_min 0.0767, 6.9 times the supersymmetric control; crossings 1e13 to 3e16 GeV). The gate (0.02) was written after seeing the iteration-143 numbers and is stated as post hoc.
