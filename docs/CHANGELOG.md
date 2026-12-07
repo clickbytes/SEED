@@ -1,6 +1,7 @@
 # Changelog
 
-## Unreleased (iterations 127 to 132)
+## Unreleased (iterations 127 to 133)
+- Iteration 133: F005 and F006 on the corpora of Constantin et al. (`data/physics-formulae-patterns/`, `experiments/2026-12-07-iter133/`), summary item 52, probe 173.
 - Iteration 132: exact count of operators allowed by symmetry (`experiments/2026-12-07-iter132/`), summary item 51, probe 172; lead 33 made exact.
 - Iteration 130: larger nulls for F006 to F008 and one table of 21 gated tests with corrections (`experiments/2026-12-07-iter130/`), summary item 50, probes 170 and 171.
 - Iteration 129: published Higgs-vev windows read and set next to iteration 127 (`experiments/2026-12-07-iter129/`), summary item 49, probe 169; upper edge of iteration 127 corrected; Geng and Marshak (1989) read in full.

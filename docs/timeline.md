@@ -24,6 +24,7 @@ Written in iteration 108 (2026-12-07) from the iteration plans, reports, changel
 - **Iteration 53:** the 20 bonus formulas showed that the shared pieces do not transfer by name.
 - **Iteration 91:** a parser bug (`E` and `I` read as constants) produced a favourable external result that was retracted after the fix.
 - **Iteration 98:** the owner said he did not know where the units file was; the search found it, and the dimension objection to F007 and F008 was answered.
+- **Iteration 133:** F005 and F006 on the CC0 corpora of Constantin et al.; F006 replicated weakly (generalisations), F005 not gated.
 - **Iteration 132:** the exact number of operators symmetry allows (Hilbert series); lead 33 made exact; one reading of the plan withdrawn.
 - **Iteration 130:** larger nulls for F006 to F008 (p = 0.001 to 0.002); one table of 21 gated tests with corrections; F005 rows are bounds set by 100-draw nulls.
 - **Iteration 129:** the published Higgs-vev windows read and set next to iteration 127; its upper edge corrected (weak decay of the deuteron); Geng and Marshak read in full.
@@ -42,4 +43,4 @@ Written in iteration 108 (2026-12-07) from the iteration plans, reports, changel
 
 ## Counts (as of iteration 123)
 
-172 probe rows; 8 findings (F001 withdrawn, F002 uninformative, F003 to F008; F006 not replicated); 109 tests; 51 items in [`summary.md`](summary.md); tags v0.1 to v0.25.
+173 probe rows; 8 findings (F001 withdrawn, F002 uninformative, F003 to F008; F006 not replicated); 109 tests; 52 items in [`summary.md`](summary.md); tags v0.1 to v0.25.

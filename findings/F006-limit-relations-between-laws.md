@@ -1,6 +1,6 @@
 # F006: exact limit relations between laws exist in an independent corpus, and are sparse
 
-**Status:** finding for one corpus (2026-12-06); **not replicated** on a second source (iteration 122). Sources: probes 103-106 and 155; iterations 58-61 and 122.
+**Status:** finding for one corpus (2026-12-06); **not replicated** on a second source (iteration 122); **replicated weakly** on a third source assembled by others (iteration 133: 2 links, both a law and its generalisation). Sources: probes 103-106 and 155; iterations 58-61 and 122.
 
 ## Statement
 
@@ -36,3 +36,7 @@ A second independent corpus giving no more links than its relabelled null. **Met
 ## Statistics (iteration 130)
 
 First source, 1,000 relabelled copies instead of 15: 976 give no link, none gives 4 or more; p = 0.0010. Passes a Bonferroni correction over the 21 gated tests, not one over all 169 probes. The finding stays "not replicated" on the second source.
+
+## Third source (iteration 133)
+
+On 105 formulas of Constantin et al. (Wikipedia list and inflaton potentials; power 0.86, gated): 2 exact limit links against a null maximum of 1 in 300 relabellings, p = 0.0033. Both are a law and its generalisation that stand next to each other in the Wikipedia list (modified Arrhenius with n -> 0, Bernoulli head with v -> 0), so they show that the finder works on another source and that such pairs are not produced by chance, not that theories are linked. The count had been seen once before the freeze (disclosed in the plan).

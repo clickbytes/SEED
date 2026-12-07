@@ -42,3 +42,7 @@ The compression falling inside the relabelling null on a second independent corp
 ## Statistics (iteration 130)
 
 Every null behind this finding used 100 to 200 draws, so each p-value is bounded below by 0.005 to 0.025 and none can be shown to pass a correction for the number of probes (0.0003 over the log, 0.0024 over the 21 gated tests). The effect sizes are large; a rerun with at least 5,000 draws is open ([`../docs/iterations/iter-130-report.md`](../docs/iterations/iter-130-report.md)).
+
+## Third source (iteration 133)
+
+On the corpora of Constantin et al. the transfer test had power 0.75 and was not gated. Described: 256 of 2,124 nodes saved by the Feynman dictionary, above all 1,000 shuffles, but 78% of it is one entry, the quotient of two symbols (the potentials are functions of x/c). As on QUDT, what transfers is mainly the ratio shape.
