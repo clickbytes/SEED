@@ -56,3 +56,7 @@ So the answer is about twenty leads in five classes. Two are new and computed he
 ## Limits
 
 The liquid-drop part failed its sanity gate; the mass split and the relic cross-section are from memory; changing alpha with the strong force held fixed is a modelling choice; cosmological values come from search summaries of the papers, not the full tables. The forced-charge result assumes the Standard-Model field content and gauge group.
+
+## Note (2026-12-07, after an external review)
+
+The forced hypercharges of part A follow from the four anomaly equations **and** the Higgs couplings that give the electron and quarks their masses; the substitution y_Q = 1/6 hid a branch (y_Q = y_L = y_e = 0, y_u = -y_d) that the electron Yukawa term removes. See the erratum in [`iter-115-report.md`](iter-115-report.md). The statement "hydrogen is lost at alpha times 1.6 to 2" combines the linear split of the neutron-proton difference with coefficients typed from memory and holds the other parameters fixed; it is a rough scale, not an interval. The lattice calculation of Borsányi et al. (Science 347, 1452, 2015) is the published reference for the neutron-proton mass difference and its dependence on alpha and the quark mass difference; its stability boundary was not read here.

@@ -71,6 +71,14 @@ If a control (C1 to C5) fails, the table is not read and the failure is the resu
 - The same counts at thresholds 0.03 and 0.3 are reported as sensitivity of the reading, not gated; entries between 0.05 and 0.2 are listed as borderline.
 - No entry in `findings/` in any case.
 
-## 8. Limits written now
+## 8. Revision 1 (before any computation; reason: an external review of the plan, 2026-12-07)
+
+1. **Reference point.** Every exponent is a derivative at the reference values of section 2, with all other inputs held at their reference values, for observables expressed in units of M_Pl. A local table, not a statement about large changes.
+2. **Stability is not read through a logarithmic derivative.** Observable 11 (the electron-capture margin of hydrogen) changes sign at its threshold, where d ln O / d ln x is not a useful measure. It stays in the exponent table (the reference margin is 1.01 MeV, far from zero) but the stability question is answered by a separate **margin table**: the margin and its sign on both sides of the threshold along two axes (a multiple of alpha, a multiple of m_d - m_u, others fixed), with the threshold position, computed as in iteration 114 (control C5). The literature point of comparison is the lattice calculation of Borsányi et al. (Science 347, 1452, 2015); a press comment attributes to its authors that hydrogen would collapse by electron capture at roughly twice the alpha; the published boundary itself was not retrieved and the comparison is coarse. The number 0.7823 MeV of the earlier reports is a margin at the real values, not a boundary.
+3. **Largest atom.** Observable 7 is relabelled **"point-nucleus Dirac limit 1/alpha"** (exponent -1 in alpha). For a finite nucleus the electron threshold is near Z = 170 to 173 according to the literature (per search summaries of arXiv 2301.02553 and related papers, not read in full); its dependence on alpha and the nuclear size is not derived here, so no exponent is computed for it. Nuclear stability is separate physics and is not in the list (the liquid-drop limit failed its sanity gate in iteration 114).
+4. **Deuteron binding** (2.2246 MeV at the real values) has no closed form here and no sensitivity is computed.
+5. **Control C5** reproduces iteration 114's own numbers; it checks the code, and the coefficients are the same typed-from-memory ones, so it does not check the physics. Said once more here because the review asked.
+
+## 9. Limits written now
 
 The list of observables is my choice and decides the silent set; the exponents depend on the parametrisation (inputs defined at M_Z rather than at M_Pl), the rank does not; coefficients marked (m) are from memory and the near-cancellation in the neutron-proton difference amplifies their errors (the formula gives 1.52 MeV against 1.293 measured); the running is one loop; the exponents are local and do not say what happens across a threshold, except for the two thresholds of control C5; the cosmological observables are few and the neutrino sector is absent from the list by construction.

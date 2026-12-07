@@ -120,6 +120,9 @@ Depends on: nothing. Size: medium. Kind: exact enumeration, no statistics and no
   - C.1.2 Multiplets: colour singlet, triplet or antitriplet; weak singlet or doublet; up to a fixed number of multiplets; hypercharges solved from the anomaly conditions.
   - C.1.3 Only chiral sets (no pair that could have a mass without the Higgs field).
   - C.1.4 What counts as the same set: relabelling, overall normalisation, conjugation.
+  - C.1.5 (added after an external review) The unit of the result is fixed first: a set of representations, a family of hypercharge assignments, or one solution after the normalisation Y_H = 1/2. Shares are quoted per unit, never mixed.
+  - C.1.6 (added) Stated in advance: how the Higgs couplings are treated (which Yukawa terms must exist), the global SU(2) anomaly, the identification of relabelled fields, and whether several generations are allowed to cancel anomalies among themselves. A minimality claim holds only inside the chosen set of representations.
+  - C.1.7 (added) Control cases from the erratum of iteration 115 (`experiments/2026-12-07-erratum115/`): the hydrogen and deuterium charges in the standard assignment, with a B - L admixture and with an L_e - L_mu admixture (0 and 0; 0 and epsilon; epsilon and epsilon).
 - **C.2 Questions registered first, each a yes or no for a set**
   - C.2.1 Free of anomalies with a hypercharge that is not zero everywhere.
   - C.2.2 One scalar doublet gives a mass to every fermion.
