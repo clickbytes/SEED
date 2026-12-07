@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1200" height="860" fill="white"/>
+<text x="40" y="52" font-size="32" fill="#1f2328" font-weight="bold" text-anchor="start">λ as the main parameter: what the repository found</text>
+<text x="40" y="80" font-size="16" fill="#57606a" font-weight="normal" text-anchor="start">Higgs quartic λ_H, three-loop running, iterations 140 and 141 (2026-12-07). A checked list, not a derivation.</text>
+<rect x="30" y="110" width="1140" height="104" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="52" y="150" font-size="24" fill="#1f2328" font-weight="bold" text-anchor="start">H-Λ0</text>
+<text x="140" y="146" font-size="22" fill="#1f2328" font-weight="bold" text-anchor="start">λ sets the other couplings</text>
+<text x="140" y="178" font-size="16" fill="#57606a" font-weight="normal" text-anchor="start">λ(M_t)=0 moves g1, g2, g3 at M_Pl by 0.0001 %;</text>
+<text x="140" y="199" font-size="16" fill="#57606a" font-weight="normal" text-anchor="start">y_t +1 % moves λ(M_Pl) by -100 %</text>
+<rect x="950" y="140" width="200" height="40" rx="20" fill="#cf222e"/>
+<text x="1050" y="167" font-size="18" fill="white" font-weight="bold" text-anchor="middle">not supported</text>
+<rect x="30" y="228" width="1140" height="104" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="52" y="268" font-size="24" fill="#1f2328" font-weight="bold" text-anchor="start">H-Λ4</text>
+<text x="140" y="264" font-size="22" fill="#1f2328" font-weight="bold" text-anchor="start">all couplings are functions of λ (reduction)</text>
+<text x="140" y="296" font-size="16" fill="#57606a" font-weight="normal" text-anchor="start">published reductions: M_H 61 to 155 GeV, primary coupling α_s,</text>
+<text x="140" y="317" font-size="16" fill="#57606a" font-weight="normal" text-anchor="start">none gives 125 GeV</text>
+<rect x="950" y="258" width="200" height="40" rx="20" fill="#cf222e"/>
+<text x="1050" y="285" font-size="18" fill="white" font-weight="bold" text-anchor="middle">closed (citation)</text>
+<rect x="30" y="346" width="1140" height="104" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="52" y="386" font-size="24" fill="#1f2328" font-weight="bold" text-anchor="start">H-Λ1</text>
+<text x="140" y="382" font-size="22" fill="#1f2328" font-weight="bold" text-anchor="start">λ(M_Pl) = 0, so λ is an output</text>
+<text x="140" y="414" font-size="16" fill="#57606a" font-weight="normal" text-anchor="start">critical top pole mass 170.81 GeV; measured is 1.9 to 2.3 σ away</text>
+<text x="140" y="435" font-size="16" fill="#57606a" font-weight="normal" text-anchor="start">(full budget); one input of 28, 10 to 12 of 263 bits</text>
+<rect x="950" y="376" width="200" height="40" rx="20" fill="#9a6700"/>
+<text x="1050" y="403" font-size="18" fill="white" font-weight="bold" text-anchor="middle">alive, marginal</text>
+<rect x="30" y="464" width="1140" height="104" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="52" y="504" font-size="24" fill="#1f2328" font-weight="bold" text-anchor="start">H-Λ2</text>
+<text x="140" y="500" font-size="22" fill="#1f2328" font-weight="bold" text-anchor="start">λ = 0 and β_λ = 0 together</text>
+<text x="140" y="532" font-size="16" fill="#57606a" font-weight="normal" text-anchor="start">doubly critical M_h = 131.97 GeV vs 125.20 measured: 4.4 σ</text>
+<rect x="950" y="494" width="200" height="40" rx="20" fill="#cf222e"/>
+<text x="1050" y="521" font-size="18" fill="white" font-weight="bold" text-anchor="middle">excluded</text>
+<rect x="30" y="582" width="1140" height="104" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="52" y="622" font-size="24" fill="#1f2328" font-weight="bold" text-anchor="start">H-Λ3</text>
+<text x="140" y="618" font-size="22" fill="#1f2328" font-weight="bold" text-anchor="start">several Planck-scale conditions hold at once</text>
+<text x="140" y="650" font-size="16" fill="#57606a" font-weight="normal" text-anchor="start">of 4 conditions only λ = 0 is met; p = 0.040 / 0.033 (gate 0.01)</text>
+<rect x="950" y="612" width="200" height="40" rx="20" fill="#cf222e"/>
+<text x="1050" y="639" font-size="18" fill="white" font-weight="bold" text-anchor="middle">not supported</text>
+<text x="40" y="722" font-size="22" fill="#1f2328" font-weight="bold" text-anchor="start">Reading</text>
+<text x="40" y="754" font-size="17" fill="#1f2328" font-weight="normal" text-anchor="start">• In the running, the other couplings set λ (top Yukawa and g3 most); λ barely sets them. As a seed that generates the rest, λ_H fails.</text>
+<text x="40" y="782" font-size="17" fill="#1f2328" font-weight="normal" text-anchor="start">• As an output, λ_H(M_Pl) = 0 is the one version still standing; it predicts a top pole mass of 170.8 GeV and removes one input of 28.</text>
+<text x="40" y="810" font-size="17" fill="#57606a" font-weight="normal" text-anchor="start">• Caveats: not blind (near-criticality was known), the budget uses two choices (0.3 and 0.5 GeV), one top-mass definition keeps it below 2 σ.</text>
+<text x="40" y="838" font-size="14" fill="#57606a" font-weight="normal" text-anchor="start">Sources: Buttazzo et al. 1307.3536; Steudtner 2412.09241; Holthausen, Lim, Lindner 1112.2415; Hamada, Kawai, Oda 1210.2538; Sibold et al. 1411.7155.</text>
+</svg>

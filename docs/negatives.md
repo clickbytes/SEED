@@ -124,3 +124,29 @@ No second independent source with units or Lagrangians: Wikidata has 13 statemen
 ## Iteration 136: the Z6 quotient
 
 - **Registered gate Z-1 not met.** The post-hoc observation of review-128 (only the observed skeleton is Z6-compatible among the sets of iteration 124) does not survive a seventh multiplet or SU(2) triplets; lead 40 narrowed. Prediction written before the run, failure recorded as such.
+
+## Iteration 140: branch Λ, steps Λ1 to Λ3
+
+- **H-Λ0 (the Higgs quartic sets the other couplings) is not supported** (gate L1-G1 met): setting lambda(M_t) from 0.126 to 0 moves g1, g2, g3 at the Planck scale by 1e-4 % and y_t by 0.13 %; the planted control (a term 5 K lambda g3^2 in the g3 beta function) moves g3 by 3.7 % in the same test, so the instrument can see such a dependence. The other couplings set lambda: +1% in y_t changes lambda(M_Pl) by -100%, +1% in g3 by +47%.
+- **H-Λ2 (lambda = beta = 0 at the Planck scale, Froggatt and Nielsen) is excluded as registered** (gate L3-G1 met): the doubly critical point is M_h = 131.97 GeV at M_t = 174.25; the measured 125.20 is 6.77 GeV below it, 4.4 sigma with an assumed 1.5 GeV theory uncertainty on the predicted Higgs mass.
+- **Process error caught by the gate**: the first run of lambda140.py bisected in the wrong direction (a larger top mass lowers lambda(M_Pl)); gate L-G0(b) failed (critical M_t 200 GeV against 171.0) and the script was corrected before any statistic was read.
+
+## Iteration 141: branch Λ, step Λ4
+
+- **H-Λ3 (several independent Planck-scale conditions hold at once) is not supported**: of the four conditions of Holthausen, Lim and Lindner only λ(M_Pl) = 0 is met at the measured point (Veltman needs M_t 169.25 GeV at the measured M_h, β_λ = 0 and γ_m = 0 are far); gates P-G1/P-G2 not met (p = 0.040, 0.033).
+
+## Iteration 142: seed families SEED-01/02
+
+- **An integer-charge family with one seed does not describe the nine charged-fermion masses beyond chance** (gate S-G1 not met, p = 0.434; planted control recovered 20 of 20): the family fits random masses over the same span as well as the real ones.
+
+## Iteration 143: SEED-03, unification of the gauge couplings
+
+- **Instrument gate missed, no verdict**: the one-loop MSSM control reached the right scale (1.5e16 GeV) but its D_min was 0.0112 against the registered 0.01; the Standard Model result (D_min 0.0767) is described and not read. The threshold was too tight for a one-loop control, a mistake of the plan.
+
+## Iteration 144: bare Higgs mass zero at M_Pl
+
+- **The bare-mass condition is disfavoured at the measured top mass** (critical M_t 169.19 GeV, T = 4.45 with the budget of iteration 140); it sits 1.6 GeV from the λ(M_Pl) = 0 critical mass, so the two conditions cannot both hold within the budget.
+
+## Iteration 145: SEED-03 re-read with the corrected control
+
+- **The Standard Model gauge couplings do not meet at one scale** (D_min 0.0767, 6.9 times the supersymmetric control; crossings 1e13 to 3e16 GeV). The gate (0.02) was written after seeing the iteration-143 numbers and is stated as post hoc.

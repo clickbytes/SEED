@@ -30,3 +30,18 @@ Read 2026-12-06 from the PDF reviews served at ccwww.kek.jp/pdg/2024/reviews/ (t
 ## After the 2024 review (not PDG; from news reports, 2025)
 
 The Fermilab Muon g-2 final result (June 2025, 127 ppb) and the g-2 Theory Initiative White Paper 2025 (Aliberti et al., Physics Reports 2025; lattice-QCD hadronic vacuum polarization, SM prediction about 116 592 033(62) x 10^-11) bring theory and experiment into agreement; the data-driven and lattice evaluations still disagree with each other. Sources: Fermilab/DOE and UCL news pages and Physics World, June 2025, found by web search; the paper itself was not read.
+
+## Fermion masses (read 2026-12-07 from the PDG 2024 summary tables, rpp2024-sum-quarks.pdf and the leptons listing, text extracted with pypdf; the PDFs are not stored here)
+
+| quantity | value | scheme as printed |
+|---|---|---|
+| m_e | 0.51099895000 ± 0.00000000015 MeV | pole |
+| m_mu | 105.6583755 ± 0.0000023 MeV | pole |
+| m_tau | 1776.93 ± 0.09 MeV | pole |
+| m_u | 2.16 ± 0.07 MeV | MS-bar at 2 GeV |
+| m_d | 4.70 ± 0.07 MeV | MS-bar at 2 GeV |
+| m_s | 93.5 ± 0.8 MeV | MS-bar at 2 GeV |
+| m_c | 1.2730 ± 0.0046 GeV | MS-bar, m_c(m_c) |
+| m_b | 4.183 ± 0.007 GeV | MS-bar, m_b(m_b) |
+| m_t, direct measurements | 172.57 ± 0.29 GeV | event kinematics (Monte Carlo mass) |
+| m_t, pole from cross-section | 172.4 ± 0.7 GeV | pole |

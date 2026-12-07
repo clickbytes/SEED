@@ -1,0 +1,14 @@
+P-G0 RC-G0: [0.6154, 0.5055, 0.4873, 0.3825, -0.0144] paper [0.6154, 0.5055, 0.4873, 0.3825, -0.0143] -> met
+P-G0 at the doubly critical point: lambda -0.00003, lambda asked by C1 +0.00000, by C3 +0.00036 -> met
+observed point: lambda(M_Pl) = -0.01060
+  C1 lambda=0: asks lambda = +0.00000, distance 0.01060, tau 0.0136 -> met
+  C2 Veltman: asks lambda = +0.02024, distance 0.03083, tau 0.0136 -> not met
+  C3 beta=0 (1 loop): asks lambda = +0.01145, distance 0.02205, tau 0.0136 -> not met
+  C5 gamma_m=0: asks lambda = +0.05199, distance 0.06258, tau 0.0136 -> not met
+K_obs = 1 of 4 (tau 0.0136); with tau/2: 0
+described: C1 lambda=0 is closest to the measured Higgs mass at M_t = 170.80 GeV (distance 0.00008)
+described: C2 Veltman is closest to the measured Higgs mass at M_t = 169.25 GeV (distance 0.00022)
+described: C3 beta=0 (1 loop) is closest to the measured Higgs mass at M_t = 166.00 GeV (distance nan)
+described: C5 gamma_m=0 is closest to the measured Higgs mass at M_t = 166.00 GeV (distance 0.03433)
+P1 uniform [50, 300] GeV: 20000 draws (12229 blow up); K histogram 0..4 = [19201, 743, 55, 1, 0]; K >= 1: 799; p = 0.04000; -log2 p = 4.6; gate not met; described (tau/2, K >= 0): 20000
+P2 log-uniform [10, 1000] GeV: 20000 draws (11485 blow up); K histogram 0..4 = [19346, 646, 8, 0, 0]; K >= 1: 654; p = 0.03275; -log2 p = 4.9; gate not met; described (tau/2, K >= 0): 20000
