@@ -21,8 +21,12 @@ def audit() -> list[str]:
     reports = {int(m.group(1)) for f in (ROOT / "docs/iterations").glob("iter-*-report.md") if (m := re.fullmatch(r"iter-(\d+)-report\.md", f.name))}
     for i in sorted(plans - reports):
         problems.append(f"iteration {i} has a plan and no report")
-    for d in sorted((ROOT / "experiments").glob("2026-12-06-iter*")):
-        if not list(d.glob("output*.txt")):
+    # every dated experiment folder must hold its output (widened after an external review: it covered 2026-12-06 only)
+    exempt = {"2026-12-07-iter120": "Wikidata query results are quoted in the report; the query scripts are kept, their responses were not saved"}
+    for d in sorted(p for p in (ROOT / "experiments").glob("20*-*") if p.is_dir()):
+        if d.name in exempt:
+            continue
+        if not (list(d.glob("output*.txt")) or list(d.glob("*.txt")) or list(d.glob("*.csv"))):
             problems.append(f"{d.name} has no output file")
     for md in list(ROOT.glob("findings/*.md")) + list(ROOT.glob("docs/*.md")) + list(ROOT.glob("docs/iterations/*.md")) + [ROOT / "README.md"]:
         for m in re.finditer(r"\]\(([^)#\s]+\.md)", md.read_text(encoding="utf-8")):

@@ -1,0 +1,97 @@
+== controls ==
+   C1 1 E_H: ok
+   C1 2 a0: ok
+   C1 3 fs: ok
+   C1 4 hfs: ok
+   C1 7 1/alpha: ok
+   C1 14 M_Ch: ok
+   C1 21 muon rate: ok
+   C1 22 tau rate: ok
+C1: met
+C2: E_H 13.605693 eV vs Rydberg 13.605693 (rel -5.6e-12); a0 5.291772e-11 vs 5.291772e-11 (rel -6.1e-10): met
+   (C2 checks the code against the definitions: both are identities for an infinitely heavy nucleus; the measured ionisation energy of hydrogen is about 13.598 eV, so C2 says nothing about how well the formulas describe the atom)
+C3: proton mass exponent in alpha_s 5.44; in y_u, y_d, y_s, y_c, y_b, y_t 0.016, 0.034, 0.030, 0.068, 0.068, 0.000 : met
+C4: neutron-proton difference exponents y_d +3.06, y_u -1.44, alpha -0.92: met
+C5: threshold in alpha multiple 2.009 (iteration 114: 2.01), in quark-splitting multiple 0.600 (0.60); closed forms 2.009, 0.600: met
+
+== exponents: observables (rows) by the inputs that matter (|e| > 0.1 for at least one observable, and the borderline ones) ==
+observable                                   alpha       y_e       s2w   alpha_s      r_mu     r_tau       y_u       y_d       y_s       y_c       y_b   CKM_s12      mH_v     v_MPl     rho_L   Omega_b   Omega_c       A_s
+1 hydrogen binding E_H                        2.00      1.00         .         .         .         .         .         .         .         .         .         .         .      1.00         .         .         .         .
+2 Bohr radius                                -1.00     -1.00         .         .         .         .         .         .         .         .         .         .         .     -1.00         .         .         .         .
+3 fine-structure scale                        4.00      1.00         .         .         .         .         .         .         .         .         .         .         .      1.00         .         .         .         .
+4 hyperfine splitting                         3.61      2.00      0.27     -5.44         .         .         .     -0.03         .     -0.07     -0.07         .         .      1.00         .         .         .         .
+5 molecular vibration                         1.80      1.50      0.14     -2.72         .         .         .         .         .     -0.03     -0.03         .         .      1.00         .         .         .         .
+6 molecular rotation                          1.61      2.00      0.27     -5.44         .         .         .     -0.03         .     -0.07     -0.07         .         .      1.00         .         .         .         .
+7 Dirac limit 1/alpha (point nucleus)        -1.00         .         .         .         .         .         .         .         .         .         .         .         .         .         .         .         .         .
+8 proton mass                                 0.39         .     -0.27      5.44         .         .         .      0.03         .      0.07      0.07         .         .      1.00         .         .         .         .
+9 pion mass                                   0.21         .     -0.15      2.96         .         .      0.16      0.34         .      0.04      0.04         .         .      1.00         .         .         .         .
+10 neutron minus proton                      -0.92         .      0.18     -3.58         .         .     -1.44      3.06         .     -0.04     -0.04         .         .      1.00         .         .         .         .
+11 electron-capture margin                   -1.38     -0.51      0.27     -5.39         .         .     -2.16      4.61         .     -0.07     -0.07         .         .      1.00         .         .         .         .
+12 neutron decay rate                        -5.57     -1.09      1.10    -21.79         .         .     -8.75     18.64     -0.12     -0.27     -0.27     -0.11         .      1.00         .         .         .         .
+13 helium fraction (crude)                    1.51         .     -0.30      5.92         .         .      2.38     -5.06      0.03      0.07      0.07         .         .      0.55         .         .         .         .
+14 Chandrasekhar mass                        -0.78         .      0.55    -10.89         .         .     -0.03     -0.07     -0.06     -0.14     -0.14         .         .     -2.00         .         .         .         .
+15 Higgs mass                                    .         .         .         .         .         .         .         .         .         .         .         .      1.00      1.00         .         .         .         .
+16 W mass                                     0.50         .     -0.50         .         .         .         .         .         .         .         .         .         .      1.00         .         .         .         .
+17 vacuum energy / m_p^4                     -1.57         .      1.10    -21.77         .         .     -0.06     -0.14     -0.12     -0.27     -0.27         .         .     -4.00      1.00         .         .         .
+18 dark / baryonic                               .         .         .         .         .         .         .         .         .         .         .         .         .         .         .     -1.00      1.00         .
+19 fluctuation amplitude                         .         .         .         .         .         .         .         .         .         .         .         .         .         .         .         .         .      0.50
+20 m_e / m_p                                 -0.39      1.00      0.27     -5.44         .         .         .     -0.03         .     -0.07     -0.07         .         .         .         .         .         .         .
+21 muon decay rate                               .      5.00         .         .      5.00         .         .         .         .         .         .         .         .      1.00         .         .         .         .
+22 tau leptonic rate                             .      5.00         .         .         .      5.00         .         .         .         .         .         .         .      1.00         .         .         .         .
+
+== gates ==
+   1 hydrogen binding E_H                    3 inputs matter: alpha, y_e, v_MPl
+   2 Bohr radius                             3 inputs matter: alpha, y_e, v_MPl
+   3 fine-structure scale                    3 inputs matter: alpha, y_e, v_MPl
+   4 hyperfine splitting                     5 inputs matter: alpha, y_e, s2w, alpha_s, v_MPl
+   5 molecular vibration                     5 inputs matter: alpha, y_e, s2w, alpha_s, v_MPl
+   6 molecular rotation                      5 inputs matter: alpha, y_e, s2w, alpha_s, v_MPl
+   7 Dirac limit 1/alpha (point nucleus)     1 inputs matter: alpha
+   8 proton mass                             4 inputs matter: alpha, s2w, alpha_s, v_MPl
+   9 pion mass                               6 inputs matter: alpha, s2w, alpha_s, y_u, y_d, v_MPl
+   10 neutron minus proton                   6 inputs matter: alpha, s2w, alpha_s, y_u, y_d, v_MPl
+   11 electron-capture margin                7 inputs matter: alpha, y_e, s2w, alpha_s, y_u, y_d, v_MPl
+   12 neutron decay rate                    11 inputs matter: alpha, y_e, s2w, alpha_s, y_u, y_d, y_s, y_c, y_b, CKM_s12, v_MPl
+   13 helium fraction (crude)                6 inputs matter: alpha, s2w, alpha_s, y_u, y_d, v_MPl
+   14 Chandrasekhar mass                     6 inputs matter: alpha, s2w, alpha_s, y_c, y_b, v_MPl
+   15 Higgs mass                             2 inputs matter: mH_v, v_MPl
+   16 W mass                                 3 inputs matter: alpha, s2w, v_MPl
+   17 vacuum energy / m_p^4                  9 inputs matter: alpha, s2w, alpha_s, y_d, y_s, y_c, y_b, v_MPl, rho_L
+   18 dark / baryonic                        2 inputs matter: Omega_b, Omega_c
+   19 fluctuation amplitude                  1 inputs matter: A_s
+   20 m_e / m_p                              4 inputs matter: alpha, y_e, s2w, alpha_s
+   21 muon decay rate                        3 inputs matter: y_e, r_mu, v_MPl
+   22 tau leptonic rate                      3 inputs matter: y_e, r_tau, v_MPl
+B1 (no observable depends on more than 8 inputs; maximum 11): NOT MET
+B3 (at least 18 inputs silent; 14 at threshold 0.1): NOT MET
+   silent inputs at 0.1: ['y_t', 'CKM_s23', 'CKM_s13', 'CKM_delta', 'theta_QCD', 'm_nu', 'dm21', 'dm31', 'PMNS_s12sq', 'PMNS_s23sq', 'PMNS_s13sq', 'PMNS_delta', 'tau', 'n_s']
+   number of silent inputs at thresholds 0.03 / 0.1 / 0.3: 14 / 14 / 18 (sensitivity of the reading, not gated)
+   borderline entries (0.05 <= |e| <= 0.2): [('CKM_s12', -0.107, '12 neutron decay rate'), ('s2w', -0.149, '9 pion mass'), ('s2w', 0.137, '5 molecular vibration'), ('s2w', 0.18, '10 neutron minus proton'), ('y_b', -0.136, '14 Chandrasekhar mass'), ('y_b', -0.068, '11 electron-capture margin'), ('y_b', -0.068, '20 m_e / m_p'), ('y_b', -0.068, '4 hyperfine splitting'), ('y_b', -0.068, '6 molecular rotation'), ('y_b', 0.068, '8 proton mass'), ('y_b', 0.074, '13 helium fraction (crude)'), ('y_c', -0.136, '14 Chandrasekhar mass'), ('y_c', -0.068, '11 electron-capture margin'), ('y_c', -0.068, '20 m_e / m_p'), ('y_c', -0.068, '4 hyperfine splitting'), ('y_c', -0.068, '6 molecular rotation'), ('y_c', 0.068, '8 proton mass'), ('y_c', 0.074, '13 helium fraction (crude)'), ('y_d', -0.137, '17 vacuum energy / m_p^4'), ('y_d', -0.068, '14 Chandrasekhar mass'), ('y_s', -0.12, '12 neutron decay rate'), ('y_s', -0.12, '17 vacuum energy / m_p^4'), ('y_s', -0.06, '14 Chandrasekhar mass'), ('y_u', -0.063, '17 vacuum energy / m_p^4'), ('y_u', 0.158, '9 pion mass')]
+   rank of the 22 x 32 matrix 14; effective rank (entries with |e| <= 0.1 set to 0) 15; directions in input space that no observable of the list feels: 18 (exact), 17 (effective)
+
+== margin table (the stability question is not read through a derivative) ==
+   reference margin m_n - m_p - m_e: model 1.009 MeV; from measured masses 0.7823 MeV; the model is off by 0.227 MeV, 29% of the measured margin
+   two conventions, each with its own verdict:
+     A: only the electromagnetic term follows alpha, m_p fixed (iteration 114)
+     B: m_p also follows alpha through M_Z at fixed alpha_s(M_Z) (the one-loop model of this iteration)
+      alpha x 0.5:  A  +1.509 MeV (stable)   B  +1.628 MeV (stable)
+      alpha x 1.0:  A  +1.009 MeV (stable)   B  +1.009 MeV (stable)
+      alpha x 1.5:  A  +0.509 MeV (stable)   B  +0.251 MeV (stable)
+      alpha x 1.6:  A  +0.409 MeV (stable)   B  +0.085 MeV (stable)
+      alpha x 1.7:  A  +0.309 MeV (stable)   B  -0.084 MeV (capture allowed)
+      alpha x 2.0:  A  +0.009 MeV (stable)   B  -0.615 MeV (capture allowed)
+      alpha x 2.5:  A  -0.491 MeV (capture allowed)   B  -1.571 MeV (capture allowed)
+      alpha x 3.0:  A  -0.991 MeV (capture allowed)   B  -2.605 MeV (capture allowed)
+   along the quark-mass difference (y_u and y_d scaled together, alpha fixed):
+      splitting x 0.3:  A  -0.755 MeV (capture allowed)   B  -0.697 MeV (capture allowed)
+      splitting x 0.5:  A  -0.251 MeV (capture allowed)   B  -0.217 MeV (capture allowed)
+      splitting x 0.6:  A  +0.001 MeV (stable)   B  +0.026 MeV (stable)
+      splitting x 0.8:  A  +0.505 MeV (stable)   B  +0.516 MeV (stable)
+      splitting x 1.0:  A  +1.009 MeV (stable)   B  +1.009 MeV (stable)
+      splitting x 1.5:  A  +2.269 MeV (stable)   B  +2.249 MeV (stable)
+   thresholds: convention A alpha x 2.01, splitting x 0.60; convention B alpha x 1.65, splitting x 0.59
+   both inherit the model's error at the reference (above); neither is a confidence interval; the published two-parameter boundary (Borsanyi et al. 2015, figure 3) was not read
+
+== neutron decay: phase space (revision 2) ==
+   q = Delta / m_e: model 2.975; measured 2.531. d ln Gamma / d ln Delta at fixed m_e: model 6.09, measured point 6.54; d ln Gamma / d ln m_e at fixed Delta: model -1.09, measured point -1.54
+   at q -> 1 (Delta -> m_e) the rate goes to zero: f(1.001) = 2.73e-11

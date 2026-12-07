@@ -2,6 +2,17 @@
 
 Plan: [`iter-123.md`](iter-123.md), committed before any exponent was computed (commit 7d01856), with revision 1 (section 8) committed before the run (commit 8f498eb). Script and output: `experiments/2026-12-07-iter123/scale123.py`, `output-scale123.txt`. Probe 156. Analytic bookkeeping: no statistics, no finding.
 
+## Revision 2 (after a second external review, after the results; these numbers replace the ones below where they differ)
+
+Output: `output-scale123-rev2.txt` (the first run stays in `output-scale123.txt`). Changes, all after the results were seen and so not covered by the registration:
+
+1. **Proton mass scaling.** The sigma-term factors divided the quark masses by our-world values, so doubling v with every dimensionless input fixed raised m_p by 2^1.08 and lowered m_e/m_p by 5%. They now use (m_u + m_d)/Lambda_3 and m_s/Lambda_3: the exponent of m_p in v/M_Pl is exactly 1 and m_e/m_p no longer depends on v/M_Pl. Proton mass exponent in alpha_s: 5.44 (was 5.92).
+2. **Neutron decay phase space.** The rate was proportional to Delta^5, which stays positive as Delta falls to m_e. It now carries the phase-space integral f(q), q = Delta/m_e (no Coulomb or recoil corrections), which vanishes at q = 1. At the model's reference (q = 2.98) d ln Gamma / d ln Delta = 6.09 and d ln Gamma / d ln m_e = -1.09 at fixed Delta (at the measured q = 2.53: 6.54 and -1.54). The electron Yukawa now matters for the decay rate, which depends on **11 inputs** (B1 maximum, was 9).
+3. **Margin table.** Two conventions, each labelled with its own verdict: A (only the electromagnetic term follows alpha, m_p fixed) loses hydrogen at alpha x 2.01; B (m_p also follows alpha through M_Z at fixed alpha_s(M_Z)) at **alpha x 1.65** (was 1.63). At alpha x 2.0 they disagree in sign (+0.009 and -0.615 MeV): the answer depends on what is held fixed. The model's margin at the reference is 1.009 MeV against 0.7823 MeV from measured masses, 29% too large; the "1.64 to 1.78" of iteration 114 came from yet another procedure (the split forced to the measured difference). The published two-parameter boundary (Borsányi et al., Science 347, 1452, 2015, figure 3) is the reference to compare with and was not read.
+4. **Controls.** C1 now includes the tau formula (8 of 8). C2 compares two definitions (both exact for an infinitely heavy nucleus; the measured ionisation energy of hydrogen is about 13.598 eV), so it checks the code and says nothing about how well the formulas describe the atom.
+
+Unchanged: B1 and B3 not met (B1 maximum now 11; 14 silent inputs); rank 14, so 18 directions are felt by no observable of the list **to first order around the reference point**. Neither result means that 18 constants could be changed by finite amounts without consequence for matter.
+
 ## Controls
 
 All five met: dimension check of the formulas that can be written with c, hbar, G (C1); hydrogen binding and Bohr radius against CODATA to 1e-11 and 1e-9 (C2); proton mass exponent in alpha_s 5.92 and at most 0.074 in every quark Yukawa coupling (C3); neutron minus proton: +3.06 in y_d, -1.44 in y_u, -0.94 in alpha (C4); thresholds of iteration 114 reproduced, alpha x 2.009 and quark splitting x 0.600 (C5; this checks the code and the shared coefficients, not the physics).
