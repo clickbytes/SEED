@@ -4,6 +4,7 @@
 - Branch Λ (plan `docs/plan-lambda.md`) and iteration 140 (steps Λ1 to Λ3, `experiments/2026-12-07-iter140/`), probe 180 (provisional id), lead 43: the Higgs quartic does not set the other couplings; weak criticality alive at 1.9 to 2.3 sigma; strong form excluded at 4.4 sigma.
 - Iteration 141 (branch Λ step Λ4, `experiments/2026-12-07-iter141/`), probe 181 (provisional id): of four Planck-scale conditions from the literature only λ = 0 is met at the measured point; sources of iterations 134 and 140 read at the source.
 - `docs/lambda-verdict.md` and `docs/figures/lambda-verdict.svg` (`scripts/make_lambda_verdict_figure.py`): verdict of branch Λ.
+- Iteration 142 (seed families SEED-01/02 on nine fermion masses, `experiments/2026-12-07-iter142/`), probe 182 (provisional id); fermion masses of PDG 2024 added to `data/pdg-2024/values.md`: not supported (p = 0.434).
 - README: new top figure `docs/figures/seed-function.svg` (the seed as an inverse problem, curves computed from the iteration-134 profile) and `docs/seed-function.md`; the former header moves to the constants section.
 - `research/electron-proton-seed/`: the owner's independent notes translated into English, scripts re-run (probe 179).
 

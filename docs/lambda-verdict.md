@@ -20,12 +20,12 @@ H-Λ1: if λ(M_Pl) = 0 (given the gauge couplings and α_s), the top pole mass i
 
 ## 3. All ten seed families against what the repository holds
 
-No new run: the stopping rule of [`report.md`](report.md) (section 6) and the closed branches X.1 and X.2 of [`plan-tree.md`](plan-tree.md) close further numerical searches on the inputs, and a family without a fixed form and a control written before the run cannot be tested without becoming numerology (hard rule 2). What can be said is where each family stands, from records already in the repository.
+Iteration 142 ran a registered test for SEED-01 and SEED-02; for the others no new run: the stopping rule of [`report.md`](report.md) (section 6) and the closed branches X.1 and X.2 of [`plan-tree.md`](plan-tree.md) close further numerical searches on the inputs, and a family without a fixed form and a control written before the run cannot be tested without becoming numerology (hard rule 2). What can be said is where each family stands, from records already in the repository.
 
 | family | status | basis |
 |---|---|---|
-| SEED-01 powers of λ | not supported as a search | F003: no short formula within 3σ at 95 % recall; closed branches X.1, X.2 |
-| SEED-02 exponentials A_i exp(-B_i/λ) | real for one scale (Λ_QCD), explains nothing if fitted one constant at a time | `seed-function.md` section 7; X.2 reopens only with quark masses known to 4.6e-4 |
+| SEED-01 powers of λ | **not supported** (iteration 142: one seed with integer charges fits random masses as well as the nine real ones, p = 0.434) | F003; closed branches X.1, X.2 |
+| SEED-02 exponentials A_i exp(-B_i/λ) | real for one scale (Λ_QCD); in the form with integer B_i, the same test as SEED-01 (iteration 142, p = 0.434) | `seed-function.md` section 7; X.2 reopens only with quark masses known to 4.6e-4 |
 | SEED-03 one common energy scale | not met in the Standard Model: the gauge couplings approach but do not meet | `seed-function.md` section 4; lead 21 (non-closures) |
 | SEED-04 RG invariants, reduction of couplings | **closed for the Standard Model**: every published reduction misses 125 GeV and uses α_s as primary | Λ5, this branch |
 | SEED-05 common critical point | **the one family with a standing, marginal result**: λ(M_Pl) = 0 at 1.9 to 2.3 σ; the strong form excluded at 4.4 σ; no second condition met | iterations 140, 141; lead 43 |
@@ -39,6 +39,6 @@ No new run: the stopping rule of [`report.md`](report.md) (section 6) and the cl
 
 ## 4. What remains
 
-- Λ0.1 not finished: the appendix of Holthausen et al. (matching conditions) and the two-loop bare-mass formulas of Hamada et al. are unread.
+- Λ0.1: the appendix of Holthausen et al. was read (the formulas of C2, C3, C5 of iteration 141 match theirs, eqs. A3, A11, 3); the two-loop bare-mass formulas of Hamada et al. remain unread.
 - Hamada et al.'s condition (bare Higgs mass zero at M_Pl for M_t = 169.8 GeV) is not transcribed; it would refine C2 of iteration 141.
-- Numbers 140 and 141 and probes 180 and 181 are provisional against the other session.
+- Numbers 140 to 142 and probes 180 to 182 are provisional against the other session.

@@ -134,3 +134,7 @@ No second independent source with units or Lagrangians: Wikidata has 13 statemen
 ## Iteration 141: branch Λ, step Λ4
 
 - **H-Λ3 (several independent Planck-scale conditions hold at once) is not supported**: of the four conditions of Holthausen, Lim and Lindner only λ(M_Pl) = 0 is met at the measured point (Veltman needs M_t 169.25 GeV at the measured M_h, β_λ = 0 and γ_m = 0 are far); gates P-G1/P-G2 not met (p = 0.040, 0.033).
+
+## Iteration 142: seed families SEED-01/02
+
+- **An integer-charge family with one seed does not describe the nine charged-fermion masses beyond chance** (gate S-G1 not met, p = 0.434; planted control recovered 20 of 20): the family fits random masses over the same span as well as the real ones.

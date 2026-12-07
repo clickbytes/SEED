@@ -1,0 +1,4 @@
+observed: Q = 0.1593 at s = 1.294 (epsilon = 0.274), c = 0.641
+charges n_i: {'e': -1, 'mu': 3, 'tau': 5, 'u': 0, 'd': 1, 's': 3, 'c': 5, 'b': 6, 't': 9} spread 10; cost about 18.3 bits
+S-G0 planted (20 sets, noise 0.03): 20/20 recovered (Q < 0.05 and s near 2 or 1) -> met
+S-G1 null: 5000 sets; null Q mean 0.1610, 1st percentile 0.0923; draws with Q <= observed: 2170; p = 0.4341; gate not met
