@@ -56,6 +56,7 @@ literature first → plan with gates and kill condition, committed → instrumen
 | several Planck conditions at once | M3 | p = 0.040 and 0.033, gate 0.01 not met (iteration 141) | — | inconclusive |
 | one-seed integer family for nine masses | M6 | p = 0.434 (iteration 142) | — | not supported |
 | gauge unification in the Standard Model | M2 | D_min 0.077, 6.9 times the supersymmetric control (iterations 143, 145) | — | not supported |
+| candidate SEED-10 (λ = 0 at M_Pl + Higgs inflation + one modulus τ; review 154) | M3 + inflation + flavour symmetry | net −8.15 bits best case (iteration 155): does not pay for its choices | E1, E8, E10 | not a finding; only the sealed rows can make it one (+9.6 net if they land on centre) |
 | 42 spectral seed | M4 | — | — | not run; its published relative is the modulus τ of modular flavour symmetry |
 | outside: asymptotic safety (Shaposhnikov and Wetterich 2009) | M2g | — | Higgs mass 126 GeV, a few GeV error, written before the 2012 discovery: **came true** (0.59 σ, iteration 150; row E5) | the strongest outside candidate; at today's top mass it asks for 128.5 ± 1.6 GeV (T 1.7 to 2.1), the strain of lead 43 |
 | outside: inflation, R² gravity (1981) and the Higgs as the inflaton (2007) | inflation; SEED-09 | — | the red tilt n_s, written in 1981, measured from 2013: **came true**; rows E9, E10 | strained at about 2σ by Planck + ACT 2025; r decides (lead 47, review 154) |
