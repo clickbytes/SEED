@@ -1,0 +1,26 @@
+device: NVIDIA GeForce RTX 3070 Ti, 48 SMs, 8.6 GB, sm_86
+
+== 1. reference point of Buttazzo et al. (M_t 173.34, M_h 125.15, alpha_s 0.1184, M_W 80.384); paper: -0.0143 ==
+   lambda(M_Pl): gpu float64 -0.014361408265068; numpy -0.014361408265068; rge134.run -0.014361408265068
+   instability scale: gpu 6.190023e+09 GeV; numpy 6.190023e+09 GeV
+
+== 2. GPU float64 against the numpy path, 2,000 random draws (M_t 168-178, M_h 123-128, alpha_s 0.114-0.122, M_W 80.30-80.45) ==
+   loops 1: max relative difference 9.05e-13; max |d ln mu_cross| 6.68e-13; same draws cross zero: True
+   loops 2: max relative difference 5.90e-12; max |d ln mu_cross| 1.74e-12; same draws cross zero: True
+   loops 3: max relative difference 2.38e-12; max |d ln mu_cross| 8.81e-13; same draws cross zero: True
+   against rge134.run, 5 single draws: max relative difference 1.35e-15
+
+== 3. error in lambda(M_Pl) by step count and precision, against float64 at 6,400 steps (same 2,000 draws) ==
+   steps    50: float64 2.4e-07; mixed 2.4e-07; float32 3.3e-07
+   steps   100: float64 1.4e-08; mixed 2.2e-08; float32 1.8e-07
+   steps   200: float64 8.7e-10; mixed 8.6e-09; float32 2.5e-07
+   steps   400: float64 5.4e-11; mixed 6.5e-09; float32 4.0e-07
+   steps   800: float64 3.3e-12; mixed 5.6e-09; float32 4.9e-07
+   steps  1600: float64 2.1e-13; mixed 5.1e-09; float32 6.2e-07
+
+== 4. speed, three loops, 200 steps ==
+   gpu float64 : 4000000 draws in   6.20 s ->  6.449e+05 draws per second
+   gpu mixed   : 4000000 draws in   0.76 s ->  5.265e+06 draws per second
+   gpu float32 : 4000000 draws in   0.37 s ->  1.074e+07 draws per second
+   numpy path  : 20000 draws in   6.59 s ->       3034 draws per second
+   rge134.run  : 20 draws in   0.48 s ->      41.91 draws per second

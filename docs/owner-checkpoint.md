@@ -1,4 +1,4 @@
-# Owner checkpoint (2026-12-07, updated after iteration 135)
+# Owner checkpoint (2026-12-07, updated after iteration 156)
 
 For the project owner, in plain terms. Detail: [summary.md](summary.md), [timeline.md](timeline.md), [negatives.md](negatives.md), [findings](../findings/README.md). The older version of this page is in the git history (last refreshed after iteration 63).
 
@@ -18,6 +18,11 @@ For the project owner, in plain terms. Detail: [summary.md](summary.md), [timeli
 - The whole state is in [review-156.md](review-156.md); the plan is the tree in [plan-graph.md](plan-graph.md); how the work runs is in [framework-core.md](framework-core.md).
 - **Waiting for you:** lead 42 ("run"), the form of SEED-10, the iteration 139 rerun ("run"), the name, visibility, and the QUDT report.
 
+## After iteration 156 (in plain terms)
+- **The computer is now used in full.** The graphics card (RTX 3070 Ti) runs the Standard Model couplings up to the Planck scale for millions of parameter sets per second, against about 40 per second before. Its results equal the old code to 15 digits. The fast modes serve only to search; anything written into the records is recomputed at full precision ([compute.md](compute.md)).
+- **S1 closed negative (iteration 156).** No published work ties the strength of gravitational waves from inflation (r) to the top mass alone, because r depends on a further free number, ξ. So the predictions we have sealed can earn at most +9.6 bits, below the bar of 10.
+- **Next for the session:** S3 (compare the neutrino phase with NuFIT 6.0), then S2 (census of symmetric points, run on the graphics card). **Waiting for you:** unchanged (lead 42, SEED-10, iteration 139, name, visibility, QUDT).
+
 ## Decisions waiting for you
 1. **A second independent source: used (iteration 122).** The QUDT units vocabulary (public, CC BY 4.0) needed no decision from you; the replication result is above. Four QUDT definitions are wrong in their own text; reporting them to its maintainers is your call. Two further sources need you: Wolfram `FormulaData` (a free developer licence or cloud account, in your name) and the OpenStax key equations (the publisher forbids use by AI systems without permission, so it would have to be asked). Neither is required to proceed. The pi census (F008) has no replication source and stays scoped to one source.
 2. **The next plan**: the retrospective (109-111) is done (two rules, one open question) and the synthesis note ([synthesis.md](synthesis.md), section 8) lists six candidate tests: pi in compact against non-compact formulas (cheapest), operator dimension of the 28 inputs, the flavour sector, a second source, scale sensitivity, a common-cause check. Pick one or more. Done since: candidate 1 (H-conic, iteration 117) and 6 (common cause, iteration 116); iteration 115 tested the discrete inputs (colours not forced). Also done: 2 (operator dimension, iteration 118: the two relevant parameters are the most extreme numbers) and 3 (flavour, iteration 119: only the lepton Koide relation survives a look-elsewhere). Candidate 4 (second source) is answered by iteration 121; 5 (scale sensitivity table) is open. **The full grading of every direction and the proposed order (iterations 122 to 125: replication on QUDT, scale sensitivity, how special the Standard Model's content is, one report) is in [analysis-120.md](analysis-120.md), sections 5 and 7.** The plan written out as a tree of branches and leaves is [plan-tree.md](plan-tree.md). Say if you want a different order; otherwise that order is followed.
@@ -25,4 +30,4 @@ For the project owner, in plain terms. Detail: [summary.md](summary.md), [timeli
 4. **Visibility.** The repository is on GitHub; check its visibility setting before sharing.
 
 ## Housekeeping
-Tags v0.1 to v0.26; 179 probe rows; 109 tests; `python scripts/audit_docs.py` must be clean before every merge. The goal-hook feedback of earlier sessions about "external data" is resolved by decision 1: until a source exists the branch stays recorded as partly tested.
+Tags v0.1 to v0.26 (later work under "Unreleased" in the changelog); 195 probe rows; 117 tests; `python scripts/audit_docs.py` must be clean before every merge. The goal-hook feedback of earlier sessions about "external data" is resolved by decision 1: until a source exists the branch stays recorded as partly tested.

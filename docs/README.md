@@ -2,7 +2,7 @@
 
 Start with the top-level [README](../README.md) for the findings, then this page for everything else. Grouped by what you need.
 
-## Start here (2026-12-07, after iteration 155)
+## Start here (2026-12-07, after iteration 156)
 | page | what it is |
 |---|---|
 | [../handoff.md](../handoff.md) | where we stopped: the state in five lines, what the last session did, next steps in order, what waits for the owner, the numbers to take next, how to work on this machine |
