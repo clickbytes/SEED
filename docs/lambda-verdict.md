@@ -16,7 +16,7 @@ Synthesis of [`plan-lambda.md`](plan-lambda.md) after iterations [140](iteration
 
 ## 2. What the surviving hypothesis predicts and what kills it
 
-H-Λ1: if λ(M_Pl) = 0 (given the gauge couplings and α_s), the top pole mass is 170.81 GeV (0.38 GeV of that comes from the α_s uncertainty). It is killed by a pole-mass measurement beyond 5 σ of the budget, or by the cross-section value of Steudtner (172.4 ± 0.7) moving up. It is a lead (43), not a finding: not blind, one analyst, tree-level matching away from the reference point.
+H-Λ1: if λ(M_Pl) = 0 (given the gauge couplings and α_s), the top pole mass is 170.81 GeV (170.97 ± 0.48 with the full matching of iteration 146) (0.38 GeV of that comes from the α_s uncertainty). It is killed by a pole-mass measurement beyond 5 σ of the budget, or by the cross-section value of Steudtner (172.4 ± 0.7) moving up. It is a lead (43), not a finding: not blind, one analyst, tree-level matching away from the reference point.
 
 ## 3. All ten seed families against what the repository holds
 

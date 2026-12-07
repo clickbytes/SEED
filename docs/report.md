@@ -71,7 +71,7 @@ From mathematics to free inputs: (1) mathematics (pi is the same in every univer
 
 **Waiting for the owner (none blocks anything):** access to Wolfram FormulaData in the owner's name; the publisher of OpenStax forbids ingestion into AI systems, so it is not used; a second analyst for blind gates; whether to report four wrong QUDT definitions to its maintainers; the name and visibility of the repository.
 
-**Added after iteration 134:** a top pole mass of 170.8 GeV if lambda(M_Pl) = 0 exactly (iteration 134; decided by a threshold scan of top pairs at an electron-positron collider).
+**Added after iteration 134:** a top pole mass of 170.8 GeV if lambda(M_Pl) = 0 exactly (iteration 134; sharpened in iteration 146 with the full matching to **170.97 ± 0.48 GeV**; decided by a threshold scan of top pairs at an electron-positron collider).
 
 ## 7. Limits of this report
 

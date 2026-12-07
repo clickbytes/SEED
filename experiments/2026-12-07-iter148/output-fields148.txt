@@ -1,0 +1,51 @@
+field                      energy (eV)  inputs  which
+Planck scale                  1.2e+28      0   
+electroweak and top           1.0e+11      5   alpha, s2w, y_t, mH_v, v_MPl
+flavour and tau               2.0e+09     11   y_e, r_tau, y_s, y_c, y_b, CKM_s12, CKM_s23, CKM_s13, CKM_delta, theta_QCD, v_MPl
+hadrons and muon              3.0e+08      8   alpha, y_e, s2w, alpha_s, r_mu, y_u, y_d, v_MPl
+nuclear                       1.0e+06     11   alpha, y_e, s2w, alpha_s, y_u, y_d, y_s, y_c, y_b, CKM_s12, v_MPl
+stars                         1.0e+03      6   alpha, s2w, alpha_s, y_c, y_b, v_MPl
+atoms and chemistry           1.0e+01      5   alpha, y_e, s2w, alpha_s, v_MPl
+neutrinos                     5.0e-02      7   m_nu, dm21, dm31, PMNS_s12sq, PMNS_s23sq, PMNS_s13sq, PMNS_delta
+cosmology                     2.3e-03     14   alpha, s2w, alpha_s, y_d, y_s, y_c, y_b, v_MPl, rho_L, Omega_b, Omega_c, tau, A_s, n_s
+molecules and hyperfine       1.0e-04      5   alpha, y_e, s2w, alpha_s, v_MPl
+
+input        fields  lowest-energy field that feels it
+alpha            7   molecules and hyperfine
+y_e              5   molecules and hyperfine
+s2w              7   molecules and hyperfine
+alpha_s          6   molecules and hyperfine
+r_mu             1   hadrons and muon
+r_tau            1   flavour and tau
+y_u              2   nuclear
+y_d              3   cosmology
+y_s              3   cosmology
+y_c              4   cosmology
+y_b              4   cosmology
+y_t              1   electroweak and top
+CKM_s12          2   nuclear
+CKM_s23          1   flavour and tau
+CKM_s13          1   flavour and tau
+CKM_delta        1   flavour and tau
+mH_v             1   electroweak and top
+theta_QCD        1   flavour and tau
+m_nu             1   neutrinos
+dm21             1   neutrinos
+dm31             1   neutrinos
+PMNS_s12sq       1   neutrinos
+PMNS_s23sq       1   neutrinos
+PMNS_s13sq       1   neutrinos
+PMNS_delta       1   neutrinos
+v_MPl            8   molecules and hyperfine
+rho_L            1   cosmology
+Omega_b          1   cosmology
+Omega_c          1   cosmology
+tau              1   cosmology
+A_s              1   cosmology
+n_s              1   cosmology
+inputs felt by no field: []
+inputs felt by at least one field: 32 of 32
+nuclear, stars, atoms, molecules together: 11 inputs: alpha, y_e, s2w, alpha_s, y_u, y_d, y_s, y_c, y_b, CKM_s12, v_MPl
+atoms and chemistry alone: 5: alpha, y_e, s2w, alpha_s, v_MPl
+
+figure written: docs\figures\candidates-by-scale.svg
