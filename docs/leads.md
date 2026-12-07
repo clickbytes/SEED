@@ -22,3 +22,10 @@ Status tags: [known] known physics, [spec] speculation, [data] testable on curre
 | 13 | unexplained: pi in epsilon and G, fractional exponents | [data] | |
 | 14 | data: second independent source of formulas; Lagrangians not written by the project | [ext] | |
 | 15 | maybe nothing is missing: all of this is notation | [null] | |
+| 16 | the laws are a dependency graph, `[a, b] -> [c] => [d, e, f]`; which way do influences go (owner, iteration 112) | [data] counts and shape done: about 10^139 DAGs on 28 nodes; hubs are bookkeeping | a hub structure that survives removing definitions and relabellings (it did not) |
+| 17 | dependencies cross scales less often, up and down (owner) | [known] decoupling, running; partly measured (alpha runs 0.83 per decade of 1/alpha); [hypothesis] only parameters of positive dimension and periodic ones stay sensitive | the 28 inputs show no relation between operator dimension and tuning |
+| 18 | nature prefers symmetry, conics, ideal shapes (H-conic): pi where the group is compact, absent where non-compact | [hypothesis], untested | relativistic hyperbolic formulas carry pi as often as periodic or rotational ones |
+| 19 | the constants are draws from a distribution | [hypothesis]; masses indistinguishable from log-uniform (n = 9, weak) | not testable with present data |
+| 20 | a missing root (Pauli, Mendeleev style): most likely under flavour (20 of 28 inputs) | [hypothesis] | Koide-type relations fail a look-elsewhere control across all nine masses and the mixing angles |
+| 21 | stabilising variables (Einstein's Lambda): a non-closure signals a missing node | [known] pattern; the non-closures are measurement-side except unification | no single added node closes more than one non-closure |
+| 22 | a constant for the mass where a black hole becomes a quasar (owner) | answered in iteration 112: none; it is a feeding rate, the Eddington luminosity and a mass-independent growth time | n/a |

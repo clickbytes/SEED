@@ -1,4 +1,4 @@
-# Owner checkpoint (2026-12-07, rewritten after iteration 108)
+# Owner checkpoint (2026-12-07, updated after iteration 112)
 
 For the project owner, in plain terms. Detail: [summary.md](summary.md), [timeline.md](timeline.md), [negatives.md](negatives.md), [findings](../findings/README.md). The older version of this page is in the git history (last refreshed after iteration 63).
 
@@ -10,9 +10,9 @@ For the project owner, in plain terms. Detail: [summary.md](summary.md), [timeli
 
 ## Decisions waiting for you
 1. **A second independent source** of formulas with units, or of Lagrangians written by others. It is the one thing that would turn F005 to F008 from "holds in the textbook family" into a result about physics in general. If you know one (a textbook index, a paper's table), give it; otherwise those claims stay scoped to what they were tested on.
-2. **Direction after the retrospective** (iterations 109 to 111): the history will be analysed for what made results better, and the findings will be turned into rules; the next experiments follow from those rules, not from the old lead list.
+2. **The next plan**: the retrospective (109-111) is done (two rules, one open question) and the synthesis note ([synthesis.md](synthesis.md), section 8) lists six candidate tests: pi in compact against non-compact formulas (cheapest), operator dimension of the 28 inputs, the flavour sector, a second source, scale sensitivity, a common-cause check. Pick one or more.
 3. **Name.** ATLAS collides with CERN's experiment; rename before any public release.
 4. **Visibility.** The repository is on GitHub; check its visibility setting before sharing.
 
 ## Housekeeping
-Tags v0.1 to v0.17; 142 probe rows; 101 tests; `python scripts/audit_docs.py` must be clean before every merge. The goal-hook feedback of earlier sessions about "external data" is resolved by decision 1: until a source exists the branch stays recorded as partly tested.
+Tags v0.1 to v0.19; 145 probe rows; 101 tests; `python scripts/audit_docs.py` must be clean before every merge. The goal-hook feedback of earlier sessions about "external data" is resolved by decision 1: until a source exists the branch stays recorded as partly tested.

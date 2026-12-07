@@ -1,6 +1,6 @@
 # SEED: what physical formulas have in common, measured
 
-**A computational research notebook. Evidence through iteration 111 (2026-12-07).**
+**A computational research notebook. Evidence through iteration 112 (2026-12-07).**
 
 > **The question.** Do the laws of physics share a hidden mathematical structure, something beyond what is already in textbooks?
 >
@@ -69,6 +69,7 @@ A second line of work asks whether the constants themselves follow from one anot
 - **The forces do not meet.** Run up in energy, the electromagnetic, weak and strong couplings of the Standard Model miss a common point by 77 standard deviations. They would meet if supersymmetric partners existed at 1-3 TeV, which have not been found.
 - **28 inputs remain** (27 pure numbers once one mass is the unit). Where relations between measurements fail to close, the cause is so far on the measurement side: alpha from rubidium against caesium (5.5σ), the CDF W mass (4.5σ). One relation, Koide's for the lepton masses, closes to 0.9σ with no theory behind it.
 - **π is three-dimensional.** The 4π of Coulomb's law, the √π of the Maxwell distribution and the π²/15 of black-body radiation are what three dimensions give; in other dimensions all three change ([iteration 105](docs/iterations/iter-105-report.md)).
+- **The dependencies form a graph, and its direction is not given.** There are about 10^139 possible dependency graphs on 28 inputs; which numbers count as the "seed" is a convention for invertible relations (45 of 55 pairs of atomic constants work), and the apparent hubs vanish once definitions are removed ([iteration 112](docs/iterations/iter-112-report.md)). The analytic map of what is measured, derived and open is [docs/synthesis.md](docs/synthesis.md).
 
 ## What was already known
 

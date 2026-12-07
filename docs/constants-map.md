@@ -36,3 +36,7 @@ flowchart TD
 ## Count and non-closures (iteration 106)
 
 28 inputs (27 pure numbers once a unit mass is chosen); 25 if Koide, the Cabibbo relation and supersymmetric unification all held. Non-closures computed here: alpha Rb vs Cs (5.5 sigma), M_W CDF II (4.5 sigma), the muon anomaly in the 2024 evaluation (3.2 sigma), gauge couplings in the SM (77 sigma). Closure without theory: Koide (0.9 sigma). Details: [iteration 106](iterations/iter-106-report.md).
+
+## Graph analysis (iteration 112)
+
+Counts of possible graphs, the number of equivalent seed choices and the shape of this graph against random graphs are in [iteration 112](iterations/iter-112-report.md). Main points: hubs are bookkeeping (3 children against 2.5 for random once only dynamical relations are kept); 18 of 28 inputs feed none of the dynamical relations; 20 of 28 inputs are flavour. The analytic reading is in [synthesis.md](synthesis.md).

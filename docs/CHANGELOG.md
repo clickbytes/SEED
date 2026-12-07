@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.19 (2026-12-07, iteration 112 and the synthesis note)
+- Iteration 112: counts of dependency graphs, equivalent seed choices, shape of the ledger graph against random graphs; side answer on mass scales (`experiments/2026-12-07-iter112/`). `docs/synthesis.md`: analytical map with candidate tests (`experiments/2026-12-07-synthesis/`). Leads 16 to 22 added for the owner's questions. No new finding.
+
 ## v0.18 (2026-12-07, iterations 108-111)
 - Documentation consolidation (108); history ledger of iterations 1-108 with 22 error events (109, `docs/history/`); its analysis (110); `docs/lessons.md` and methodology rule 16 (111). No new physics claim.
 
