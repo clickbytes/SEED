@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/figures/header.svg" width="100%" alt="SEED header: the Standard Model Lagrangian; the seed as the set S of 28 inputs, with observables O_k = F_k(S); the Higgs quartic lambda with V(H) = -mu^2|H|^2 + lambda|H|^4 and the criticality condition lambda = beta_lambda = 0 at the Planck scale, which would remove one input; measured lambda(M_Pl) = -0.0106, needing a top pole mass of 170.8 GeV; p = 0.0012."></p>
+
 # SEED: what physical formulas have in common, measured
 
 **A computational research notebook. Evidence through iteration 138 (2026-12-07). Whole-project report: [docs/report.md](docs/report.md).**
@@ -74,11 +76,17 @@ A second line of work asks whether the constants themselves follow from one anot
 - **The π factors in these laws are set by three-dimensional geometry** (the number π itself does not depend on the dimension; the coefficients do). The 4π of Coulomb's law, the √π of the Maxwell distribution and the π²/15 of black-body radiation are what three dimensions give; in other dimensions all three change ([iteration 105](docs/iterations/iter-105-report.md)).
 - **The dependencies form a graph, and its direction is not given.** There are about 10^139 possible dependency graphs on 28 inputs; which numbers count as the "seed" is a convention for invertible relations (45 of 55 pairs of atomic constants work), and the apparent hubs vanish once definitions are removed ([iteration 112](docs/iterations/iter-112-report.md)). The analytic map of what is measured, derived and open is [docs/synthesis.md](docs/synthesis.md).
 
+### The ladder of necessity
+
+![The ladder of necessity: five rungs from mathematics (pi, zeta values) through symmetry and consistency (forced charges, 3 of 45 mass terms), extremal principles, scales set by couplings, to the 28 free inputs; arrows show the charges moved from free to forced and lambda criticality as a candidate relation](docs/figures/seed-ladder.svg)
+
+*Figure 2. What is fixed by what. Each rung names the records that put an item there; the figure is drawn by `scripts/make_figures.py`, which also draws the header, from numbers copied from those records.*
+
 ### The one relation between two inputs with a mechanism: Higgs near-criticality
 
 ![Infographic: the Higgs self-coupling lambda, its origin, the condition lambda = beta = 0 at the Planck scale, and how far the measured values are from it](docs/figures/lambda-criticality.png)
 
-*Figure 2. The Higgs self-coupling λ sets the shape of the vacuum (m_H² = 2λv², λ ≈ 0.13). Run up in energy with three-loop equations it crosses zero near 4·10¹⁰ GeV and ends at λ(M_Pl) = −0.0106 with almost no slope. The condition "λ and its beta function vanish at the Planck scale" (Froggatt and Nielsen 1995) would make the Higgs mass follow from the top mass; it needs a top pole mass of 170.8 GeV against the measured 172.57 ± 0.29. Of 20,000 random (M_t, M_h) only 23 (uniform prior) and 4 (log-uniform prior) are as close, p = 0.0012 and 0.00025: a lead worth about 10 to 12 bits, not a finding, and not a blind test ([iteration 134](docs/iterations/iter-134-report.md); figure: `experiments/2026-12-07-iter134/figdata134.py` and `figure134.py`).*
+*Figure 3. The Higgs self-coupling λ sets the shape of the vacuum (m_H² = 2λv², λ ≈ 0.13). Run up in energy with three-loop equations it crosses zero near 4·10¹⁰ GeV and ends at λ(M_Pl) = −0.0106 with almost no slope. The condition "λ and its beta function vanish at the Planck scale" (Froggatt and Nielsen 1995) would make the Higgs mass follow from the top mass; it needs a top pole mass of 170.8 GeV against the measured 172.57 ± 0.29. Of 20,000 random (M_t, M_h) only 23 (uniform prior) and 4 (log-uniform prior) are as close, p = 0.0012 and 0.00025: a lead worth about 10 to 12 bits, not a finding, and not a blind test ([iteration 134](docs/iterations/iter-134-report.md); figure: `experiments/2026-12-07-iter134/figdata134.py` and `figure134.py`).*
 
 **Results of iterations 112 to 121.** None of these is a finding in the sense of `findings/` (they are counts, analytic bookkeeping or tests on one source); each has a gate or a null written before the run.
 
@@ -95,7 +103,7 @@ A second line of work asks whether the constants themselves follow from one anot
 | [120](docs/iterations/iter-120-report.md) | A second independent source (Wikidata, web)? | none meets the rule | negative; decision open |
 | [121](docs/iterations/iter-121-report.md) | Is there a second source outside the dataset indexes? | QUDT units vocabulary: 371 definitions holding an equation, 144 fully dimensioned; adequate for two tests, borderline for two, useless for the pi census | feasible; replication not yet run |
 | [122](docs/iterations/iter-122-report.md) | Do F005 to F007 hold on the QUDT definitions? | F005 transfers (322 of 803 nodes, 292 of them the ratio shape); **F006 fails** (0 links, 5.1 expected, power 0.96); F007 undecided (three tests under 0.80 power) | mixed; F006 narrowed to one corpus |
-| [123](docs/iterations/iter-123-report.md) | Which of the 32 numbers do atoms, nuclei and stars depend on? | 22 observables: atoms on alpha, y_e, v/M_Pl; proton mass on alpha_s (exponent 5.9), quark masses at most 0.07; 14 inputs silent, rank 14; both gates not met; hydrogen thresholds alpha x 2.01 or x 1.65 depending on what is held fixed; revised after an external review (proton-mass scaling, neutron phase space) | bookkeeping; decoupling holds in part |
+| [123](docs/iterations/iter-123-report.md) | Which of the 32 numbers do atoms, nuclei and stars depend on? | 22 observables: atoms on alpha, y_e, v/M_Pl; proton mass on alpha_s (exponent 5.44 after the erratum in the report; first 5.9), quark masses at most 0.07; 14 inputs silent, rank 14; both gates not met; hydrogen thresholds alpha x 2.01 or x 1.65 depending on what is held fixed; revised after an external review (proton-mass scaling, neutron phase space) | bookkeeping; decoupling holds in part |
 | [124](docs/iterations/iter-124-report.md) | How special is the content of the Standard Model? | recomputation of known work: with 5 multiplets the observed generation is the only set (up to 3 <-> 3bar) where one Higgs doublet gives every fermion a mass; 151 sets at 6 share this; neutral hydrogen follows from anomalies, a neutral neutron does not | minimal, not selected; exact counting |
 | [125](docs/iterations/iter-125-report.md) | For which parameters do hydrogen and deuterium exist? | hydrogen lost at alpha x 2.0 (range 1.6 to 2.5) or quark-mass difference x 0.6; deuteron bound below about 2.5 times the real light-quark mass (one lattice spacing); charges per theory (hydrogen 0 always, deuterium 0 only in the standard assignment); conditions combined only by assuming independence | bookkeeping of published results |
 | [127](docs/iterations/iter-127-report.md) | Is the seed one number? | along the Higgs-vev line hydrogen is stable and the deuteron bound for a vev x 0.5 to 2.4 (2.7); the observed value is in the middle; direction is a choice and the seed as a whole is not one number; no test of primes, factorials or Fibonacci numbers is possible on integers 1 to 8 | bookkeeping of published results |
@@ -205,3 +213,5 @@ Each claim links to an iteration report, which points to its dated script and sa
 | [docs/prior-art.md](docs/prior-art.md) | Literature notes |
 | `src/seed/` | Python package: dimensions, canonical forms, Buckingham–Pi, mining, meter, ATLAS |
 | `data/` | Source snapshots with provenance ([data/README.md](data/README.md)) |
+| `docs/figures/`, `scripts/make_figures.py` | README figures: header and ladder (SVG, drawn by the script without dependencies) and the iteration-134 infographic (PNG, from `experiments/2026-12-07-iter134/figure134.py`) |
+| [docs/classification.md](docs/classification.md) / [docs/review-packet-139.md](docs/review-packet-139.md) | Classification of inputs and symbols; what to give an outside reader |
