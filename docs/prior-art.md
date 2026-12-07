@@ -49,3 +49,8 @@ different method; `not found` = nothing located.
 - The `verified_to` precisions in `seed.ledger` marked as recollection.
 - Whether Belle II 1777.09 ± 0.14 or the CODATA-listed 1776.86 ± 0.12 is the
   better current value; both appear in this repo and they differ by 1.4 sigma.
+
+## Anomaly-free chiral sets (added for iteration 124, from search summaries; the papers were not read)
+
+Geng and Marshak (1989) and Minahan, Ramond and Warner (1990) treat the uniqueness of Standard Model hypercharges from anomalies; Batra, Dobrescu and Spivak (hep-ph/0510181) prove that for Standard Model representations the anomaly conditions fix the hypercharges up to scale, and that the minimal chiral set is a Standard Model generation; Dobrescu and collaborators (arXiv 1409.0805) search sets with SU(3) dimension up to 10 and SU(2) dimension up to 4 with rational hypercharges; arXiv 1812.04602 applies Diophantine methods to the Standard Model with up to three right-handed neutrinos. Consequence: counting anomaly-free chiral sets is known work. Iteration 124 recomputes a small version of it to measure how special the observed set is under further questions, and claims nothing as new.
+
