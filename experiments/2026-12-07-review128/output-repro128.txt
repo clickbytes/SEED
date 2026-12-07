@@ -1,0 +1,41 @@
+script | status | lines same / stored / new | seconds | note
+experiments/2026-12-06-directions/determinacy.py | differs | 114 / 152 / 421 | 1.0 | the corpus grew (stored: 31 of 50; now: 102 of 166)
+experiments/2026-12-06-iter1-controls/controls.py | timeout |  | 150.0 | no result within 150 s
+experiments/2026-12-06-iter1-controls/followups.py | identical |  | 1.6 | 
+experiments/2026-12-06-iter10/iter10.py | differs | 23 / 66 / 62 | 5.1 | the meter code changed after this output was stored
+experiments/2026-12-06-iter101/iter101.py | identical |  | 3.4 | 
+experiments/2026-12-06-iter103/iter103.py | identical |  | 0.0 | 
+experiments/2026-12-06-iter104/iter104.py | timeout |  | 75.1 | no result within 75 s
+experiments/2026-12-06-iter105/iter105.py | identical |  | 28.4 | 
+experiments/2026-12-06-iter106/iter106.py | identical |  | 0.0 | 
+experiments/2026-12-06-iter11/iter11.py | differs | 15 / 23 / 19 | 10.0 | the meter code changed after this output was stored
+experiments/2026-12-06-iter12/iter12.py | differs | 29 / 33 / 45 | 6.8 | the script prints two parts that are stored in two files
+experiments/2026-12-06-iter13/iter13.py | identical |  | 0.5 | 
+experiments/2026-12-06-iter14/iter14.py | differs | 18 / 22 / 18 | 19.4 | content identical; the stored file also holds the lines of the shell time command
+experiments/2026-12-06-iter15/iter15.py | identical |  | 17.3 | 
+experiments/2026-12-06-iter16/iter16.py | timeout |  | 75.1 | no result within 75 s
+experiments/2026-12-06-iter17/iter17.py | identical |  | 10.0 | 
+experiments/2026-12-06-iter47/iter47.py | identical |  | 17.9 | 
+experiments/2026-12-06-iter54/iter54.py | differs | 15 / 19 / 15 | 2.2 | content identical; the stored file also holds the lines of the shell time command
+experiments/2026-12-06-iter55/iter55.py | differs | 13 / 17 / 13 | 1.4 | content identical; the stored file also holds the lines of the shell time command
+experiments/2026-12-06-iter61/iter61.py | differs | 7 / 11 / 7 | 74.3 | content identical; the stored file also holds the lines of the shell time command
+experiments/2026-12-06-iter99/iter99.py | differs | 11 / 14 / 14 | 66.2 | observed values identical (23 of 57; 39 of 117; chi-square 20.8); null means, intervals and the permutation p-value change from run to run
+experiments/2026-12-07-analysis120/budget.py | identical |  | 4.4 | 
+experiments/2026-12-07-analysis120/power.py | identical |  | 0.2 | 
+experiments/2026-12-07-analysis120/structure.py | identical |  | 0.5 | 
+experiments/2026-12-07-erratum115/erratum115.py | identical |  | 1.1 | 
+experiments/2026-12-07-iter113/skeleton113.py | identical |  | 0.0 | 
+experiments/2026-12-07-iter114/posthoc114.py | identical |  | 2.3 | 
+experiments/2026-12-07-iter115/colours115.py | identical |  | 0.6 | 
+experiments/2026-12-07-iter116/axion116.py | identical |  | 0.0 | 
+experiments/2026-12-07-iter117/hconic117.py | identical |  | 0.0 | 
+experiments/2026-12-07-iter118/operators118.py | identical |  | 0.0 | 
+experiments/2026-12-07-iter119/posthoc119.py | identical |  | 1.6 | 
+experiments/2026-12-07-iter122/freeze122.py | identical |  | 2.3 | 
+experiments/2026-12-07-iter122/post122.py | identical |  | 3.0 | 
+experiments/2026-12-07-iter123/scale123.py | differs | 54 / 87 / 97 | 10.2 | identical to output-scale123-rev2.txt (the driver paired the script with the output of revision 1)
+experiments/2026-12-07-iter124/content124.py | differs | 244 / 248 / 248 | 10.7 | content identical; printed run times differ
+experiments/2026-12-07-iter125/map125.py | identical |  | 0.2 | 
+experiments/2026-12-07-iter127/line127.py | identical |  | 0.6 | 
+experiments/2026-12-07-iter127/primesphere127.py | identical |  | 0.4 | 
+experiments/2026-12-07-synthesis/synth_numbers.py | identical |  | 0.1 | 

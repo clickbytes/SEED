@@ -96,3 +96,12 @@ No second independent source with units or Lagrangians: Wikidata has 13 statemen
 - **The value x 1.65 of iteration 123 (m_p following M_Z) is not supported** by the published figure, which gives about 2.0 (the model of the splitting that the authors drew); a one-loop model of my own that moves the proton mass with alpha adds an effect that the lattice calculation does not contain. Convention A (x 2.01) agrees with the figure.
 - At alpha ratio 1 the model boundary (0.60) lies 0.07 below the figure's band (0.66 to 0.68), 10%; at ratio 0, 0.20 against 0.24. The model underestimates the boundary at small alpha; I read the figure by eye.
 - The deuteron condition rests on one source at one lattice spacing; an earlier source with one ansatz predicts the opposite trend below the physical mass. No result about the deuteron should be quoted without both.
+
+## Iteration 128: the review
+
+- **Prior art missed.** The Higgs-vev window for nuclei and hydrogen (iteration 127) and the thresholds of iterations 114, 123 and 125 were computed without the literature that asked the same question from 1997 on; the published window with the criterion "nuclei stay bound" (0.39 to 1.64, abstract level) is narrower above than the 0.50 to 2.4 obtained from "the deuteron is bound".
+- **Lead 33 fails by its own wording** on the theta term of QCD; the claim is narrowed to Yukawa and mass terms.
+- **The count of inputs (28, 33) assumes Dirac neutrinos**; with Majorana masses it is 30 and 35. The pages that quote the count did not say so.
+- **The look-elsewhere rule in the header of the probe log was never applied**, and the nulls of F006 (15 copies) and F007 (100 redraws) cannot resolve p-values below 0.06 and 0.01.
+- **Early stored outputs are snapshots**: of 40 script and output pairs rerun, 33 agree in content, but iterations 10 and 11 (meter changed later) and `determinacy.py` (corpus grew) do not reproduce from the present tree, and the nulls of iteration 99 change from run to run despite the seed, with the observed values and the gates unchanged ([`review-128.md`](review-128.md), section 6).
+- Rule added: a result about "other universes" or about the content of the Standard Model needs a prior-art search **before** its plan is written, not after its report.

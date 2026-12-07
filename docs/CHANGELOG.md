@@ -1,6 +1,7 @@
 # Changelog
 
-## Unreleased (iteration 127)
+## Unreleased (iterations 127 and 128)
+- Iteration 128: review of the whole project (`docs/review-128.md`, `experiments/2026-12-07-review128/`), summary item 48, lead 40, probes 166 to 168; lead 33 and the count of inputs narrowed.
 - Iteration 127: the seed as a one-parameter slice (`experiments/2026-12-07-iter127/`), summary items 46 and 47, lead 39, probes 163 to 165.
 
 ## v0.25 (iterations 122 to 126, 2026-12-07)

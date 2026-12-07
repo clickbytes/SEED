@@ -1,0 +1,6 @@
+observed: ['Z6', 'Z3', 'Z2']
+n=4: sets 186; Z6-compatible 0; Higgs mass for all 0; both 0; both and 2 accidental U(1) 0  (0s)
+n=5: sets 4; Z6-compatible 2; Higgs mass for all 2; both 2; both and 2 accidental U(1) 2  (0s)
+n=6: sets 2282; Z6-compatible 2; Higgs mass for all 302; both 2; both and 2 accidental U(1) 2  (1s)
+    (1,1)-12 (1,1)+6 (1,2)+3 (3b,1)-8 (3b,1)+10 (3,2)-1 h= [9]
+    (1,1)-12 (1,1)+6 (1,2)+3 (3,1)-8 (3,1)+10 (3b,2)-1 h= [9]
