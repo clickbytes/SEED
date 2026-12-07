@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.22 (2026-12-07, iterations 115-117)
+- Iteration 115: anomaly cancellation against the number of colours and generations. Iteration 116: recount of free inputs with cosmology (33), axion bookkeeping, economy table. Iteration 117: H-conic on boost-type formulas. Leads 27-29; summary items 34-36; synthesis section 10 (`experiments/2026-12-07-iter115/`, `iter116/`, `iter117/`).
+
 ## v0.21 (2026-12-07, iteration 114)
 - Iteration 114: anomaly-forced charges, thresholds set by alpha and masses, dark-matter and cosmic coincidences with the meter (`experiments/2026-12-07-iter114/`); `data/cosmology/values.md`; leads 24-26; negatives entry for rounded inputs.
 
