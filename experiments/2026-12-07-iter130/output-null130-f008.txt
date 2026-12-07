@@ -1,0 +1,3 @@
+F008 observed: 41 pi nodes; coefficient x companion on 35 nodes, chi-square 20.8 (stored: 20.8 on 35); S-G0: met
+permutations 100000: at or above 115; p = 0.00116; S-G4 (p < 0.01): met
+time 2 s; workers 10
