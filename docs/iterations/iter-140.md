@@ -1,6 +1,6 @@
 # Iteration 140 plan (2026-12-07): branch Λ, steps Λ1 to Λ3 (who sets whom; the full error budget of λ(M_Pl) = 0; the strong form)
 
-Branch plan: [`../plan-lambda.md`](../plan-lambda.md). Committed before the recorded run. The number 140 and probe 181 are provisional: the other session holds 139 (probe 180), 137 and 131; the audit wants contiguous ids, so the numbers are renumbered at merge if needed. Λ0.1 (full reading of Holthausen et al., Hamada et al., Steudtner, Froggatt and Nielsen) is not done in this iteration: the inputs below are at the read level stated, and every result that leans on a "search summary" number says so.
+Branch plan: [`../plan-lambda.md`](../plan-lambda.md). Committed before the recorded run. The number 140 and probe 180 are provisional: the other session plans 139 with the same probe 180, 137 and 131; the audit wants contiguous ids, so the numbers are renumbered at merge if needed. Λ0.1 (full reading of Holthausen et al., Hamada et al., Steudtner, Froggatt and Nielsen) is not done in this iteration: the inputs below are at the read level stated, and every result that leans on a "search summary" number says so.
 
 ## Instrument
 

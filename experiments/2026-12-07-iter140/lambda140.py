@@ -50,7 +50,7 @@ def mt_crit(Mh, a3, mu1=MPL, iters=34):
         mid = (lo + hi) / 2
         lam, _ = lam_beta_planck(mid, Mh, a3, mu1)
         pos = lam > 0
-        hi = np.where(pos, mid, hi); lo = np.where(pos, lo, mid)
+        lo = np.where(pos, mid, lo); hi = np.where(pos, hi, mid)  # larger M_t lowers lambda(M_Pl)
     return (lo + hi) / 2
 
 
@@ -61,11 +61,11 @@ paper = [0.6154, 0.5055, 0.4873, 0.3825, -0.0143]
 a_ok = all(abs(a - b) <= 0.001 for a, b in zip(got, paper))
 print("L-G0(a) RC-G0 at M_Pl:", [round(v, 4) for v in got], "paper", paper, "-> met" if a_ok else "-> NOT MET")
 Mt_obs, Mh_obs, a3_obs = 172.57, 125.20, 0.1180
-Mtc0 = float(mt_crit(Mh_obs, a3_obs))
+Mtc0 = float(np.ravel(mt_crit(Mh_obs, a3_obs))[0])
 b_ok = abs(Mtc0 - 171.0) <= 0.5
 print(f"L-G0(b) critical M_t at M_h {Mh_obs}, alpha_s {a3_obs}: {Mtc0:.2f} GeV vs 171.0 -> {'met' if b_ok else 'NOT MET'}")
 lam_o, beta_o = lam_beta_planck(Mt_obs, Mh_obs, a3_obs)
-print(f"observed point: lambda(M_Pl) = {float(lam_o[0]) if hasattr(lam_o,'__len__') else lam_o:+.5f}")
+print(f"observed point: lambda(M_Pl) = {float(np.ravel(lam_o)[0]):+.5f}")
 
 # ---------------- L1
 names = ["g1", "g2", "g3", "y_t", "lambda"]
@@ -128,7 +128,7 @@ print("\nL2: full budget of lambda(M_Pl) = 0")
 
 
 def crit_with(mu1=MPL, Mh=Mh_obs, a3=a3_obs):
-    return float(mt_crit(Mh, a3, mu1))
+    return float(np.ravel(mt_crit(Mh, a3, mu1))[0])
 
 
 Mtc = Mtc0

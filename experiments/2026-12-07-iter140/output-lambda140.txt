@@ -1,0 +1,40 @@
+L-G0(a) RC-G0 at M_Pl: [0.6154, 0.5055, 0.4873, 0.3825, np.float64(-0.0144)] paper [0.6154, 0.5055, 0.4873, 0.3825, -0.0143] -> met
+L-G0(b) critical M_t at M_h 125.2, alpha_s 0.118: 170.81 GeV vs 171.0 -> met
+observed point: lambda(M_Pl) = -0.01060
+
+L1: response matrix R[i][j] = % change of coupling i at M_Pl per +1% of coupling j at M_t (rows: at M_Pl; columns: at M_t)
+  1 loop(s):
+    g1        +1.778    +0.000    +0.000    +0.000    +0.000    (columns g1 g2 g3 y_t lambda)
+    g2        +0.000    +0.601    +0.000    +0.000    +0.000    (columns g1 g2 g3 y_t lambda)
+    g3        +0.000    +0.000    +0.174    +0.000    +0.000    (columns g1 g2 g3 y_t lambda)
+    y_t       -0.202    -0.406    -1.558    +2.205    +0.000    (columns g1 g2 g3 y_t lambda)
+    lambda    +2.259    +5.770   +16.576   -37.224    +5.350    (columns g1 g2 g3 y_t lambda)
+  2 loop(s):
+    g1        +1.792    +0.001    +0.003    -0.001    +0.000    (columns g1 g2 g3 y_t lambda)
+    g2        +0.000    +0.606    +0.003    -0.001    +0.000    (columns g1 g2 g3 y_t lambda)
+    g3        +0.000    +0.001    +0.169    -0.001    +0.000    (columns g1 g2 g3 y_t lambda)
+    y_t       -0.196    -0.394    -1.671    +2.153    -0.002    (columns g1 g2 g3 y_t lambda)
+    lambda    +5.228   +14.151   +43.928   -93.471   +15.743    (columns g1 g2 g3 y_t lambda)
+  3 loop(s):
+    g1        +1.792    +0.001    +0.003    -0.001    +0.000    (columns g1 g2 g3 y_t lambda)
+    g2        +0.000    +0.607    +0.003    -0.001    +0.000    (columns g1 g2 g3 y_t lambda)
+    g3        +0.000    +0.001    +0.169    -0.001    +0.000    (columns g1 g2 g3 y_t lambda)
+    y_t       -0.196    -0.394    -1.678    +2.151    -0.001    (columns g1 g2 g3 y_t lambda)
+    lambda    +5.564   +15.049   +47.073   -99.623   +16.866    (columns g1 g2 g3 y_t lambda)
+removal test (lambda(M_t) = 0, 3 loops): change at M_Pl of g1, g2, g3, y_t = -0.0001%, -0.0001%, -0.0000%, +0.1329%
+L1-G1 (g1, g2, g3 each < 1%): met
+L1-C(a) column y_t acting on lambda: 99.6 (> 1 needed) -> ok
+L1-C(b) planted toy (term 5 K lambda g3^2 in the g3 beta): g3 change under the removal test -3.668% -> detected
+
+L2: full budget of lambda(M_Pl) = 0
+critical M_t = 170.81 GeV; shift from alpha_s +-0.0009: +0.381 GeV; from M_h +-0.11: +0.056 GeV; at the reduced Planck mass: 170.79
+  A PDG direct (MC) average: M_meas 172.57 +- 0.29, scheme 0.5, theory 0.3; total sigma 0.76; T = 2.32  (T at reduced Planck mass 2.36)
+  B ATLAS+CMS combination (MC): M_meas 172.52 +- 0.33, scheme 0.5, theory 0.3; total sigma 0.77; T = 2.21  (T at reduced Planck mass 2.24)
+  C PDG cross-section (pole): M_meas 172.4 +- 0.7, scheme 0.0, theory 0.3; total sigma 0.85; T = 1.86  (T at reduced Planck mass 1.89)
+L2-G1: min T = 1.86 -> H-L1 alive (T < 2 for at least one definition)
+described: at M_t = 170.81 lambda first negative at mu = 3.16e+16 GeV
+
+L3: the strong form (lambda = beta = 0 at M_Pl)
+doubly critical point: M_t = 174.25, M_h = 131.97 GeV (grid edge: False); dM_h/dalpha_s shift for +-0.0009: +0.39 GeV
+miss in M_h = 6.77 GeV; sigma = sqrt(0.11^2 + 0.39^2 + 1.5^2) = 1.55; ratio 4.36; Froggatt-Nielsen 135 +- 9 is 1.09 sigma from the observed M_h
+L3-G1 (ratio above 3): met: H-L2 excluded

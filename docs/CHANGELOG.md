@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Branch Λ (plan `docs/plan-lambda.md`) and iteration 140 (steps Λ1 to Λ3, `experiments/2026-12-07-iter140/`), probe 180 (provisional id), lead 43: the Higgs quartic does not set the other couplings; weak criticality alive at 1.9 to 2.3 sigma; strong form excluded at 4.4 sigma.
 - README: new top figure `docs/figures/seed-function.svg` (the seed as an inverse problem, curves computed from the iteration-134 profile) and `docs/seed-function.md`; the former header moves to the constants section.
 - `research/electron-proton-seed/`: the owner's independent notes translated into English, scripts re-run (probe 179).
 
