@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Iteration 146 (`experiments/2026-12-07-iter146/`), probe 186: the critical top mass with the matching fits of Buttazzo et al. is 170.97 ± 0.48 GeV (watch list); the earlier 170.81 stands within its error; lead 43 alive (T 2.12, 2.01, 1.68).
 - Branch Λ (plan `docs/plan-lambda.md`) and iteration 140 (steps Λ1 to Λ3, `experiments/2026-12-07-iter140/`), probe 180 (provisional id), lead 43: the Higgs quartic does not set the other couplings; weak criticality alive at 1.9 to 2.3 sigma; strong form excluded at 4.4 sigma.
 - Iteration 141 (branch Λ step Λ4, `experiments/2026-12-07-iter141/`), probe 181 (provisional id): of four Planck-scale conditions from the literature only λ = 0 is met at the measured point; sources of iterations 134 and 140 read at the source.
 - `docs/lambda-verdict.md` and `docs/figures/lambda-verdict.svg` (`scripts/make_lambda_verdict_figure.py`): verdict of branch Λ.
