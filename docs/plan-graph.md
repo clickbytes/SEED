@@ -1,4 +1,4 @@
-# Plan graph (2026-12-07, after iteration 161): the only live plan
+# Plan graph (2026-12-07, after iteration 162): the only live plan
 
 Grown from [review 156](review-156.md) at the owner's request ("from this a graph plan, a tree, should grow"). It follows the process of [`framework-core.md`](framework-core.md). It replaces `plan.md`, `plan-tree.md`, `roadmap.md` and `next-steps.md`, which are kept as history. After every merge, the node that changed gets its new status here (framework core, step 10).
 
@@ -52,7 +52,7 @@ flowchart LR
   S10 --> S5
 
   E --> E1["core five, three shapes<br/>it. 148, 152"]:::done
-  E --> S7["S7 relaxation for v/M_Pl<br/>literature only"]:::todo
+  E --> S7["S7 relaxation for v/M_Pl<br/>v is an input, it. 162"]:::closed
 
   F --> F1["F005 to F008 known physics<br/>F001 withdrawn, F003, F004 negative"]:::done
   F --> S6["S6 iteration 139<br/>F005 nulls at 5,000 draws"]:::owner
@@ -88,7 +88,7 @@ flowchart LR
 | S4 | the spectral seed (iteration 131 plan) against one modulus τ, by the bit rule of iteration 155 | net bits for both | plan, report | owner says "run" |
 | S5 | the form of SEED-10; since iteration 160 it must name Higgs inflation (not R²) and carry E8's correction to E1 | owner accepts, changes or rejects it | `lambda-verdict.md` §3 | owner |
 | S6 | rerun the F005 nulls with 5,000 draws | the F005 row of `report.md` has a p-value | report | owner says "run" |
-| S7 | relaxation (M7): what it predicts for v/M_Pl, read first | closed by citation or a plan | review note | session |
+| S7 | **closed by citation (iteration 162)**: relaxation takes v as an input (free parameters, one chosen to give 246 GeV) and stops below about 10⁹ GeV, so it does not address v/M_Pl | done | iteration 162, probe 201, negative | session |
 | S8 | **closed by citation (iteration 158)**: asymptotic safety fixes one relation (λ ≈ β_λ ≈ 0: rows E5, E1); the hypercharge coupling and the bottom mass are fitted, the top mass is not converged | done | iteration 158, probe 197, negative | session |
 | S9 | **closed (iteration 159)**: SMASH sealed as row E12 (axion 50 to 200 μeV, n_s 0.962 to 0.966, r ≳ 0.004, ΔN_eff ≈ 0.03); the instability scale at today's inputs is 4.5 × 10¹⁰ GeV, inside SMASH's window by the model's construction (v_σ fitted to dark matter, stability threshold free); W1 decides E1, not SMASH | done | iteration 159, probe 198, E12, negative | session |
 | S10 | **closed by citation (iteration 160)**: E8 × E9 excluded as written (reheating), E8 × E10 marginal, E8 × E12 exclusive; E8 lowers E1's top mass by at least 0.02 to 0.40 GeV; the swampland link excludes every Majorana row; E1 × E12 compatible. SEED-10 holds together only with Higgs inflation at high reheating and E1 corrected for E8 | done | iteration 160, probe 199, consistency note in `predictions.md`, negative | session |
@@ -96,4 +96,4 @@ flowchart LR
 
 ## Order
 
-S1 is closed (iteration 156): no joint relation exists in print, so the envelope stays at most +9.6 bits. S8 is closed (iteration 158): asymptotic safety gives one relation, already rows E5 and E1. S9 is closed (iteration 159): SMASH sealed as E12; the coincidence of scales is an input. S10 is closed (iteration 160): the rows do not form one picture; with 12 rows the best case is +9.4 bits. S3 is done (iteration 161): outcome lines under E6 to E8, no row killed. Next S2 (with the GPU engine of [`compute.md`](compute.md)). S4 to S6 wait for the owner. S7 is cheap and can run any time. The W nodes need no work until a result appears; when one does, it opens one iteration, plan first.
+S1 is closed (iteration 156): no joint relation exists in print, so the envelope stays at most +9.6 bits. S8 is closed (iteration 158): asymptotic safety gives one relation, already rows E5 and E1. S9 is closed (iteration 159): SMASH sealed as E12; the coincidence of scales is an input. S10 is closed (iteration 160): the rows do not form one picture; with 12 rows the best case is +9.4 bits. S3 is done (iteration 161): outcome lines under E6 to E8, no row killed. S7 is closed (iteration 162): relaxation takes v as an input. Next S2 (with the GPU engine of [`compute.md`](compute.md)), the last node the session can run alone. S4 to S6 wait for the owner. S7 is cheap and can run any time. The W nodes need no work until a result appears; when one does, it opens one iteration, plan first.

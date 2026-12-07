@@ -172,3 +172,7 @@ No second independent source with units or Lagrangians: Wikidata has 13 statemen
 ## Iteration 160: the sealed rows do not form one picture
 
 - **The rows that connect the dots cannot all hold together** (closed by citation). E8 (one modulus τ with leptogenesis) needs reheating above about 10¹³ GeV: excluded as written with R² inflation (3.1 × 10⁹ GeV), marginal with Higgs inflation, exclusive with SMASH. Its heavy neutrinos lower E1's top mass by at least 0.02 to 0.40 GeV. Under the swampland conjecture with the Standard Model's light particles, every row with Majorana neutrinos is excluded.
+
+## Iteration 162: relaxation does not predict the electroweak scale
+
+- **Relaxation (class M7) takes v as an input** (closed by citation). The field stops where gM²f ~ Λ⁴, so v follows from free parameters, one of which is chosen to give 246 GeV; the cutoff is at most about 10⁸ to 2 × 10⁹ GeV, so v/M_Pl is not addressed. It makes a small v technically natural at the cost of extremely long inflation.
