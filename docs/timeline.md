@@ -24,6 +24,7 @@ Written in iteration 108 (2026-12-07) from the iteration plans, reports, changel
 - **Iteration 53:** the 20 bonus formulas showed that the shared pieces do not transfer by name.
 - **Iteration 91:** a parser bug (`E` and `I` read as constants) produced a favourable external result that was retracted after the fix.
 - **Iteration 98:** the owner said he did not know where the units file was; the search found it, and the dimension objection to F007 and F008 was answered.
+- **Iteration 123 and an erratum:** the scale sensitivity table (decoupling holds in part: 14 of 32 inputs silent, gates not met); an external review corrected iterations 114 and 115 (the Higgs couplings were part of the argument that fixes the charges, and neutron charge is not fixed once a right-handed neutrino is allowed).
 - **Iteration 122:** the replication on QUDT definitions, with power fixed before the run: shared pieces transfer (mostly the ratio shape), exact limit links do not (0 against 5.1 expected), the symmetry tests stayed under their power threshold.
 - **Analysis note and iteration 121:** every direction graded ([`analysis-120.md`](analysis-120.md)): symmetry fixes which terms exist (3 of 45) and none of their sizes; the inputs hold 263 bits, too few for any longer formula; the old replication had power 0.20; a second independent source (QUDT, 371 equations) is feasible.
 - **Iteration 118:** the two numbers with the largest smallness are the two of positive mass dimension, and the third largest (gravity's weakness) is produced by a coupling of order 1/50; **iteration 119:** the lepton Koide relation survives a look-elsewhere over all nine masses, and nothing else does; **iteration 120:** four routes searched, no second independent source.
@@ -31,6 +32,6 @@ Written in iteration 108 (2026-12-07) from the iteration plans, reports, changel
 - **Iteration 112:** the owner's graph idea became a measured object: the number of possible graphs, the non-uniqueness of the seed, and the finding that hubs disappear when definitions are removed.
 - **Iteration 107:** compute (a GPU) changed what a negative result covers, without changing the physics.
 
-## Counts (as of iteration 122)
+## Counts (as of iteration 123)
 
-155 probe rows; 8 findings (F001 withdrawn, F002 uninformative, F003 to F008; F006 not replicated); 108 tests; 42 items in [`summary.md`](summary.md); tags v0.1 to v0.24.
+156 probe rows; 8 findings (F001 withdrawn, F002 uninformative, F003 to F008; F006 not replicated); 108 tests; 43 items in [`summary.md`](summary.md); tags v0.1 to v0.24.
