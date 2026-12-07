@@ -12,7 +12,7 @@ from pathlib import Path
 
 ROOT = "Is there a short rule behind the free numbers of physics?\nNot found yet: no candidate passes (it. 165)"
 TITLE = "SEED: the whole plan (after iteration 165)"
-SUMMARY = ("One question, eight branches. Most branches are answered: formulas share only known physics, "
+SUMMARY = ("One question, nine branches. Most branches are answered: formulas share only known physics, "
            "numerology is closed, and symmetry fixes the structure, not the values. What lives: λ = 0 at the "
            "Planck scale (top mass 170.97 ± 0.48 GeV), inflation, and the modulus τ for the neutrinos. Each now "
            "waits for a measurement; no joint rule exists in print (it. 156, 158). Next for the session: project DESERT, P2. Yours: S4, S5, S6, the name and visibility.")
