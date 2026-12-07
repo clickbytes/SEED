@@ -10,12 +10,12 @@ import json
 import sys
 from pathlib import Path
 
-ROOT = "Is there a short rule behind the free numbers of physics?\nNot found yet: no candidate passes (it. 158)"
-TITLE = "SEED: the whole plan (after iteration 158)"
+ROOT = "Is there a short rule behind the free numbers of physics?\nNot found yet: no candidate passes (it. 159)"
+TITLE = "SEED: the whole plan (after iteration 159)"
 SUMMARY = ("One question, eight branches. Most branches are answered: formulas share only known physics, "
            "numerology is closed, and symmetry fixes the structure, not the values. What lives: λ = 0 at the "
            "Planck scale (top mass 170.97 ± 0.48 GeV), inflation, and the modulus τ for the neutrinos. Each now "
-           "waits for a measurement; no joint rule exists in print (it. 156, 158). Next for the session: S9, S10, S3, S2, S7. Yours: S4, S5, S6, the name and visibility.")
+           "waits for a measurement; no joint rule exists in print (it. 156, 158). Next for the session: S10, S3, S2, S7. Yours: S4, S5, S6, the name and visibility.")
 
 BRANCHES = [
     ("Formulas", "one generator?", [
@@ -74,12 +74,13 @@ BRANCHES = [
         ("S3 NuFIT 6.0: δ and octant", "next"),
         ("✗ top Yukawa fixed point 1981: missed", "closed"),
         ("✗ S8 asymptotic safety: one relation only (it. 158)", "closed"),
-        ("S9 intermediate scale 1e11 GeV: SMASH", "next")]),
+        ("SMASH: one scale 1e11 GeV, five problems (E12)", "live")]),
     ("Envelope", "what decides it", [
         ("W1 top threshold scan: E1, E2, E5", "live"),
         ("W2 r, LiteBIRD, CMB-S4: E9, E10", "live"),
         ("W3 DESI, Euclid dark energy: E6 to E8", "live"),
         ("W4 JUNO, DUNE, Hyper-K: E6 to E8", "live"),
+        ("W5 axion searches 50–200 μeV: E12", "live"),
         ("+9.6 bits if top, r, δ land on centre", "live"),
         ("S10 consistency of the sealed rows", "next")]),
     ("Process", "your decisions", [
