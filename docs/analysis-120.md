@@ -249,6 +249,8 @@ graph TD
 
 Stop rule: after step 4 no further numerical search on the inputs is opened unless a measurement on the watch list changes.
 
+The same programme written out as a tree, with every leaf and every decision point: [`plan-tree.md`](plan-tree.md).
+
 ## 8. Watch list: statements written now, decided by others
 
 | quantity | statement registered here | decided by |
