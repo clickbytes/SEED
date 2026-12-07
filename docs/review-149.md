@@ -89,7 +89,7 @@ graph TD
 1. **Done in iteration 150** ([report](iterations/iter-150-report.md)): came true as written (0.59 σ); today T 1.7 to 2.1. **Read Shaposhnikov and Wetterich at the source** and run their condition with the instrument of iteration 146 at today's inputs: what Higgs mass does it give at the measured top mass, and with what error? This is lead 43 read in the Higgs-mass coordinate, scored as a sealed prediction made in 2009.
 2. **Typicality of the cosmological constant** under Weinberg's distribution: where in the window does the observed value sit? Literature first (the published typicality analyses).
 3. **Lead 42 against modular τ**: before planning the owner's operator family, compare its bit cost with a published one-parameter family that already works for the leptons.
-4. **Copy one modular-flavour prediction into the envelope** as an outside row (ordering, δ, Σm), read at the source, so that JUNO and DUNE test at least one seed-type rule through this repository.
+4. **Done in iteration 151** ([report](iterations/iter-151-report.md)): rows E6, E7. **Copy one modular-flavour prediction into the envelope** as an outside row (ordering, δ, Σm), read at the source, so that JUNO and DUNE test at least one seed-type rule through this repository.
 
 ## Limits
 

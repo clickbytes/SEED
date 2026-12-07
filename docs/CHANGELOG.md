@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Iteration 151, probe 190: rows E6 and E7 in `predictions.md`, the two modular-flavour models of Criado and Feruglio (2018), one modulus τ for the lepton sector: θ12 consistent with JUNO; the sums of neutrino masses (0.0995, 0.0759 eV) are excluded by DESI 2025 if dark energy is a constant and allowed if it evolves.
 - Iteration 150 (`experiments/2026-12-07-iter150/`), probe 189: the 2009 Higgs-mass prediction of asymptotic safety came true at its stated precision (126.5 ± 2.2 against 125.20, 0.59 σ); at today's top mass the same condition gives 128.5 ± 1.6 GeV (T 1.7 to 2.1), the strain of lead 43; row E5 added to `predictions.md` with its outcome.
 - `docs/review-149.md`: what the seed search left out and classified wrongly (gravity in the running and the 2009 Higgs-mass prediction of asymptotic safety; relaxation in cosmological time; selection tested by typicality; Sumino's mechanism for Koide; modular flavour symmetry as the relative of lead 42; swampland links of neutrino masses and dark energy; DESI 2025; toponium; JUNO). `seed-framework.md` reclassified (M2g, M7, M5, Koide out of M6; outside rows in the scoreboard); leads 31, 42, 43 annotated; new lead 45; a dated note in `predictions.md`.
 - `docs/seed-framework.md`: the framework for the seed search (what counts as found: net bits after the look-elsewhere charge, a sealed prediction that came true, robustness to the uncertainty checklist; targets by reach; classes of rule by mechanism; three kinds of test; the scoreboard of the leads).
