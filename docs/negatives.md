@@ -111,3 +111,7 @@ No second independent source with units or Lagrangians: Wikidata has 13 statemen
 - **Reading gate not met as written**: the plan asked for agreement within 0.02 with numbers that the papers print to two digits (1.18 against 1.2, 1.37 against 1.4). All values agree at the printed precision. A tolerance must not be tighter than the precision of the number it checks.
 - **A condition missed in iterations 125 and 127**: the weak decay of the deuteron, in the literature since 1997. The upper edge of iteration 127 was the second deuteron condition to fail, not the first.
 - **Sources disagree on the upper edge by a factor of two**, and iteration 127 quoted one side.
+
+## Iteration 132: the exact count of operators
+
+- **A reading in the plan was refuted by the next case**: the difference 13 - 10 = 3 at dimension 4 for one generation looked like the three theta terms; with three generations it is 61 - 18 = 43. The plan had been written after one exploratory run; the second case was in the plan's own list. A reading fixed in advance from one case needs the second case before it is used.

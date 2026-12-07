@@ -7,6 +7,7 @@ Grading variable t = half the mass dimension. Fields: H, Q, u^c, d^c, L, e^c (no
 Run: python hilbert132.py DMAX [NGEN [D0]]   (D0 switches derivatives off: the count without equations of motion
 and without removal of total derivatives, so that field-strength terms are all counted).
 """
+from __future__ import annotations
 
 import sys
 import time
