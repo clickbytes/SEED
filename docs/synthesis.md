@@ -1,4 +1,4 @@
-# Analytical synthesis before the next plan (2026-12-07)
+# Analytical synthesis before the next plan (2026-12-07; status updated after iteration 114)
 
 Written on the owner's request ("collect everything, most advanced analysis, fully analytic, before the next plan"), after iteration 112. Every statement carries one tag: **[measured]** (a number in this repository, with its iteration), **[derived]** (mathematics; the arithmetic is checked in `experiments/2026-12-07-synthesis/synth_numbers.py`), **[memory]** (textbook physics typed from memory, not checked against a source here), **[hypothesis]** (not tested). Nothing here is a new finding; it is the map from which the next plan is chosen.
 
@@ -83,3 +83,14 @@ What the table says in one line: the arithmetic of constants is not a source of 
 6. **Common-cause check**: whether any single added node closes more than one of the non-closures, using only formulas that can be checked.
 
 Limits: one project, one analyst; the ledger is hand-built; parts of section 5 and 6 and the group-theory statements are from memory and flagged.
+
+## 9. Status update after iterations 113 and 114
+
+What changed since the sections above were written (each item points to its report):
+
+- **The skeleton lead (iteration 113).** 43% of 120 textbook formulas contain no named universal constant; six constants are named (c, h, k_B exact by the SI; epsilon from alpha; G the only independent input named directly). pi is universal mathematics and its power n/2 measures the dimension of space, but in these laws it travels with h (94%) and epsilon (68%), where units place it; only 6 of 39 pi-formulas are free of constants (Gaussian, sphere flux, cycle). The registered expectation (at least 50% constant-free) was not met.
+- **Numbers forced by consistency (iteration 114).** Anomaly cancellation fixes the hypercharges of one generation up to relabelling, hence the charges 2/3, -1/3, -1 and the exact neutrality of hydrogen. Not forced: the content itself (3 colours, 3 generations, the gauge group), a class of **discrete inputs** that the count of 28 continuous inputs does not include.
+- **Thresholds set by constants (iteration 114).** Largest atom Z < 1/alpha = 137; hydrogen exists by 0.782 MeV (lost at alpha x 1.6 to 2.0); deuteron binding 2.2246 MeV; the liquid-drop fission limit failed its sanity gate and is not reported.
+- **Dark matter (iteration 114).** Dark to ordinary matter 5.36 and the acceleration scale g-dagger about c H0 / (2 pi) show no coincidence beyond chance; a formal pass for Omega_Lambda / Omega_m was an artefact of three-decimal rounding (new rule in `negatives.md`: nulls must be rounded like the target).
+- **Hypotheses table.** P2 is unchanged (one source). P3 and P6 gain no support. A new row, **P8: the discrete content (colours, generations, dimensions) is itself forced**, is tested by iteration 115. Section 8, candidate 6 (common cause) is refined by iteration 116 (axion).
+- **Count correction pending.** The 28 inputs do not include the cosmological parameters other than the cosmological term (the abundances of ordinary and dark matter, the optical depth, the amplitude and tilt of the primordial spectrum); iteration 116 recounts with them.
