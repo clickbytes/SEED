@@ -1,4 +1,4 @@
-# SEED: report on the whole project (after iteration 126, 2026-12-07; brought up to iteration 135)
+# SEED: report on the whole project (after iteration 126, 2026-12-07; brought up to iteration 138, tag v0.26)
 
 One document for a reader who has not followed the 126 iterations. Everything below points to a record in this repository; nothing here is a new result. Scope and caveats are repeated where they matter. Where a statement was corrected, the correction is named.
 
@@ -41,6 +41,8 @@ Reading: structure exists, it can be measured with controls, and every piece fou
 - **When hydrogen and deuterium exist (iteration 125, bookkeeping of two published conditions).** Hydrogen is lost at alpha x 2.0 (range 1.6 to 2.5) or when the quark-mass difference falls to 0.6 of its value (Borsányi et al. 2015); the deuteron is bound below about 2.4 to 2.7 times the real light-quark mass (Baeza-Ballesteros et al. 2026; one lattice spacing; no electromagnetism); the two conditions are combined only by assuming independence: `experiments/2026-12-07-iter125/`.
 - **How many terms symmetry allows (iteration 132).** The Hilbert series of the Standard Model fields, reproduced exactly against the published counts (2, 84, 30, 993 at dimensions 5 to 8 for one generation; 12 and 3,045 for three), gives 13 renormalisable operators for one generation and 61 for three; the theta term of QCD is one of them and is absent, which makes lead 33's failure criterion exact.
 - **Which equations of motion symmetry allows (iteration 135).** For a real scalar to order 2, rotations with Lorentz boosts leave the Klein-Gordon operator (the mass is the one free ratio); Galilean boosts of a real field leave no time derivative, and with the phase rule of mass m exactly the Schrodinger operator. Known physics, recomputed with two independent methods.
+- **The global form of the group does not select the content (iteration 136, registered, gate not met).** The Z6 quotient picks the observed fermion skeleton only among sets of up to 6 multiplets without SU(2) triplets; with a seventh multiplet there are other skeletons, and with triplets one exists already at size 5, with exotic charges and a Higgs mass for every fermion. Lead 40 narrowed.
+- **Textbook dynamical systems are not more symmetric than random ones (iteration 138).** In 36 ODEBench systems the counts with scaling, translation, sign-flip or time-reversal symmetry are within a null of 1,000 relabellings (no upper p below 0.18).
 - Three colours are not forced by anomalies (every odd number up to 9 survives for one generation); the number of generations is not fixed by them; the 3-in-45 and 3-colour counts of [`analysis-120.md`](analysis-120.md) hold within the families checked.
 
 ## 3. The ladder of necessity

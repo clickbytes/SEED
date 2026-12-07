@@ -45,6 +45,6 @@ Written in iteration 108 (2026-12-07) from the iteration plans, reports, changel
 - **Iteration 112:** the owner's graph idea became a measured object: the number of possible graphs, the non-uniqueness of the seed, and the finding that hubs disappear when definitions are removed.
 - **Iteration 107:** compute (a GPU) changed what a negative result covers, without changing the physics.
 
-## Counts (as of iteration 123)
+## Counts (as of iteration 138)
 
-174 probe rows; 8 findings (F001 withdrawn, F002 uninformative, F003 to F008; F006 not replicated); 109 tests; 53 items in [`summary.md`](summary.md); tags v0.1 to v0.25.
+178 probe rows; 8 findings (F001 withdrawn, F002 uninformative, F003 to F008; F006 not replicated); 109 tests; 56 items in [`summary.md`](summary.md); tags v0.1 to v0.26.
