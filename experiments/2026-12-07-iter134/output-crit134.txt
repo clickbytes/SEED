@@ -1,0 +1,6 @@
+RC-G0 instrument at M_Pl (g1, g2, g3, y_t, lambda): [0.6154, 0.5055, 0.4873, 0.3825, np.float64(-0.0144)] paper [0.6154, 0.5055, 0.4873, 0.3825, -0.0143] -> met
+observed (M_t 172.57, M_h 125.2, alpha_s 0.118): lambda(M_Pl) = -0.01060, beta_lambda(M_Pl) = +0.000166 (d/d ln mu)
+described: lambda(M_Pl) = 0 needs M_t = 170.81 GeV at M_h = 125.2 (PDG M_t 172.57 +- 0.29: 6.1 sigma experimental); Buttazzo's linear formula: 171.0
+described: on the line lambda(M_Pl) = 0 the smallest |beta(M_Pl)| is at M_t = 174.26, M_h = 132.00 GeV (beta -0.000001; grid 110-150 GeV in steps of 0.25; at the grid edge: False); observed M_t 172.57, M_h 125.2
+P1 uniform [50, 300] GeV: 20000 draws (12228 blow up before M_Pl); |lambda| <= observed: 241; |beta| <= observed: 136; both: 23; p = 0.00120; -log2 p = 9.7 bits; RC-G1 (p < 0.01): met; time 24 s
+P2 log-uniform [10, 1000] GeV: 20000 draws (11424 blow up before M_Pl); |lambda| <= observed: 254; |beta| <= observed: 21; both: 4; p = 0.00025; -log2 p = 12.0 bits; RC-G2 (p < 0.01): met; time 23 s

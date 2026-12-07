@@ -261,6 +261,7 @@ The same programme written out as a tree, with every leaf and every decision poi
 | axion | if one particle is to close both theta_QCD and dark matter, its decay constant is 3e11 to 9e11 GeV (it. 116; formula from memory) | axion haloscopes |
 | cosmological term | a constant (the term of dimension 0); if it varies in time the count of inputs changes | galaxy surveys |
 | alpha | recoil measurements with Rb and Cs disagree by 5.5 sigma (it. 103) | a third method |
+| top pole mass | 170.8 GeV if lambda(M_Pl) = 0 exactly at the observed M_h and alpha_s (iteration 134; PDG average of hadron-collider measurements 172.57 +- 0.29 GeV, not a pole mass to better than about 0.5 GeV) | a threshold scan of top pairs at an electron-positron collider |
 
 ## 9. Limits
 
