@@ -1,6 +1,7 @@
 # Changelog
 
-## Unreleased (iterations 127 to 136)
+## Unreleased (iterations 127 to 138)
+- Iteration 138: symmetries of the ODEBench systems against shape-matched nulls (`data/odebench/`, `experiments/2026-12-07-iter138/`), summary item 56, probe 178; review-128 item 7 route 2.
 - Iteration 136: the Z6 quotient against the fermion skeleton in three larger spaces (`experiments/2026-12-07-iter136/`), summary item 55, probe 177; lead 40 narrowed, review-128 item 2 done.
 - Documentation: infographic of iteration 134 in the README (`docs/figures/lambda-criticality.png`, `experiments/2026-12-07-iter134/figdata134.py`, `figure134.py`); `docs/report.md` brought up to iteration 135; `docs/classification.md` (classification of inputs and symbols, owner's question); lead 42 (the owner's spectral seed, held); owner checkpoint.
 - Iteration 135: equations of motion allowed by rotations, Lorentz and Galilean boosts (`experiments/2026-12-07-iter135/`), summary item 54, probe 176; review-128 item 7 route 1.
