@@ -1,0 +1,27 @@
+120 formulas, base rate of pi: 32%
+BOOST: 13 formulas: ['I.10.7', 'I.15.3x', 'I.15.3t', 'I.15.1', 'I.16.6', 'I.34.1', 'I.34.14', 'I.48.2', 'II.13.23', 'II.13.34', 'II.21.32', 'test_10', 'test_15']
+   I.10.7    m_0/sqrt(1-v**2/c**2)
+   I.15.3x   (x-u*t)/sqrt(1-u**2/c**2)
+   I.15.3t   (t-u*x/c**2)/sqrt(1-u**2/c**2)
+   I.15.1    m_0*v/sqrt(1-v**2/c**2)
+   I.16.6    (u+v)/(1+u*v/c**2)
+   I.34.1    omega_0/(1-v/c)
+   I.34.14   (1+v/c)/sqrt(1-v**2/c**2)*omega_0
+   I.48.2    m*c**2/sqrt(1-v**2/c**2)
+   II.13.23  rho_c_0/sqrt(1-v**2/c**2)
+   II.13.34  rho_c_0*v/sqrt(1-v**2/c**2)
+   II.21.32  q/(4*pi*epsilon*r*(1-v/c))
+   test_10   arccos((cos(theta2)-v/c)/(1-v/c*cos(theta2)))
+   test_15   sqrt(1-v**2/c**2)*omega/(1+v/c*cos(theta))
+
+1. pi in BOOST 1/13 = 8%; in the rest 38/107 = 36%; one-sided Fisher (BOOST lower) p = 0.0358
+   probability that a group of 13 drawn at random has no pi: 0.004
+2. BOOST 1/13 = 8% against CONTROL-c (16 formulas) 9/16 = 56%; one-sided Fisher p = 0.0078
+   CONTROL-c formulas with pi: ['I.32.5', 'I.32.17', 'I.41.16', 'II.13.17', 'II.24.17', 'test_7', 'test_18', 'test_19', 'test_20']
+3. TRIG (27 formulas) pi 6/27 = 22%; others 33/93 = 35%; two-sided Fisher p = 0.2466
+   TRIG formulas: [('I.12.11', False), ('I.18.12', False), ('I.18.14', False), ('I.26.2', False), ('I.29.16', False), ('I.30.3', False), ('I.37.4', False), ('I.50.26', False), ('II.6.11', True), ('II.6.15b', True), ('II.11.17', False), ('II.15.4', False), ('II.15.5', False), ('III.8.54', True), ('III.9.52', True), ('III.15.12', False), ('III.17.37', False), ('test_1', False), ('test_2', False), ('test_3', False), ('test_8', False), ('test_10', False), ('test_11', False), ('test_13', True), ('test_14', False), ('test_15', False), ('test_20', True)]
+
+4. [post hoc] domain-matched control: mechanics-type formulas (Feynman volume I) without BOOST
+   volume I: BOOST 0/8; non-BOOST 10/43 = 23%; one-sided Fisher p = 0.1501
+   the only BOOST formula with pi, II.21.32 = q/(4*pi*epsilon*r*(1-v/c)) (Coulomb 1/(4 pi epsilon r) times a (1 - v/c) factor)
+   BOOST without II.21.32: 12 formulas, pi in 0
