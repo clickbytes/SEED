@@ -1,4 +1,4 @@
-# SEED: report on the whole project (after iteration 126, 2026-12-07)
+# SEED: report on the whole project (after iteration 126, 2026-12-07; brought up to iteration 135)
 
 One document for a reader who has not followed the 126 iterations. Everything below points to a record in this repository; nothing here is a new result. Scope and caveats are repeated where they matter. Where a statement was corrected, the correction is named.
 
@@ -17,7 +17,7 @@ The project asked one question, whether the laws of physics share a hidden mathe
 | result | strength and scope |
 |---|---|
 | F005 laws are built from shared pieces: 11 pieces save 9.3% (826 bits) of 100 Feynman formulas (null 4 bits) | holds in two sources, but on the QUDT definitions 292 of the 322 saved nodes are one ratio shape (iteration 122); known principles (Lorentz factor, Boltzmann factor, inverse square) |
-| F006 theories are linked by exact limits: 4 links, 3 relations in 120 formulas, finder recall 20 of 21 | **not replicated** on QUDT (0 links, 5.1 expected, power 0.96); a description of one corpus |
+| F006 theories are linked by exact limits: 4 links, 3 relations in 120 formulas, finder recall 20 of 21 | **not replicated** on QUDT (0 links, 5.1 expected, power 0.96); replicated weakly on the Wikipedia list of Constantin et al. (iteration 133: 2 links against a null maximum of 1, both a law and its generalisation); p = 0.0010 on the first source with 1,000 relabellings (iteration 130) |
 | F007 exchange symmetry (23 of 57, null 9.9) and scaling beyond units (39 of 117, null 30.5) | holds with the authors' units; weak; **undecided** on QUDT (three tests under 0.80 power) |
 | F008 pi in a formula is a sphere, a cycle or a Gaussian normalisation: 56% of nodes explained by rules written first | one source; no second source has pi nodes to test |
 | F003 no formula of up to 4 leaves (up to 6 on GPU) matches a CODATA ratio within 3 sigma | negative with measured power; the Koide relation for leptons is the one survivor, known since 1981 |
@@ -31,12 +31,16 @@ Reading: structure exists, it can be measured with controls, and every piece fou
 - Ledger of 33 free inputs; 28 independent in the particle-physics and gravity catalogue; the three gauge couplings do not meet without new particles (77 sigma); the cosmological term and the Higgs mass term are the two parameters with positive mass dimension and the smallest (123 and 34 decades): `experiments/2026-12-07-iter118/`.
 - **Scale sensitivity (iterations 123, revised after a second external review):** of 22 observables, atoms depend on three numbers (alpha, the electron Yukawa, v over the Planck mass), the proton mass on alpha_s with exponent 5.4 and on the quark masses by at most 0.07, the neutron-proton difference is a cancellation (exponents 1 to 4); 14 of 32 inputs are silent and the rank of the matrix is 14; both registered gates (at most 8 inputs per observable, at least 18 silent) failed: `experiments/2026-12-07-iter123/`.
 - Numerology on the numbers is closed: the inputs hold about 263 bits and each added leaf needs 43 times more precision.
+- **Higgs near-criticality (iteration 134), the one relation between two inputs with a mechanism.** With three-loop running (reproducing Buttazzo et al. to 0.0001) the measured point gives lambda(M_Pl) = -0.0106 and beta_lambda(M_Pl) = +0.00017; 23 and 4 of 20,000 random (M_t, M_h) are as close under two registered priors (p = 0.0012, 0.00025). The condition lambda = beta = 0 at M_Pl would remove one input and needs a top pole mass of 170.8 GeV (watch list). Not blind; a lead (41), not a finding. Figure: [`figures/lambda-criticality.png`](figures/lambda-criticality.png).
+- **Statistics of the whole project (iteration 130).** With nulls of 1,000 to 100,000 draws F006, F007 and F008 have p = 0.0010 to 0.0020; in a table of 21 gated tests 10 pass a Bonferroni correction over the table and 4 over all probes; the F005 rows are bounds set by 100-draw nulls (a rerun with at least 5,000 draws is open).
 
 ### Framework
 
 - **Charges (derived, corrected).** Anomaly cancellation **together with the Higgs couplings** fixes the charges 2/3, -1/3, -1 for one generation and makes a proton-plus-electron system neutral for every odd number of colours. It does not fix the neutron's charge once a right-handed neutrino is allowed (a free B - L direction): in the standard assignment hydrogen 0 and deuterium 0, with a B - L admixture epsilon: 0 and epsilon. An external review found that the first statement ("anomalies force exact neutrality of atoms") was too broad and that the B - L family had not been derived with the Higgs couplings: erratum in [`iterations/iter-115-report.md`](iterations/iter-115-report.md), `experiments/2026-12-07-erratum115/`.
 - **How special is the observed content (iteration 124, a recomputation of known work).** Counting anomaly-free chiral sets of SU(3) x SU(2) x U(1) multiplets with hypercharge in sixths up to 2 in size: 0 sets of 3 multiplets, 186 of 4, 4 of 5, 2282 of 6. The observed generation is the only set of 5 (up to exchanging 3 and 3bar) with a Higgs mass for every fermion, and nothing smaller has that: it is **minimal, not selected**; 151 sets of size 6 share the properties tested: `experiments/2026-12-07-iter124/`.
 - **When hydrogen and deuterium exist (iteration 125, bookkeeping of two published conditions).** Hydrogen is lost at alpha x 2.0 (range 1.6 to 2.5) or when the quark-mass difference falls to 0.6 of its value (Borsányi et al. 2015); the deuteron is bound below about 2.4 to 2.7 times the real light-quark mass (Baeza-Ballesteros et al. 2026; one lattice spacing; no electromagnetism); the two conditions are combined only by assuming independence: `experiments/2026-12-07-iter125/`.
+- **How many terms symmetry allows (iteration 132).** The Hilbert series of the Standard Model fields, reproduced exactly against the published counts (2, 84, 30, 993 at dimensions 5 to 8 for one generation; 12 and 3,045 for three), gives 13 renormalisable operators for one generation and 61 for three; the theta term of QCD is one of them and is absent, which makes lead 33's failure criterion exact.
+- **Which equations of motion symmetry allows (iteration 135).** For a real scalar to order 2, rotations with Lorentz boosts leave the Klein-Gordon operator (the mass is the one free ratio); Galilean boosts of a real field leave no time derivative, and with the phase rule of mass m exactly the Schrodinger operator. Known physics, recomputed with two independent methods.
 - Three colours are not forced by anomalies (every odd number up to 9 survives for one generation); the number of generations is not fixed by them; the 3-in-45 and 3-colour counts of [`analysis-120.md`](analysis-120.md) hold within the families checked.
 
 ## 3. The ladder of necessity
@@ -64,6 +68,8 @@ From mathematics to free inputs: (1) mathematics (pi is the same in every univer
 **Stopping rule (iteration 126).** No new numerical search on the inputs (no longer formula, no larger GPU, no flavour numerology, no cosmic coincidence) unless a trigger below fires; the work that remains is checking records, not producing results. Triggers, from the watch list in [`plan-tree.md`](plan-tree.md) and [`leads.md`](leads.md): a lattice or EFT calculation of the deuteron with electromagnetism and isospin breaking, or of the neutron-proton splitting at a different mean quark mass; a second, independent corpus of laws with per-symbol annotations; a measurement that moves a free input by more than five standard deviations.
 
 **Waiting for the owner (none blocks anything):** access to Wolfram FormulaData in the owner's name; the publisher of OpenStax forbids ingestion into AI systems, so it is not used; a second analyst for blind gates; whether to report four wrong QUDT definitions to its maintainers; the name and visibility of the repository.
+
+**Added after iteration 134:** a top pole mass of 170.8 GeV if lambda(M_Pl) = 0 exactly (iteration 134; decided by a threshold scan of top pairs at an electron-positron collider).
 
 ## 7. Limits of this report
 
