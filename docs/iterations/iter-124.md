@@ -28,7 +28,7 @@ Reading rule: **(a)** if the observed generation is the only set with C.2.2 at i
 
 - **K1** the observed generation (k = 1, -4, 2, -3, 6 for Q, u^c, d^c, L, e^c) appears at n = 5, passes C.2.2 with h = 3, and C.2.3 returns 2.
 - **K2** a vector-like pair planted into a copy of the observed set is rejected by the chirality filter; a set with an odd number of doublets is rejected by the global SU(2) filter; a set with a deliberately wrong cubic sum is rejected.
-- **K3** every member of the family found in the erratum of iteration 115 with the grid values a = +-1/2, +-1 (Standard Model plus a neutrino conjugate with y_n = a, shifted by a B - L) and |k| <= 12 appears at n = 6.
+- **K3** members of the family of the erratum of iteration 115 (Standard Model plus a neutrino conjugate with y_n = a, shifted by a B - L), brought to primitive integers k. a = 1/2 (k = 2, -5, 1, -6, 9, 3 for Q, u^c, d^c, L, e^c, nu^c) and a = 1 (primitive form 1, -2, 0, -3, 4, 2) must appear at n = 6. a = -1/2 must be **rejected by the chirality rule** (its e^c and nu^c form a vector-like pair, k = +1 and -1) and a = -1 **by the sterile-singlet rule** (e^c at k = 0); both rejections are part of the control (revision written before the run, from hand arithmetic on the family).
 - **K4** the enumeration gives the same count as an independent brute force over all ordered 5-tuples for the types of the observed skeleton (checked on that one skeleton).
 - **K5** the minimal chiral set size is not below 3 (a lone chiral multiplet cannot be anomaly-free) and n = 3 and 4 solutions, if any, are printed in full so they can be compared with the statement of the literature (the minimum there is 3 chiral multiplets in a restricted setting).
 
