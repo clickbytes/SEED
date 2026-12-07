@@ -1,4 +1,4 @@
-# Owner checkpoint (2026-12-07, updated after iteration 113)
+# Owner checkpoint (2026-12-07, updated after iteration 114)
 
 For the project owner, in plain terms. Detail: [summary.md](summary.md), [timeline.md](timeline.md), [negatives.md](negatives.md), [findings](../findings/README.md). The older version of this page is in the git history (last refreshed after iteration 63).
 
@@ -15,4 +15,4 @@ For the project owner, in plain terms. Detail: [summary.md](summary.md), [timeli
 4. **Visibility.** The repository is on GitHub; check its visibility setting before sharing.
 
 ## Housekeeping
-Tags v0.1 to v0.20; 146 probe rows; 101 tests; `python scripts/audit_docs.py` must be clean before every merge. The goal-hook feedback of earlier sessions about "external data" is resolved by decision 1: until a source exists the branch stays recorded as partly tested.
+Tags v0.1 to v0.21; 147 probe rows; 101 tests; `python scripts/audit_docs.py` must be clean before every merge. The goal-hook feedback of earlier sessions about "external data" is resolved by decision 1: until a source exists the branch stays recorded as partly tested.

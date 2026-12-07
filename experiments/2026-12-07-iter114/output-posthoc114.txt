@@ -1,0 +1,5 @@
+1. (1 - 0.315)/0.315 = 137/63 = 2.1746031746
+   rounding-matched null: Omega_m = 0.290..0.340 in steps of 0.001 (51 values): exact 4-leaf match in 7 of 51; share matched at least as well as 0.315: 0.14
+2. memory split (sums to 1.52)   : QCD 2.520, EM -1.000 MeV -> hydrogen unstable at alpha x 2.01
+2. QCD part kept, EM rescaled    : QCD 2.520, EM -1.227 MeV -> hydrogen unstable at alpha x 1.64
+2. EM part kept, QCD rescaled    : QCD 2.293, EM -1.000 MeV -> hydrogen unstable at alpha x 1.78

@@ -14,7 +14,7 @@ Written in iteration 108 (2026-12-07) from the iteration plans, reports, changel
 | 8. External data | 87-102 | Do F005 to F008 survive on sources I did not write? | A parser bug (erratum, iteration 91) reversed the first external result; on 66 Wikipedia equations F006 and F007 were **not confirmed**; the Lagrangian parser admitted 3 of 19 formulas. The authors' own units file was found in iteration 98 and F007 and F008 held with it (99); F001's withdrawal held (101). No second independent unit-annotated set exists in the places searched (97, 102). |
 | 9. Constants and compute | 103-107 | Do constants follow from one another, and does the shape of pi encode space? | Constants map with closure (103), running of alpha and the failed unification in the Standard Model (104), pi as a fingerprint of three dimensions (105), 28 independent inputs (106), a CUDA meter that extends the F003 negative to 5 and 6 leaves (107). |
 | 10. Retrospective | 108-111 | What in the history made results better? | Two rules, one open question: outside information ends long-lived errors, the failure share fell without a tested reason; see [`lessons.md`](lessons.md). |
-| 11. Dependency graph and synthesis | 112, the synthesis note, 113 | How many dependency structures are possible, is the direction of arrows physical, where might a root be missing? | About 10^139 DAGs on 28 nodes; seed choice not unique (45 of 55 atomic pairs); hubs are bookkeeping; analytic map in [`synthesis.md`](synthesis.md) with six candidate tests. |
+| 11. Dependency graph and synthesis | 112, the synthesis note, 113, 114 | How many dependency structures are possible, is the direction of arrows physical, where might a root be missing? | About 10^139 DAGs on 28 nodes; seed choice not unique (45 of 55 atomic pairs); hubs are bookkeeping; analytic map in [`synthesis.md`](synthesis.md) with six candidate tests. |
 
 ## Turning points
 
@@ -27,6 +27,6 @@ Written in iteration 108 (2026-12-07) from the iteration plans, reports, changel
 - **Iteration 112:** the owner's graph idea became a measured object: the number of possible graphs, the non-uniqueness of the seed, and the finding that hubs disappear when definitions are removed.
 - **Iteration 107:** compute (a GPU) changed what a negative result covers, without changing the physics.
 
-## Counts (as of iteration 113)
+## Counts (as of iteration 114)
 
-146 probe rows; 8 findings (F001 withdrawn, F002 uninformative, F003 to F008); 101 tests; 32 items in [`summary.md`](summary.md); tags v0.1 to v0.20.
+147 probe rows; 8 findings (F001 withdrawn, F002 uninformative, F003 to F008); 101 tests; 33 items in [`summary.md`](summary.md); tags v0.1 to v0.21.
