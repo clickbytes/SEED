@@ -1,4 +1,4 @@
-# Handoff: where we stopped (2026-12-07, after iteration 162)
+# Handoff: where we stopped (2026-12-07, after iteration 163)
 
 For whoever picks this up next, a person or a session. The owner speaks Polish in chat; everything in the repository is in English. Read this page first, then [`docs/framework-core.md`](docs/framework-core.md) (how the work runs) and [`docs/plan-graph.md`](docs/plan-graph.md) (what to do next).
 
@@ -10,7 +10,7 @@ For whoever picks this up next, a person or a session. The owner speaks Polish i
 4. **The best combined candidate does not pay for its choices** (λ = 0 at M_Pl, the Higgs as the inflaton, one modulus τ for the neutrinos). It scores −8.15 bits in the best case (iteration 155). Known numbers cannot change this. If the sealed rows hit (top mass, r, δ), they would earn +9.6 bits net, below the bar; no rule ties two of them together (iteration 156).
 5. **Everything is merged.** No open pull request. The GPU engine (PR #173) and iteration 156 (PR #174) came after the first version of this page.
 
-## 2. What the last session did (iterations 144 to 162, PRs #159 to #181)
+## 2. What the last session did (iterations 144 to 163, PRs #159 to #182)
 
 | iteration or page | result |
 |---|---|
@@ -35,6 +35,7 @@ For whoever picks this up next, a person or a session. The owner speaks Polish i
 | 160 | S10 closed by citation: the sealed rows do not form one picture (E8 excluded as written with R² inflation, marginal with Higgs inflation, exclusive with SMASH; E8 lowers E1's top mass by ≥ 0.02 to 0.40 GeV; the swampland link excludes every Majorana row); best case +9.4 bits with 12 rows |
 | 161 | S3: E6 to E8 against NuFIT 6.0, outcome lines; no row killed; E8's δ window [5°, 40°] outside 3σ with the Super-Kamiokande atmospheric data |
 | 162 | S7 closed by citation: relaxation takes v as an input and stops below about 10⁹ GeV; v/M_Pl not addressed |
+| 163 | S2 closed by citation: a census of special points cannot decide lead 48 (no measure; the prior sets the verdict); its testable form, self-organised localisation, sealed as E13 (r ≈ 10⁻⁸, exclusive with E9, E10, E12); no session node left |
 
 ## 3. Where everything lives
 
@@ -52,7 +53,7 @@ For whoever picks this up next, a person or a session. The owner speaks Polish i
 3. ~~S9, the intermediate scale~~: iteration 159, SMASH sealed as E12; the coincidence of scales is an input.
 4. ~~S10, consistency of the sealed rows~~: iteration 160, not one picture; SEED-10 holds only with Higgs inflation at high reheating and E1 corrected for E8 (a condition for S5).
 5. ~~S3, NuFIT 6.0 table 1~~: iteration 161, outcome lines under E6 to E8; no row killed.
-6. **S2, the census of symmetric points** (lead 48). Define "special" first (zero, a fixed point, a critical boundary, with a tolerance). The null is the same census on inputs drawn from their measured ranges. Plan committed before the run.
+6. ~~S2, the census of symmetric points~~: iteration 163, a census cannot decide the lead; E13 sealed. The owner may still ask for it under named priors.
 7. ~~S7, relaxation for v/M_Pl~~: iteration 162, v is an input.
 
 Every step follows [`docs/framework-core.md`](docs/framework-core.md) section 2: literature first, plan committed before the run, control, null, records, audit and tests, merge. Then update the node in the plan graph and the tree.
@@ -66,7 +67,7 @@ Every step follows [`docs/framework-core.md`](docs/framework-core.md) section 2:
 
 ## 6. Numbers to take next
 
-Iteration **163**, probe **202**, lead **49**, envelope row **E13**. A review is named after the last iteration it follows. Take numbers from `master` after `git fetch`; another session may have taken them.
+Iteration **164**, probe **203**, lead **49**, envelope row **E14**. A review is named after the last iteration it follows. Take numbers from `master` after `git fetch`; another session may have taken them.
 
 ## 7. Working on this machine
 
