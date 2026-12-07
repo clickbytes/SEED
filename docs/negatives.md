@@ -154,3 +154,9 @@ No second independent source with units or Lagrangians: Wikidata has 13 statemen
 ## Iteration 156: no joint prediction of the top mass and r
 
 - **Critical Higgs inflation does not tie r to the top mass** (closed by citation, five papers). r is set by ξ and the distance to the critical point; M_t only tunes that distance, with matching or threshold constants left open. Row E12 is not sealed, and the envelope stays at most +9.6 bits, below the bar of 10.
+
+## Iteration 157: the owner's "DNA of the Universe" concept
+
+- **A law of electromagnetism that changes with scale (H3) is excluded where tested** (closed by citation): Coulomb's exponent is 2 within 3 × 10⁻¹⁶ (Williams, Faller and Hill 1971) and the photon mass is below 10⁻¹⁸ eV out to Pluto's orbit (Particle Data Group 2026); the only scale dependence is the known running of α.
+- **The fractals that electromagnetism makes are not electromagnetic in origin:** viscous fingering, where no field acts, has the dimension of diffusion-limited aggregation (Måløy, Feder and Jøssang 1985).
+- **The prototype F(x, t, s) predicts nothing as written:** every term has a free function of the scale (F004 already negative for shared forms across domains).
