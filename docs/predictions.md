@@ -1,0 +1,20 @@
+# The sealed envelope: what the living leads predict
+
+Written 2026-12-07 (iteration 147, [plan](iterations/iter-147.md), [report](iterations/iter-147-report.md)). The commit that adds this file is the seal: a row may be added later, never changed. When a measurement arrives, its outcome goes in a new line under the row, with the source.
+
+Why this file exists: a relation fitted to numbers already known can always be found (that is what the nulls of this project measure). A relation that names a number before it is measured cannot be tuned to it. This is the only kind of evidence for a seed that an outside reader cannot discount as a search.
+
+| id | lead | prediction | now measured | what decides it | kills it |
+|---|---|---|---|---|---|
+| E1 | 43: λ(M_Pl) = 0 (iterations 140, 146) | **top pole mass 170.97 ± 0.48 GeV** (matching 0.11, α_s 0.36, M_h 0.05, non-perturbative 0.3) | 172.57 ± 0.29 (Monte Carlo mass), 172.4 ± 0.7 (pole from the cross-section); T = 2.12, 1.68 | a threshold scan of top pairs at an electron-positron collider (pole mass to about 0.1 GeV); a better α_s narrows the prediction | a pole mass beyond 5 σ of the combined budget |
+| E2 | 43, the same condition read for α_s | **α_s(M_Z) = 0.1220** at M_t 172.57; **0.1216** at M_t 172.4 | 0.1180 ± 0.0009 (4.5 and 4.0 σ on the α_s error alone; the full budget gives the T of E1) | lattice and collider determinations of α_s | not independent of E1: the two fall together |
+| E3 | 31: the lepton triple of Koide (Koide 1981; iteration 119, post hoc) | **m_τ = 1776.969 MeV** (error from m_e and m_μ below 0.0001 MeV) | 1776.93 ± 0.09 MeV (−0.43 σ) | τ-pair threshold scans (BESIII, a future τ-charm factory) at a few hundredths of an MeV | a measured m_τ more than 5 σ from 1776.969 with an error near 0.02 MeV. The relation holds for pole masses only; running masses miss it widely |
+| E4 | none | **no living lead says anything** about the neutrino mass ordering, the sum of neutrino masses or the leptonic CP phase | ordering open; sum bounded by cosmology; CP phase weakly constrained | JUNO, DUNE, Hyper-K, cosmological surveys | — |
+
+## What the envelope says about the programme
+
+Two of the three rows rest on one condition (E1 and E2 are one test). E3 is prior art from 1981, not a result of this project. Row E4 is empty: the next large measurements in particle physics (neutrinos) will not test any seed candidate of this repository, because none makes a claim about them. A seed that does should be written here before those results arrive.
+
+## Rows added later
+
+(none yet)

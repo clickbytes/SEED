@@ -1,0 +1,18 @@
+M-G0: lambda(M_Pl) at the reference point -0.01436 (paper -0.0143); critical M_t at the reference 171.11 GeV vs eq. 61 171.17 -> met
+critical M_t at M_h 125.2, alpha_s 0.118, M_W 80.3692: 170.97 GeV
+  matching: lambda(M_t) +-0.0003 -> 0.070 GeV; y_t(M_t) +-0.0005 -> 0.087 GeV; x_m = 0.112
+  inputs: alpha_s +-0.0009 -> 0.357; M_h +-0.11 -> 0.053; M_W +-0.0133 -> 0.001; x_in = 0.361
+PREDICTION for the watch list: M_t(pole) = 170.97 +- 0.48 GeV (incl. 0.3 non-perturbative)
+eq. 61 at the same inputs (M_W not in it): 171.04 GeV
+M-G1: shift from 170.81 is +0.16 GeV -> within 0.3: earlier numbers stand
+  A PDG direct (MC) average: 172.57 +- 0.29, scheme 0.5; sigma 0.75; T = 2.12
+  B ATLAS+CMS combination (MC): 172.52 +- 0.33, scheme 0.5; sigma 0.77; T = 2.01
+  C PDG cross-section (pole): 172.4 +- 0.7, scheme 0.0; sigma 0.85; T = 1.68
+reading (registered in iteration 140): min T = 1.68 -> lead 43 alive (T < 2 for at least one definition)
+
+--- iteration 147 ---
+E2 A PDG direct M_t 172.57: alpha_s for lambda(M_Pl) = 0 is 0.12202; world average 0.1180 +- 0.0009 -> +4.5 sigma (input error only)
+E2 C cross-section M_t 172.4: alpha_s for lambda(M_Pl) = 0 is 0.12160; world average 0.1180 +- 0.0009 -> +4.0 sigma (input error only)
+E-G0: alpha_s at M_t 170.97 is 0.11800 (should be 0.1180 within the bisection): met
+E3 Koide: m_tau = 1776.9690 +- 0.0000 MeV (Q check 0.6666666667); measured 1776.93 +- 0.09 -> -0.43 sigma
+K-G0: within 0.1 MeV of 1776.97 -> met
