@@ -67,4 +67,4 @@ From mathematics to free inputs: (1) mathematics (pi is the same in every univer
 
 ## 7. Limits of this report
 
-Everything rests on this repository's corpora and ledger. The formula results are about definitions and one textbook set with the authors' units; the numbers are about one catalogue of inputs; the framework results are counts inside a chosen space. Coefficients typed from memory are marked in the iteration reports. Prior art for the framework counts was read from search summaries only. No claim here is stronger than its row in [`../findings/README.md`](../findings/README.md) or its iteration report.
+Everything rests on this repository's corpora and ledger. The formula results are about definitions and one textbook set with the authors' units; the numbers are about one catalogue of inputs; the framework results are counts inside a chosen space. Coefficients typed from memory are marked in the iteration reports. Prior art for the framework counts: two papers read (Batra et al.; Cebola et al.), the others known from search summaries only. No claim here is stronger than its row in [`../findings/README.md`](../findings/README.md) or its iteration report.
