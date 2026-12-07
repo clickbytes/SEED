@@ -29,6 +29,10 @@ Along these lines the conditions reduce to **an interval in one number s**, and 
 
 The seed is not one number or one function in general. Which direction (a, b, c, d) is a choice, and iteration 123 found rank 14 for 22 observables, so a single number describes a slice. For a physically motivated direction, the vev of the Higgs field, the conditions for hydrogen and deuterium do reduce to one interval. Varying the QCD scale at fixed vev and alpha is the same line with s replaced by -s, not a separate one. Alpha tied to the QCD scale through unification is not included (it needs a coefficient and a unification model not read from a source).
 
+## Correction (iteration 129)
+
+The papers below were read in iteration 129 ([`iter-129-report.md`](iter-129-report.md)). Two things change the reading of the table above. (1) The upper edge "deuteron bound" (2.4 to 2.7) is not the first condition that fails for the deuteron: its weak decay d -> p p e nu opens between 1.3 and 1.9 times the vev in models M1 and M2 (post hoc; Agrawal et al. give 1.2 to 1.4). (2) Damour and Donoghue find that heavy nuclei unbind at 1.36 +- 0.14, so the published upper edges disagree by a factor of two. The lower edge stands: 0.39 in Damour and Donoghue is the same condition with an older value (0.5 MeV) of the electromagnetic part of the neutron-proton splitting.
+
 ## Prior art not cited when this was written (added by the review of iteration 128)
 
 The question of this iteration has been studied since 1997: Agrawal, Barr, Donoghue and Seckel (hep-ph/9707380); Jeltema and Sher (hep-ph/9905494); Damour and Donoghue (arXiv 0712.2968), who give 0.39 < v/v0 < 1.64 at fixed Yukawa couplings with the criterion that nuclei stay bound (m_u + m_d may rise by 64%); Jaffe, Jenkins and Kimchi (arXiv 0809.1647); Adams (arXiv 1902.03928). Known here from abstract pages and search summaries only. The upper edge above (2.4 to 2.7) uses the weaker criterion that the deuteron alone is bound, from one 2026 source; it is not a correction of the published edge. See [`../review-128.md`](../review-128.md).

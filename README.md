@@ -1,6 +1,6 @@
 # SEED: what physical formulas have in common, measured
 
-**A computational research notebook. Evidence through iteration 128 (2026-12-07). Whole-project report: [docs/report.md](docs/report.md).**
+**A computational research notebook. Evidence through iteration 129 (2026-12-07). Whole-project report: [docs/report.md](docs/report.md).**
 
 > **The question.** Do the laws of physics share a hidden mathematical structure, something beyond what is already in textbooks?
 >
@@ -94,6 +94,7 @@ A second line of work asks whether the constants themselves follow from one anot
 | [125](docs/iterations/iter-125-report.md) | For which parameters do hydrogen and deuterium exist? | hydrogen lost at alpha x 2.0 (range 1.6 to 2.5) or quark-mass difference x 0.6; deuteron bound below about 2.5 times the real light-quark mass (one lattice spacing); charges per theory (hydrogen 0 always, deuterium 0 only in the standard assignment); conditions combined only by assuming independence | bookkeeping of published results |
 | [127](docs/iterations/iter-127-report.md) | Is the seed one number? | along the Higgs-vev line hydrogen is stable and the deuteron bound for a vev x 0.5 to 2.4 (2.7); the observed value is in the middle; direction is a choice and the seed as a whole is not one number; no test of primes, factorials or Fibonacci numbers is possible on integers 1 to 8 | bookkeeping of published results |
 | [128](docs/review-128.md) | What did the project overlook, and where to look? | prior art for the Higgs-vev window (published 0.39 to 1.64 against our 0.50 to 2.4, different criteria); no project-wide statistics; lead 33 and the count of inputs narrowed; post hoc: the Z6 quotient leaves only the observed skeleton among the sets of iteration 124 | review |
+| [129](docs/iterations/iter-129-report.md) | Do the published Higgs-vev windows agree with iteration 127? | lower edge: yes, one input differs (0.39 against 0.50 to 0.53); upper edge: no, a stable deuteron is lost at 1.3 to 1.9 times the vev (a condition iteration 127 did not ask), and published edges disagree by a factor of two | post hoc; iteration 127 corrected |
 
 ## What was already known
 
