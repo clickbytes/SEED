@@ -7,7 +7,7 @@ For whoever picks this up next, a person or a session. The owner speaks Polish i
 1. **No seed found.** No candidate meets the three conditions of [`docs/seed-framework.md`](docs/seed-framework.md): net gain above 10 bits, a sealed prediction that came true, and robustness.
 2. **λ does not generate the other numbers.** One condition on it lives at about 2σ: λ = 0 at the Planck scale, which predicts the top pole mass as **170.97 ± 0.48 GeV** (row E1).
 3. **Rules with a mechanism did predict numbers before they were measured:** the Higgs mass from asymptotic safety in 2009 (E5), the tilt n_s from inflation in 1981 (E9, E10), and Λ from selection in 1997 (E11). Two of the three are strained at about 2σ by today's data.
-4. **The best combined candidate does not pay for its choices** (λ = 0 at M_Pl, the Higgs as the inflaton, one modulus τ for the neutrinos). It scores −8.15 bits in the best case (iteration 155). Known numbers cannot change this. If the sealed rows hit (top mass, r, δ), they would earn +9.6 bits net.
+4. **The best combined candidate does not pay for its choices** (λ = 0 at M_Pl, the Higgs as the inflaton, one modulus τ for the neutrinos). It scores −8.15 bits in the best case (iteration 155). Known numbers cannot change this. If the sealed rows hit (top mass, r, δ), they would earn +9.6 bits net, below the bar; no rule ties two of them together (iteration 156).
 5. **Everything is merged.** No open pull request. Last merge on `master`: PR #171.
 
 ## 2. What the last session did (iterations 144 to 155, PRs #159 to #171)
@@ -38,7 +38,7 @@ For whoever picks this up next, a person or a session. The owner speaks Polish i
 
 ## 4. Next, in this order (nodes of the plan graph)
 
-1. **S1, the joint prediction of the top mass and r.** Read critical Higgs inflation first (Hamada, Kawai, Oda and Park 2014, arXiv 1408.4864; the 2015 review, arXiv 1504.04246; the 2021 follow-up, arXiv 2102.04617). The question: does the condition tie r (or n_s) to the top pole mass? If yes, seal one row E12 naming both numbers, with the bits it would earn (rule of iteration 155). If no, record the negative. This is the only step that can lift the envelope above 10 bits.
+1. ~~S1, the joint prediction of the top mass and r~~: closed by citation in iteration 156. No paper ties r to the top mass alone, because r is set by ξ, which is free near criticality.
 2. **S3, NuFIT 6.0 table 1** (arXiv 2410.05380). Compare δ and the octant with E6, E7 and E8, as outcome lines under the rows.
 3. **S2, the census of symmetric points** (lead 48). Define "special" first (zero, a fixed point, a critical boundary, with a tolerance). The null is the same census on inputs drawn from their measured ranges. Plan committed before the run.
 4. **S7, relaxation for v/M_Pl.** Literature only; close by citation, or write a plan.
@@ -54,7 +54,7 @@ Every step follows [`docs/framework-core.md`](docs/framework-core.md) section 2:
 
 ## 6. Numbers to take next
 
-Iteration **156**, probe **195**, lead **49**, envelope row **E12**. A review is named after the last iteration it follows. Take numbers from `master` after `git fetch`; another session may have taken them.
+Iteration **157**, probe **196**, lead **49**, envelope row **E12**. A review is named after the last iteration it follows. Take numbers from `master` after `git fetch`; another session may have taken them.
 
 ## 7. Working on this machine
 

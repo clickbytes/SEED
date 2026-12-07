@@ -150,3 +150,7 @@ No second independent source with units or Lagrangians: Wikidata has 13 statemen
 ## Iteration 145: SEED-03 re-read with the corrected control
 
 - **The Standard Model gauge couplings do not meet at one scale** (D_min 0.0767, 6.9 times the supersymmetric control; crossings 1e13 to 3e16 GeV). The gate (0.02) was written after seeing the iteration-143 numbers and is stated as post hoc.
+
+## Iteration 156: no joint prediction of the top mass and r
+
+- **Critical Higgs inflation does not tie r to the top mass** (closed by citation, five papers). r is set by ξ and the distance to the critical point; M_t only tunes that distance, with matching or threshold constants left open. Row E12 is not sealed, and the envelope stays at most +9.6 bits, below the bar of 10.
