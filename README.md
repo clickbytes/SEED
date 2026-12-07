@@ -1,6 +1,6 @@
 # SEED: what physical formulas have in common, measured
 
-**A computational research notebook. Evidence through iteration 114 (2026-12-07).**
+**A computational research notebook. Evidence through iteration 117 (2026-12-07).**
 
 > **The question.** Do the laws of physics share a hidden mathematical structure, something beyond what is already in textbooks?
 >
@@ -68,6 +68,7 @@ A second line of work asks whether the constants themselves follow from one anot
 - **Many do.** Eight atomic constants (Rydberg, Bohr radius, Hartree energy and others) are the fine-structure constant, the electron mass and SI conventions rewritten. The fine-structure constant at 91 GeV, 1/127.93, follows from its value at rest, 1/137.036, and the masses of the charged particles (computed 127.931 against 127.930 ± 0.008).
 - **The forces do not meet.** Run up in energy, the electromagnetic, weak and strong couplings of the Standard Model miss a common point by 77 standard deviations. They would meet if supersymmetric partners existed at 1-3 TeV, which have not been found.
 - **28 inputs remain** (27 pure numbers once one mass is the unit). Where relations between measurements fail to close, the cause is so far on the measurement side: alpha from rubidium against caesium (5.5σ), the CDF W mass (4.5σ). One relation, Koide's for the lepton masses, closes to 0.9σ with no theory behind it.
+- **Some numbers are forced, others are not.** Anomaly cancellation fixes the electric charges 2/3, -1/3, -1 and the exact neutrality of atoms, but it leaves every odd number of colours and says nothing about the number of generations ([iteration 115](docs/iterations/iter-115-report.md)). The free-input count is 33 once the cosmological numbers are included, and a candidate that explains two of them (the axion) adds two others ([iteration 116](docs/iterations/iter-116-report.md)). In the textbook formulas π is nearly absent from boost-type laws, with one exception that takes it from a sphere ([iteration 117](docs/iterations/iter-117-report.md)).
 - **π is three-dimensional.** The 4π of Coulomb's law, the √π of the Maxwell distribution and the π²/15 of black-body radiation are what three dimensions give; in other dimensions all three change ([iteration 105](docs/iterations/iter-105-report.md)).
 - **The dependencies form a graph, and its direction is not given.** There are about 10^139 possible dependency graphs on 28 inputs; which numbers count as the "seed" is a convention for invertible relations (45 of 55 pairs of atomic constants work), and the apparent hubs vanish once definitions are removed ([iteration 112](docs/iterations/iter-112-report.md)). The analytic map of what is measured, derived and open is [docs/synthesis.md](docs/synthesis.md).
 

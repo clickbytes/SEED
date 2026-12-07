@@ -1,4 +1,4 @@
-# Owner checkpoint (2026-12-07, updated after iteration 114)
+# Owner checkpoint (2026-12-07, updated after iteration 117)
 
 For the project owner, in plain terms. Detail: [summary.md](summary.md), [timeline.md](timeline.md), [negatives.md](negatives.md), [findings](../findings/README.md). The older version of this page is in the git history (last refreshed after iteration 63).
 
@@ -10,9 +10,9 @@ For the project owner, in plain terms. Detail: [summary.md](summary.md), [timeli
 
 ## Decisions waiting for you
 1. **A second independent source** of formulas with units, or of Lagrangians written by others. It is the one thing that would turn F005 to F008 from "holds in the textbook family" into a result about physics in general. If you know one (a textbook index, a paper's table), give it; otherwise those claims stay scoped to what they were tested on.
-2. **The next plan**: the retrospective (109-111) is done (two rules, one open question) and the synthesis note ([synthesis.md](synthesis.md), section 8) lists six candidate tests: pi in compact against non-compact formulas (cheapest), operator dimension of the 28 inputs, the flavour sector, a second source, scale sensitivity, a common-cause check. Pick one or more.
+2. **The next plan**: the retrospective (109-111) is done (two rules, one open question) and the synthesis note ([synthesis.md](synthesis.md), section 8) lists six candidate tests: pi in compact against non-compact formulas (cheapest), operator dimension of the 28 inputs, the flavour sector, a second source, scale sensitivity, a common-cause check. Pick one or more. Done since: candidate 1 (H-conic, iteration 117) and 6 (common cause, iteration 116); iteration 115 tested the discrete inputs (colours not forced). Open: 2 (operator dimension), 3 (flavour), 4 (second source), 5 (scale sensitivity).
 3. **Name.** ATLAS collides with CERN's experiment; rename before any public release.
 4. **Visibility.** The repository is on GitHub; check its visibility setting before sharing.
 
 ## Housekeeping
-Tags v0.1 to v0.21; 147 probe rows; 101 tests; `python scripts/audit_docs.py` must be clean before every merge. The goal-hook feedback of earlier sessions about "external data" is resolved by decision 1: until a source exists the branch stays recorded as partly tested.
+Tags v0.1 to v0.22; 150 probe rows; 101 tests; `python scripts/audit_docs.py` must be clean before every merge. The goal-hook feedback of earlier sessions about "external data" is resolved by decision 1: until a source exists the branch stays recorded as partly tested.
