@@ -1,4 +1,4 @@
-# Plan graph (2026-12-07, after iteration 156): the only live plan
+# Plan graph (2026-12-07, after iteration 157): the only live plan
 
 Grown from [review 156](review-156.md) at the owner's request ("from this a graph plan, a tree, should grow"). It follows the process of [`framework-core.md`](framework-core.md). It replaces `plan.md`, `plan-tree.md`, `roadmap.md` and `next-steps.md`, which are kept as history. After every merge, the node that changed gets its new status here (framework core, step 10).
 
@@ -56,6 +56,7 @@ flowchart LR
   X --> X3["SEED-03 one scale<br/>citation 1991"]:::closed
   X --> X4["SEED-04, SEED-08<br/>Λ5, it. 115"]:::closed
   X --> X5["SEED-10 candidate on known numbers<br/>−8.15 bits, it. 155"]:::closed
+  X --> X6["scale-dependent law of electromagnetism<br/>owner's concept H3, q < 1e-15, it. 157"]:::closed
 
   P --> P1["framework core, review 156"]:::done
   P --> S5["S5 the form of SEED-10"]:::owner

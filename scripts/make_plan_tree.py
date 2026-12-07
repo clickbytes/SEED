@@ -10,8 +10,8 @@ import json
 import sys
 from pathlib import Path
 
-ROOT = "Is there a short rule behind the free numbers of physics?\nNot found yet: no candidate passes (it. 156)"
-TITLE = "SEED: the whole plan (after iteration 156)"
+ROOT = "Is there a short rule behind the free numbers of physics?\nNot found yet: no candidate passes (it. 157)"
+TITLE = "SEED: the whole plan (after iteration 157)"
 SUMMARY = ("One question, eight branches. Most branches are answered: formulas share only known physics, "
            "numerology is closed, and symmetry fixes the structure, not the values. What lives: λ = 0 at the "
            "Planck scale (top mass 170.97 ± 0.48 GeV), inflation, and the modulus τ for the neutrinos. Each now "
@@ -41,7 +41,8 @@ BRANCHES = [
         ("smallest generation with masses (it. 124)", "done"),
         ("hydrogen, deuterium windows (it. 125)", "done"),
         ("13 operators, no θ term (it. 132)", "done"),
-        ("✗ Z6 quotient: narrowed (it. 136)", "closed")]),
+        ("✗ Z6 quotient: narrowed (it. 136)", "closed"),
+        ("✗ fractal law of EM (H3): excluded (it. 157)", "closed")]),
     ("Branch Λ", "λ as the seed", [
         ("✗ λ drives the others? no (it. 140)", "closed"),
         ("near-criticality: 1 in 1,000 (it. 134)", "done"),

@@ -1,4 +1,4 @@
-# Handoff: where we stopped (2026-12-07, after iteration 156)
+# Handoff: where we stopped (2026-12-07, after iteration 157)
 
 For whoever picks this up next, a person or a session. The owner speaks Polish in chat; everything in the repository is in English. Read this page first, then [`docs/framework-core.md`](docs/framework-core.md) (how the work runs) and [`docs/plan-graph.md`](docs/plan-graph.md) (what to do next).
 
@@ -10,7 +10,7 @@ For whoever picks this up next, a person or a session. The owner speaks Polish i
 4. **The best combined candidate does not pay for its choices** (λ = 0 at M_Pl, the Higgs as the inflaton, one modulus τ for the neutrinos). It scores −8.15 bits in the best case (iteration 155). Known numbers cannot change this. If the sealed rows hit (top mass, r, δ), they would earn +9.6 bits net, below the bar; no rule ties two of them together (iteration 156).
 5. **Everything is merged.** No open pull request. The GPU engine (PR #173) and iteration 156 (PR #174) came after the first version of this page.
 
-## 2. What the last session did (iterations 144 to 156, PRs #159 to #175)
+## 2. What the last session did (iterations 144 to 157, PRs #159 to #176)
 
 | iteration or page | result |
 |---|---|
@@ -29,6 +29,7 @@ For whoever picks this up next, a person or a session. The owner speaks Polish i
 | framework core, review 156, plan graph, whole-plan tree | process written down; full review; the live plan; the tree |
 | GPU engine, `docs/compute.md` | the three-loop running on the RTX 3070 Ti: float64 equal to `rge134.run` to 15 digits; 0.6 million (float64), 5.3 million (mixed) and 10.7 million (float32) draws per second against 42 before |
 | 156 | S1 closed by citation: critical Higgs inflation gives no joint prediction of r and the top mass (r is set by ξ); E12 not sealed; the envelope stays at most +9.6 bits |
+| 157 | the owner's "DNA of the Universe" concept checked: confirmed parts are known physics; a scale-dependent law of electromagnetism (H3) excluded where tested; the fractals of discharges come from Laplacian growth; no new lead |
 
 ## 3. Where everything lives
 
@@ -57,7 +58,7 @@ Every step follows [`docs/framework-core.md`](docs/framework-core.md) section 2:
 
 ## 6. Numbers to take next
 
-Iteration **157**, probe **196**, lead **49**, envelope row **E12**. A review is named after the last iteration it follows. Take numbers from `master` after `git fetch`; another session may have taken them.
+Iteration **158**, probe **197**, lead **49**, envelope row **E12**. A review is named after the last iteration it follows. Take numbers from `master` after `git fetch`; another session may have taken them.
 
 ## 7. Working on this machine
 
