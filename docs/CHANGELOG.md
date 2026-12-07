@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- `research/electron-proton-seed/`: the owner's independent notes translated into English, scripts re-run (probe 179).
+
 ## v0.26 (iterations 127 to 138, 2026-12-07)
 - Iteration 138: symmetries of the ODEBench systems against shape-matched nulls (`data/odebench/`, `experiments/2026-12-07-iter138/`), summary item 56, probe 178; review-128 item 7 route 2.
 - Iteration 136: the Z6 quotient against the fermion skeleton in three larger spaces (`experiments/2026-12-07-iter136/`), summary item 55, probe 177; lead 40 narrowed, review-128 item 2 done.

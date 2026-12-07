@@ -213,5 +213,6 @@ Each claim links to an iteration report, which points to its dated script and sa
 | [docs/prior-art.md](docs/prior-art.md) | Literature notes |
 | `src/seed/` | Python package: dimensions, canonical forms, Buckingham–Pi, mining, meter, ATLAS |
 | `data/` | Source snapshots with provenance ([data/README.md](data/README.md)) |
+| [research/electron-proton-seed/](research/electron-proton-seed/README.md) | The owner's independent notes (translated): m_e/m_p as a seed coordinate, c, a varying Hubble rate, and A4 / U(2)^3 texture microtests against masses and CKM; scripts re-run, not registered iterations |
 | `docs/figures/`, `scripts/make_figures.py` | README figures: header and ladder (SVG, drawn by the script without dependencies) and the iteration-134 infographic (PNG, from `experiments/2026-12-07-iter134/figure134.py`) |
 | [docs/classification.md](docs/classification.md) / [docs/review-packet-139.md](docs/review-packet-139.md) | Classification of inputs and symbols; what to give an outside reader |
