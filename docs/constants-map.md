@@ -33,6 +33,10 @@ flowchart TD
 | alpha_s | alpha, sin^2 theta_W via running to a common scale | **does not close in the SM** (Delta -4.9, 77 sigma); proposed with supersymmetry at 1-3 TeV (Delta -0.05 to +0.36) | requires alpha_s 0.075 (SM) vs 0.1180 measured |
 | m_p | alpha_s and quark masses (lattice QCD) | closes at the percent level (literature, not recomputed) | |
 
+## Sensitivities (iteration 123)
+
+Exponents d ln O / d ln x at the real values, others fixed (inputs defined at M_Z; see [iteration 123](iterations/iter-123-report.md) for limits). Hydrogen binding energy: alpha 2, y_e 1, v/M_Pl 1. Proton mass: alpha_s 5.9, v/M_Pl 1.1, any quark Yukawa at most 0.07. Neutron minus proton: y_d +3.1, y_u -1.4, alpha -0.9, alpha_s -3.9. Neutron decay rate: alpha_s -19.5, y_d +15.3, y_u -7.2. Hydrogen stays stable until alpha x 2.01 (m_p fixed) or x 1.63 (m_p following M_Z); until the quark mass difference falls to x 0.60.
+
 ## Count and non-closures (iteration 106)
 
 28 inputs (27 pure numbers once a unit mass is chosen); 25 if Koide, the Cabibbo relation and supersymmetric unification all held. Non-closures computed here: alpha Rb vs Cs (5.5 sigma), M_W CDF II (4.5 sigma), the muon anomaly in the 2024 evaluation (3.2 sigma), gauge couplings in the SM (77 sigma). Closure without theory: Koide (0.9 sigma). Details: [iteration 106](iterations/iter-106-report.md).

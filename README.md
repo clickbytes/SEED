@@ -1,6 +1,6 @@
 # SEED: what physical formulas have in common, measured
 
-**A computational research notebook. Evidence through iteration 122 (2026-12-07).**
+**A computational research notebook. Evidence through iteration 123 (2026-12-07).**
 
 > **The question.** Do the laws of physics share a hidden mathematical structure, something beyond what is already in textbooks?
 >
@@ -89,6 +89,7 @@ A second line of work asks whether the constants themselves follow from one anot
 | [120](docs/iterations/iter-120-report.md) | A second independent source (Wikidata, web)? | none meets the rule | negative; decision open |
 | [121](docs/iterations/iter-121-report.md) | Is there a second source outside the dataset indexes? | QUDT units vocabulary: 371 definitions holding an equation, 144 fully dimensioned; adequate for two tests, borderline for two, useless for the pi census | feasible; replication not yet run |
 | [122](docs/iterations/iter-122-report.md) | Do F005 to F007 hold on the QUDT definitions? | F005 transfers (322 of 803 nodes, 292 of them the ratio shape); **F006 fails** (0 links, 5.1 expected, power 0.96); F007 undecided (three tests under 0.80 power) | mixed; F006 narrowed to one corpus |
+| [123](docs/iterations/iter-123-report.md) | Which of the 32 numbers do atoms, nuclei and stars depend on? | 22 observables: atoms on alpha, y_e, v/M_Pl; proton mass on alpha_s (exponent 5.9), quark masses at most 0.07; 14 inputs silent, rank 14; both gates not met; hydrogen lost at alpha x 1.6 to 2.0 depending on convention | bookkeeping; decoupling holds in part |
 
 ## What was already known
 

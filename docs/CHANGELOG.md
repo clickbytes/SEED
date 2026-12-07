@@ -1,6 +1,7 @@
 # Changelog
 
-## Unreleased (iteration 122)
+## Unreleased (iterations 122 and 123)
+- Iteration 123: scale sensitivity table (`experiments/2026-12-07-iter123/`), summary item 43, lead 36, probe 156. Erratum to iterations 114 and 115 after an external review (`experiments/2026-12-07-erratum115/`, notes in both reports, README wording narrowed).
 - Replication of F005 to F007 on the QUDT quantity-kind definitions: `src/seed/qudt.py` (reader, gloss mapping, dimension conversion), `tests/test_qudt.py` (planted recovery, 7 tests), `experiments/2026-12-07-iter122/`, constants vocabulary in `data/qudt/`, optional dependency `latex` (antlr4 4.11.1) in `pyproject.toml`. Results in `findings/` (F005 transfers, F006 not reproduced, F007 undecided), summary item 42, lead 35, negatives entry, probe 155.
 
 ## v0.24 (2026-12-07, analysis note and iteration 121)
