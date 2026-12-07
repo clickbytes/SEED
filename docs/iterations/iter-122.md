@@ -59,3 +59,44 @@ A test that is not gated is still run and reported with its power, and **it can 
 ## 8. Limits written now
 
 One analyst; the gloss mapping is by name and drops symbols that match two kinds; the parser is not a full LaTeX reader; the sample audit is my own reading; the power table uses the first source's effect sizes, which overstate them if that result was partly luck, hence the second column with half of them; the dictionary of T2 was learned on the first source, so its transfer to short definitions tests idioms and not the bigger pieces; a source whose formulas were written to define quantities may behave differently from laws for reasons this test cannot separate.
+
+## 9. Freeze addendum (written after the preparation gates, before any statistic of the formulas)
+
+Everything below was computed by `experiments/2026-12-07-iter122/prep122.py` and `freeze122.py` (output in `output-freeze122.txt`). No formula-level statistic of F005 to F008 has been computed.
+
+**Revisions before the freeze.** One. The first run of the module read the dimension index `D1` of QUDT as unreadable, which left 66 equations dimensioned; `D1` with every other exponent zero is a quantity of dimension one and is now the zero vector (88 dimensioned). Parser revisions: none. Probe 155 will count one revision as one try.
+
+**Gates.**
+
+| gate | result |
+|---|---|
+| G1 planted | 47 of 47 recovered (100%), threshold 95% |
+| G1b sample | 30 of 30 correct by my reading, seed 20261301. The parsed list is the same before and after the revision, so no second draw was needed |
+| G1c homogeneity | 83 of 88 dimensioned equations homogeneous (94%), threshold 90% |
+| G1d size | 83 dimensioned homogeneous equations, threshold 33 |
+| G1e mapping reading (added before the freeze, my reading, not a gate in section 3) | of the 38 symbols mapped only after shortening the gloss phrase, 37 are right and 1 is wrong: "surface density of electric charge" was shortened to "surface density" (mass per area). The homogeneity check caught it (equation `J_s = rho_A v`), so it is excluded from T1 and T5 by rule 6. No mapping revision was made |
+
+The five inhomogeneous equations (list I) and what they are, by my reading of the QUDT text: `CharacteristicAcousticImpedance` (the definition says the density is the sound pressure), `ElectricCurrentDensity` (the definition says the density symbol is the electric current density and the velocity symbol is a volume), `ElectronRadius` (the Gaussian form without the vacuum permittivity), `MechanicalSurfaceImpedance` (the definition is that of the mechanical impedance, not of the surface kind), `LinearElectricCurrentDensity` (my mapping error above). Four of five are in the vocabulary text itself; this is an incidental observation, not a result.
+
+**The list.** L = 153 parsed equations of 381 quantity kinds that have a definition holding an equation (193 skipped by rule, 35 failed to parse, listed by reason in the output). H = 83 dimensioned homogeneous equations; I = 5 inhomogeneous.
+
+| list | sha256 |
+|---|---|
+| kind ids of L (sorted) | `5d70013e488b627a19c32efc3b41f8383db2112120a3ee134616cf52f2b7e14e` |
+| kind id and equation text of L (sorted, tab separated) | `131ff6fe56f79c0fbb4d8a9d30576467b54b7aac6e62bef4192477e55bd85fe5` |
+| kind ids of H (sorted) | `be2f67b8b979ddc647e4c6bdac38b8cd290f042e9c3b76ab3680a1fa02444d76` |
+
+**Sizes and power** (power if the effect of the Feynman set were true; the rule is: a test is gated only if that power is at least 0.80).
+
+| test | size | size for 0.80 | power at same effect | at half effect | decision |
+|---|---|---|---|---|---|
+| T1 exchange symmetry | 12 eligible of 83 | 16 eligible | 0.78 | 0.47 | not gated |
+| T2 shape-level transfer | 803 nodes in 153 trees | 244 nodes | 1.00 | 1.00 | gated |
+| T3 limit links | 153 formulas, 5.1 links expected | 48, 90, 128 formulas for null maximum 0, 1, 2 | 0.99, 0.96, 0.88 for null maximum 0, 1, 2; 0.75 for 3 | | gated if the 15 relabelled copies give a maximum of 2 or less, else not gated |
+| T4 power law in some variable | 153 formulas | 246 | 0.64 | 0.32 | not gated |
+| T5 scaling beyond units | 83 | 136 | 0.69 | 0.41 | not gated |
+| T6 pi census | 3 pi nodes | 38 | | | not run |
+
+**Consequence under the reading rule of section 6, stated now.** At most two tests, T2 and T3, can pass or fail on this source. T1, T4 and T5 are run and reported with their power and can neither pass nor fail; F007 therefore cannot be confirmed or refuted by the QUDT list, whatever the numbers say. This is a limit of the source (definitions of quantities are short: 110 of 153 formulas have two variables), not a result.
+
+**Battery settings.** Random seed 20261302. G0 reproduction tolerances, fixed now: exchange symmetry 23 of 57 exactly; scaling beyond units 39 of 117 within one; F005 saving 261 of 1,257 nodes exactly and its null mean within 15 of 107; F006 4 links in 3 relations with a null maximum of 0 in 15 relabellings; power laws 92 of 120 within 2 and null mean within 3 of 85. If G0 fails, the battery is not run on the QUDT list until the difference is explained and recorded. The functions of the battery are copied from the scripts of iterations 54, 61, 91 and 99 into `battery122.py`, with the dimension table passed per equation (QUDT symbols are not unique across equations).
