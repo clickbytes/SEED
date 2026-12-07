@@ -15,7 +15,7 @@ These are independent of ours in a way QUDT and our Wikipedia lists were not: th
 ## Tests
 
 - **T2 (F005, shape-level transfer; gated if powered).** The shape-level dictionary learned on the 100 Feynman formulas (`learn` of iteration 54 without change) is applied to each new corpus and to the two pooled; null: 1,000 operator-label shuffles of the target corpus (`shuffle_ops` of iteration 54). Gate T2: pooled nodes saved above the 99th percentile of the null.
-- **T3 (F006, exact limit links within each corpus; gated if powered).** `links` of iteration 61 without change; null 1,000 popularity-preserving relabellings of the pooled corpus; gate: more links than the null maximum.
+- **T3 (F006, exact limit links within each corpus; gated if powered).** `links` of iteration 61 without change; null 300 popularity-preserving relabellings of the pooled corpus (amended before the freeze run: the plan said 1,000, but one draw takes 35 s because every draw needs about 600 symbolic limits, so 1,000 would take about 50 minutes on ten workers); gate: more links than the null maximum.
 - **Secondary, not gated, labelled so in the output:** (a) the share of the T2 saving that comes from the single most used entry, per corpus (in QUDT 292 of 322 nodes came from one quotient shape); (b) the within-corpus saving of the new corpora against its null; (c) the reverse transfer (dictionary learned on each new corpus applied to the 100 Feynman formulas).
 
 ## Power, frozen before the real statistic (`freeze133.py`)
@@ -29,3 +29,8 @@ Gate rule of iteration 122: a test is gated only if its power at the effect of t
 - A gated test not passed: stated as a failure of replication on this source; F005 or F006 is narrowed.
 - T3 not gated for power: reported with its number, no verdict.
 - This is one run; failures and successes alike go to the finding files and `negatives.md`.
+
+## Amendment (before the freeze run, same day)
+
+- T3 null reduced from 1,000 to 300 relabellings (reason above). The resolution of the T3 gate is therefore 1 in 301.
+- **Disclosure:** while timing one draw I also ran `links` once on the real pooled corpus (Wiki and Inflation together) and saw its count, **2 links**, before the freeze script ran. The freeze script does not use the real count (the nulls and the power depend only on the null draws and on the first source's rate), so the gates are unchanged, but the number was seen before the freeze and the report says so. The T2 real statistic has not been looked at.
