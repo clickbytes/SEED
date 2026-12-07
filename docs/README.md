@@ -5,7 +5,7 @@ Start with the top-level [README](../README.md) for the findings, then this page
 ## Where the project stands now
 | page | what it is |
 |---|---|
-| [summary.md](summary.md) | numbered list of everything established (28 items), updated each consolidation |
+| [summary.md](summary.md) | numbered list of everything established (48 items), updated each consolidation |
 | [../findings/README.md](../findings/README.md) | the eight findings with scope, controls, caveats and withdrawals |
 | [timeline.md](timeline.md) | the history in phases, with turning points |
 | [constants-map.md](constants-map.md) | which constants follow from which, and whether the relation closes |
@@ -26,6 +26,7 @@ Start with the top-level [README](../README.md) for the findings, then this page
 | [plan-tree.md](plan-tree.md) | the plan of work after iteration 121 as a tree: branches A (replication on QUDT), B (scale sensitivity), C (content of the Standard Model), D (report), watch list, owner's decisions, closed branches |
 | [analysis-120.md](analysis-120.md) | full analysis after iteration 120: three questions, the ladder of necessity, every direction graded, the programme and the watch list |
 | [synthesis.md](synthesis.md) | analytical synthesis after iteration 112: what is measured, derived and hypothesised; hypotheses with what excludes them; candidate tests |
+| [review-128.md](review-128.md) | review of the whole project after iteration 127: what was overlooked (literature, statistics, inconsistencies), one post hoc computation, where to look next |
 | [prior-art.md](prior-art.md) | literature notes (first pass, not systematic) |
 | [leads.md](leads.md) | the list of leads, each with its failure criterion |
 

@@ -67,4 +67,6 @@ From mathematics to free inputs: (1) mathematics (pi is the same in every univer
 
 ## 7. Limits of this report
 
+A review written after iteration 127 ([`review-128.md`](review-128.md)) lists what this report and the project overlooked: prior art for the "other universes" branch, project-wide statistics, the Dirac assumption in the count of inputs, and the scope of the statement that every allowed term is present.
+
 Everything rests on this repository's corpora and ledger. The formula results are about definitions and one textbook set with the authors' units; the numbers are about one catalogue of inputs; the framework results are counts inside a chosen space. Coefficients typed from memory are marked in the iteration reports. Prior art for the framework counts: three papers read (Batra et al.; Cebola et al.; Allanach et al.), all three in full; Geng and Marshak (1989) is known from its abstract on the APS page and a citation, and Minahan, Ramond and Warner (1990) from its abstract on OSTI. No claim here is stronger than its row in [`../findings/README.md`](../findings/README.md) or its iteration report.

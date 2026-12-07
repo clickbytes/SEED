@@ -182,6 +182,8 @@ Depends on: A, B and C.
 - **E.4 An axion** with a decay constant of 3e11 to 9e11 GeV: the node of iteration 116 becomes real and the count of inputs is redone.
 - **E.5 A cosmological term that varies in time**: the count of 33 is redone.
 - **E.6 Alpha from a third method**: the list of non-closures is updated.
+- **E.6a Vacuum stability** (added by the review of iteration 128; numbers to be read at the source): the top mass and alpha_s decide whether the Higgs potential is stable up to the Planck scale; a relation between two inputs with a mechanism.
+- **E.6b The lepton mixing angle theta_12 and the smaller neutrino splitting** from JUNO (added by the same review).
 - **E.7 When to look**: at each new review of particle data and each new adjustment of the constants, or when the owner asks.
 
 ## F. Decisions of the owner (in parallel; none blocks A to D)
