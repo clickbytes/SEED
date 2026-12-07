@@ -38,3 +38,7 @@ On the QUDT definitions of quantities (153 parsed equations, 803 nodes) the 19 s
 ## What would withdraw it
 
 The compression falling inside the relabelling null on a second independent corpus (for example a list of equations from a different textbook series).
+
+## Statistics (iteration 130)
+
+Every null behind this finding used 100 to 200 draws, so each p-value is bounded below by 0.005 to 0.025 and none can be shown to pass a correction for the number of probes (0.0003 over the log, 0.0024 over the 21 gated tests). The effect sizes are large; a rerun with at least 5,000 draws is open ([`../docs/iterations/iter-130-report.md`](../docs/iterations/iter-130-report.md)).

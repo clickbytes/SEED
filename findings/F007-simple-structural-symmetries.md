@@ -39,3 +39,7 @@ On the QUDT definitions the three tests were run and were all under the power th
 ## What would withdraw it
 
 A second independent corpus with no excess over the same nulls.
+
+## Statistics (iteration 130)
+
+With units that are not mine and 1,000 draws instead of 100: exchange symmetry 23 of 57, none of 1,000 draws reaches 23, p = 0.0010 (null mean 9.8, 99th percentile 15); scaling beyond units 39 of 117, one draw reaches 39, p = 0.0020 (null mean 30.7, 99th percentile 36). Both pass a Bonferroni correction over the 21 gated tests, not one over all 169 probes.

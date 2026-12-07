@@ -32,3 +32,7 @@ On the 153 parsed QUDT definitions the finder found **0 exact limit links**; the
 ## What would withdraw it
 
 A second independent corpus giving no more links than its relabelled null. **Met in iteration 122 for the QUDT definitions** (see above); the finding is kept as a description of the Feynman and bonus formulas only.
+
+## Statistics (iteration 130)
+
+First source, 1,000 relabelled copies instead of 15: 976 give no link, none gives 4 or more; p = 0.0010. Passes a Bonferroni correction over the 21 gated tests, not one over all 169 probes. The finding stays "not replicated" on the second source.
