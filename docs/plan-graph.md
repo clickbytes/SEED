@@ -1,4 +1,4 @@
-# Plan graph (2026-12-07, after iteration 160): the only live plan
+# Plan graph (2026-12-07, after iteration 161): the only live plan
 
 Grown from [review 156](review-156.md) at the owner's request ("from this a graph plan, a tree, should grow"). It follows the process of [`framework-core.md`](framework-core.md). It replaces `plan.md`, `plan-tree.md`, `roadmap.md` and `next-steps.md`, which are kept as history. After every merge, the node that changed gets its new status here (framework core, step 10).
 
@@ -40,7 +40,7 @@ flowchart LR
   C --> C1["one τ for the leptons<br/>E6, E7, it. 151"]:::live
   C --> C2["lead 48 symmetric points<br/>τ near i, λ, θ, Λ near zero"]:::live
   C --> S4["S4 lead 42 spectral seed<br/>against τ, in bits"]:::owner
-  C1 --> S3["S3 NuFIT 6.0 table 1<br/>δ and octant"]:::todo
+  C1 --> S3["S3 NuFIT 6.0 table 1<br/>outcome lines, it. 161"]:::done
   C2 --> S2["S2 census of symmetric points<br/>with a null"]:::todo
   C1 --> W4["W4 JUNO ordering<br/>DUNE, Hyper-K δ"]:::watch
 
@@ -84,7 +84,7 @@ flowchart LR
 |---|---|---|---|---|
 | S1 | **closed by citation (iteration 156)**: no paper ties r to the top mass alone; r is set by ξ, free near criticality. E12 not sealed | done | iteration 156, probe 195, negative | session |
 | S2 | census of the 32 inputs: "special value" defined first (zero, a fixed point of a symmetry, a critical boundary, with a tolerance); null: the same census on inputs drawn from their measured ranges; runs that need the couplings at high scale use `seed.rgegpu` ([`compute.md`](compute.md)) | the excess over the null is computed | plan, script, report, lead 48 status | session |
-| S3 | NuFIT 6.0 table 1: compare δ and the octant with E6, E7 and E8 | outcome lines under the rows | outcome lines, probe | session |
+| S3 | **done (iteration 161)**: no neutrino row killed; E6's δ on the inverted-ordering best fit, its ordering disfavoured (Δχ² 6.1) with the atmospheric data; E7 fits that analysis; E8's window [5°, 40°] outside 3σ with it, [320°, 355°] outside 1σ | done | iteration 161, probe 200, outcome lines | session |
 | S4 | the spectral seed (iteration 131 plan) against one modulus τ, by the bit rule of iteration 155 | net bits for both | plan, report | owner says "run" |
 | S5 | the form of SEED-10; since iteration 160 it must name Higgs inflation (not R²) and carry E8's correction to E1 | owner accepts, changes or rejects it | `lambda-verdict.md` §3 | owner |
 | S6 | rerun the F005 nulls with 5,000 draws | the F005 row of `report.md` has a p-value | report | owner says "run" |
@@ -96,4 +96,4 @@ flowchart LR
 
 ## Order
 
-S1 is closed (iteration 156): no joint relation exists in print, so the envelope stays at most +9.6 bits. S8 is closed (iteration 158): asymptotic safety gives one relation, already rows E5 and E1. S9 is closed (iteration 159): SMASH sealed as E12; the coincidence of scales is an input. S10 is closed (iteration 160): the rows do not form one picture; with 12 rows the best case is +9.4 bits. Next S3 (small), then S2 (with the GPU engine of [`compute.md`](compute.md)). S4 to S6 wait for the owner. S7 is cheap and can run any time. The W nodes need no work until a result appears; when one does, it opens one iteration, plan first.
+S1 is closed (iteration 156): no joint relation exists in print, so the envelope stays at most +9.6 bits. S8 is closed (iteration 158): asymptotic safety gives one relation, already rows E5 and E1. S9 is closed (iteration 159): SMASH sealed as E12; the coincidence of scales is an input. S10 is closed (iteration 160): the rows do not form one picture; with 12 rows the best case is +9.4 bits. S3 is done (iteration 161): outcome lines under E6 to E8, no row killed. Next S2 (with the GPU engine of [`compute.md`](compute.md)). S4 to S6 wait for the owner. S7 is cheap and can run any time. The W nodes need no work until a result appears; when one does, it opens one iteration, plan first.
