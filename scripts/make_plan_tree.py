@@ -10,12 +10,12 @@ import json
 import sys
 from pathlib import Path
 
-ROOT = "Is there a short rule behind the free numbers of physics?\nNot found yet: no candidate passes (it. 155)"
-TITLE = "SEED: the whole plan (after iteration 155)"
+ROOT = "Is there a short rule behind the free numbers of physics?\nNot found yet: no candidate passes (it. 156)"
+TITLE = "SEED: the whole plan (after iteration 156)"
 SUMMARY = ("One question, eight branches. Most branches are answered: formulas share only known physics, "
            "numerology is closed, and symmetry fixes the structure, not the values. What lives: λ = 0 at the "
            "Planck scale (top mass 170.97 ± 0.48 GeV), inflation, and the modulus τ for the neutrinos. Each now "
-           "waits for a measurement. Next for the session: S1, S3, S2, S7. Yours: S4, S5, S6, the name and visibility.")
+           "waits for a measurement; no joint prediction of top mass and r exists (it. 156). Next for the session: S3, S2, S7. Yours: S4, S5, S6, the name and visibility.")
 
 BRANCHES = [
     ("Formulas", "one generator?", [
@@ -50,7 +50,7 @@ BRANCHES = [
         ("✗ bare Higgs mass zero: T 4.45 (it. 144)", "closed"),
         ("λ = 0 at M_Pl: top 170.97 ± 0.48 (it. 146)", "live"),
         ("2009 Higgs mass came true (it. 150)", "done"),
-        ("S1 joint prediction: top mass and r", "next")]),
+        ("✗ S1 joint top mass and r: none (it. 156)", "closed")]),
     ("Seed families", "SEED-01 to 10", [
         ("✗ 01, 02 one seed, integers: p 0.434", "closed"),
         ("✗ 03 one scale: not in the SM (1991)", "closed"),

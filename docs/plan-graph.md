@@ -1,4 +1,4 @@
-# Plan graph (2026-12-07, after iteration 155): the only live plan
+# Plan graph (2026-12-07, after iteration 156): the only live plan
 
 Grown from [review 156](review-156.md) at the owner's request ("from this a graph plan, a tree, should grow"). It follows the process of [`framework-core.md`](framework-core.md). It replaces `plan.md`, `plan-tree.md`, `roadmap.md` and `next-steps.md`, which are kept as history. After every merge, the node that changed gets its new status here (framework core, step 10).
 
@@ -28,7 +28,7 @@ flowchart LR
 
   B --> B1["R² and Higgs inflation<br/>E9, E10 came true, strained 2σ, it. 154"]:::live
 
-  A5 --> S1["S1 joint prediction<br/>top mass and r, critical Higgs inflation"]:::todo
+  A5 --> S1["S1 joint prediction of top mass and r<br/>none in print, it. 156"]:::closed
   B1 --> S1
   A5 --> W1["W1 top threshold scan"]:::watch
   B1 --> W2["W2 r: LiteBIRD, CMB-S4"]:::watch
@@ -75,7 +75,7 @@ flowchart LR
 
 | node | what | done when | records it writes | who |
 |---|---|---|---|---|
-| S1 | read critical Higgs inflation (Hamada, Kawai, Oda and Park 2014 and later) for the relation between the top pole mass and r. If one is given, seal it as one row naming both numbers, and compute the bits it would earn | a row is sealed, or the literature shows that no joint relation exists | plan, report, row E12 or a negative | session |
+| S1 | **closed by citation (iteration 156)**: no paper ties r to the top mass alone; r is set by ξ, free near criticality. E12 not sealed | done | iteration 156, probe 195, negative | session |
 | S2 | census of the 32 inputs: "special value" defined first (zero, a fixed point of a symmetry, a critical boundary, with a tolerance); null: the same census on inputs drawn from their measured ranges; runs that need the couplings at high scale use `seed.rgegpu` ([`compute.md`](compute.md)) | the excess over the null is computed | plan, script, report, lead 48 status | session |
 | S3 | NuFIT 6.0 table 1: compare δ and the octant with E6, E7 and E8 | outcome lines under the rows | outcome lines, probe | session |
 | S4 | the spectral seed (iteration 131 plan) against one modulus τ, by the bit rule of iteration 155 | net bits for both | plan, report | owner says "run" |
@@ -86,4 +86,4 @@ flowchart LR
 
 ## Order
 
-S1 first: it is the only step that can lift the envelope above the bar of 10 bits. Then S3 (small), then S2. S4 to S6 wait for the owner. S7 is cheap and can run any time. The W nodes need no work until a result appears; when one does, it opens one iteration, plan first.
+S1 is closed (iteration 156): no joint relation exists in print, so the envelope stays at most +9.6 bits. Next S3 (small), then S2 (with the GPU engine of [`compute.md`](compute.md)). S4 to S6 wait for the owner. S7 is cheap and can run any time. The W nodes need no work until a result appears; when one does, it opens one iteration, plan first.
