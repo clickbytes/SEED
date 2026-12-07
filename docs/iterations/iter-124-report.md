@@ -2,7 +2,7 @@
 
 Plan: [`iter-124.md`](iter-124.md), committed before the enumeration (commits c278227 and 7bbc035; the second revised the control K3 before the run). Script and output: `experiments/2026-12-07-iter124/content124.py`, `output-content124.txt`. Probes 159 (prior art) and 160 (the enumeration). Exact enumeration, mathematics; no finding.
 
-**Prior art first (probe 159).** Counting anomaly-free chiral sets is known work (Batra, Dobrescu and Spivak and Cebola et al., both read; Geng and Marshak and Minahan, Ramond and Warner known from search summaries only; see [`prior-art.md`](../prior-art.md)). This is a recomputation; nothing here is claimed as new.
+**Prior art first (probe 159).** Counting anomaly-free chiral sets is known work (Batra, Dobrescu and Spivak and Cebola et al. read in full, Allanach et al. in part; Geng and Marshak and Minahan, Ramond and Warner could not be read; see [`prior-art.md`](../prior-art.md)). This is a recomputation; nothing here is claimed as new.
 
 ## Space (as registered)
 
@@ -38,4 +38,4 @@ The unit is one family. With g identical families the global SU(2) condition bec
 
 ## Limits
 
-The space (denominator 6, |y| <= 2, colour 1/3/3bar, doublets only, n <= 6) decides every count; counts are not probabilities. Larger representations (Cebola et al. search to SU(3) dimension 10) and sets with n >= 7 are outside. C.2.2 allows one scalar doublet and no scalar singlets, so Majorana masses of singlets are not considered. The SU(5) check is a proxy. Two papers were read (no counts by size in this space are given in them), so agreement of the counts with the literature is unchecked.
+The space (denominator 6, |y| <= 2, colour 1/3/3bar, doublets only, n <= 6) decides every count; counts are not probabilities. Larger representations (Cebola et al. search to SU(3) dimension 10) and sets with n >= 7 are outside. C.2.2 allows one scalar doublet and no scalar singlets, so Majorana masses of singlets are not considered. The SU(5) check is a proxy. Three papers were read (no counts by size in this space are given in them), so agreement of the counts with the literature is unchecked.
