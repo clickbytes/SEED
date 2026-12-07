@@ -12,6 +12,8 @@ dependencies = ["sympy>=1.12", "numpy>=1.26"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8.0"]
+# LaTeX parsing for sympy.parsing.latex (iteration 122); the version matches sympy 1.14
+latex = ["antlr4-python3-runtime==4.11.1"]
 
 [project.scripts]
 seed = "seed.cli:main"

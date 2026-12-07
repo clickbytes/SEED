@@ -147,7 +147,7 @@ Python 3.11+, SymPy and NumPy; pytest for checks. From the repository root, in P
 
 ```powershell
 python -m venv .venv
-.venv\Scripts\python.exe -m pip install -e '.[dev]'
+.venv\Scripts\python.exe -m pip install -e '.[dev,latex]'
 .venv\Scripts\python.exe -m seed.cli validate
 .venv\Scripts\python.exe -m pytest -q
 .venv\Scripts\python.exe scripts/audit_docs.py
