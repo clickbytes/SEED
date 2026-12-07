@@ -1,0 +1,15 @@
+1. log10 masses (MeV), sorted: [-0.29, 0.33, 0.67, 1.97, 2.02, 3.1, 3.25, 3.62, 5.24]
+   span 5.53 decades; mean 2.21, sd 1.78; gaps [0.63, 0.33, 1.3, 0.05, 1.08, 0.15, 0.37, 1.62]
+   Kolmogorov distance to log-uniform 0.181; share of log-uniform draws (same ends, 9 points) at least as close 0.09
+   charged leptons: decades between generations 2.32, 1.23
+   up-type: decades between generations 2.77, 2.13
+   down-type: decades between generations 1.30, 1.65
+2. cosmological constant: rho_Lambda = 5.85e-27 kg/m^3 (Omega_L 0.685, H0 67.4: from memory); Planck density 5.15e+96; ratio 1.1e-123
+   Planck mass 1.221e+19 GeV; (m_H/M_Pl)^2 = 1.1e-34; (v/M_Pl)^2 = 4.1e-34
+   theta_QCD: neutron electric dipole bound |theta| < ~1e-10 (from memory, not checked)
+3. differential entropy at unit variance: normal 1.419 (contains pi and e), Laplace 1.347, uniform 1.242
+4. S^3/V^2: sphere 113.1, cube 216, regular tetrahedron 374.1
+5. E=-0.3: eccentricity 0.785 (ellipse); E recovered at r_min -0.300
+5. E=+0.0: eccentricity 1.000 (parabola); E recovered at r_min -0.000
+5. E=+0.4: eccentricity 1.230 (hyperbola); E recovered at r_min +0.400
+6. hydrogen degeneracy n^2: [1, 4, 9, 16, 25]
