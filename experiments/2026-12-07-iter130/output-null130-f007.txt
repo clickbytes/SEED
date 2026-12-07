@@ -1,0 +1,6 @@
+F007 observed: exchange symmetry 23 of 57 (stored: 23 of 57); scaling beyond units 39 of 117 (stored: 39 of 117); S-G0: met
+exchange symmetry: null (1000 draws) mean 9.78, sd 2.18, 2.5% 6, 97.5% 14, 99% 15, max 16
+   draws at or above 23: 0; p = 0.0010; S-G2 (p < 0.01): met
+scaling beyond units: null (1000 draws) mean 30.73, sd 2.20, 2.5% 27, 97.5% 35, 99% 36, max 39
+   draws at or above 39: 1; p = 0.0020; S-G3 (p < 0.01): met
+time 101 s; workers 12

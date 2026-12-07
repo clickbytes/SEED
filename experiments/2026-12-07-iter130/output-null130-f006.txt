@@ -1,0 +1,8 @@
+F006 observed: 4 links among 120 formulas (stored: 4); S-G0: met
+    ('I.6.2b', 'theta1', '0', 'I.6.2', 'sqrt(2)*exp(-theta**2/(2*sigma**2))/(2*sqrt(pi)*sigma)')
+    ('II.21.32', 'c', 'oo', 'II.4.23', 'q/(4*pi*epsilon*r)')
+    ('II.21.32', 'v', '0', 'II.4.23', 'q/(4*pi*epsilon*r)')
+    ('II.24.17', 'd', 'oo', 'I.29.4', 'omega/c')
+null (1000 relabellings): distribution {0: 976, 1: 15, 2: 4, 3: 5}; mean 0.038; max 3
+draws with at least 4 links: 0; p = 0.0010; S-G1 (p < 0.01): met
+time 815 s; workers 10

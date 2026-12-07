@@ -35,3 +35,7 @@ A second independent corpus where the coefficient-companion association is absen
 ## Iteration 113: where pi travels (2026-12-07)
 
 On the 100 Feynman and 20 bonus formulas (third-party), pi is far more frequent in formulas containing epsilon, G, h or hbar (74%) than in those without (9%; one-sided Fisher p < 0.0001), and not associated with c or k_B (p = 0.77). It sits in 94% of the formulas with h or hbar and in 68% of those with epsilon, which is where the unit system places the cycle's 2 pi and the sphere's 4 pi; the pi that has no named constant (6 of 39 formulas) is the Gaussian normalisation, the flux through a sphere and cycle quantities, the same three categories as above. The registered expectation that most pi-formulas are free of constants (at least 50%) was **not met** (15%). Caveats: one author's laws, my constant list, SI conventions. See [`iter-113-report.md`](../docs/iterations/iter-113-report.md).
+
+## Statistics (iteration 130)
+
+Coefficient of pi against its companion, authors' units, 100,000 permutations instead of 10,000: chi-square 20.8 on 35 nodes, 115 permutations at or above, p = 0.0012 (other seeds 0.0011 to 0.0013). Passes a Bonferroni correction over the 21 gated tests, not one over all 169 probes (0.0003). The association of pi with epsilon, G and h (Fisher exact, p < 0.0001) passes both.

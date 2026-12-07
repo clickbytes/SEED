@@ -1,0 +1,28 @@
+rows 21; Benjamini-Hochberg at 0.05 (largest passing rank 21); Bonferroni over the table 0.05/21 = 0.0024; over the log 0.05/169 = 0.00030
+probe | claim | test | p or bound | kind | BH | Bonf. table | Bonf. log | source of the value
+088 | F001 (withdrawn later) | determinacy contrast, physics against other fields | 1.4e-05 | p | pass | pass | pass | hypergeometric, printed
+093 | F005 | compression ratio against two relabelling nulls | 0.005 | bound | pass | fail | fail | z = +18 and +14 on 200 relabellings
+094 | F005 | dictionary saving in bits, 100 formulas | 0.0099 | bound | pass | fail | fail | 826 bits against a null of 4 on 100 runs
+095 | F005 | dictionary on template-independent subsets | 0.0099 | bound | pass | fail | fail | 355 bits against a null of 8 on 100 runs
+100a | F005 | shape-level dictionary | 0.0099 | bound | pass | fail | fail | 261 nodes against 107 on 100 runs
+100b | F005 | shape-level transfer to the 20 bonus formulas | 0.0099 | bound | pass | fail | fail | 24 nodes against 1.8 on 100 runs
+101 | F005 | shape-level pieces on the held-out part of the own corpus | 0.025 | bound | pass | fail | fail | 49 against a 97.5th percentile of 38 on 100 runs
+108 | F005 | leave-family-out | 0.025 | bound | pass | fail | fail | above the 97.5th percentile at every step, 60 runs per step
+111 | F007 | power law in some variable | 0.025 | bound | pass | fail | fail | 92 against a 97.5th percentile of 90 on 100 runs
+120 | F008 | geometric table for the coefficient of pi | 0.025 | bound | pass | fail | fail | 13 against a 97.5th percentile of 8; no p-value printed
+121 | F008 | census of pi nodes, coefficient against companion, 286 formulas | 0.0001 | bound | pass | pass | pass | printed as p < 0.0001 on 10,000 permutations
+140 | F008 | n-dimensional templates | 0.0001 | bound | pass | pass | pass | printed as p < 0.0001 on 10,000 permutations
+146 | F008 | pi with epsilon, G, h against formulas without them | 0.0001 | bound | pass | pass | pass | Fisher exact, printed as p < 0.0001
+106 | F006 (not replicated) | exact limit links, first source | 0.001 | p | pass | pass | fail | part A, 1,000 relabellings
+135a | F007 | exchange symmetry, authors' units | 0.001 | p | pass | pass | fail | part A, 1,000 draws
+135b | F007 | scaling beyond units, authors' units | 0.002 | p | pass | pass | fail | part A, 1,000 draws
+135c | F008 | coefficient against companion, authors' units | 0.0012 | p | pass | pass | fail | part A, 100,000 permutations
+150 | H-conic (iteration 117) | pi in boost-type formulas | 0.036 | p | pass | fail | fail | Fisher exact, printed
+151 | operator dimension (iteration 118) | the two relevant parameters rank first | 0.002 | p | pass | pass | fail | exact rank-sum, printed
+152 | Koide (iteration 119, post hoc) | look-elsewhere over 84 triples | 0.0014 | p | pass | pass | fail | 20,000 random sets, printed as 0.14%
+155 | F005, second source | shape-level transfer to the QUDT definitions | 0.0099 | bound | pass | fail | fail | 322 nodes against a 97.5th percentile of 119 on 100 shuffles
+
+pass Benjamini-Hochberg: 21 of 21
+pass Bonferroni over the table: 10 of 21; of these with a p-value (not a bound): 7
+pass Bonferroni over the log: 4 of 21
+rows that are bounds set by the size of the null (cannot pass a stricter threshold whatever the data): 093, 094, 095, 100a, 100b, 101, 108, 111, 120, 155
