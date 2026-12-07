@@ -1,5 +1,7 @@
 # Plan of work after iteration 121, as a tree (2026-12-07)
 
+> **Status (2026-12-07, after iteration 155):** history. The live plan is [`plan-graph.md`](plan-graph.md); the process is [`framework-core.md`](framework-core.md).
+
 The programme of [`analysis-120.md`](analysis-120.md), section 7, written out as a tree: branches, sub-branches, leaves. A leaf is one piece of work with a condition that says when it is done. A node marked **DECISION** has more than one way out, and the ways out are written before the work. Nothing here is a result. Each lettered branch becomes an iteration with its own plan file, committed before its run; this page does not replace those plans.
 
 ```mermaid

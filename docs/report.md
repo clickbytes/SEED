@@ -1,5 +1,7 @@
 # SEED: report on the whole project (after iteration 126, 2026-12-07; brought up to iteration 138, tag v0.26)
 
+> Iterations 139 to 155 (branch Λ, the seed families, the envelope, inflation, the bit budget) are gathered in [`review-156.md`](review-156.md); the live plan is [`plan-graph.md`](plan-graph.md).
+
 One document for a reader who has not followed the 126 iterations. Everything below points to a record in this repository; nothing here is a new result. Scope and caveats are repeated where they matter. Where a statement was corrected, the correction is named.
 
 ## 1. Three questions
