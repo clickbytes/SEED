@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased (iterations 127 to 134)
+- Addendum to iteration 133 (post hoc): the operator count checked against the published numbers of Constantin et al. (`experiments/2026-12-07-iter133/opfreq133.py`), probe 175; review-128 item 5 updated.
 - Iteration 134: near-criticality of the Higgs tested with three-loop running against two priors (`experiments/2026-12-07-iter134/`), summary item 53, probe 174, lead 41, watch-list row (top pole mass).
 - Iteration 133: F005 and F006 on the corpora of Constantin et al. (`data/physics-formulae-patterns/`, `experiments/2026-12-07-iter133/`), summary item 52, probe 173.
 - Iteration 132: exact count of operators allowed by symmetry (`experiments/2026-12-07-iter132/`), summary item 51, probe 172; lead 33 made exact.

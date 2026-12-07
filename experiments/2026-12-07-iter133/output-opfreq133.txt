@@ -1,0 +1,23 @@
+Feynman: parsed 100 (syntax errors 0); operator instances 1167; types 19; complexity equal to the authors' column: 100 of 100; differences {0: 100}
+    ranked: x 0.351, mult 0.219, div 0.118, a 0.097, pow2 0.068, c 0.032, subtract 0.031, add 0.026, sqrt 0.015, cos 0.009, exp 0.009, neg 0.008
+Wiki: parsed 41 (syntax errors 0); operator instances 551; types 15; complexity equal to the authors' column: 39 of 41; differences {-1: 1, 0: 39, 1: 1}
+    differs: ('Wiki_24', '(1/2)*((V/V0)**(-2/3)-1)', 13, 14)
+    differs: ('Wiki_25', 'E0+(9*V0*B0/16)*(((V0/V)**(2/3)-1)**3*BP0+((V0/V)**(2/3)-1)*', 45, 44)
+    ranked: x 0.348, mult 0.171, a 0.136, div 0.120, add 0.065, pow2 0.045, pow 0.031, subtract 0.029, exp 0.015, neg 0.015, pow3 0.009, sqrt 0.007
+Inflation: parsed 64 (syntax errors 6); operator instances 1272; types 21; complexity equal to the authors' column: 56 of 64; differences {-2: 1, -1: 3, 0: 56, 1: 4}
+    differs: ('HF1I', '(M**4)*((1+A*x/c)**2*(1-(2/3)*(A/(1+A*x/c))**2))', 28, 27)
+    differs: ('RpI', '(M**4)*(exp(-2*sqrt(2/3)*x/c)*abs(exp(sqrt(2/3)*x/c)-1)**(2*', 37, 38)
+    differs: ('CCSI', '(M**4)*((1-exp(-sqrt(2/3)*x/c))**2*(1+sqrt(1+3*a0*(exp(sqrt(', 76, 77)
+    differs: ('SAII', '(M**4)*(1-cos(x/a0)+(a1*x/a0)*sin(x/a0))', 20, 19)
+    ranked: x 0.317, mult 0.157, div 0.127, a 0.121, pow4 0.059, add 0.043, subtract 0.041, pow2 0.031, pow 0.022, exp 0.020, neg 0.016, sqrt 0.016
+
+RANK-FREQUENCY LAW (operators of all arities, x and c merged since they cannot be told apart here)
+   Feynman   (18 types): exponential  ln f = a - b r: slope -0.362, residual sum 1.28; Zipf (power) ln f = a - b ln r: slope -2.314, residual sum 6.12  -> smaller residual: exponential
+   Wiki      (14 types): exponential  ln f = a - b r: slope -0.382, residual sum 0.93; Zipf (power) ln f = a - b ln r: slope -1.925, residual sum 5.32  -> smaller residual: exponential
+   Inflation (20 types): exponential  ln f = a - b r: slope -0.315, residual sum 1.96; Zipf (power) ln f = a - b ln r: slope -2.109, residual sum 12.08  -> smaller residual: exponential
+
+TABLE I OF THE PAPER AGAINST THIS COUNT (x and c merged on both sides; the paper's corpora are the full ones:
+Wikipedia 78 expressions where the release has 41; Encyclopaedia Inflationaris 70 where 64 parse here)
+   Feynman  : x 0.383/0.383, mult 0.219/0.220, div 0.118/0.120, a 0.097/0.099, pow2 0.068/0.067, subtract 0.031/0.031, add 0.026/0.026, sqrt 0.015/0.015  (ours/theirs); largest relative difference among frequencies >= 0.01: sqrt +3%
+   Wiki     : x 0.354/0.382, div 0.120/0.160, mult 0.171/0.150, a 0.136/0.100, add 0.065/0.049, subtract 0.029/0.045, pow2 0.045/0.035, pow 0.031/0.024  (ours/theirs); largest relative difference among frequencies >= 0.01: a +36%
+   Inflation: x 0.319/0.311, mult 0.157/0.160, a 0.121/0.120, div 0.127/0.120, pow4 0.059/0.059, subtract 0.041/0.043, add 0.043/0.041, pow2 0.031/0.033, pow 0.022/0.022, exp 0.020/0.019, sqrt 0.016/0.018, neg 0.016/0.016, log 0.013/0.012  (ours/theirs); largest relative difference among frequencies >= 0.01: sqrt -13%
