@@ -1,0 +1,5 @@
+closest triples to 2/3 by absolute deviation: [('6.2e-06', ['e', 'mu', 'tau']), ('2.8e-03', ['c', 'b', 't']), ('7.2e-03', ['tau', 'u', 's']), ('1.1e-02', ['e', 'tau', 's']), ('1.2e-02', ['tau', 'b', 't'])]
+  null share with some triple at least as close as the lepton triple (6.2e-06): 0.0014
+  null share with some triple at least as close as the second-closest observed triple (2.8e-03): 0.4220
+  null share with some triple at least as close as the closest quark-only triple (2.8e-03): 0.4220
+Cabibbo: closest pair among 72 deviates by 0.0062; null share with a pair at least as close: 0.101
