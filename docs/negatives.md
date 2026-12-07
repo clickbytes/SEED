@@ -120,3 +120,7 @@ No second independent source with units or Lagrangians: Wikidata has 13 statemen
 
 - **The first version of the run script did not follow the plan's matching** (it used the paper's linear formulas, which give a negative lambda for light Higgs masses in the prior); found by reading the script before any output and corrected.
 - **A descriptive scan was written as 5,000 sequential single-point runs** (about 80 minutes). I misread the process list and reported to the owner that the run had ended without output; it was still running, and was found holding the output file after the merge and stopped (erratum). Rewritten vectorised (under a minute). A process should be identified by its command line, not by its start time. Time estimates should be measured on one call before a long run is started.
+
+## Iteration 136: the Z6 quotient
+
+- **Registered gate Z-1 not met.** The post-hoc observation of review-128 (only the observed skeleton is Z6-compatible among the sets of iteration 124) does not survive a seventh multiplet or SU(2) triplets; lead 40 narrowed. Prediction written before the run, failure recorded as such.

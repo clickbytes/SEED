@@ -1,6 +1,6 @@
 # SEED: what physical formulas have in common, measured
 
-**A computational research notebook. Evidence through iteration 135 (2026-12-07). Whole-project report: [docs/report.md](docs/report.md).**
+**A computational research notebook. Evidence through iteration 136 (2026-12-07). Whole-project report: [docs/report.md](docs/report.md).**
 
 > **The question.** Do the laws of physics share a hidden mathematical structure, something beyond what is already in textbooks?
 >
@@ -106,6 +106,7 @@ A second line of work asks whether the constants themselves follow from one anot
 | [133](docs/iterations/iter-133-report.md) | Do F005 and F006 hold on corpora that other people assembled? | F006: 2 exact limit links against a null maximum of 1 (gate met), both a law beside its generalisation; F005: not gated for power, transfer is the ratio shape again | replicate |
 | [134](docs/iterations/iter-134-report.md) | Is the Higgs unusually close to criticality at the Planck scale? | yes under both registered priors: p = 0.0012 and 0.00025 (about 10 to 12 bits); lambda(M_Pl) = 0 would need a top pole mass of 170.8 GeV | test, not blind |
 | [135](docs/iterations/iter-135-report.md) | Which equations of motion does space-time symmetry allow? | for a real scalar to order 2: Lorentz boosts leave Klein-Gordon (one free ratio, the mass); Galilean boosts leave no time derivative; with the phase rule of mass m they leave exactly the Schrodinger operator i d_t + Lap/(2m) | recomputation of known physics; review-128 item 7 |
+| [136](docs/iterations/iter-136-report.md) | Does the Z6 quotient of the gauge group select the observed fermion content? | without SU(2) triplets and up to 6 multiplets, yes (charges up to 18/6); with a seventh multiplet, 2 other contents; with triplets, one already at size 5 that also gives every fermion a Higgs mass, with exotic charges | registered gate not met; lead 40 narrowed |
 
 ## What was already known
 

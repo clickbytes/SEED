@@ -5,7 +5,7 @@ Start with the top-level [README](../README.md) for the findings, then this page
 ## Where the project stands now
 | page | what it is |
 |---|---|
-| [summary.md](summary.md) | numbered list of everything established (53 items), updated each consolidation |
+| [summary.md](summary.md) | numbered list of everything established (55 items), updated each consolidation |
 | [../findings/README.md](../findings/README.md) | the eight findings with scope, controls, caveats and withdrawals |
 | [timeline.md](timeline.md) | the history in phases, with turning points |
 | [constants-map.md](constants-map.md) | which constants follow from which, and whether the relation closes |
