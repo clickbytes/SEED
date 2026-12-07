@@ -18,9 +18,24 @@ Synthesis of [`plan-lambda.md`](plan-lambda.md) after iterations [140](iteration
 
 H-Λ1: if λ(M_Pl) = 0 (given the gauge couplings and α_s), the top pole mass is 170.81 GeV (0.38 GeV of that comes from the α_s uncertainty). It is killed by a pole-mass measurement beyond 5 σ of the budget, or by the cross-section value of Steudtner (172.4 ± 0.7) moving up. It is a lead (43), not a finding: not blind, one analyst, tree-level matching away from the reference point.
 
-## 3. The other seed families of `seed-function.md`
+## 3. All ten seed families against what the repository holds
 
-The branch tests only the family SEED-05 (a common critical point) and, through H-Λ4, SEED-04 (reduction as an RG invariant). The rest are not tested here and nothing in this branch changes what the repository already says about them (section 7 of `seed-function.md`): SEED-01 (powers of λ) is constrained by F003 (no short formula within 3σ); SEED-02 (exponentials) is real physics for one scale and explains nothing if fitted one constant at a time; SEED-06 (eigenvalues of one operator) is lead 42, held; SEED-03, 07, 08, 09 and 10 have no registered test. Whether any of them can be turned into a test with a control written before the run is the open question of the seed, not of λ.
+No new run: the stopping rule of [`report.md`](report.md) (section 6) and the closed branches X.1 and X.2 of [`plan-tree.md`](plan-tree.md) close further numerical searches on the inputs, and a family without a fixed form and a control written before the run cannot be tested without becoming numerology (hard rule 2). What can be said is where each family stands, from records already in the repository.
+
+| family | status | basis |
+|---|---|---|
+| SEED-01 powers of λ | not supported as a search | F003: no short formula within 3σ at 95 % recall; closed branches X.1, X.2 |
+| SEED-02 exponentials A_i exp(-B_i/λ) | real for one scale (Λ_QCD), explains nothing if fitted one constant at a time | `seed-function.md` section 7; X.2 reopens only with quark masses known to 4.6e-4 |
+| SEED-03 one common energy scale | not met in the Standard Model: the gauge couplings approach but do not meet | `seed-function.md` section 4; lead 21 (non-closures) |
+| SEED-04 RG invariants, reduction of couplings | **closed for the Standard Model**: every published reduction misses 125 GeV and uses α_s as primary | Λ5, this branch |
+| SEED-05 common critical point | **the one family with a standing, marginal result**: λ(M_Pl) = 0 at 1.9 to 2.3 σ; the strong form excluded at 4.4 σ; no second condition met | iterations 140, 141; lead 43 |
+| SEED-06 eigenvalues of one operator | held: the plan (iteration 131, lead 42) was stopped by the owner and has not been run | lead 42 |
+| SEED-07 geometry and topology | narrowed: the Z6 quotient does not select the observed skeleton beyond six multiplets or with SU(2) triplets | iteration 136, lead 40 |
+| SEED-08 a discrete generating rule | not forced: anomaly cancellation and Witten leave every odd N_c, generations not fixed | iteration 115, lead 27 |
+| SEED-09 one scalar field | the Higgs is that field and λ_H is its coupling; the running shows it does not drive the other couplings | H-Λ0, iteration 140 |
+| SEED-10 combinations | no form fixed, so nothing to test | n/a |
+
+**Verdict on the seed.** A seed in the sense of `seed-function.md`, one parameter plus a short decoder that predicts constants it was not fitted to, has not been found, and no family passes the out-of-sample test of section 1 of that page. The one structure that survives is a single boundary condition on λ_H, which removes one input of 28 and is marginal against the measured top mass. Two routes remain open and neither is a computation on the known inputs: the spectral family of lead 42 (owner's decision) and a new measurement of the top pole mass.
 
 ## 4. What remains
 
