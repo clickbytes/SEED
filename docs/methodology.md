@@ -3,6 +3,8 @@
 These are the rules the code enforces where it can, and the rules a human has
 to enforce where it cannot. They come from section 10 of the original concept
 note and are the reason this repository exists before any claim does.
+For the seed search itself (what counts as found, the order of targets and
+tests, the scoreboard of the leads) see [`seed-framework.md`](seed-framework.md).
 
 ## Definitions of success
 
