@@ -1,7 +1,7 @@
 # Changelog
 
 ## Unreleased (iteration 127)
-- Iteration 127: the seed as a one-parameter slice (`experiments/2026-12-07-iter127/`), summary items 46 and 47, lead 39, probes 163 and 164.
+- Iteration 127: the seed as a one-parameter slice (`experiments/2026-12-07-iter127/`), summary items 46 and 47, lead 39, probes 163 to 165.
 
 ## v0.25 (iterations 122 to 126, 2026-12-07)
 - Iteration 126: `docs/report.md`, audit of experiment paths named in the report (test added, 109 tests), stopping rule, corrections to summary items 33 and 34.

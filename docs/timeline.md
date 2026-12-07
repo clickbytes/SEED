@@ -38,4 +38,4 @@ Written in iteration 108 (2026-12-07) from the iteration plans, reports, changel
 
 ## Counts (as of iteration 123)
 
-164 probe rows; 8 findings (F001 withdrawn, F002 uninformative, F003 to F008; F006 not replicated); 109 tests; 47 items in [`summary.md`](summary.md); tags v0.1 to v0.25.
+165 probe rows; 8 findings (F001 withdrawn, F002 uninformative, F003 to F008; F006 not replicated); 109 tests; 47 items in [`summary.md`](summary.md); tags v0.1 to v0.25.

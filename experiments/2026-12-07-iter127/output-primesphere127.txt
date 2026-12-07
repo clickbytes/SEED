@@ -1,0 +1,17 @@
+r4(3) = 32, 8(p+1) = 32
+r4(5) = 48, 8(p+1) = 48
+r4(7) = 64, 8(p+1) = 64
+r4(11) = 96, 8(p+1) = 96
+r4(13) = 112, 8(p+1) = 112
+r4(29) = 240, 8(p+1) = 240
+prime shells [3, 5, 7, 11, 13, 17, 19, 23, 29] points 1088
+composite control: shells up to 18 points 1088
+prime shells                   mean nearest angle 7.86 deg, 95th pct 12.17
+composite shells (primitive)   mean nearest angle 7.56 deg, 95th pct 11.76
+random on S3                   mean nearest angle 8.29 deg, 95th pct 13.31
+(0, 1, 1, 1) norm^2 3 prime
+(1, 0, 0, 0) norm^2 1 not prime
+(0, 0, 1, 1) norm^2 2 prime
+(0, 1, 0, 0) norm^2 1 not prime
+(0, 0, 1, 0) norm^2 1 not prime
+0/1 vectors with prime norm^2: 10 of 15
