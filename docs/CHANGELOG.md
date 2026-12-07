@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Iteration 153, probe 192 (owner's question on antimatter): lead 46, the antimatter numbers (CP phases, θ_QCD, baryon density) as one target; row E8, one modulus τ fixing the neutrinos and, through leptogenesis, the matter-antimatter asymmetry (Okada et al. 2021): normal ordering, δ_CP in [5°, 40°] or [320°, 355°], Σm 66 to 84 meV (excluded if dark energy is constant).
 - Iteration 152, probe 191 (owner's question: group phenomena by the shape of their plots): 9 shape groups against 9 fields; the one group across fields is the shape of the proton mass (molecules, stars, the vacuum-energy ratio contain m_p); without it the electromagnetic phenomena form one group in α and m_e. No other shared shape.
 - Review 149, step 2 closed by citation: the observed cosmological constant is typical or mildly low under the published anthropic and entropic measures (Martel, Shapiro and Weinberg; Garriga and Vilenkin; Peacock; Bousso et al.); the verdict depends on the measure. Framework class M5 updated.
 - Iteration 151, probe 190: rows E6 and E7 in `predictions.md`, the two modular-flavour models of Criado and Feruglio (2018), one modulus τ for the lepton sector: θ12 consistent with JUNO; the sums of neutrino masses (0.0995, 0.0759 eV) are excluded by DESI 2025 if dark energy is a constant and allowed if it evolves.
