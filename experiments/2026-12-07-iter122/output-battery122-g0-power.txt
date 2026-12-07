@@ -1,0 +1,9 @@
+G0 power law in some variable (the function of iteration 91 on the 120 Feynman and bonus formulas)
+   G0 power laws: got 92, earlier 92, tolerance 2: PASS
+   null of iterations 66 to 68 (occurrence-level shuffle within the dimension class, the null the first result was measured against)
+   power law, dimension-class null: real 92; null mean 84.6, 95% [79, 89]; share of null draws at or above the real value 0.00; above the 97.5th percentile: True
+   G0 dimension-class null mean: got 84.58, earlier 85, tolerance 3: PASS
+   null of iteration 91 (any leaf replaced by any symbol of the formula; the null T4 uses on QUDT); no earlier value on this set, reported as the baseline
+   power law, leaf null: real 92; null mean 75.0, 95% [69, 81]; share of null draws at or above the real value 0.00; above the 97.5th percentile: True
+G0 power-law part: PASS
+   (29 s)

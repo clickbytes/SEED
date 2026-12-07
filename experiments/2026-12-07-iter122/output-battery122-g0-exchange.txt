@@ -1,0 +1,12 @@
+G0 exchange symmetry and scaling beyond units (iteration 99)
+   corpus: 120 formulas homogeneous under the authors' units (earlier 117)
+   G0 exchange symmetry real: got 23, earlier 23, tolerance 0: PASS
+   G0 eligible: got 57, earlier 57, tolerance 0: PASS
+   exchange symmetry: real 23; null mean 10.0, 95% [6, 14]; share of null draws at or above the real value 0.00; above the 97.5th percentile: True
+   G0 exchange null mean: got 9.99, earlier 9.9, tolerance 1.5: PASS
+   G0 scaling beyond units real: got 39, earlier 39, tolerance 1: PASS
+   G0 scaling formulas counted: got 117, earlier 117, tolerance 1: PASS
+   scaling beyond units: real 39; null mean 30.6, 95% [26, 34]; share of null draws at or above the real value 0.00; above the 97.5th percentile: True
+   G0 scaling null mean: got 30.62, earlier 30.5, tolerance 3: PASS
+G0 exchange part: PASS
+   (25 s)
