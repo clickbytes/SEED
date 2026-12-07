@@ -119,4 +119,4 @@ No second independent source with units or Lagrangians: Wikidata has 13 statemen
 ## Iteration 134: process errors in the criticality test
 
 - **The first version of the run script did not follow the plan's matching** (it used the paper's linear formulas, which give a negative lambda for light Higgs masses in the prior); found by reading the script before any output and corrected.
-- **A descriptive scan was written as 5,000 sequential single-point runs** (about 80 minutes); the process ended without output for a reason not found. Rewritten vectorised (under a minute). Time estimates should be measured on one call before a long run is started.
+- **A descriptive scan was written as 5,000 sequential single-point runs** (about 80 minutes). I misread the process list and reported to the owner that the run had ended without output; it was still running, and was found holding the output file after the merge and stopped (erratum). Rewritten vectorised (under a minute). A process should be identified by its command line, not by its start time. Time estimates should be measured on one call before a long run is started.
