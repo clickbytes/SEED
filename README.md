@@ -1,6 +1,6 @@
 # SEED: what physical formulas have in common, measured
 
-**A computational research notebook. Evidence through iteration 124 (2026-12-07).**
+**A computational research notebook. Evidence through iteration 125 (2026-12-07).**
 
 > **The question.** Do the laws of physics share a hidden mathematical structure, something beyond what is already in textbooks?
 >
@@ -91,6 +91,7 @@ A second line of work asks whether the constants themselves follow from one anot
 | [122](docs/iterations/iter-122-report.md) | Do F005 to F007 hold on the QUDT definitions? | F005 transfers (322 of 803 nodes, 292 of them the ratio shape); **F006 fails** (0 links, 5.1 expected, power 0.96); F007 undecided (three tests under 0.80 power) | mixed; F006 narrowed to one corpus |
 | [123](docs/iterations/iter-123-report.md) | Which of the 32 numbers do atoms, nuclei and stars depend on? | 22 observables: atoms on alpha, y_e, v/M_Pl; proton mass on alpha_s (exponent 5.9), quark masses at most 0.07; 14 inputs silent, rank 14; both gates not met; hydrogen thresholds alpha x 2.01 or x 1.65 depending on what is held fixed; revised after an external review (proton-mass scaling, neutron phase space) | bookkeeping; decoupling holds in part |
 | [124](docs/iterations/iter-124-report.md) | How special is the content of the Standard Model? | recomputation of known work: with 5 multiplets the observed generation is the only set (up to 3 <-> 3bar) where one Higgs doublet gives every fermion a mass; 151 sets at 6 share this; neutral hydrogen follows from anomalies, a neutral neutron does not | minimal, not selected; exact counting |
+| [125](docs/iterations/iter-125-report.md) | For which parameters do hydrogen and deuterium exist? | hydrogen lost at alpha x 2.0 (range 1.6 to 2.5) or quark-mass difference x 0.6; deuteron bound below about 2.5 times the real light-quark mass (one lattice spacing); charges per theory (hydrogen 0 always, deuterium 0 only in the standard assignment); conditions combined only by assuming independence | bookkeeping of published results |
 
 ## What was already known
 

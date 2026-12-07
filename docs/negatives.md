@@ -90,3 +90,9 @@ No second independent source with units or Lagrangians: Wikidata has 13 statemen
 
 - **Not special in the sense of selected.** The observed generation is the smallest set in the space with a Higgs mass for every fermion (known), but 151 sets at size 6 share this and 296 of 302 share the count of accidental symmetries. The properties tested do not single the observed content out beyond its size.
 - **Two errors in my script, found by reading the first output before interpreting it:** a control compared rows in the wrong column order and the summary line did not include it; the charges were computed without fixing the sign of hypercharge by the Yukawa pattern, so the observed set gave a neutral proton and a charged neutron. Rule: a control that is not part of the final "all met" line is not a control, and a result that contradicts the known physical case is a bug until proven otherwise.
+
+## Iteration 125
+
+- **The value x 1.65 of iteration 123 (m_p following M_Z) is not supported** by the published figure, which gives about 2.0 (the model of the splitting that the authors drew); a one-loop model of my own that moves the proton mass with alpha adds an effect that the lattice calculation does not contain. Convention A (x 2.01) agrees with the figure.
+- At alpha ratio 1 the model boundary (0.60) lies 0.07 below the figure's band (0.66 to 0.68), 10%; at ratio 0, 0.20 against 0.24. The model underestimates the boundary at small alpha; I read the figure by eye.
+- The deuteron condition rests on one source at one lattice spacing; an earlier source with one ansatz predicts the opposite trend below the physical mass. No result about the deuteron should be quoted without both.
