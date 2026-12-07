@@ -40,7 +40,20 @@ def audit() -> list[str]:
     for md in sorted((ROOT / "findings").glob("F*.md")):
         if md.name not in fidx:
             problems.append(f"findings/{md.name} is not listed in findings/README.md")
+    problems += report_path_problems(ROOT / "docs/report.md")
     return problems
+
+
+def report_path_problems(report: Path) -> list[str]:
+    """Every experiments/... path named in the report must exist (added in iteration 126)."""
+    out: list[str] = []
+    if not report.exists():
+        return [f"{report.name} is missing"]
+    for m in sorted(set(re.findall(r"experiments/[A-Za-z0-9_./-]+", report.read_text(encoding="utf-8")))):
+        path = ROOT / m.rstrip(".,;:)")
+        if not path.exists():
+            out.append(f"{report.name}: path {m} does not exist")
+    return out
 
 
 if __name__ == "__main__":
