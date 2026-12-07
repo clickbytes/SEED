@@ -1,6 +1,7 @@
 # Changelog
 
-## Unreleased (iterations 127 to 133)
+## Unreleased (iterations 127 to 134)
+- Iteration 134: near-criticality of the Higgs tested with three-loop running against two priors (`experiments/2026-12-07-iter134/`), summary item 53, probe 174, lead 41, watch-list row (top pole mass).
 - Iteration 133: F005 and F006 on the corpora of Constantin et al. (`data/physics-formulae-patterns/`, `experiments/2026-12-07-iter133/`), summary item 52, probe 173.
 - Iteration 132: exact count of operators allowed by symmetry (`experiments/2026-12-07-iter132/`), summary item 51, probe 172; lead 33 made exact.
 - Iteration 130: larger nulls for F006 to F008 and one table of 21 gated tests with corrections (`experiments/2026-12-07-iter130/`), summary item 50, probes 170 and 171.

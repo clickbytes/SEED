@@ -1,6 +1,6 @@
 # SEED: what physical formulas have in common, measured
 
-**A computational research notebook. Evidence through iteration 133 (2026-12-07). Whole-project report: [docs/report.md](docs/report.md).**
+**A computational research notebook. Evidence through iteration 134 (2026-12-07). Whole-project report: [docs/report.md](docs/report.md).**
 
 > **The question.** Do the laws of physics share a hidden mathematical structure, something beyond what is already in textbooks?
 >
@@ -98,6 +98,7 @@ A second line of work asks whether the constants themselves follow from one anot
 | [130](docs/iterations/iter-130-report.md) | Do the null-based results survive nulls large enough to resolve them, and a correction for the number of probes? | F006, F007, F008: yes, p = 0.001 to 0.002 with 1,000 to 100,000 draws; in a table of 21 tests 4 pass a correction over all 169 probes; F005 rows are limited by 100-draw nulls and need a rerun | confirm, post hoc table |
 | [132](docs/iterations/iter-132-report.md) | How many operators does symmetry allow, exactly? | published counts reproduced (2, 84, 30, 993; 12, 3,045); renormalisable level: 13 operators for one generation, 61 for three, of which the theta term of QCD is one and is absent | count |
 | [133](docs/iterations/iter-133-report.md) | Do F005 and F006 hold on corpora that other people assembled? | F006: 2 exact limit links against a null maximum of 1 (gate met), both a law beside its generalisation; F005: not gated for power, transfer is the ratio shape again | replicate |
+| [134](docs/iterations/iter-134-report.md) | Is the Higgs unusually close to criticality at the Planck scale? | yes under both registered priors: p = 0.0012 and 0.00025 (about 10 to 12 bits); lambda(M_Pl) = 0 would need a top pole mass of 170.8 GeV | test, not blind |
 
 ## What was already known
 

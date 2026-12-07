@@ -115,3 +115,8 @@ No second independent source with units or Lagrangians: Wikidata has 13 statemen
 ## Iteration 132: the exact count of operators
 
 - **A reading in the plan was refuted by the next case**: the difference 13 - 10 = 3 at dimension 4 for one generation looked like the three theta terms; with three generations it is 61 - 18 = 43. The plan had been written after one exploratory run; the second case was in the plan's own list. A reading fixed in advance from one case needs the second case before it is used.
+
+## Iteration 134: process errors in the criticality test
+
+- **The first version of the run script did not follow the plan's matching** (it used the paper's linear formulas, which give a negative lambda for light Higgs masses in the prior); found by reading the script before any output and corrected.
+- **A descriptive scan was written as 5,000 sequential single-point runs** (about 80 minutes); the process ended without output for a reason not found. Rewritten vectorised (under a minute). Time estimates should be measured on one call before a long run is started.
