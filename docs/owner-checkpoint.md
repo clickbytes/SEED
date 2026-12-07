@@ -1,4 +1,4 @@
-# Owner checkpoint (2026-12-07, updated after iteration 157)
+# Owner checkpoint (2026-12-07, updated after iteration 158)
 
 For the project owner, in plain terms. Detail: [summary.md](summary.md), [timeline.md](timeline.md), [negatives.md](negatives.md), [findings](../findings/README.md). The older version of this page is in the git history (last refreshed after iteration 63).
 
@@ -22,6 +22,7 @@ For the project owner, in plain terms. Detail: [summary.md](summary.md), [timeli
 - **The computer is now used in full.** The graphics card (RTX 3070 Ti) runs the Standard Model couplings up to the Planck scale for millions of parameter sets per second, against about 40 per second before. Its results equal the old code to 15 digits. The fast modes serve only to search; anything written into the records is recomputed at full precision ([compute.md](compute.md)).
 - **S1 closed negative (iteration 156).** No published work ties the strength of gravitational waves from inflation (r) to the top mass alone, because r depends on a further free number, ξ. So the predictions we have sealed can earn at most +9.6 bits, below the bar of 10.
 - **Your "DNA of the Universe" concept was checked (iteration 157).** Its main line is consistent. Everything it calls confirmed is known physics. Its one new physical claim fails where it was tested: the law of electromagnetism does not change with scale, because the exponent in Coulomb's law is 2 to 15 decimal places and the photon has no mass. The fractals that electric discharges make come from the way they grow, and fluids with no electric field make the same shapes. Its useful core, few parameters behind many, is lead 44 and the SEED question itself.
+- **Connecting the dots (iteration 158).** The strongest connection was the theory whose 2009 Higgs prediction came true (asymptotic safety): it was said to fix the top mass and α as well. Read in full, it fixes one relation only, the one we already have (λ near zero, top about 171 GeV). The other numbers are tuned or depend on the approximation. Next: the intermediate scale near 10¹¹ GeV (S9), where the Higgs potential turns over at the measured top mass and several unexplained things point (heavy neutrinos, the axion, the matter surplus), and a consistency check of our sealed predictions (S10).
 - **Next for the session:** S3 (compare the neutrino phase with NuFIT 6.0), then S2 (census of symmetric points, run on the graphics card). **Waiting for you:** unchanged (lead 42, SEED-10, iteration 139, name, visibility, QUDT).
 
 ## Decisions waiting for you

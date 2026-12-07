@@ -1,4 +1,4 @@
-# Handoff: where we stopped (2026-12-07, after iteration 157)
+# Handoff: where we stopped (2026-12-07, after iteration 158)
 
 For whoever picks this up next, a person or a session. The owner speaks Polish in chat; everything in the repository is in English. Read this page first, then [`docs/framework-core.md`](docs/framework-core.md) (how the work runs) and [`docs/plan-graph.md`](docs/plan-graph.md) (what to do next).
 
@@ -10,7 +10,7 @@ For whoever picks this up next, a person or a session. The owner speaks Polish i
 4. **The best combined candidate does not pay for its choices** (λ = 0 at M_Pl, the Higgs as the inflaton, one modulus τ for the neutrinos). It scores −8.15 bits in the best case (iteration 155). Known numbers cannot change this. If the sealed rows hit (top mass, r, δ), they would earn +9.6 bits net, below the bar; no rule ties two of them together (iteration 156).
 5. **Everything is merged.** No open pull request. The GPU engine (PR #173) and iteration 156 (PR #174) came after the first version of this page.
 
-## 2. What the last session did (iterations 144 to 157, PRs #159 to #176)
+## 2. What the last session did (iterations 144 to 158, PRs #159 to #177)
 
 | iteration or page | result |
 |---|---|
@@ -30,6 +30,7 @@ For whoever picks this up next, a person or a session. The owner speaks Polish i
 | GPU engine, `docs/compute.md` | the three-loop running on the RTX 3070 Ti: float64 equal to `rge134.run` to 15 digits; 0.6 million (float64), 5.3 million (mixed) and 10.7 million (float32) draws per second against 42 before |
 | 156 | S1 closed by citation: critical Higgs inflation gives no joint prediction of r and the top mass (r is set by ξ); E12 not sealed; the envelope stays at most +9.6 bits |
 | 157 | the owner's "DNA of the Universe" concept checked: confirmed parts are known physics; a scale-dependent law of electromagnetism (H3) excluded where tested; the fractals of discharges come from Laplacian growth; no new lead |
+| 158 | the owner asked where the dots connect; S8 closed by citation: asymptotic safety gives one relation (rows E5, E1), not a joint rule; S9 and S10 added to the plan |
 
 ## 3. Where everything lives
 
@@ -43,9 +44,12 @@ For whoever picks this up next, a person or a session. The owner speaks Polish i
 ## 4. Next, in this order (nodes of the plan graph)
 
 1. ~~S1, the joint prediction of the top mass and r~~: closed by citation in iteration 156. No paper ties r to the top mass alone, because r is set by ξ, which is free near criticality.
-2. **S3, NuFIT 6.0 table 1** (arXiv 2410.05380). Compare δ and the octant with E6, E7 and E8, as outcome lines under the rows.
-3. **S2, the census of symmetric points** (lead 48). Define "special" first (zero, a fixed point, a critical boundary, with a tolerance). The null is the same census on inputs drawn from their measured ranges. Plan committed before the run.
-4. **S7, relaxation for v/M_Pl.** Literature only; close by citation, or write a plan.
+2. ~~S8, asymptotic safety as one rule~~: closed by citation in iteration 158 (one relation only).
+3. **S9, the intermediate scale.** Read SMASH (Ballesteros, Redondo, Ringwald and Tamarit 2016, arXiv 1608.05414) and its successors; seal a row if it states predictions with errors. The top mass decides between this picture and λ(M_Pl) = 0.
+4. **S10, consistency of the sealed rows** (reheating against leptogenesis; the swampland bound against the τ models). Literature.
+5. **S3, NuFIT 6.0 table 1** (arXiv 2410.05380). Compare δ and the octant with E6, E7 and E8, as outcome lines under the rows.
+6. **S2, the census of symmetric points** (lead 48). Define "special" first (zero, a fixed point, a critical boundary, with a tolerance). The null is the same census on inputs drawn from their measured ranges. Plan committed before the run.
+7. **S7, relaxation for v/M_Pl.** Literature only; close by citation, or write a plan.
 
 Every step follows [`docs/framework-core.md`](docs/framework-core.md) section 2: literature first, plan committed before the run, control, null, records, audit and tests, merge. Then update the node in the plan graph and the tree.
 
@@ -58,7 +62,7 @@ Every step follows [`docs/framework-core.md`](docs/framework-core.md) section 2:
 
 ## 6. Numbers to take next
 
-Iteration **158**, probe **197**, lead **49**, envelope row **E12**. A review is named after the last iteration it follows. Take numbers from `master` after `git fetch`; another session may have taken them.
+Iteration **159**, probe **198**, lead **49**, envelope row **E12**. A review is named after the last iteration it follows. Take numbers from `master` after `git fetch`; another session may have taken them.
 
 ## 7. Working on this machine
 
