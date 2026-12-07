@@ -13,6 +13,7 @@ Start with the top-level [README](../README.md) for the findings, then this page
 | [owner-checkpoint.md](owner-checkpoint.md) | plain-language status and open decisions for the owner |
 | [lessons.md](lessons.md) | what the history says about how results got better (iteration 111: two rules from the ledger of 108 iterations) |
 | [negatives.md](negatives.md) | everything that failed, was withdrawn or turned out to be an artefact |
+| [classification.md](classification.md) | the inputs and the symbols classified by what conventions change (owner's question after iteration 133): a proposed rule for conclusive tests |
 | [CHANGELOG.md](CHANGELOG.md) | what each tag added |
 
 ## Method

@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased (iterations 127 to 135)
+- Documentation: infographic of iteration 134 in the README (`docs/figures/lambda-criticality.png`, `experiments/2026-12-07-iter134/figdata134.py`, `figure134.py`); `docs/report.md` brought up to iteration 135; `docs/classification.md` (classification of inputs and symbols, owner's question); lead 42 (the owner's spectral seed, held); owner checkpoint.
 - Iteration 135: equations of motion allowed by rotations, Lorentz and Galilean boosts (`experiments/2026-12-07-iter135/`), summary item 54, probe 176; review-128 item 7 route 1.
 - Addendum to iteration 133 (post hoc): the operator count checked against the published numbers of Constantin et al. (`experiments/2026-12-07-iter133/opfreq133.py`), probe 175; review-128 item 5 updated.
 - Iteration 134: near-criticality of the Higgs tested with three-loop running against two priors (`experiments/2026-12-07-iter134/`), summary item 53, probe 174, lead 41, watch-list row (top pole mass).

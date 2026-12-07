@@ -1,6 +1,6 @@
 # SEED: what physical formulas have in common, measured
 
-**A computational research notebook. Evidence through iteration 134 (2026-12-07). Whole-project report: [docs/report.md](docs/report.md).**
+**A computational research notebook. Evidence through iteration 135 (2026-12-07). Whole-project report: [docs/report.md](docs/report.md).**
 
 > **The question.** Do the laws of physics share a hidden mathematical structure, something beyond what is already in textbooks?
 >
@@ -11,7 +11,7 @@
 | | Finding | Key number | Control | Standing |
 |---|---|---|---|---|
 | **F005** | Laws are built from shared pieces | 11 pieces save **9.3%** (826 bits) | relabelled corpora: 4 bits | holds in two sources; the transfer is mostly one ratio shape |
-| **F008** | π in a formula is a sphere, a cycle or a Gaussian | **56%** of π nodes explained by rules written first | permutation p = 0.0019 | holds with the authors' units |
+| **F008** | π in a formula is a sphere, a cycle or a Gaussian | **56%** of π nodes explained by rules written first | permutation p = 0.0019 (iteration 130, 100,000 permutations: 0.0012) | holds with the authors' units |
 | **F007** | Formulas have simple symmetries | exchange symmetry **23 / 57** | shuffled formulas: 9.9 | holds with the authors' units; weak; undecided on QUDT |
 | **F006** | Theories are linked by exact limits | 4 links, 3 relations; finder recall **20 / 21** | relabelled copies: 0 | **not reproduced** on QUDT (0 links, 5.1 expected); reproduced weakly on the Wikipedia list of Constantin et al. (2 links, both a law and its generalisation) |
 | **F003** | No short numerical formula for mass ratios | 0 matches within 3σ | planted recall 95% | negative, with measured power |
@@ -74,6 +74,12 @@ A second line of work asks whether the constants themselves follow from one anot
 - **The π factors in these laws are set by three-dimensional geometry** (the number π itself does not depend on the dimension; the coefficients do). The 4π of Coulomb's law, the √π of the Maxwell distribution and the π²/15 of black-body radiation are what three dimensions give; in other dimensions all three change ([iteration 105](docs/iterations/iter-105-report.md)).
 - **The dependencies form a graph, and its direction is not given.** There are about 10^139 possible dependency graphs on 28 inputs; which numbers count as the "seed" is a convention for invertible relations (45 of 55 pairs of atomic constants work), and the apparent hubs vanish once definitions are removed ([iteration 112](docs/iterations/iter-112-report.md)). The analytic map of what is measured, derived and open is [docs/synthesis.md](docs/synthesis.md).
 
+### The one relation between two inputs with a mechanism: Higgs near-criticality
+
+![Infographic: the Higgs self-coupling lambda, its origin, the condition lambda = beta = 0 at the Planck scale, and how far the measured values are from it](docs/figures/lambda-criticality.png)
+
+*Figure 2. The Higgs self-coupling λ sets the shape of the vacuum (m_H² = 2λv², λ ≈ 0.13). Run up in energy with three-loop equations it crosses zero near 4·10¹⁰ GeV and ends at λ(M_Pl) = −0.0106 with almost no slope. The condition "λ and its beta function vanish at the Planck scale" (Froggatt and Nielsen 1995) would make the Higgs mass follow from the top mass; it needs a top pole mass of 170.8 GeV against the measured 172.57 ± 0.29. Of 20,000 random (M_t, M_h) only 23 (uniform prior) and 4 (log-uniform prior) are as close, p = 0.0012 and 0.00025: a lead worth about 10 to 12 bits, not a finding, and not a blind test ([iteration 134](docs/iterations/iter-134-report.md); figure: `experiments/2026-12-07-iter134/figdata134.py` and `figure134.py`).*
+
 **Results of iterations 112 to 121.** None of these is a finding in the sense of `findings/` (they are counts, analytic bookkeeping or tests on one source); each has a gate or a null written before the run.
 
 | Iteration | Question | Result | Standing |
@@ -99,6 +105,7 @@ A second line of work asks whether the constants themselves follow from one anot
 | [132](docs/iterations/iter-132-report.md) | How many operators does symmetry allow, exactly? | published counts reproduced (2, 84, 30, 993; 12, 3,045); renormalisable level: 13 operators for one generation, 61 for three, of which the theta term of QCD is one and is absent | count |
 | [133](docs/iterations/iter-133-report.md) | Do F005 and F006 hold on corpora that other people assembled? | F006: 2 exact limit links against a null maximum of 1 (gate met), both a law beside its generalisation; F005: not gated for power, transfer is the ratio shape again | replicate |
 | [134](docs/iterations/iter-134-report.md) | Is the Higgs unusually close to criticality at the Planck scale? | yes under both registered priors: p = 0.0012 and 0.00025 (about 10 to 12 bits); lambda(M_Pl) = 0 would need a top pole mass of 170.8 GeV | test, not blind |
+| [135](docs/iterations/iter-135-report.md) | Which equations of motion does space-time symmetry allow? | for a real scalar to order 2: Lorentz boosts leave Klein-Gordon (one free ratio, the mass); Galilean boosts leave no time derivative; with the phase rule of mass m they leave exactly the Schrodinger operator i d_t + Lap/(2m) | recomputation of known physics; review-128 item 7 |
 
 ## What was already known
 
