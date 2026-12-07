@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Iteration 152, probe 191 (owner's question: group phenomena by the shape of their plots): 9 shape groups against 9 fields; the one group across fields is the shape of the proton mass (molecules, stars, the vacuum-energy ratio contain m_p); without it the electromagnetic phenomena form one group in α and m_e. No other shared shape.
 - Review 149, step 2 closed by citation: the observed cosmological constant is typical or mildly low under the published anthropic and entropic measures (Martel, Shapiro and Weinberg; Garriga and Vilenkin; Peacock; Bousso et al.); the verdict depends on the measure. Framework class M5 updated.
 - Iteration 151, probe 190: rows E6 and E7 in `predictions.md`, the two modular-flavour models of Criado and Feruglio (2018), one modulus τ for the lepton sector: θ12 consistent with JUNO; the sums of neutrino masses (0.0995, 0.0759 eV) are excluded by DESI 2025 if dark energy is a constant and allowed if it evolves.
 - Iteration 150 (`experiments/2026-12-07-iter150/`), probe 189: the 2009 Higgs-mass prediction of asymptotic safety came true at its stated precision (126.5 ± 2.2 against 125.20, 0.59 σ); at today's top mass the same condition gives 128.5 ± 1.6 GeV (T 1.7 to 2.1), the strain of lead 43; row E5 added to `predictions.md` with its outcome.

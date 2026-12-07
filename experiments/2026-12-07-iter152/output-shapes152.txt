@@ -1,0 +1,67 @@
+
+== (a) all columns: 22 observables with a nonzero row ==
+   group of 8 (atoms, cosmology, hadrons, molecules/hyperfine, stars)  <- across fields: 4 hyperfine splitting; 5 molecular vibration; 6 molecular rotation; 8 proton mass; 9 pion mass; 14 Chandrasekhar mass; 17 vacuum energy / m_p^4; 20 m_e / m_p
+   group of 4 (atoms): 1 hydrogen binding E_H; 2 Bohr radius; 3 fine-structure scale; 7 Dirac limit 1/alpha (point nucleus)
+   group of 4 (nuclear): 10 neutron minus proton; 11 electron-capture margin; 12 neutron decay rate; 13 helium fraction (crude)
+   group of 1 (electroweak): 15 Higgs mass
+   group of 1 (electroweak): 16 W mass
+   group of 1 (cosmology): 18 dark / baryonic
+   group of 1 (cosmology): 19 fluctuation amplitude
+   group of 1 (hadrons/muon): 21 muon decay rate
+   group of 1 (flavour/tau): 22 tau leptonic rate
+   pairs from different fields with |cos| >= 0.90: 12
+      1.000  8 proton mass [hadrons]  ~  14 Chandrasekhar mass [stars]
+      0.999  14 Chandrasekhar mass [stars]  ~  17 vacuum energy / m_p^4 [cosmology]
+      0.999  8 proton mass [hadrons]  ~  17 vacuum energy / m_p^4 [cosmology]
+      0.984  4 hyperfine splitting [molecules/hyperfine]  ~  5 molecular vibration [atoms]
+      0.983  9 pion mass [hadrons]  ~  14 Chandrasekhar mass [stars]
+      0.982  9 pion mass [hadrons]  ~  17 vacuum energy / m_p^4 [cosmology]
+      0.968  14 Chandrasekhar mass [stars]  ~  20 m_e / m_p [atoms]
+      0.968  8 proton mass [hadrons]  ~  20 m_e / m_p [atoms]
+      0.967  17 vacuum energy / m_p^4 [cosmology]  ~  20 m_e / m_p [atoms]
+      0.955  5 molecular vibration [atoms]  ~  6 molecular rotation [molecules/hyperfine]
+      0.926  9 pion mass [hadrons]  ~  20 m_e / m_p [atoms]
+      0.916  6 molecular rotation [molecules/hyperfine]  ~  20 m_e / m_p [atoms]
+   9 shape groups against 9 fields
+
+== (b) without v_MPl (the unit): 22 observables with a nonzero row ==
+   group of 8 (atoms, cosmology, hadrons, molecules/hyperfine, stars)  <- across fields: 4 hyperfine splitting; 5 molecular vibration; 6 molecular rotation; 8 proton mass; 9 pion mass; 14 Chandrasekhar mass; 17 vacuum energy / m_p^4; 20 m_e / m_p
+   group of 4 (atoms): 1 hydrogen binding E_H; 2 Bohr radius; 3 fine-structure scale; 7 Dirac limit 1/alpha (point nucleus)
+   group of 4 (nuclear): 10 neutron minus proton; 11 electron-capture margin; 12 neutron decay rate; 13 helium fraction (crude)
+   group of 1 (electroweak): 15 Higgs mass
+   group of 1 (electroweak): 16 W mass
+   group of 1 (cosmology): 18 dark / baryonic
+   group of 1 (cosmology): 19 fluctuation amplitude
+   group of 1 (hadrons/muon): 21 muon decay rate
+   group of 1 (flavour/tau): 22 tau leptonic rate
+   pairs from different fields with |cos| >= 0.90: 12
+      1.000  8 proton mass [hadrons]  ~  14 Chandrasekhar mass [stars]
+      0.999  14 Chandrasekhar mass [stars]  ~  17 vacuum energy / m_p^4 [cosmology]
+      0.999  8 proton mass [hadrons]  ~  17 vacuum energy / m_p^4 [cosmology]
+      0.993  9 pion mass [hadrons]  ~  14 Chandrasekhar mass [stars]
+      0.992  9 pion mass [hadrons]  ~  17 vacuum energy / m_p^4 [cosmology]
+      0.991  4 hyperfine splitting [molecules/hyperfine]  ~  5 molecular vibration [atoms]
+      0.984  8 proton mass [hadrons]  ~  20 m_e / m_p [atoms]
+      0.984  14 Chandrasekhar mass [stars]  ~  20 m_e / m_p [atoms]
+      0.983  17 vacuum energy / m_p^4 [cosmology]  ~  20 m_e / m_p [atoms]
+      0.976  9 pion mass [hadrons]  ~  20 m_e / m_p [atoms]
+      0.958  5 molecular vibration [atoms]  ~  6 molecular rotation [molecules/hyperfine]
+      0.929  6 molecular rotation [molecules/hyperfine]  ~  20 m_e / m_p [atoms]
+   9 shape groups against 9 fields
+
+== (c) described after the run (not in the plan) ==
+   4 hyperfine splitting                  alpha_s -5.44 (62%); alpha +3.61 (27%); y_e +2.00 (8%)
+   5 molecular vibration                  alpha_s -2.72 (53%); alpha +1.80 (23%); y_e +1.50 (16%)
+   6 molecular rotation                   alpha_s -5.44 (79%); y_e +2.00 (11%); alpha +1.61 (7%)
+   8 proton mass                          alpha_s +5.44 (96%); v_MPl +1.00 (3%); alpha +0.39 (0%)
+   9 pion mass                            alpha_s +2.96 (88%); v_MPl +1.00 (10%); y_d +0.34 (1%)
+   14 Chandrasekhar mass                  alpha_s -10.89 (96%); v_MPl -2.00 (3%); alpha -0.78 (0%)
+   17 vacuum energy / m_p^4               alpha_s -21.77 (96%); v_MPl -4.00 (3%); alpha -1.57 (0%)
+   20 m_e / m_p                           alpha_s -5.44 (96%); y_e +1.00 (3%); alpha -0.39 (0%)
+   1 hydrogen binding E_H                 alpha +2.00 (67%); y_e +1.00 (17%); v_MPl +1.00 (17%)
+   2 Bohr radius                          alpha -1.00 (33%); y_e -1.00 (33%); v_MPl -1.00 (33%)
+   10 neutron minus proton                alpha_s -3.58 (49%); y_d +3.06 (36%); y_u -1.44 (8%)
+   without v_MPl and alpha_s: 11 groups; those with more than one member:
+      1 hydrogen binding E_H; 2 Bohr radius; 3 fine-structure scale; 4 hyperfine splitting; 5 molecular vibration; 6 molecular rotation; 7 Dirac limit 1/alpha (point nucleus)
+      10 neutron minus proton; 11 electron-capture margin; 12 neutron decay rate; 13 helium fraction (crude)
+      8 proton mass; 14 Chandrasekhar mass; 16 W mass
