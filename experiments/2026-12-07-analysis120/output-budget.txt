@@ -1,0 +1,65 @@
+median best chance error e_K (CPU here | GPU iteration 107):
+  K = 1: 9.23e-01
+  K = 2: 1.86e-02
+  K = 3: 6.08e-04
+  K = 4: 1.45e-05 | 8.6e-06
+  (K = 4 differs between the two target samples by a factor 1.7: the sampling spread of this estimate)
+
+check of the chance model against iteration 107 (measured fraction in brackets):
+  u = 1e-06, K = 4: model 0.21 [0.18]
+  u = 1e-08, K = 5: model 0.08 [0.12]
+  u = 1e-08, K = 6: model 0.99 [0.98]
+  u = 1e-10, K = 6: model 0.04 [0.04]
+  u = 1e-11, K = 6: model 0.00 [0.01]
+
+largest relative uncertainty at which a K-leaf match is still below 5% by chance:
+  K = 1: u < 2.3e-02
+  K = 2: u < 4.6e-04
+  K = 3: u < 1.5e-05
+  K = 4: u < 2.1e-07
+  K = 5: u < 5.9e-09
+  K = 6: u < 1.2e-10
+  K = 7: u < 2.7e-12   (extrapolated)
+  K = 8: u < 6.3e-14   (extrapolated)
+  per-leaf factor at K = 4..6: 43x in precision, 5.4 bits
+
+32 pure numbers (33 inputs less the mass used as the unit): relative uncertainty, bits = log2(1/u), longest formula (leaves) confirmable at 5% chance
+  alpha                                    1.6e-10   32.5  K = 5   (c)
+  m_mu/m_e                                 2.2e-08   25.4  K = 4   (c)
+  y_e = sqrt2 m_e / v (limited by G_F)     2.5e-07   21.9  K = 3   (m)
+  v / M_Planck (limited by G)              1.1e-05   16.5  K = 3   (c)
+  m_tau/m_e                                6.8e-05   13.9  K = 2   (c)
+  sin^2 theta_W (MS-bar fit)               1.7e-04   12.5  K = 2   (p)
+  m_H / v                                  8.8e-04   10.2  K = 1   (m)
+  m_t                                      2.0e-03    9.0  K = 1   (m)
+  CKM s12                                  3.0e-03    8.4  K = 1   (m)
+  n_s                                      4.1e-03    7.9  K = 1   (m)
+  Omega_b h^2                              6.7e-03    7.2  K = 1   (k)
+  alpha_s(M_Z)                             7.6e-03    7.0  K = 1   (p)
+  Delta m^2_31                             8.0e-03    7.0  K = 1   (m)
+  m_b                                      1.0e-02    6.6  K = 1   (m)
+  Omega_c h^2                              1.0e-02    6.6  K = 1   (k)
+  A_s                                      1.4e-02    6.2  K = 1   (m)
+  CKM s23                                  1.9e-02    5.7  K = 1   (m)
+  m_c                                      2.0e-02    5.6  K = 1   (m)
+  Lambda (rho_Lambda)                      2.0e-02    5.6  K = 1   (m)
+  CKM delta                                2.3e-02    5.5  K = 1   (m)
+  CKM s13                                  2.4e-02    5.4  K = 0   (m)
+  Delta m^2_21                             2.5e-02    5.3  K = 0   (m)
+  PMNS s13^2                               2.7e-02    5.2  K = 0   (m)
+  PMNS s12^2                               3.9e-02    4.7  K = 0   (m)
+  PMNS s23^2                               5.4e-02    4.2  K = 0   (m)
+  m_u                                      7.0e-02    3.8  K = 0   (m)
+  m_d                                      7.0e-02    3.8  K = 0   (m)
+  m_s                                      8.0e-02    3.6  K = 0   (m)
+  tau (optical depth)                      1.3e-01    2.9  K = 0   (m)
+  PMNS delta                               2.0e-01    2.3  K = 0   (m)
+  theta_QCD                                      -      -  K = -   (bound)
+  m_nu lightest                                  -      -  K = -   (unknown)
+
+total bits in the measured inputs: 263; histogram of the longest confirmable formula: {0: 10, 1: 14, 2: 2, 3: 2, 4: 1, 5: 1, 'none': 2}
+bits in the flavour sector (masses beyond the electron, mixing, splittings): 125 over 18 numbers; quark masses and mixing alone: 71 over 10
+cost of a formula in the meter's own code: (2K - 1) x 4 bits: K=1: 4, K=2: 12, K=3: 20, K=4: 28, K=5: 36, K=6: 44
+
+Koide prediction of m_tau from m_e and m_mu: 1776.9690 MeV; CODATA 2022: 1776.86 +- 0.12 (-0.91 sigma); PDG 2024 average 1776.93 +- 0.09 (memory): -0.43 sigma
+  the prediction's own uncertainty from m_mu and m_e is below 1e-4 MeV; a measurement to +-0.02 MeV would test it at 1e-5

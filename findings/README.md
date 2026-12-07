@@ -34,3 +34,7 @@ Not findings. Ordered by how much a next experiment could strengthen them.
 2. **H2, structured failures.** The most original idea in the plan and untested beyond one textbook case (electroweak M_W). A residual engine that looks for compositions whose miss correlates with a missing input could find something not already known. High risk, no result yet.
 3. **Koide relation for charged leptons.** The only numerical relation that survives the meter (-0.92 sigma; chance 0.2-0.6% within its family). Known since 1981 and heavily studied; the quark versions fail with the data used here. Better data cannot come from this project; low chance of a new result.
 4. **Moseley with a relativistic term.** Recovers known physics (fixed exponent 2 plus a correction extrapolates 3-20 times better than a free power law); a check of the instrument, not a lead toward new structure.
+
+## Note (iteration 121)
+
+A second independent source is feasible: the QUDT quantity-kind definitions (371 equations, 144 fully dimensioned). The replication of F005 to F007 on it has not been run. The earlier external test on Wikipedia had power 0.20 and 0.025 (see F006, F007). F008 has no replication source. Details: [`../docs/analysis-120.md`](../docs/analysis-120.md), [`../docs/iterations/iter-121-report.md`](../docs/iterations/iter-121-report.md).

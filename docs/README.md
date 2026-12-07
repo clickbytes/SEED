@@ -22,6 +22,7 @@ Start with the top-level [README](../README.md) for the findings, then this page
 | [methodology.md](methodology.md) | the rules the code and the human enforce |
 | [critical-review.md](critical-review.md) | the review after 43 iterations that set the line of work |
 | [history/README.md](history/README.md) | the ledger of iterations 1-108 (outcomes, triggers, catchers, errors) for the retrospective |
+| [analysis-120.md](analysis-120.md) | full analysis after iteration 120: three questions, the ladder of necessity, every direction graded, the programme and the watch list |
 | [synthesis.md](synthesis.md) | analytical synthesis after iteration 112: what is measured, derived and hypothesised; hypotheses with what excludes them; candidate tests |
 | [prior-art.md](prior-art.md) | literature notes (first pass, not systematic) |
 | [leads.md](leads.md) | the list of leads, each with its failure criterion |

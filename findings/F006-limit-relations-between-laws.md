@@ -21,6 +21,10 @@ The finder (sympy limits plus exact lookup) recovers 20 of 21 planted limit rela
 
 66 equations parsed mechanically from eight Wikipedia equation lists: 5 links against a relabelling-null maximum of 5 (gate not met; two true relations behind them: damped to undamped oscillator, canonical momentum to `m v`). F006 is **not confirmed** on external data; the set is small and the parse favours short scalar equations. (An earlier version of this check reported the gate met because of a parser bug; retracted, see `docs/iterations/iter-91-report.md`.)
 
+## Power of the external test (added after iteration 120)
+
+At the rate of the first source (4 links in 120 formulas) the Wikipedia set of 66 equations was expected to give 2.2 links, and the gate "above the null maximum of 5" had power 0.025. The run could not have confirmed the finding; it is open in both directions. A source needs 48 to 237 formulas, depending on the null it produces (`experiments/2026-12-07-analysis120/power.py`).
+
 ## What would withdraw it
 
 A second independent corpus giving no more links than its relabelled null.
