@@ -57,7 +57,7 @@ literature first → plan with gates and kill condition, committed → instrumen
 | one-seed integer family for nine masses | M6 | p = 0.434 (iteration 142) | — | not supported |
 | gauge unification in the Standard Model | M2 | D_min 0.077, 6.9 times the supersymmetric control (iterations 143, 145) | — | not supported |
 | 42 spectral seed | M4 | — | — | not run; its published relative is the modulus τ of modular flavour symmetry |
-| outside: asymptotic safety (Shaposhnikov and Wetterich 2009) | M2g | — | Higgs mass 126 GeV, a few GeV error, written before the 2012 discovery: **came true** | the strongest outside candidate; under the same top-mass strain as lead 43 |
+| outside: asymptotic safety (Shaposhnikov and Wetterich 2009) | M2g | — | Higgs mass 126 GeV, a few GeV error, written before the 2012 discovery: **came true** (0.59 σ, iteration 150; row E5) | the strongest outside candidate; at today's top mass it asks for 128.5 ± 1.6 GeV (T 1.7 to 2.1), the strain of lead 43 |
 | outside: modular flavour symmetry (Feruglio 2017 and later) | flavour symmetry | fits of the lepton sector from one modulus | neutrino ordering, δ, Σm in specific models | waiting for JUNO, DUNE, Hyper-K |
 
 No lead of this repository meets all three conditions of section 1. Outside, the 2009 Higgs-mass prediction of asymptotic safety met the second (a sealed prediction came true) and is the same condition as lead 43 seen from the Higgs mass; only a measurement of the top mass can move both. The outside rows were added after review 149 and are read from search summaries.

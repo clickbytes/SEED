@@ -21,4 +21,8 @@ Two of the three rows rest on one condition (E1 and E2 are one test). E3 is prio
 
 ## Rows added later
 
-(none yet)
+| id | lead | prediction | now measured | what decides it | kills it |
+|---|---|---|---|---|---|
+| E5 | outside, the source of lead 43: asymptotic safety of gravity (Shaposhnikov and Wetterich, arXiv 0912.0208, December 2009), added 2026-12-07 | Higgs mass 126.3 + 4.1 (m_t − 171.2)/2.1 − 1.5 (α_s − 0.1176)/0.002 GeV ± 2.2 (their eq. 12): 126.5 at m_t 171.3 | 125.20 ± 0.11 (from 2012) | — | — |
+
+- E5 outcome (iteration 150): as written, 0.59 σ from the measured Higgs mass: **came true**, written two and a half years before the discovery. At today's top mass the same condition gives 128.5 ± 1.6 GeV (T 1.7 to 2.1): it now stands or falls with E1.

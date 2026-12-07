@@ -1,0 +1,9 @@
+SW-G0: instrument M_h* at m_t 171.3, alpha_s 0.1176: 126.22 GeV; their eq. 12 gives 126.50 (+-2.2) -> met
+2009 prediction as written: 126.50 +- 2.2 GeV; measured 125.20 +- 0.11 -> 0.59 sigma -> came true at the stated precision
+dM_h*/dM_t = 2.110; alpha_s -> 0.757 GeV; matching lambda -> 0.146, y_t -> 0.183; M_W -> 0.0015
+  A PDG direct (MC): M_t 172.57: M_h* = 128.54 +- 1.59 GeV (top mass part 1.37); measured 125.20 -> T = 2.10; eq. 12 at these inputs 128.67
+  B ATLAS+CMS (MC): M_t 172.52: M_h* = 128.44 +- 1.62 GeV (top mass part 1.41); measured 125.20 -> T = 1.99; eq. 12 at these inputs 128.58
+  C cross-section (pole): M_t 172.4: M_h* = 128.19 +- 1.79 GeV (top mass part 1.61); measured 125.20 -> T = 1.66; eq. 12 at these inputs 128.34
+reading (registered in iteration 140): min T = 1.66 -> alive (T < 2 for at least one definition)
+described: M_h* at M_t 172.57 with the condition at 1.22e+19 GeV: 128.54 GeV
+described: M_h* at M_t 172.57 with the condition at 2.40e+18 GeV: 128.56 GeV
