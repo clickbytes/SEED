@@ -1,0 +1,87 @@
+# Plan graph (2026-12-07, after iteration 155): the only live plan
+
+Grown from [review 156](review-156.md) at the owner's request ("from this a graph plan, a tree, should grow"). It follows the process of [`framework-core.md`](framework-core.md). It replaces `plan.md`, `plan-tree.md`, `roadmap.md` and `next-steps.md`, which are kept as history. After every merge, the node that changed gets its new status here (framework core, step 10).
+
+Legend: green done · blue live (a lead or a sealed row waiting) · yellow next step the session can run · orange the owner's decision · grey waiting for a measurement · red closed.
+
+```mermaid
+flowchart LR
+  Q["Is there a short rule behind the free numbers?<br/>no candidate passes the framework (iteration 155)"]:::root
+
+  Q --> A["A · λ and criticality"]:::branch
+  Q --> B["B · inflation"]:::branch
+  Q --> C["C · flavour and the modulus τ"]:::branch
+  Q --> D["D · neutrinos, antimatter, dark energy"]:::branch
+  Q --> E["E · the core five"]:::branch
+  Q --> F["F · formulas"]:::branch
+  Q --> X["X · closed branches"]:::branch
+  Q --> P["P · process and decisions"]:::branch
+
+  A --> A1["λ drives the others? no<br/>it. 140"]:::done
+  A --> A2["near-criticality, lead 41<br/>it. 134"]:::done
+  A --> A3["λ = β = 0 at M_Pl<br/>excluded 4.4σ, it. 140"]:::closed
+  A --> A4["bare Higgs mass zero<br/>T 4.45, it. 144"]:::closed
+  A --> A5["λ = 0 at M_Pl, lead 43<br/>E1: top 170.97 ± 0.48 GeV, it. 146"]:::live
+  A --> A6["asymptotic safety 2009<br/>E5 came true, it. 150"]:::done
+
+  B --> B1["R² and Higgs inflation<br/>E9, E10 came true, strained 2σ, it. 154"]:::live
+
+  A5 --> S1["S1 joint prediction<br/>top mass and r, critical Higgs inflation"]:::todo
+  B1 --> S1
+  A5 --> W1["W1 top threshold scan"]:::watch
+  B1 --> W2["W2 r: LiteBIRD, CMB-S4"]:::watch
+
+  C --> C1["one τ for the leptons<br/>E6, E7, it. 151"]:::live
+  C --> C2["lead 48 symmetric points<br/>τ near i, λ, θ, Λ near zero"]:::live
+  C --> S4["S4 lead 42 spectral seed<br/>against τ, in bits"]:::owner
+  C1 --> S3["S3 NuFIT 6.0 table 1<br/>δ and octant"]:::todo
+  C2 --> S2["S2 census of symmetric points<br/>with a null"]:::todo
+  C1 --> W4["W4 JUNO ordering<br/>DUNE, Hyper-K δ"]:::watch
+
+  D --> D1["lead 46 antimatter numbers<br/>E8 leptogenesis, it. 153"]:::live
+  D --> D2["lead 45 Σm and dark energy"]:::live
+  D1 --> W4
+  D2 --> W3["W3 DESI, Euclid<br/>is dark energy constant?"]:::watch
+
+  E --> E1["core five, three shapes<br/>it. 148, 152"]:::done
+  E --> S7["S7 relaxation for v/M_Pl<br/>literature only"]:::todo
+
+  F --> F1["F005 to F008 known physics<br/>F001 withdrawn, F003, F004 negative"]:::done
+  F --> S6["S6 iteration 139<br/>F005 nulls at 5,000 draws"]:::owner
+
+  X --> X1["numerology, M6<br/>stopping rule"]:::closed
+  X --> X2["SEED-01, 02<br/>p 0.434, it. 142"]:::closed
+  X --> X3["SEED-03 one scale<br/>citation 1991"]:::closed
+  X --> X4["SEED-04, SEED-08<br/>Λ5, it. 115"]:::closed
+  X --> X5["SEED-10 candidate on known numbers<br/>−8.15 bits, it. 155"]:::closed
+
+  P --> P1["framework core, review 156"]:::done
+  P --> S5["S5 the form of SEED-10"]:::owner
+  P --> P2["name, visibility,<br/>QUDT report"]:::owner
+
+  classDef root fill:#1f2328,color:#ffffff,stroke:#1f2328
+  classDef branch fill:#ffffff,color:#1f2328,stroke:#1f2328,stroke-width:2px
+  classDef done fill:#d9f2d9,color:#1f2328,stroke:#2e7d32
+  classDef live fill:#dbe9ff,color:#1f2328,stroke:#1f5fbf
+  classDef todo fill:#fff3c4,color:#1f2328,stroke:#b58900
+  classDef owner fill:#ffe0c2,color:#1f2328,stroke:#d9480f
+  classDef watch fill:#eeeeee,color:#1f2328,stroke:#777777
+  classDef closed fill:#f8d7da,color:#1f2328,stroke:#a61e2b
+```
+
+## Node cards (open nodes only)
+
+| node | what | done when | records it writes | who |
+|---|---|---|---|---|
+| S1 | read critical Higgs inflation (Hamada, Kawai, Oda and Park 2014 and later) for the relation between the top pole mass and r. If one is given, seal it as one row naming both numbers, and compute the bits it would earn | a row is sealed, or the literature shows that no joint relation exists | plan, report, row E12 or a negative | session |
+| S2 | census of the 32 inputs: "special value" defined first (zero, a fixed point of a symmetry, a critical boundary, with a tolerance); null: the same census on inputs drawn from their measured ranges | the excess over the null is computed | plan, script, report, lead 48 status | session |
+| S3 | NuFIT 6.0 table 1: compare δ and the octant with E6, E7 and E8 | outcome lines under the rows | outcome lines, probe | session |
+| S4 | the spectral seed (iteration 131 plan) against one modulus τ, by the bit rule of iteration 155 | net bits for both | plan, report | owner says "run" |
+| S5 | the form of SEED-10 | owner accepts, changes or rejects it | `lambda-verdict.md` §3 | owner |
+| S6 | rerun the F005 nulls with 5,000 draws | the F005 row of `report.md` has a p-value | report | owner says "run" |
+| S7 | relaxation (M7): what it predicts for v/M_Pl, read first | closed by citation or a plan | review note | session |
+| W1 to W4 | measurements that decide sealed rows | an outcome line under a row | `predictions.md` | world |
+
+## Order
+
+S1 first: it is the only step that can lift the envelope above the bar of 10 bits. Then S3 (small), then S2. S4 to S6 wait for the owner. S7 is cheap and can run any time. The W nodes need no work until a result appears; when one does, it opens one iteration, plan first.

@@ -2,6 +2,13 @@
 
 Start with the top-level [README](../README.md) for the findings, then this page for everything else. Grouped by what you need.
 
+## Start here (2026-12-07, after iteration 155)
+| page | what it is |
+|---|---|
+| [framework-core.md](framework-core.md) | how the work runs: layers of frameworks, one step of work, weight of results, read levels, numbering, who decides, which pages are canonical and which are history |
+| [review-156.md](review-156.md) | full review after iteration 155: everything the project knows, the λ and seed programmes complete, the envelope, the live leads, every open step |
+| [plan-graph.md](plan-graph.md) | the only live plan, as a tree graph grown from review 156, with node cards |
+
 ## Where the project stands now
 | page | what it is |
 |---|---|
