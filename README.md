@@ -185,7 +185,7 @@ python -m venv .venv
 .venv\Scripts\python.exe scripts/audit_docs.py
 ```
 
-Current state: 109 tests pass; validation loads 155 symbols and 166 dimensionally consistent equations. These checks verify the code, not the hypotheses.
+Current state: 117 tests pass (two of them need the GPU engine and skip without it); validation loads 155 symbols and 166 dimensionally consistent equations. These checks verify the code, not the hypotheses.
 
 ```powershell
 .venv\Scripts\python.exe -m seed.cli pi G M r c
@@ -196,7 +196,7 @@ Current state: 109 tests pass; validation loads 155 symbols and 166 dimensionall
 .venv\Scripts\python.exe -m seed.cli atlas
 ```
 
-Each claim links to an iteration report, which points to its dated script and saved output in `experiments/`. To rerun a recent result, for example iteration 118: `.venv\Scripts\python.exe experiments/2026-12-07-iter118/operators118.py` (the CUDA meter of iteration 107 needs `experiments/2026-12-07-iter107/build.bat`, an NVIDIA GPU and MSVC).
+Each claim links to an iteration report, which points to its dated script and saved output in `experiments/`. To rerun a recent result, for example iteration 118: `.venv\Scripts\python.exe experiments/2026-12-07-iter118/operators118.py` (the CUDA meter of iteration 107 needs `experiments/2026-12-07-iter107/build.bat`, an NVIDIA GPU and MSVC). For many runs of the Standard Model couplings at once, build the GPU engine with `src\seed\rgegpu\build.bat`; without it the same calls run on the CPU ([docs/compute.md](docs/compute.md)).
 
 ## Repository map
 
@@ -205,7 +205,9 @@ Each claim links to an iteration report, which points to its dated script and sa
 | [findings/](findings/README.md) | Results with scope, controls, caveats and withdrawals |
 | [docs/summary.md](docs/summary.md) | Numbered summary of everything established |
 | [docs/synthesis.md](docs/synthesis.md) | Analytic map: what is measured, derived, from memory or hypothesis; hypotheses and candidate tests |
-| [docs/plan-tree.md](docs/plan-tree.md) | The plan of the remaining work as a tree, with decision points and closed branches |
+| [handoff.md](handoff.md) | Where the work stopped: the state in five lines, next steps, what waits for the owner, how to work on this machine |
+| [docs/framework-core.md](docs/framework-core.md) | How the work runs: layers of frameworks, one step of work, weight of results, who decides, canonical and history pages |
+| [docs/plan-graph.md](docs/plan-graph.md) / [docs/plan-tree-full.md](docs/plan-tree-full.md) | The only live plan (a tree graph with node cards) and the whole plan as one generated tree; [docs/plan-tree.md](docs/plan-tree.md) is the history |
 | [docs/analysis-120.md](docs/analysis-120.md) | Every direction graded (run, hold, watch, stop), what is forced and what is free, the programme and the watch list |
 | [docs/lessons.md](docs/lessons.md) / [docs/history/](docs/history/README.md) | The ledger of 108 iterations and the two rules drawn from it |
 | [docs/constants-map.md](docs/constants-map.md) | Dependencies among constants, with closure and non-closure |
@@ -216,6 +218,7 @@ Each claim links to an iteration report, which points to its dated script and sa
 | [docs/limit-tree.md](docs/limit-tree.md) | Limits connecting theories |
 | [docs/prior-art.md](docs/prior-art.md) | Literature notes |
 | `src/seed/` | Python package: dimensions, canonical forms, Buckingham–Pi, mining, meter, ATLAS |
+| `src/seed/rgegpu/`, [docs/compute.md](docs/compute.md) | The GPU engine for the three-loop Standard Model running (kernel generated from `rge134.py`), with the machine, the checks, the speed and the rule for reduced precision; checks in [experiments/2026-12-07-compute/](experiments/2026-12-07-compute/README.md) |
 | `data/` | Source snapshots with provenance ([data/README.md](data/README.md)) |
 | [research/electron-proton-seed/](research/electron-proton-seed/README.md) | The owner's independent notes (translated): m_e/m_p as a seed coordinate, c, a varying Hubble rate, and A4 / U(2)^3 texture microtests against masses and CKM; scripts re-run, not registered iterations |
 | `docs/figures/`, `scripts/make_figures.py`, `scripts/make_seed_function_figure.py` | README figures: the seed-function figure at the top (SVG, matplotlib, computed from the iteration-134 profile and CODATA/PDG masses), header and ladder (SVG, drawn by the script without dependencies) and the iteration-134 infographic (PNG, from `experiments/2026-12-07-iter134/figure134.py`) |
