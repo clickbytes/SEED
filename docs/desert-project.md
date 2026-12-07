@@ -2,6 +2,8 @@
 
 Charter, 2026-12-07 (iteration 165, at the owner's request). **Nothing is run here.** This file says what the project is, what it would compute, and what it can and cannot decide. Every paper behind it is in the reading table of [`iterations/iter-165.md`](iterations/iter-165.md). Numbers marked "arithmetic" are mine, from the cited formulas with constant couplings; work package P2 replaces them with computed ones.
 
+**Continued elsewhere (2026-12-07, the owner's request).** The work packages of this charter are carried out in a separate repository, `dessert`, a fork of this one by shared git history at commit `b99c7de` (tag `seed-fork-point` there). It takes the charter, the running engine, rows E1 and E14 and the reading table, and uses its own way of working (one folder per study, plans frozen by hash, gates and reading levels checked by a tool). This file stays as the charter's first version; nothing of P1 to P8 is run in this repository.
+
 ## 1. Why this project
 
 - **The hidden assumption.** Rows E1, E2, E5, E13 and E14 of [`predictions.md`](predictions.md) carry the Higgs self-coupling λ from the top mass to the Planck scale, across 17 decades of energy in which nothing has been measured. They assume that nothing in that gap changes the running. Iteration 148 described the gap ("the desert") as a fact; no iteration named it as the shared assumption of the rows.
