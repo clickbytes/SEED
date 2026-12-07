@@ -28,6 +28,10 @@ Power law in some variable on 66 equations parsed from Wikipedia lists: 52 again
 
 With dimensions from the Udrescu-Tegmark `units.csv` (a third-party copy) instead of my assignments: exchange symmetry 23 of 57 eligible against null 9.9 [7, 13]; scaling beyond units 39 of 117 against 30.5 [26, 35]. Both gates still met. The objection that the dimensions are mine no longer applies to the Feynman and bonus formulas; the corpus remains textbook-family, and the Wikipedia external set did not confirm the power-law result.
 
+## Power of the external test (added after iteration 120)
+
+At the rate of the first source (76.7%) the Wikipedia set of 66 equations was expected to give 50.6 power laws; the gate "above 53" had power 0.20 and 52 were observed. The run could not have confirmed the finding. Sizes for 80% power: 33 formulas for exchange symmetry, 136 for scaling beyond units, 246 for the power-law share (`experiments/2026-12-07-analysis120/power.py`).
+
 ## What would withdraw it
 
 A second independent corpus with no excess over the same nulls.

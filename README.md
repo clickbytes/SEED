@@ -1,6 +1,6 @@
 # SEED: what physical formulas have in common, measured
 
-**A computational research notebook. Evidence through iteration 120 (2026-12-07).**
+**A computational research notebook. Evidence through iteration 121 (2026-12-07).**
 
 > **The question.** Do the laws of physics share a hidden mathematical structure, something beyond what is already in textbooks?
 >
@@ -70,10 +70,11 @@ A second line of work asks whether the constants themselves follow from one anot
 - **28 inputs remain** (27 pure numbers once one mass is the unit). Where relations between measurements fail to close, the cause is so far on the measurement side: alpha from rubidium against caesium (5.5σ), the CDF W mass (4.5σ). One relation, Koide's for the lepton masses, closes to 0.9σ with no theory behind it.
 - **Some numbers are forced, others are not.** Anomaly cancellation fixes the electric charges 2/3, -1/3, -1 and the exact neutrality of atoms, but it leaves every odd number of colours and says nothing about the number of generations ([iteration 115](docs/iterations/iter-115-report.md)). The free-input count is 33 once the cosmological numbers are included, and a candidate that explains two of them (the axion) adds two others ([iteration 116](docs/iterations/iter-116-report.md)). In the textbook formulas π is nearly absent from boost-type laws, with one exception that takes it from a sphere ([iteration 117](docs/iterations/iter-117-report.md)).
 - **The most extreme numbers are the ones sensitive to every scale.** Of 33 free numbers, the two with positive mass dimension (the cosmological term, 123 decades from its natural size, and the Higgs mass term, 34) are the smallest, and the third, the weakness of gravity, comes out of a strong coupling of about 1/50 at the Planck scale through an exponential ([iteration 118](docs/iterations/iter-118-report.md)). Among the flavour numbers only the lepton Koide relation survives a look-elsewhere over all nine masses ([iteration 119](docs/iterations/iter-119-report.md)). A second independent source of formulas with units has now been searched through four routes without result ([iteration 120](docs/iterations/iter-120-report.md)).
+- **Symmetry fixes which terms exist, and none of their sizes.** Of 45 ways two fermions could form a mass term, the gauge symmetry allows 3, and those three exist; baryon and lepton number come out conserved without being assumed. The 20 numbers multiplying those terms are not constrained by anything known, and the data hold too few bits (263 in all) to confirm a formula for them: 24 of 30 measured inputs could confirm at most a one-symbol formula ([analysis](docs/analysis-120.md), sections 3.1 and 3.2).
 - **π is three-dimensional.** The 4π of Coulomb's law, the √π of the Maxwell distribution and the π²/15 of black-body radiation are what three dimensions give; in other dimensions all three change ([iteration 105](docs/iterations/iter-105-report.md)).
 - **The dependencies form a graph, and its direction is not given.** There are about 10^139 possible dependency graphs on 28 inputs; which numbers count as the "seed" is a convention for invertible relations (45 of 55 pairs of atomic constants work), and the apparent hubs vanish once definitions are removed ([iteration 112](docs/iterations/iter-112-report.md)). The analytic map of what is measured, derived and open is [docs/synthesis.md](docs/synthesis.md).
 
-**Results of iterations 112 to 120.** None of these is a finding in the sense of `findings/` (they are counts, analytic bookkeeping or tests on one source); each has a gate or a null written before the run.
+**Results of iterations 112 to 121.** None of these is a finding in the sense of `findings/` (they are counts, analytic bookkeeping or tests on one source); each has a gate or a null written before the run.
 
 | Iteration | Question | Result | Standing |
 |---|---|---|---|
@@ -86,6 +87,7 @@ A second line of work asks whether the constants themselves follow from one anot
 | [118](docs/iterations/iter-118-report.md) | Are the mysterious numbers the relevant ones? | cosmological term (123 decades) and Higgs μ² (34) are ranks 1–2 (p = 0.002); gravity's weakness follows from α_s⁻¹ ≈ 52 | supported as bookkeeping |
 | [119](docs/iterations/iter-119-report.md) | Any flavour pattern beyond Koide? | registered gates not met; post hoc, only the lepton triple survives a look-elsewhere (0.14%) | one relation, no mechanism |
 | [120](docs/iterations/iter-120-report.md) | A second independent source (Wikidata, web)? | none meets the rule | negative; decision open |
+| [121](docs/iterations/iter-121-report.md) | Is there a second source outside the dataset indexes? | QUDT units vocabulary: 371 definitions holding an equation, 144 fully dimensioned; adequate for two tests, borderline for two, useless for the pi census | feasible; replication not yet run |
 
 ## What was already known
 
@@ -131,8 +133,9 @@ flowchart LR
 | CODATA 2022 | Numerical searches |
 | PDG 2024 values; Planck 2018 and SPARC values | Running couplings, unification, dark-matter and cosmic ratios (`data/pdg-2024/`, `data/cosmology/`); read from reviews and search summaries, section numbers recorded |
 | Wikidata (probe) | 13 per-symbol-annotated formula statements and 126 physical-quantity formulas; not usable as a source ([iteration 120](docs/iterations/iter-120-report.md)) |
+| QUDT quantity kinds (`data/qudt/`, CC BY 4.0) | 1,242 quantity kinds with dimension vectors, 371 defined by an equation; the candidate second source ([iteration 121](docs/iterations/iter-121-report.md)); definitions of quantities, a different population from textbook laws |
 
-The open gap is a **second independent set of formulas with units**, and a machine-readable list of Lagrangians written by others. Four routes (GitHub, the Hugging Face index, the web, Wikidata) found neither ([iteration 102](docs/iterations/iter-102-report.md)).
+The gap was a **second independent set of formulas with units**. Four routes through dataset indexes found none ([iteration 102](docs/iterations/iter-102-report.md), [120](docs/iterations/iter-120-report.md)); a units ontology, QUDT, turned out to hold one ([iteration 121](docs/iterations/iter-121-report.md)), and the replication of F005 to F007 on it is the next step. The earlier replication on Wikipedia had power 0.20 and 0.025, so its failure decided nothing ([analysis](docs/analysis-120.md), section 3.3). Still missing: a machine-readable list of Lagrangians written by others, and any source with enough pi to replicate F008.
 
 ## Limitations
 
@@ -170,6 +173,7 @@ Each claim links to an iteration report, which points to its dated script and sa
 | [findings/](findings/README.md) | Results with scope, controls, caveats and withdrawals |
 | [docs/summary.md](docs/summary.md) | Numbered summary of everything established |
 | [docs/synthesis.md](docs/synthesis.md) | Analytic map: what is measured, derived, from memory or hypothesis; hypotheses and candidate tests |
+| [docs/analysis-120.md](docs/analysis-120.md) | Every direction graded (run, hold, watch, stop), what is forced and what is free, the programme and the watch list |
 | [docs/lessons.md](docs/lessons.md) / [docs/history/](docs/history/README.md) | The ledger of 108 iterations and the two rules drawn from it |
 | [docs/constants-map.md](docs/constants-map.md) | Dependencies among constants, with closure and non-closure |
 | [docs/leads.md](docs/leads.md) / [docs/owner-checkpoint.md](docs/owner-checkpoint.md) | Leads with failure criteria; decisions waiting for the owner |

@@ -88,3 +88,14 @@ for (i, j, ai, aj) in ((1, 2, a1, a2), (1, 3, a1, a3), (2, 3, a2, a3)):
 v = 174.10; mnu = math.sqrt(2.513e-3) * 1e-9                  # GeV; sqrt of the larger splitting (memory value)
 print(f"   seesaw scale v^2 / m_nu with v = {v} GeV and m_nu = {mnu*1e9:.3f} eV: {v*v/mnu:.1e} GeV (10^{math.log10(v*v/mnu):.1f}), for a coupling of order one")
 print(f"   Planck mass 1.22e19 GeV (10^19.1); weak scale 10^2.2: the window between them is {19.1 - 2.2:.1f} decades")
+
+# ---- E. how the number of flavour inputs grows with the number of generations ------------------------------
+print("\nE. physical flavour parameters for n generations (Dirac neutrinos): two complex n x n mass matrices per sector,")
+print("   4 n^2 real numbers, less the 3 n^2 - 1 removed by relabelling the three kinds of field: n^2 + 1 per sector")
+print(f"   {'n':>2} {'masses':>7} {'angles':>7} {'CP phases':>10} {'per sector':>11} {'flavour inputs':>15} {'all inputs (13 + flavour)':>26}")
+for n in range(1, 6):
+    ang = n * (n - 1) // 2; ph = (n - 1) * (n - 2) // 2; per = 2 * n + ang + ph
+    assert per == 4 * n * n - (3 * n * n - 1) == n * n + 1
+    print(f"   {n:>2} {2 * n:>7} {ang:>7} {ph:>10} {per:>11} {2 * per:>15} {13 + 2 * per:>26}")
+print("   (13 = 33 - 20: three gauge couplings, two Higgs numbers, theta_QCD, G, the cosmological term and five cosmological inputs)")
+print("   asymptotic freedom of the strong force, 11 - 2 n_f / 3 > 0, allows at most", max(n for n in range(1, 20) if 11 - 2 * (2 * n) / 3 > 0), "generations")

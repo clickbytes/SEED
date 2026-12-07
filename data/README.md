@@ -10,6 +10,7 @@ External data, one directory per source, kept exactly as retrieved.
 | `feynman-units/` | `units.csv` (the authors' units for each variable of the Feynman equations: columns Variable, Units, m, s, kg, K, V), `FeynmanEquations.csv` and `BonusEquations.csv` of the `Feynman_with_units` dataset, from the repository github.com/jpbruneton/QDSR (path `Targets/Feynman_with_units/`, blob of commit 120156648f17...), retrieved 2026-12-06; the files are copies of the Udrescu-Tegmark release | https://github.com/jpbruneton/QDSR | 2026-12-06 |
 | `pdg-2024/` | `values.md`: values read from the PDG 2024 electroweak and QCD reviews, with section numbers; the PDFs are not stored | https://pdg.lbl.gov (mirror ccwww.kek.jp/pdg/2024/reviews/) | 2026-12-06 |
 | `cosmology/` | `values.md`: Planck 2018 densities and H0, the SPARC radial-acceleration scale, with the values used from memory flagged | arXiv:1807.06209, arXiv:1807.06211, arXiv:1609.05917 (search summaries) | 2026-12-07 |
+| `qudt/` | `VOCAB_QUDT-QUANTITY-KINDS-ALL.ttl`: the QUDT quantity-kind vocabulary (1,242 quantity kinds with dimension vectors, 376 LaTeX definitions), CC BY 4.0, attribution QUDT.org; sha256 1e668e84f3ccc455277ad34f6793bedaf2cecd3db025dc309bba9dbfed8b9843 | https://raw.githubusercontent.com/qudt/qudt-public-repo/main/src/main/rdf/vocab/quantitykinds/VOCAB_QUDT-QUANTITY-KINDS-ALL.ttl | 2026-12-07 |
 
 Rules:
 

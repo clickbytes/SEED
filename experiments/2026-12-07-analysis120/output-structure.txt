@@ -45,3 +45,14 @@ D. inverse couplings at M_Z: 59.00, 29.59, 8.47; one-loop Standard-Model crossin
    alpha_2 = alpha_3 at 9.8e+16 GeV (10^17.0)
    seesaw scale v^2 / m_nu with v = 174.1 GeV and m_nu = 0.050 eV: 6.0e+14 GeV (10^14.8), for a coupling of order one
    Planck mass 1.22e19 GeV (10^19.1); weak scale 10^2.2: the window between them is 16.9 decades
+
+E. physical flavour parameters for n generations (Dirac neutrinos): two complex n x n mass matrices per sector,
+   4 n^2 real numbers, less the 3 n^2 - 1 removed by relabelling the three kinds of field: n^2 + 1 per sector
+    n  masses  angles  CP phases  per sector  flavour inputs  all inputs (13 + flavour)
+    1       2       0          0           2               4                         17
+    2       4       1          0           5              10                         23
+    3       6       3          1          10              20                         33
+    4       8       6          3          17              34                         47
+    5      10      10          6          26              52                         65
+   (13 = 33 - 20: three gauge couplings, two Higgs numbers, theta_QCD, G, the cosmological term and five cosmological inputs)
+   asymptotic freedom of the strong force, 11 - 2 n_f / 3 > 0, allows at most 8 generations

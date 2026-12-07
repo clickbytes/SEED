@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.24 (2026-12-07, analysis note and iteration 121)
+- Full analysis of directions (`docs/analysis-120.md`) with three computations (`experiments/2026-12-07-analysis120/`: evidence budget, replication power, structure counts). Iteration 121: feasibility of five candidate second sources; QUDT snapshot in `data/qudt/`. Leads 32-34, summary items 40-41, negatives entry and a rule on replication power, power notes in F006 and F007.
+
 ## v0.23 (2026-12-07, iterations 118-120)
 - Iteration 118: operator dimension of the 33 free inputs against their smallness. Iteration 119: flavour sector, Koide-type look-elsewhere over nine masses. Iteration 120: second independent source, Wikidata and web, negative. Leads 30-31, summary items 37-39, negatives entry, synthesis section 11 (`experiments/2026-12-07-iter118/`, `iter119/`, `iter120/`).
 

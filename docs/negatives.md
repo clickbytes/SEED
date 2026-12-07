@@ -63,3 +63,9 @@ Omega_Lambda / Omega_m = (1 - 0.315)/0.315 = 137/63 exactly, because Omega_m is 
 ## Iteration 120: Wikidata and two more web searches
 
 No second independent source with units or Lagrangians: Wikidata has 13 statements with per-symbol annotation (mathematical), 126 physical-quantity formulas (33 with a unit of the defined quantity only); SRSD re-samples the Feynman equations; no Lagrangian dataset exists. The decision for the owner (a second source) remains open after four routes.
+
+## Iteration 121 and the analysis note: what the candidates and the old replication could not do
+
+- OpenStax key equations: not used, because the publisher's page states that the book may not be ingested into generative AI systems without permission (quoted from a search summary; the page was not fetched). ODEBench, dysts and the FeynRules model files exist but no instrument of this repository can read them as Lagrangians. Wolfram FormulaData needs an account. One candidate, QUDT, passed feasibility (see the summary, item 41).
+- The pi census (F008) has no replication source: Wikipedia gave 1 pi node, QUDT 6 equations with pi, against 38 nodes needed.
+- Power of the Wikipedia replication (iteration 91), computed afterwards: 0.20 for the power-law share and 0.025 for limit links at the first source's effect sizes. Its failure to meet the gates is not evidence against F006 or F007. Rule: a replication is planned with its power stated; a source below the size for 80% power is reported as inadequate before the run, not as a failed test after it.

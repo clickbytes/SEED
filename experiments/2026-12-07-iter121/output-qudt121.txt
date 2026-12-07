@@ -1,0 +1,10 @@
+quantity kinds: 1242; with a dimension vector: 1242; with a LaTeX definition: 376
+definitions holding an equation: 371; of these with a 'where $x$ is ...' gloss: 353; equations with pi: 6
+glossed symbols: 718; mapped mechanically to a quantity kind (hence a dimension): 447 (62%)
+equations whose glossed symbols all map (the defined quantity has its own dimension vector): 144
+equations with at least 90% of glossed symbols mapped: 144; equations without any gloss: 18
+median glossed symbols per equation: 2
+most frequent unmapped glosses: [('electric constant', 6), ('elementary charge', 5), ('amount of substance $b$', 4), ('boltzmann constant', 4), ('vector surface element', 4), ('$pressure$', 4), ('magnetic constant', 4), ('amount-of-substance fraction of substanc', 3), ('equilibrium position vector of a particl', 3), ('reduced planck constant', 3), ('instantaneous voltage', 3), ('instantaneous electric current', 3)]
+distinct dimension vectors among the defined quantities with an equation: 99
+equations free of calculus, vector, phasor and time-dependence notation (first formula of the definition): 215 of 371
+  of these, with every glossed symbol mapped to a dimension: 99; with pi: 3
