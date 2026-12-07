@@ -10,12 +10,12 @@ import json
 import sys
 from pathlib import Path
 
-ROOT = "Is there a short rule behind the free numbers of physics?\nNot found yet: no candidate passes (it. 162)"
-TITLE = "SEED: the whole plan (after iteration 162)"
+ROOT = "Is there a short rule behind the free numbers of physics?\nNot found yet: no candidate passes (it. 163)"
+TITLE = "SEED: the whole plan (after iteration 163)"
 SUMMARY = ("One question, eight branches. Most branches are answered: formulas share only known physics, "
            "numerology is closed, and symmetry fixes the structure, not the values. What lives: λ = 0 at the "
            "Planck scale (top mass 170.97 ± 0.48 GeV), inflation, and the modulus τ for the neutrinos. Each now "
-           "waits for a measurement; no joint rule exists in print (it. 156, 158). Next for the session: S2. Yours: S4, S5, S6, the name and visibility.")
+           "waits for a measurement; no joint rule exists in print (it. 156, 158). Nothing is left for the session alone. Yours: S4, S5, S6, the name and visibility.")
 
 BRANCHES = [
     ("Formulas", "one generator?", [
@@ -70,18 +70,19 @@ BRANCHES = [
         ("modular τ for leptons (E6, E7)", "live"),
         ("leptogenesis: matter surplus (E8)", "live"),
         ("lead 48: near symmetric points", "live"),
-        ("S2 census of symmetric points", "next"),
+        ("✗ S2 census: no measure, cannot decide (it. 163)", "closed"),
         ("S3 NuFIT 6.0: no row killed, E8 weaker (it. 161)", "done"),
         ("✗ top Yukawa fixed point 1981: missed", "closed"),
         ("✗ S8 asymptotic safety: one relation only (it. 158)", "closed"),
-        ("SMASH: one scale 1e11 GeV, five problems (E12)", "live")]),
+        ("SMASH: one scale 1e11 GeV, five problems (E12)", "live"),
+        ("criticality from inflation: r ~ 1e-8 (E13)", "live")]),
     ("Envelope", "what decides it", [
         ("W1 top threshold scan: E1, E2, E5", "live"),
-        ("W2 r, LiteBIRD, CMB-S4: E9, E10", "live"),
+        ("W2 r, LiteBIRD, CMB-S4: E9, E10, E12, E13", "live"),
         ("W3 DESI, Euclid dark energy: E6 to E8", "live"),
         ("W4 JUNO, DUNE, Hyper-K: E6 to E8", "live"),
         ("W5 axion searches 50–200 μeV: E12", "live"),
-        ("+9.4 bits if top, r, δ land on centre (12 rows)", "live"),
+        ("+9.3 bits if top, r, δ land on centre (13 rows)", "live"),
         ("✗ S10 rows not one picture: E8 clashes (it. 160)", "closed")]),
     ("Process", "your decisions", [
         ("framework core, review 156, plan graph", "done"),
