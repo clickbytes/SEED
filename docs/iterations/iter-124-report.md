@@ -2,7 +2,7 @@
 
 Plan: [`iter-124.md`](iter-124.md), committed before the enumeration (commits c278227 and 7bbc035; the second revised the control K3 before the run). Script and output: `experiments/2026-12-07-iter124/content124.py`, `output-content124.txt`. Probes 159 (prior art) and 160 (the enumeration). Exact enumeration, mathematics; no finding.
 
-**Prior art first (probe 159).** Counting anomaly-free chiral sets is known work (Batra, Dobrescu and Spivak and Cebola et al. read in full, Allanach et al. in sections 1 to 5.1; Geng and Marshak could not be read and only the abstract of Minahan, Ramond and Warner was; see [`prior-art.md`](../prior-art.md)). This is a recomputation; nothing here is claimed as new.
+**Prior art first (probe 159).** Counting anomaly-free chiral sets is known work (Batra, Dobrescu and Spivak and Cebola et al. read in full, Allanach et al. in full; Geng and Marshak could not be read and only the abstract of Minahan, Ramond and Warner was; see [`prior-art.md`](../prior-art.md)). This is a recomputation; nothing here is claimed as new.
 
 ## Space (as registered)
 
