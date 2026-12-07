@@ -4,7 +4,7 @@ One page. Details: `verdicts.md`, `negatives.md`, `iterations/`, `experiments/pr
 
 ## What exists
 - An instrument set (`src/seed`): dimension and Buckingham-Pi tools, a 166-equation corpus with a frozen train/held-out split, determinacy and analogy analyses, a numerology meter with chance nulls, a one-variable law search (`fit`), a parameter ledger, and small atom/nucleus/molecule operators (`atlas.shells`), and a CUDA version of the meter (iteration 107), and a reader of QUDT definitions (iteration 122). 108 tests.
-- A probe log (`experiments/probes.md`, 156 rows), a `findings/` folder (F001 withdrawn, F002 uninformative, F003-F008), and a one-page `definitions.md` and a negatives table.
+- A probe log (`experiments/probes.md`, 158 rows), a `findings/` folder (F001 withdrawn, F002 uninformative, F003-F008), and a one-page `definitions.md` and a negatives table.
 
 ## What the evidence says so far
 1. **One seed behind all laws (H4): not supported.** the unit-fixed share of physics laws (61% in this repository's own corpus) is a property of its short curated laws and of the vocabulary of physical quantities, not of laws in general (26% on an independent corpus, below its vocabulary null; iterations 44 and 46); shared forms map onto known principles, and the count of cross-domain classes (25) is the same when domain labels are shuffled (iteration 24), so it carries no evidence of cross-domain unity; chemistry/biology/economics fix far less by units (19% in a small sample, below their own vocabulary null).
