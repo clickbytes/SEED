@@ -1,10 +1,10 @@
-# Where the project stands (updated after iteration 115, 2026-12-07)
+# Where the project stands (updated after iteration 116, 2026-12-07)
 
 One page. Details: `verdicts.md`, `negatives.md`, `iterations/`, `experiments/probes.md`; index of all pages: `README.md`; history: `timeline.md`.
 
 ## What exists
 - An instrument set (`src/seed`): dimension and Buckingham-Pi tools, a 166-equation corpus with a frozen train/held-out split, determinacy and analogy analyses, a numerology meter with chance nulls, a one-variable law search (`fit`), a parameter ledger, and small atom/nucleus/molecule operators (`atlas.shells`), and a CUDA version of the meter (iteration 107). 101 tests.
-- A probe log (`experiments/probes.md`, 148 rows), a `findings/` folder (F001 withdrawn, F002 uninformative, F003-F008), and a one-page `definitions.md` and a negatives table.
+- A probe log (`experiments/probes.md`, 149 rows), a `findings/` folder (F001 withdrawn, F002 uninformative, F003-F008), and a one-page `definitions.md` and a negatives table.
 
 ## What the evidence says so far
 1. **One seed behind all laws (H4): not supported.** the unit-fixed share of physics laws (61% in this repository's own corpus) is a property of its short curated laws and of the vocabulary of physical quantities, not of laws in general (26% on an independent corpus, below its vocabulary null; iterations 44 and 46); shared forms map onto known principles, and the count of cross-domain classes (25) is the same when domain labels are shuffled (iteration 24), so it carries no evidence of cross-domain unity; chemistry/biology/economics fix far less by units (19% in a small sample, below their own vocabulary null).
@@ -46,6 +46,8 @@ One page. Details: `verdicts.md`, `negatives.md`, `iterations/`, `experiments/pr
 33. **Forced numbers, thresholds, dark matter (iteration 114).** Anomaly cancellation fixes the hypercharges up to relabelling, so the charges 2/3, -1/3, -1 and the exact neutrality of hydrogen are forced by consistency (the pi-type class of particle physics). Thresholds set by constants: largest atom Z < 1/alpha = 137; hydrogen exists by 0.782 MeV and would not at alpha x 1.6-2.0; deuteron binding 2.2246 MeV. Dark matter is 5.36 times ordinary matter, a ratio with no formula beyond chance; g-dagger about c H0/(2 pi) is not beyond chance; a formal pass for Omega_Lambda/Omega_m was a rounding artefact. About twenty leads of this kind, in five classes ([`iterations/iter-114-report.md`](iterations/iter-114-report.md)).
 
 34. **Colours and generations (iteration 115).** Anomaly cancellation with the Witten condition leaves every odd number of colours (1, 3, 5, 7, 9) and does not fix the number of generations; given N_c the charges are forced by N_c y_Q + y_L = 0, so 3 colours is not forced although the charge pattern is. A right-handed neutrino singlet reopens a one-parameter (B - L) family ([`iterations/iter-115-report.md`](iterations/iter-115-report.md)).
+
+35. **One node for two holes (iteration 116).** The count of free inputs is 33, not 28, once the cosmological abundances, optical depth and primordial amplitude and tilt are included. The axion removes theta_QCD and the dark-matter abundance as inputs and adds its decay constant (3e11 to 9e11 GeV needed) and an initial angle: net 0. Supersymmetry costs about 105 parameters; the one candidate that is an economy on paper (SU(5)-type, -1) is contradicted by the non-meeting of the Standard-Model couplings (iteration 104). Explanation costs inputs ([`iterations/iter-116-report.md`](iterations/iter-116-report.md)).
 
 ## What this is not
 No new law, no numerology claim, no evidence for a universal structure. The first sixty-three iterations produced five retractions or narrowings (the near-integer meter criterion, the Moseley degeneracy claim, the cross-domain count, the 61% unit-fixed share, the cross-source reach of the shared pieces) found by the project's own controls. The positive results are all at the level of formulas: shared pieces, limit relations, regime parameters, each equal to known textbook structure; the layers where the explanation was expected to lie (symmetry, equations of motion) remain unmeasured. The supported content is: a toolkit, honest limits, and a set of well-recorded negatives. Whether to continue is the owner's decision (`verdicts.md`).
