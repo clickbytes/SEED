@@ -59,3 +59,7 @@ Everything that failed, was withdrawn, or turned out to be an artefact. Probe nu
 ## Iteration 114: a coincidence from rounded inputs
 
 Omega_Lambda / Omega_m = (1 - 0.315)/0.315 = 137/63 exactly, because Omega_m is given to three decimals; the meter, whose nulls are real numbers, marked it beyond chance (corrected p = 0.000). A rounding-matched null (Omega_m 0.290 to 0.340 in steps of 0.001) gives 0.14. Rule: when a target is built from rounded inputs, the null must be built from equally rounded inputs. Also: the liquid-drop fission limit with remembered coefficients failed its sanity gate (Z 147 against 100-130).
+
+## Iteration 120: Wikidata and two more web searches
+
+No second independent source with units or Lagrangians: Wikidata has 13 statements with per-symbol annotation (mathematical), 126 physical-quantity formulas (33 with a unit of the defined quantity only); SRSD re-samples the Feynman equations; no Lagrangian dataset exists. The decision for the owner (a second source) remains open after four routes.
