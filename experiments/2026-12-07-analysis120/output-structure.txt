@@ -1,0 +1,47 @@
+A. field-content types that are Lorentz scalars without derivatives, and how many the gauge symmetry allows
+   dim fermions scalars candidates  allowed   allowed, B or L violated
+     1        0       1          1        0                          0
+     2        0       2          2        1                          0
+     3        0       3          2        0                          0
+     3        2       0         15        0                          0
+     4        0       4          3        1                          0
+     4        2       1         30        3                          0
+         H L+ e+                  dB = 0, dL = 0
+         H Q+ d+                  dB = 0, dL = 0
+         H Q u                    dB = 0, dL = 0
+     5        0       5          3        0                          0
+     5        2       2         45        1                          1
+         H H L L                  dB = 0, dL = 2
+     6        0       6          4        1                          0
+     6        2       3         60        3                          0
+     6        4       0        190       22                          4
+         L Q Q Q                  dB = 1, dL = 1
+         d e u u                  dB = 1, dL = 1
+         L Q d+ u+                dB = 1, dL = 1
+         Q Q e+ u+                dB = 1, dL = 1
+   fermion terms up to dimension 4: 3 allowed of 45 candidates; every allowed term conserves B and L: True
+   lowest dimension of an allowed term that violates L: 5; that violates B: 6
+   with a neutrino singlet n: dim 3: 1 allowed of 21: ['n n']
+   with a neutrino singlet n: dim 4: 4 allowed of 42: ['H L+ e+', 'H L n', 'H Q+ d+', 'H Q u']
+
+B. anomaly coefficients of the closed form, any N: [0, 0, 0, 0]; Higgs hypercharge fixed by the up-type term: 1/2
+   down-type term Q d H+ allowed: True; lepton term L e H+ allowed: True  (for every N)
+
+C. one generation in a simple group: three independent counts
+   N_c  dim antisym(N_c)  = N_c ?  SU(N_c+2) anomaly of antifund + antisym  spinor of SO(2N_c+4)  fermions 4N_c+4
+     1                 0    False                                       -2                     4                8
+     2                 1    False                                       -1                     8               12
+     3                 3     True                                        0                    16               16  <-- all three
+     4                 6    False                                        1                    32               20
+     5                10    False                                        2                    64               24
+     6                15    False                                        3                   128               28
+     7                21    False                                        4                   256               32
+     8                28    False                                        5                   512               36
+     9                36    False                                        6                  1024               40
+
+D. inverse couplings at M_Z: 59.00, 29.59, 8.47; one-loop Standard-Model crossings:
+   alpha_1 = alpha_2 at 1.0e+13 GeV (10^13.0)
+   alpha_1 = alpha_3 at 2.4e+14 GeV (10^14.4)
+   alpha_2 = alpha_3 at 9.8e+16 GeV (10^17.0)
+   seesaw scale v^2 / m_nu with v = 174.1 GeV and m_nu = 0.050 eV: 6.0e+14 GeV (10^14.8), for a coupling of order one
+   Planck mass 1.22e19 GeV (10^19.1); weak scale 10^2.2: the window between them is 16.9 decades

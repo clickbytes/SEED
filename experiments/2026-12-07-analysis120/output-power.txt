@@ -1,0 +1,25 @@
+required size of a second source for 80% power (one-sided 2.5% gate)
+
+test                                                         effect   n same   n half  formulas same  formulas half
+F007 exchange symmetry (authors' units, it. 99)       40.4% vs 17.4%       16       50             33            103
+F007 power law in some variable (it. 66-68)           76.7% vs 70.8%      246     1014            246           1014
+F007 scaling beyond units (it. 99)                    33.3% vs 26.1%      136      499            136            499
+
+power the Wikipedia run (66 parsed equations, iteration 91) had, if the Feynman effect sizes were true:
+  power-law share: Feynman rate 76.7%; expected 50.6 of 66; gate 'above 53'; power = 0.20; observed 52
+    probability of an observation of 52 or more at the Feynman rate: 0.41; at the null rate 73.2%: 0.19
+  exact limit links: Feynman rate 4 per 120 formulas -> 2.2 expected in 66; gate 'above the null maximum 5'; power = 0.025; observed 5 (two true relations)
+
+limit links (F006): formulas needed for 80% power, by the null maximum the source produces
+  null maximum 0: needs 1.6 expected links = 48 formulas at the Feynman rate (1 per 30)
+  null maximum 2: needs 4.3 expected links = 128 formulas at the Feynman rate (1 per 30)
+  null maximum 5: needs 7.9 expected links = 237 formulas at the Feynman rate (1 per 30)
+
+pi census (F008): 41 nodes gave p = 0.0019 (z about 2.9); z grows as sqrt(nodes):
+  same effect: 38 pi nodes; at the Feynman density (41 nodes per 100 formulas) 93 formulas; Wikipedia gave 1 node in 58 parsed
+  half effect: 153 pi nodes; at the Feynman density (41 nodes per 100 formulas) 373 formulas; Wikipedia gave 1 node in 58 parsed
+
+shape-level transfer of shared pieces (F005, it. 54-55): 24 of 488 nodes saved on 20 outside formulas against a null of 1.8
+  10 formulas (244 nodes): power 1.00; at half the effect 0.96
+  20 formulas (488 nodes): power 1.00; at half the effect 1.00
+  50 formulas (1220 nodes): power 1.00; at half the effect 1.00
