@@ -1,6 +1,6 @@
 # SEED: what physical formulas have in common, measured
 
-**A computational research notebook. Evidence through iteration 125 (2026-12-07).**
+**A computational research notebook. Evidence through iteration 126 (2026-12-07). Whole-project report: [docs/report.md](docs/report.md).**
 
 > **The question.** Do the laws of physics share a hidden mathematical structure, something beyond what is already in textbooks?
 >
@@ -157,7 +157,7 @@ python -m venv .venv
 .venv\Scripts\python.exe scripts/audit_docs.py
 ```
 
-Current state: 108 tests pass; validation loads 155 symbols and 166 dimensionally consistent equations. These checks verify the code, not the hypotheses.
+Current state: 109 tests pass; validation loads 155 symbols and 166 dimensionally consistent equations. These checks verify the code, not the hypotheses.
 
 ```powershell
 .venv\Scripts\python.exe -m seed.cli pi G M r c

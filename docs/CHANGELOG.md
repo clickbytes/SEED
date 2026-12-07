@@ -1,6 +1,7 @@
 # Changelog
 
-## Unreleased (iterations 122 to 125)
+## v0.25 (iterations 122 to 126, 2026-12-07)
+- Iteration 126: `docs/report.md`, audit of experiment paths named in the report (test added, 109 tests), stopping rule, corrections to summary items 33 and 34.
 - Iteration 125: map of the conditions for hydrogen and deuterium (`experiments/2026-12-07-iter125/`), summary item 45, lead 38, probes 161 and 162.
 - Iteration 124: enumeration of anomaly-free chiral sets (`experiments/2026-12-07-iter124/`), summary item 44, lead 37, probes 159 and 160; prior-art note.
 - Iteration 123: scale sensitivity table (`experiments/2026-12-07-iter123/`), summary item 43, lead 36, probe 156. Erratum to iterations 114 and 115 after an external review (`experiments/2026-12-07-erratum115/`, notes in both reports, README wording narrowed).
