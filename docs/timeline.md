@@ -24,6 +24,7 @@ Written in iteration 108 (2026-12-07) from the iteration plans, reports, changel
 - **Iteration 53:** the 20 bonus formulas showed that the shared pieces do not transfer by name.
 - **Iteration 91:** a parser bug (`E` and `I` read as constants) produced a favourable external result that was retracted after the fix.
 - **Iteration 98:** the owner said he did not know where the units file was; the search found it, and the dimension objection to F007 and F008 was answered.
+- **Iteration 127:** the seed as a one-parameter slice (hydrogen and deuteron conditions along the Higgs-vev line and four others); post hoc count of integer constants.
 - **Iteration 126:** report of the whole project, audit extension for experiment paths, stopping rule, tag v0.25.
 - **Iteration 125:** a map of the conditions for hydrogen and deuterium from two published models (figure 3 of Borsányi et al. read by eye; a 2026 lattice-plus-EFT deuteron threshold read at the source); the value 1.65 of iteration 123 is not supported by the figure.
 - **Iteration 124:** the anomaly-free chiral sets of one family counted again (known work): the observed generation is minimal, not selected; 151 sets at size 6 share its properties.
@@ -37,4 +38,4 @@ Written in iteration 108 (2026-12-07) from the iteration plans, reports, changel
 
 ## Counts (as of iteration 123)
 
-162 probe rows; 8 findings (F001 withdrawn, F002 uninformative, F003 to F008; F006 not replicated); 109 tests; 45 items in [`summary.md`](summary.md); tags v0.1 to v0.25.
+164 probe rows; 8 findings (F001 withdrawn, F002 uninformative, F003 to F008; F006 not replicated); 109 tests; 47 items in [`summary.md`](summary.md); tags v0.1 to v0.25.
