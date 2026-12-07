@@ -1,0 +1,6 @@
+
+Veltman only (F1 = 0): M_t = 169.27 GeV
+bare mass zero (F1 + 0.005 F2 = 0): M_t = 169.19 GeV; F1 +0.0046, 0.005*F2 -0.0046
+H-G0: Veltman within 0.3 of 169.25 and the F2 term moves it by 0.09 (< 1) -> met
+H-G1: critical M_t within 1.0 GeV of 169.8 -> met
+T against definition A (172.57, total sigma 0.76): 4.45 -> disfavoured (T > 3)

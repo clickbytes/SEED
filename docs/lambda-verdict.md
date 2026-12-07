@@ -39,6 +39,6 @@ Iteration 142 ran a registered test for SEED-01 and SEED-02; for the others no n
 
 ## 4. What remains
 
-- Λ0.1: the appendix of Holthausen et al. was read (the formulas of C2, C3, C5 of iteration 141 match theirs, eqs. A3, A11, 3); the two-loop bare-mass formulas of Hamada et al. remain unread.
-- Hamada et al.'s condition (bare Higgs mass zero at M_Pl for M_t = 169.8 GeV) is not transcribed; it would refine C2 of iteration 141.
+- Λ0.1: the appendix of Holthausen et al. was read (the formulas of C2, C3, C5 of iteration 141 match theirs, eqs. A3, A11, 3); the two-loop bare-mass condition of Hamada et al. was run in iteration 144 (critical M_t 169.19 GeV, T = 4.45, disfavoured).
+- Hamada et al.'s condition (bare Higgs mass zero at M_Pl): done in iteration 144, see the report.
 - Numbers 140 to 143 and probes 180 to 183 are provisional against the other session.

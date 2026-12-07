@@ -142,3 +142,7 @@ No second independent source with units or Lagrangians: Wikidata has 13 statemen
 ## Iteration 143: SEED-03, unification of the gauge couplings
 
 - **Instrument gate missed, no verdict**: the one-loop MSSM control reached the right scale (1.5e16 GeV) but its D_min was 0.0112 against the registered 0.01; the Standard Model result (D_min 0.0767) is described and not read. The threshold was too tight for a one-loop control, a mistake of the plan.
+
+## Iteration 144: bare Higgs mass zero at M_Pl
+
+- **The bare-mass condition is disfavoured at the measured top mass** (critical M_t 169.19 GeV, T = 4.45 with the budget of iteration 140); it sits 1.6 GeV from the λ(M_Pl) = 0 critical mass, so the two conditions cannot both hold within the budget.
