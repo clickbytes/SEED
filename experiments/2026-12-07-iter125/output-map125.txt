@@ -1,0 +1,47 @@
+== gates ==
+   x = 0: figure 0.23 to 0.25 (mid 0.240); model 0.203; relative difference 16%; inside the band widened by the reading error: True
+   x = 1: figure 0.66 to 0.68 (mid 0.670); model 0.600; relative difference 11%; inside the band widened by the reading error: False
+   x = 2: figure 0.98 to 1.10 (mid 1.040); model 0.996; relative difference 4%; inside the band widened by the reading error: True
+H-G1 (within 30% at x = 0, 1, 2): met
+H-G3 physical-point margin: model 1.009 MeV, measured 0.7823 MeV, difference 29%: met (marginal)
+   deuteron threshold Weinberg: M_pi* = 213(13) MeV, z* = (M_pi*/138)^2 = 2.38 +- 0.29
+   deuteron threshold KSW: M_pi* = 228(13) MeV, z* = (M_pi*/138)^2 = 2.73 +- 0.31
+H-G2 (threshold with a stated uncertainty exists): met, with the limits listed in the plan
+H-G4 (physical point inside the allowed region: hydrogen stable, z = 1 below z*): met
+
+== hydrogen: regimes in (x, y) at w = 1 (S stable, c capture allowed i.e. hydrogen unstable, p proton heavier than neutron: no hydrogen); P marks the physical point ==
+   y \ x   0.00  0.25  0.50  0.75  1.00  1.25  1.50  1.75  2.00  2.50  3.00
+    2.00      S     S     S     S     S     S     S     S     S     S     S
+    1.50      S     S     S     S     S     S     S     S     S     S     S
+    1.25      S     S     S     S     S     S     S     S     S     S     c
+    1.00      S     S     S     S     P     S     S     S     S     c     p
+    0.75      S     S     S     S     S     S     c     c     p     p     p
+    0.50      S     S     S     c     c     c     p     p     p     p     p
+    0.25      S     c     c     p     p     p     p     p     p     p     p
+    0.00      p     p     p     p     p     p     p     p     p     p     p
+   -0.25      p     p     p     p     p     p     p     p     p     p     p
+   -0.40      p     p     p     p     p     p     p     p     p     p     p
+
+== boundary and thresholds with uncertainty (errors of Table 1 combined in quadrature, independent normal: an assumption) ==
+   x = 0: y_b = 0.20 (16th to 84th percentile 0.18 to 0.23)
+   x = 1: y_b = 0.60 (16th to 84th percentile 0.51 to 0.70)
+   x = 2: y_b = 1.00 (16th to 84th percentile 0.84 to 1.18)
+   at y = 1: alpha threshold x_b = 2.01 (16th to 84th 1.62 to 2.50); central 2.01
+   at x = 1: quark-difference threshold y_b = 0.60 central
+   electron mass along w (x = y = 1): hydrogen stable iff w < 2.97 (central); the proton decays instead if Delta < 0 at w-independent y < 0.40
+   caveat: in this model the splitting does not depend on the mean quark mass or on m_e; both are left fixed
+
+== deuteron: along z = (M_pi / 138)^2, mean light-quark mass at fixed QCD scale ==
+   Weinberg: bound for z < 2.38 +- 0.29
+   KSW: bound for z < 2.73 +- 0.31
+   spread over both schemes and their errors: z* between 2.09 and 3.04; physical point z = 1; the deuteron stays bound if the light-quark mass grows by less than a factor of about 2.6
+   the same source places the transition above the lightest simulated pion mass (200 MeV, z = 2.10) and gives no values below the physical mass
+
+== combined region and charges ==
+   hydrogen stable and deuteron bound: x and y in the S region of the table above AND z below z*, under the assumption that the two conditions are independent (not tested: no source computes them together)
+   x = 1, y = 1, z = 1: hydrogen stable; deuteron bound
+   x = 2.0, y = 1.0, z = 1: hydrogen stable; deuteron bound
+   x = 1, y = 0.5, z = 1: hydrogen capture allowed; deuteron bound
+   x = 1, y = 1, z = 2.0: hydrogen stable; deuteron bound
+   x = 1, y = 1, z = 3.0: hydrogen stable; deuteron undecided
+   charges (derived in the erratum of iteration 115, a property of the theory): standard H 0, D 0; B - L admixture epsilon: H 0, D epsilon; L_e - L_mu admixture epsilon: H epsilon, D epsilon

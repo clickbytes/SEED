@@ -111,7 +111,7 @@ Depends on: nothing. Size: medium. What it gives: the dependency graph of the ow
   - B.6.1 Drift of constants in time: a table of published bounds, literature only.
   - B.6.2 The Higgs self-coupling at the Planck scale: needs the published formulas read from their source; then the bookkeeping of inputs gained and lost, as in iteration 116.
 
-## H. A map of the conditions for hydrogen and deuterium (proposed by an external review, 2026-12-07)
+## H. A map of the conditions for hydrogen and deuterium (proposed by an external review, 2026-12-07; done in iteration 125)
 
 Depends on: the erratum of iteration 115 (charges) and iteration 123 revision 2 (margin). Axes: alpha, (m_d - m_u)/Lambda_QCD, (m_u + m_d)/(2 Lambda_QCD), m_e/Lambda_QCD. For each point three questions: the charge of the system in a chosen theory (derived, erratum 115); whether hydrogen is stable against electron capture (approximate, iteration 123, to be compared with the published lattice boundary of Borsányi et al. 2015); whether proton and neutron form a bound deuteron (only the measured value 2.2246 MeV so far; its dependence on the pion mass and the strong coupling must come from published effective-field-theory or lattice results, read from the source before use). Kind: bookkeeping with literature inputs; registered before computing.
 
