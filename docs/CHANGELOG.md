@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased (iteration 122)
+- Replication of F005 to F007 on the QUDT quantity-kind definitions: `src/seed/qudt.py` (reader, gloss mapping, dimension conversion), `tests/test_qudt.py` (planted recovery, 7 tests), `experiments/2026-12-07-iter122/`, constants vocabulary in `data/qudt/`, optional dependency `latex` (antlr4 4.11.1) in `pyproject.toml`. Results in `findings/` (F005 transfers, F006 not reproduced, F007 undecided), summary item 42, lead 35, negatives entry, probe 155.
+
 ## v0.24 (2026-12-07, analysis note and iteration 121)
 - Full analysis of directions (`docs/analysis-120.md`) with three computations (`experiments/2026-12-07-analysis120/`: evidence budget, replication power, structure counts). Iteration 121: feasibility of five candidate second sources; QUDT snapshot in `data/qudt/`. Leads 32-34, summary items 40-41, negatives entry and a rule on replication power, power notes in F006 and F007.
 

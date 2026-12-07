@@ -1,0 +1,5 @@
+T3 exact limit links (F006): 153 formulas; frozen decision: GATED if the null maximum is 2 or less
+   null (15 relabelled copies, computed first): [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]; maximum 1; gated: True
+   real links: 0 in 0 distinct pairs of formulas
+   GATED RESULT: FAIL (real 0 against null maximum 1)
+   (10 s)

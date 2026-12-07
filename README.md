@@ -1,6 +1,6 @@
 # SEED: what physical formulas have in common, measured
 
-**A computational research notebook. Evidence through iteration 121 (2026-12-07).**
+**A computational research notebook. Evidence through iteration 122 (2026-12-07).**
 
 > **The question.** Do the laws of physics share a hidden mathematical structure, something beyond what is already in textbooks?
 >
@@ -10,10 +10,10 @@
 
 | | Finding | Key number | Control | Standing |
 |---|---|---|---|---|
-| **F005** | Laws are built from shared pieces | 11 pieces save **9.3%** (826 bits) | relabelled corpora: 4 bits | holds within one source |
+| **F005** | Laws are built from shared pieces | 11 pieces save **9.3%** (826 bits) | relabelled corpora: 4 bits | holds in two sources; the transfer is mostly one ratio shape |
 | **F008** | π in a formula is a sphere, a cycle or a Gaussian | **56%** of π nodes explained by rules written first | permutation p = 0.0019 | holds with the authors' units |
-| **F007** | Formulas have simple symmetries | exchange symmetry **23 / 57** | shuffled formulas: 9.9 | holds with the authors' units; weak |
-| **F006** | Theories are linked by exact limits | 4 links, 3 relations; finder recall **20 / 21** | relabelled copies: 0 | not confirmed on Wikipedia |
+| **F007** | Formulas have simple symmetries | exchange symmetry **23 / 57** | shuffled formulas: 9.9 | holds with the authors' units; weak; undecided on QUDT |
+| **F006** | Theories are linked by exact limits | 4 links, 3 relations; finder recall **20 / 21** | relabelled copies: 0 | **not reproduced** on QUDT (0 links, 5.1 expected) |
 | **F003** | No short numerical formula for mass ratios | 0 matches within 3σ | planted recall 95% | negative, with measured power |
 | **F004** | Shared forms are domain-specific | 25 cross-domain classes | label shuffle: same count | negative |
 | **F001** | ~~Units fix most laws~~ | Feynman **26%** unit-fixed | random sets of quantities: 47.6% | **withdrawn** |
@@ -42,7 +42,7 @@ flowchart TD
 
 ### F005. Laws are made of reusable pieces
 Written as expression trees, the 100 formulas of the Feynman benchmark repeat the same sub-expressions much more often than random formulas with the same shapes and the same quantities do. A dictionary of 11 pieces, among them the Lorentz factor `1/sqrt(1 - v²/c²)`, the Planck occupation factor `1/(e^x - 1)` and the Doppler factor, shortens the whole set by 9.3%. Relabelled copies of the corpus compress by almost nothing. With duplicate templates removed, 355 bits are still saved on 74 formulas.
-*Limit:* the dictionary does not carry over by name to formulas from other books, so this holds within one source. [F005](findings/F005-laws-are-compressible-by-shared-pieces.md)
+*Limit:* the dictionary does not carry over by name to formulas from other books; on a second source (QUDT definitions of quantities) what transfers is mostly one idiom, the ratio of two quantities ([iteration 122](docs/iterations/iter-122-report.md)). [F005](findings/F005-laws-are-compressible-by-shared-pieces.md)
 
 ### F008. Where π comes from
 Every π in the formulas was classified by rules written before the count. Most come from one of three places: the surface or volume of a sphere or circle (`4πr²`, `2πr`), a full cycle (`2π` that disappears when `h` is replaced by `ħ = h/2π`), or the normalisation of a Gaussian (`√π`). The number in front of π is tied to the quantity next to it (a `4` goes with `r²`, a `2` with a single length or with a time), far beyond chance. In 11 of 14 formulas that contain π and Planck's constant, writing `h = 2πħ` removes every π.
@@ -50,11 +50,11 @@ Every π in the formulas was classified by rules written before the count. Most 
 
 ### F007. Formulas have simple symmetries
 Many formulas stay the same when two quantities of the same kind are swapped (two masses, two charges), and many allow a scaling that units alone do not explain. Both happen more often than in shuffled formulas, and both results hold when the dimensions come from the dataset's authors instead of this project.
-*Limit:* weak effects, one family of textbook formulas. [F007](findings/F007-simple-structural-symmetries.md)
+*Limit:* weak effects, one family of textbook formulas; the QUDT replication could not decide it (three tests under their power threshold). [F007](findings/F007-simple-structural-symmetries.md)
 
 ### F006. Theories are connected by exact limits
 Taking a quantity to zero or infinity in one formula reproduces another formula exactly, as when relativistic energy at small speed becomes Newtonian kinetic energy. The finder recovers 20 of 21 planted pairs, and the links are sparse. A map of these limits between theories is in [docs/limit-tree.md](docs/limit-tree.md).
-*Limit:* not confirmed on 66 equations parsed from Wikipedia. [F006](findings/F006-limit-relations-between-laws.md)
+*Limit:* not confirmed on 66 equations parsed from Wikipedia, and **not reproduced** on 153 QUDT definitions (0 links where 5 were expected): it describes one corpus of laws. [F006](findings/F006-limit-relations-between-laws.md)
 
 ### The negatives
 - **F001, withdrawn.** On the project's own curated corpus, 61% of laws looked fixed by their units up to one number. On an independent corpus the share is 26%, *below* random sets of the same quantities (47.6% with the authors' units). The 61% was a property of short curated laws, not of physics.
@@ -88,6 +88,7 @@ A second line of work asks whether the constants themselves follow from one anot
 | [119](docs/iterations/iter-119-report.md) | Any flavour pattern beyond Koide? | registered gates not met; post hoc, only the lepton triple survives a look-elsewhere (0.14%) | one relation, no mechanism |
 | [120](docs/iterations/iter-120-report.md) | A second independent source (Wikidata, web)? | none meets the rule | negative; decision open |
 | [121](docs/iterations/iter-121-report.md) | Is there a second source outside the dataset indexes? | QUDT units vocabulary: 371 definitions holding an equation, 144 fully dimensioned; adequate for two tests, borderline for two, useless for the pi census | feasible; replication not yet run |
+| [122](docs/iterations/iter-122-report.md) | Do F005 to F007 hold on the QUDT definitions? | F005 transfers (322 of 803 nodes, 292 of them the ratio shape); **F006 fails** (0 links, 5.1 expected, power 0.96); F007 undecided (three tests under 0.80 power) | mixed; F006 narrowed to one corpus |
 
 ## What was already known
 
@@ -133,9 +134,9 @@ flowchart LR
 | CODATA 2022 | Numerical searches |
 | PDG 2024 values; Planck 2018 and SPARC values | Running couplings, unification, dark-matter and cosmic ratios (`data/pdg-2024/`, `data/cosmology/`); read from reviews and search summaries, section numbers recorded |
 | Wikidata (probe) | 13 per-symbol-annotated formula statements and 126 physical-quantity formulas; not usable as a source ([iteration 120](docs/iterations/iter-120-report.md)) |
-| QUDT quantity kinds (`data/qudt/`, CC BY 4.0) | 1,242 quantity kinds with dimension vectors, 371 defined by an equation; the candidate second source ([iteration 121](docs/iterations/iter-121-report.md)); definitions of quantities, a different population from textbook laws |
+| QUDT quantity kinds (`data/qudt/`, CC BY 4.0) | 1,242 quantity kinds with dimension vectors, 371 defined by an equation; the second source of [iteration 122](docs/iterations/iter-122-report.md): 153 equations parsed, 83 dimensioned and homogeneous; definitions of quantities, a different population from textbook laws |
 
-The gap was a **second independent set of formulas with units**. Four routes through dataset indexes found none ([iteration 102](docs/iterations/iter-102-report.md), [120](docs/iterations/iter-120-report.md)); a units ontology, QUDT, turned out to hold one ([iteration 121](docs/iterations/iter-121-report.md)), and the replication of F005 to F007 on it is the next step. The earlier replication on Wikipedia had power 0.20 and 0.025, so its failure decided nothing ([analysis](docs/analysis-120.md), section 3.3). Still missing: a machine-readable list of Lagrangians written by others, and any source with enough pi to replicate F008.
+The gap was a **second independent set of formulas with units**. Four routes through dataset indexes found none ([iteration 102](docs/iterations/iter-102-report.md), [120](docs/iterations/iter-120-report.md)); a units ontology, QUDT, turned out to hold one ([iteration 121](docs/iterations/iter-121-report.md)), and the replication of F005 to F007 on it ([iteration 122](docs/iterations/iter-122-report.md)) transferred the shared pieces (mostly one ratio shape), did not reproduce the limit links and left the symmetry tests under their power threshold. The earlier replication on Wikipedia had power 0.20 and 0.025, so its failure decided nothing ([analysis](docs/analysis-120.md), section 3.3). Still missing: a machine-readable list of Lagrangians written by others, and any source with enough pi to replicate F008.
 
 ## Limitations
 
@@ -147,13 +148,13 @@ Python 3.11+, SymPy and NumPy; pytest for checks. From the repository root, in P
 
 ```powershell
 python -m venv .venv
-.venv\Scripts\python.exe -m pip install -e '.[dev]'
+.venv\Scripts\python.exe -m pip install -e '.[dev,latex]'
 .venv\Scripts\python.exe -m seed.cli validate
 .venv\Scripts\python.exe -m pytest -q
 .venv\Scripts\python.exe scripts/audit_docs.py
 ```
 
-Current state: 101 tests pass; validation loads 155 symbols and 166 dimensionally consistent equations. These checks verify the code, not the hypotheses.
+Current state: 108 tests pass; validation loads 155 symbols and 166 dimensionally consistent equations. These checks verify the code, not the hypotheses.
 
 ```powershell
 .venv\Scripts\python.exe -m seed.cli pi G M r c

@@ -1,0 +1,65 @@
+FREEZE 122 (module revision 1: D1 read as dimension one; before it 66 dimensioned, after it 88)
+quantity kinds with a definition holding an equation: 381
+    153  parsed
+     34  fail:shape
+     34  skip:word int
+     15  skip:word partial
+     14  skip:word sum
+     13  skip:multi-letter subscript
+     13  skip:pattern dt
+     13  skip:word Delta
+     12  skip:pattern dA
+     10  skip:word underline
+      9  skip:word mathbf
+      7  skip:duplicate
+      7  skip:pattern dV
+      5  skip:not one equals sign
+      5  skip:word dot
+      4  skip:pattern dB
+      4  skip:pattern dQ
+      3  skip:pattern dm
+      3  skip:pattern |
+      3  skip:word times
+      2  skip:pattern dE
+      2  skip:pattern dx
+      2  skip:pattern log_
+      2  skip:word delta
+      2  skip:word hat
+      2  skip:word text
+      1  fail:LaTeXParsingError
+      1  skip:pattern _{ab}
+      1  skip:pattern grad
+      1  skip:word bar
+      1  skip:word langle
+      1  skip:word lim
+      1  skip:word mathcal
+      1  skip:word oint
+parsed equations (list L): 153; dimensioned: 88; homogeneous (list H): 83; inhomogeneous (list I): 5
+sha256 of sorted kind ids of L: 5d70013e488b627a19c32efc3b41f8383db2112120a3ee134616cf52f2b7e14e
+sha256 of sorted 'kind<TAB>equation' lines of L: 131ff6fe56f79c0fbb4d8a9d30576467b54b7aac6e62bef4192477e55bd85fe5
+sha256 of sorted kind ids of H: be2f67b8b979ddc647e4c6bdac38b8cd290f042e9c3b76ab3680a1fa02444d76
+inhomogeneous (excluded from T1, T5 by rule 6): ['CharacteristicAcousticImpedance', 'ElectricCurrentDensity', 'ElectronRadius', 'LinearElectricCurrentDensity', 'MechanicalSurfaceImpedance']
+
+sizes: T1 eligible (two variables of equal dimension) 12 of 83; T2 nodes 803 in 153 trees; T3/T4 formulas 153; T5 homogeneous dimensioned 83; T6 pi nodes 3
+variables per formula: {1: 15, 2: 110, 3: 22, 4: 5, 5: 1}
+
+POWER at these sizes, if the effect of the first source were true (gate: above the 97.5th percentile of the null)
+rule: a test is gated only if its power at the first source's effect is at least 0.80; the size that gives 0.80 is in 'needed'
+test                                 size  needed  power same  power half  decision
+T1 exchange symmetry (eligible)        12      16        0.78        0.47  not gated: can neither pass nor fail
+T4 power law in some variable         153     246        0.64        0.32  not gated: can neither pass nor fail
+T5 scaling beyond units                83     136        0.69        0.41  not gated: can neither pass nor fail
+T2 shape-level transfer (nodes)       803     244        1.00        1.00  gated
+
+T3 limit links: Feynman rate 4 per 120 formulas gives 5.1 expected links in 153 formulas
+  null maximum c  power (links > c)  formulas needed  decision
+               0               0.99               48  gated
+               1               0.96               90  gated
+               2               0.88              128  gated
+               3               0.75              166  not gated
+               4               0.58              202  not gated
+               5               0.40              237  not gated
+               6               0.25              272  not gated
+               7               0.14              307  not gated
+               8               0.07              341  not gated
+T6 pi census: 3 pi nodes against 38 needed: not run

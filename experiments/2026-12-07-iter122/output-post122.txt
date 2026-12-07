@@ -1,0 +1,5 @@
+P1 (post hoc): the dictionary learned on the 100 Feynman formulas has 19 entries; the quotient entry is 1
+   nodes saved on the 153 QUDT trees: all entries 322; the quotient entry alone 292; every other entry 30
+   without the quotient entry: real 30; null (100 operator shuffles) mean 20.2, 95% [11, 29]; share of null at or above 0.01
+   same, on the 36 distinct trees: real 16; null mean 7.8, 95% [3, 15]; share of null at or above 0.02
+P2 (post hoc): share of formulas that contain the quotient shape: QUDT 48% of 153; Feynman 5% of 100

@@ -1,0 +1,10 @@
+G0 shape-level dictionary (iteration 54)
+   G0 total nodes: got 1257, earlier 1257, tolerance 0: PASS
+   G0 nodes saved within the corpus: got 261, earlier 261, tolerance 0: PASS
+   within-corpus saving: real 261; null mean 106.8, 95% [79, 136]; share of null draws at or above the real value 0.00; above the 97.5th percentile: True
+   G0 within-corpus null mean: got 106.77, earlier 107, tolerance 15: PASS
+   G0 transfer to the 20 bonus formulas (nodes saved): got 24, earlier 24, tolerance 0: PASS
+   transfer to the 20: real 24; null mean 1.8, 95% [0, 10]; share of null draws at or above the real value 0.00; above the 97.5th percentile: True
+   G0 transfer null mean: got 1.84, earlier 1.8, tolerance 1.5: PASS
+G0 dictionary part: PASS
+   (3 s)

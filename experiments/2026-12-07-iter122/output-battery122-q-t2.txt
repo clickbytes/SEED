@@ -1,0 +1,17 @@
+T2 shape-level transfer (F005): 153 QUDT trees; frozen decision: GATED (803 nodes, power 1.00)
+   dictionary of 19 entries learned on the 100 Feynman formulas; QUDT nodes 803
+   transfer, nodes saved: real 322; null mean 87.4, 95% [60, 119]; share of null draws at or above the real value 0.00; above the 97.5th percentile: True
+   GATED RESULT: PASS (real above the 97.5th percentile of 100 operator shuffles)
+   entries that occur in QUDT trees (occurrences, nodes, shape):
+      x1, 6 nodes: Mul3(Pow2(S, 2), S, 1/2)
+      x4, 5 nodes: Add2(Mul2(S, -1), S)
+      x73, 5 nodes: Mul2(Pow2(S, -1), S)
+      x3, 4 nodes: Mul3(S, S, S)
+SECONDARY (not gated, labelled so):
+   template-deduplicated (36 distinct trees, 250 nodes)
+   transfer on distinct trees: real 24; null mean 10.2, 95% [3, 20]; share of null draws at or above the real value 0.01; above the 97.5th percentile: True
+   within-corpus saving on the QUDT trees (9 entries; the first source gave 261 of 1,257 nodes against a null near 107)
+   within-corpus saving: real 389; null mean 320.3, 95% [306, 335]; share of null draws at or above the real value 0.00; above the 97.5th percentile: True
+   reverse direction: dictionary learned on QUDT, applied to the 100 Feynman trees
+   reverse transfer: real 90; null mean 24.1, 95% [13, 37]; share of null draws at or above the real value 0.00; above the 97.5th percentile: True
+   (5 s)

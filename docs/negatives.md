@@ -69,3 +69,12 @@ No second independent source with units or Lagrangians: Wikidata has 13 statemen
 - OpenStax key equations: not used, because the publisher's page states that the book may not be ingested into generative AI systems without permission (quoted from a search summary; the page was not fetched). ODEBench, dysts and the FeynRules model files exist but no instrument of this repository can read them as Lagrangians. Wolfram FormulaData needs an account. One candidate, QUDT, passed feasibility (see the summary, item 41).
 - The pi census (F008) has no replication source: Wikipedia gave 1 pi node, QUDT 6 equations with pi, against 38 nodes needed.
 - Power of the Wikipedia replication (iteration 91), computed afterwards: 0.20 for the power-law share and 0.025 for limit links at the first source's effect sizes. Its failure to meet the gates is not evidence against F006 or F007. Rule: a replication is planned with its power stated; a source below the size for 80% power is reported as inadequate before the run, not as a failed test after it.
+
+## Iteration 122: the replication on QUDT
+
+- **F006 (limit links) did not replicate.** Gate power 0.96 at the first source's rate, 0 links observed against 5.1 expected; the file's own withdrawal condition is met. F006 is kept as a description of one corpus only.
+- **F007 could not be decided.** Exchange symmetry (12 eligible, power 0.78), the power-law share (153 formulas, power 0.64) and scaling beyond units (83 formulas, power 0.69) were all under the 0.80 threshold set before the run: reported with their numbers, neither passed nor failed.
+- **F005 passed, with a caveat that matters:** 292 of 322 transferred nodes are the ratio of two quantities, 48% of definitions against 5% of the Feynman formulas.
+- **F008 had no source** (3 pi nodes against 38 needed).
+- **Errors of mine found on the way:** the module read the dimension index `D1` as unreadable (66 dimensioned instead of 88, found before the freeze); two checks of the reproduction on the Feynman set were specified wrongly (a too narrow tolerance; the wrong null for the expected value 85), corrected before any QUDT number was seen. Rule: the reproduction check names the null it compares with.
+- **The vocabulary itself has errors:** four of the five dimensionally inhomogeneous definitions are wrong in the QUDT text (for example `J = rho v` with `rho` glossed as the electric current density). Not reported to the maintainers (the owner's decision).

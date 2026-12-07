@@ -1,0 +1,2 @@
+T6 pi census (F008): 3 pi nodes against 38 needed: not run
+   (2 s)
