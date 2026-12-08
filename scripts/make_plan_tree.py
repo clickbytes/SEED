@@ -29,7 +29,7 @@ BRANCHES = [
         ("S6 rerun F005 nulls, 5,000 draws", "owner")]),
     ("Numbers", "how many are free?", [
         ("32 free inputs counted (it. 106, 116)", "done"),
-        ("couplings do not meet: 77σ (it. 118)", "done"),
+        ("couplings do not meet: 77σ (it. 104)", "done"),
         ("core five felt everywhere (it. 148)", "done"),
         ("three shapes of dependence (it. 152)", "done"),
         ("✗ numerology: stopping rule", "closed"),

@@ -44,6 +44,8 @@ $$\frac{r_s}{l_{Pl}} = 2x, \qquad \frac{\bar\lambda_C}{l_{Pl}} = \frac{1}{x}, \q
 
 The gravitational length grows with mass and the quantum length shrinks; their product is fixed, so on log axes they are two mirror lines crossing at $x = 1/\sqrt2$. For a fermion, $m_f = y_f v/\sqrt2$ gives $\alpha_G = \tfrac12 y_f^2\,(v/M_{Pl})^2$ with $v/M_{Pl} = 2.02\times10^{-17}$: the Higgs coupling, the mass and the gravitational strength sit on one variable. This is a reduction of notation, not a unification. Models that tie the Higgs scale to gravity exist (for example the Higgs–dilaton model of Shaposhnikov and collaborators) and are not established.
 
+The **sum** of the two lengths is fixed as well: $(\bar\lambda_C + r_s)/l_{Pl} = 1/x + 2x \ge 2\sqrt2$, with equality exactly where the two lengths are equal, at $x = 1/\sqrt2$ (the inequality of arithmetic and geometric means applied to the product above). No object is smaller than $2\sqrt2\,l_{Pl}$ in this sense; this is the form of the generalised uncertainty principle, $\Delta x \gtrsim \hbar/\Delta p + G\Delta p/c^3$, written with masses. On linear axes $y = 1/x + 2x$ is an exact hyperbola, with asymptotes $x = 0$ and $y = 2x$; its lowest point is the minimum $x = 1/\sqrt2$, $y = 2\sqrt2$, not the geometric vertex of the hyperbola (that lies on the bisector of the asymptotes, near $(0.67, 2.83)$, and moves when the axes are rescaled). The minimum is the invariant statement.
+
 ## 4. Couplings run: look for a rule of running, not a common value
 
 The couplings change with energy, $\mu\,dg_i/d\mu = \beta_i(g)$. In the Standard Model the three gauge couplings approach each other but do not meet at one point (figure, middle panel). If all couplings were functions of one running parameter, $g_i = f_i(\lambda)$, the chain rule gives Zimmermann's reduction equations,
@@ -95,3 +97,33 @@ What the repository already says about them: short numerical formulas for mass r
 ## 8. What would count
 
 The aim is the smallest set of inputs that must be initialised so that the rest follow: a minimal implementation $\text{Universe} = \text{Execute}(K, \lambda)$ rather than one more constant. Whatever stays underivable after the refactoring is the real object of study. A seed counts when it passes the out-of-sample test of section 1 against controls written before the run; until then it is a framing.
+
+## 9. The quantum world as a generator, step by step
+
+**Status.** The owner's question of 2026-12-08, worked through in conversation and written up here. Every step below is known physics; what is framed here is only the count of inputs and the place of the desert in it. Nothing is computed on this page.
+
+**Step 0: the outputs.** Atomic physics and chemistry, without nuclear structure and gravity, depend on two pure numbers, $\alpha \approx 1/137.036$ and $\beta = m_e/m_p \approx 1/1836.15$, times one scale ($m_e c^2$). The Rydberg energy is $\tfrac12\alpha^2 m_e c^2$, the Bohr radius $\hbar/(\alpha m_e c)$; relative to the Rydberg energy, fine structure brings $\alpha^2$, hyperfine structure $\alpha^2\beta$ (with the proton's $g$ factor), nuclear recoil $\beta$. The quantum world of atoms is $G(\alpha, \beta)$.
+
+**Step 1: $\alpha$.** From the electroweak couplings by the tree relation of section 2, $e = g_2 g_Y/\sqrt{g_2^2+g_Y^2}$, which gives about $1/128$ at $m_Z$; vacuum polarisation by the charged particles lighter than the scale carries it to $1/137$ at zero energy. Given $g_2$, $g_Y$ and the particle content, $\alpha(0)$ is derived (iteration 104: $\alpha^{-1}(m_Z) = 127.931$ from $\alpha(0)$, against $127.930 \pm 0.008$).
+
+**Step 2: $m_p$.** About 99 % of the proton mass is strong-interaction energy (the trace anomaly; THEORY-OF-OBJECTIVITY A1, A2): $m_p = C\,\Lambda_{QCD}$ with $C$ from lattice QCD, and $\Lambda_{QCD} = \mu\,e^{-2\pi/(\beta_0\alpha_s(\mu))}$ (family SEED-02). Taken at $\mu = M_{Pl}$ with $\alpha_s(M_{Pl})$ of order 0.02 the exponent is of order $-45$: a moderate number becomes the hierarchy $m_p/M_{Pl} \sim 10^{-19}$ (iteration 118, part C: one loop gives $\alpha_s(M_{Pl}) = 0.019$ and $\ln(M_{Pl}/\Lambda_{QCD}) = 46.4$).
+
+**Step 3: $m_e$.** $m_e = y_e v/\sqrt2$ with $y_e \approx 2.9\times10^{-6}$ and $v/M_{Pl} = 2.02\times10^{-17}$. Neither number follows from anything here.
+
+**Step 4: the count.**
+
+$$\beta = \frac{y_e\,(v/M_{Pl})}{\sqrt2\,C\,e^{-2\pi/(\beta_0\alpha_s(M_{Pl}))}}\times(\text{thresholds}),$$
+
+so the two outputs follow from five inputs at the Planck scale: $g_2$, $g_Y$, $\alpha_s$, $y_e$, $v/M_{Pl}$. Known physics gives a recipe with more inputs than outputs, not a reduction.
+
+**Step 5: where one seed could enter, and where the desert does.** If the three gauge couplings were shadows of one value $g^*$ at $M_{Pl}$ in the sense of section 4 (family SEED-04), $\alpha$ and $\alpha_s$ would follow from one number. In the Standard Model alone they miss a common point by 77σ (iteration 104). The running between $m_t$ and $M_{Pl}$ depends on what lives in the desert, so the content of the desert is a parameter of this generator:
+
+$$\alpha = F_\alpha(g^*,\ \text{desert}),\qquad \beta = F_\beta(g^*,\ \text{desert},\ y_e,\ v/M_{Pl}).$$
+
+The same content that DESSERT reads as the transfer $D$ to $\lambda_H$ moves $\alpha_s$ and $\alpha$ if it carries gauge charge. DESSERT study P13 asks whether that shift is large enough to be a second meter of the desert.
+
+**Step 6: what would count.** Fit $g^*$ and the content of the desert to $\alpha_s$ and $D$ only; predict $\alpha(0)$ and $\beta$ without refitting, against controls written before the run (section 1). Even a success leaves $y_e$ and $v/M_{Pl}$ as inputs; they are the targets of families SEED-06 and SEED-09.
+
+**Bridges and generators.** A generator $g_i = f_i(\lambda)$ implies every pairwise bridge $g_i = f_i(f_j^{-1}(g_j))$; a collection of bridges comes from one generator only if they compose without contradiction. A bridge is a law when it satisfies the reduction equation of section 4 at every scale, a boundary condition when it holds at one scale for a stated reason (the FOUNDATION at $M_{Pl}$), and a coincidence otherwise. Families SEED-03, 06, 07 and 09 are mechanisms that could produce bridges, not bridges themselves.
+
+**Clocks read these outputs.** Every atomic clock frequency is a combination of $\alpha$ and $\beta$ times $m_e c^2/h$, so a comparison of two kinds of clocks (time-matters) measures whether the outputs of the generator are constant; the ²²⁹Th clock of THEORY-OF-OBJECTIVITY (O6) is most sensitive to the $\Lambda_{QCD}$ part of $\beta$.
