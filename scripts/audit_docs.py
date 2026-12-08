@@ -30,6 +30,8 @@ def audit() -> list[str]:
             problems.append(f"{d.name} has no output file")
     for md in list(ROOT.glob("findings/*.md")) + list(ROOT.glob("docs/*.md")) + list(ROOT.glob("docs/iterations/*.md")) + [ROOT / "README.md"]:
         for m in re.finditer(r"\]\(([^)#\s]+\.md)", md.read_text(encoding="utf-8")):
+            if m.group(1).startswith(("http://", "https://")):
+                continue  # a link to another repository of the lab is not a file of this one
             if not (md.parent / m.group(1)).resolve().exists():
                 problems.append(f"{md.relative_to(ROOT)}: broken link {m.group(1)}")
     idx = (ROOT / "docs/README.md").read_text(encoding="utf-8")
