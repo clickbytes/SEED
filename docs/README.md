@@ -25,6 +25,7 @@ Start with the top-level [README](../README.md) for the findings, then this page
 | [review-packet-139.md](review-packet-139.md) | what to give an outside reader for iterations 134 and 136, with the instruction and ten questions (review-128 item 6) |
 | [lessons.md](lessons.md) | what the history says about how results got better (iteration 111: two rules from the ledger of 108 iterations) |
 | [negatives.md](negatives.md) | everything that failed, was withdrawn or turned out to be an artefact |
+| [foundation.md](foundation.md) | FOUNDATION in one page: definition, what follows from it and what does not, what it needs, who can supply it (DESSERT's findings), what decides it |
 | [seed-function.md](seed-function.md) | the seed as an inverse problem (owner's framing, 2026-12-07): equations, the tree-level refactoring, the mass hyperbola, reduction of couplings, Higgs criticality, ten families of seed functions; the README's top figure |
 | [classification.md](classification.md) | the inputs and the symbols classified by what conventions change (owner's question after iteration 133): a proposed rule for conclusive tests |
 | [CHANGELOG.md](CHANGELOG.md) | what each tag added |
