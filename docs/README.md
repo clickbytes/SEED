@@ -35,6 +35,7 @@ Start with the top-level [README](../README.md) for the findings, then this page
 | [definitions.md](definitions.md) | what "shared structure" means (description length against a stated control) |
 | [methodology.md](methodology.md) | the rules the code and the human enforce |
 | [critical-review.md](critical-review.md) | the review after 43 iterations that set the line of work |
+| [history/readme-iter-138.md](history/readme-iter-138.md) | the README as it stood after iteration 138, kept whole when the README was rewritten (findings in plain words, the table of iterations 112 to 138, the data table) |
 | [history/README.md](history/README.md) | the ledger of iterations 1-108 (outcomes, triggers, catchers, errors) for the retrospective |
 | [report.md](report.md) | one report of the whole project: three questions, results with strength and scope, negatives and corrections, where each claim lives, stopping rule and watch list |
 | [plan-tree.md](plan-tree.md) | the plan of work after iteration 121 as a tree: branches A (replication on QUDT), B (scale sensitivity), C (content of the Standard Model), D (report), watch list, owner's decisions, closed branches |
