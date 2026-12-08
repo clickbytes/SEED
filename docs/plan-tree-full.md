@@ -20,7 +20,7 @@ flowchart LR
   B0 --> N0_7["S6 rerun F005 nulls, 5,000 draws"]:::owner
   R --> B1["Numbers<br/>how many are free?"]:::branch
   B1 --> N1_0["32 free inputs counted (it. 106, 116)"]:::done
-  B1 --> N1_1["couplings do not meet: 77σ (it. 118)"]:::done
+  B1 --> N1_1["couplings do not meet: 77σ (it. 104)"]:::done
   B1 --> N1_2["core five felt everywhere (it. 148)"]:::done
   B1 --> N1_3["three shapes of dependence (it. 152)"]:::done
   B1 --> N1_4["✗ numerology: stopping rule"]:::closed

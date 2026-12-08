@@ -86,7 +86,7 @@ How sharp the sealed rows are, in bits (iteration 155 rule): with 14 rows the be
 
 | Region or topic | Standing | What exists now |
 |---|---|---|
-| Unification of the gauge couplings | fails | the three couplings miss a common point by 77σ in the Standard Model alone (iteration 118); supersymmetric partners at 1 to 3 TeV would meet it and have not been found |
+| Unification of the gauge couplings | fails | the three couplings miss a common point by 77σ in the Standard Model alone (iteration 104); supersymmetric partners at 1 to 3 TeV would meet it and have not been found |
 | The desert below the Planck scale | open | the one assumption behind E1, E2, E5, E13, E14; [DESSERT](https://github.com/clickbytes/dessert) computes what each candidate would transfer and which are already excluded |
 | The hierarchy v/M_Pl; the cosmological term (123 decades from its natural size) | open | inputs everywhere; relaxation takes v as an input (iteration 162) |
 | Number of generations, number of colours | not forced | every odd N_c passes anomaly cancellation; generations are not fixed (iteration 115) |
