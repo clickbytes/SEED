@@ -20,9 +20,9 @@ $$\lambda_H(M_{\rm Pl}) = 0,\qquad \beta_{\lambda_H}(M_{\rm Pl}) = 0\qquad\text{
 |---|---|---|
 | What it is | the question whether the measured constants follow from a short list of inputs (28; 33 with the cosmological ones) | the condition λ_H = β_λ = 0 at M_Pl (λ_H is the Higgs quartic; the seed parameter λ of the first equation is a different object) |
 | Standing | a programme; no seed has passed an out-of-sample test against random controls | a postulate (Froggatt and Nielsen 1995; Shaposhnikov and Wetterich 2009); the only relation between two inputs here with a mechanism |
-| Measured or computed | structure in formulas is known physics (F001 to F008); the forces do not meet (77σ); the dependency graph has no preferred direction | λ_H(M_Pl) = −0.0103 at M_t 172.57; critical top pole mass 170.97 ± 0.48 GeV at three loops (E1), 171.15 with four-loop QCD; m_t(m_t) = 161.44 ± 0.29 GeV (E14); the measured mass is 2.1σ away |
+| Measured or computed | structure in formulas is known physics (F001 to F008); the forces do not meet (77σ); the dependency graph has no preferred direction | λ_H(M_Pl) = −0.0103 at M_t 172.57; critical top pole mass 170.97 ± 0.48 GeV at three loops (E1), 171.15 with four-loop QCD; m_t(m_t) = 161.44 ± 0.29 GeV (E14); the measured Monte Carlo mass sits above it (T = 2.12, row E1) |
 | What would decide it | a prediction that no search could have tuned | a threshold scan of top pairs (0.1 GeV), α_s to ± 0.0001, and an empty desert (below) |
-| Where | [findings/](findings/README.md), [docs/seed-function.md](docs/seed-function.md) | [docs/predictions.md](docs/predictions.md), [DESSERT](https://github.com/clickbytes/dessert) |
+| Where | [findings/](findings/README.md), [docs/seed-function.md](docs/seed-function.md) | [docs/foundation.md](docs/foundation.md), [docs/predictions.md](docs/predictions.md), [DESSERT](https://github.com/clickbytes/dessert) |
 
 ![SEED as an inverse problem: the question as equations, the dimensionless outputs, what the repository has measured, the tree-level dependency graph, the mass hyperbola, running couplings, the Higgs quartic and its critical point, the one-loop criticality relation, ten families of seed functions, interactions as one kernel.](docs/figures/seed-function.svg)
 
@@ -39,8 +39,8 @@ How the second follows from the first. Each step names the record that carries i
 | 3 | The inputs stay: 28 (33 with cosmology). Symmetry fixes which terms exist, not their sizes; the forces miss a common point by 77σ | ✅ counted | iterations 112 to 124, [docs/synthesis.md](docs/synthesis.md) |
 | 4 | One relation between two inputs has a mechanism: the Higgs quartic runs to nearly zero at the Planck scale | ✅ computed; a lead, not a blind test (p = 0.0012, 0.00025) | iteration 134 |
 | 5 | Written as two conditions it is the FOUNDATION. With the Standard Model alone F1 fixes the top mass, and the short-distance mass m_t(m_t) = 161.44 ± 0.29 GeV | ✅ sealed before any scan | E1, E14, iteration 164 |
-| 6 | F2 then fails by a small non-zero amount (β_λ = +1.3·10⁻⁴ at 170.97 GeV). With one scalar and one heavy neutrino F1 and F2 select two couplings and predict nothing, so a prediction needs a third condition | 📥 proved in [THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY) (D3, D4) | imported, not recomputed here |
-| 7 | Every number of step 5 assumes that nothing lives between the top quark and M_Pl, the **desert**. That assumption is written as one budget, B = 0.0019 in λ_H, with the top mass as its meter | ⚖ open: studied in [DESSERT](https://github.com/clickbytes/dessert) | iteration 165 (charter) |
+| 6 | F2 is then not met: β_λ = +1.3·10⁻⁴ at 170.97 GeV (the Standard Model alone). With a resident that meets F1 at the measured top mass β_λ is +7.0·10⁻⁵ at every mass of the resident, seven standard errors above zero. F2 adds no condition on the resident, so F1 and F2 predict no mass | 📥 D3 and D4 in [THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY); ✅ computed in [DESSERT](https://github.com/clickbytes/dessert) (P9, P10) | imported and recomputed there, not here |
+| 7 | Every number of step 5 assumes that nothing lives between the top quark and M_Pl, the **desert**. That assumption is written as one budget, B = 0.0019 in λ_H, with the top mass as its meter. The meter reads a positive transfer of about +0.010 (five budgets). Bosons can supply it, fermions cannot; the simplest dark-matter filler is excluded, a singlet with a vacuum value and the SMASH field both fit, and the data do not choose between them (the axion included) | ⚖ open: [DESSERT](https://github.com/clickbytes/dessert), studies P3 to P10 | [docs/foundation.md](docs/foundation.md) |
 
 ## What is measured
 
@@ -66,7 +66,7 @@ Fourteen numerical predictions are sealed in [docs/predictions.md](docs/predicti
 
 | Needs an empty desert | Row | Sealed number | Decided by |
 |---|:-:|---|---|
-| the FOUNDATION in the Standard Model | E1 | top pole mass 170.97 ± 0.48 GeV (now 2.1σ away) | threshold scan of top pairs |
+| the FOUNDATION in the Standard Model | E1 | top pole mass 170.97 ± 0.48 GeV (measured above it, T = 2.12) | threshold scan of top pairs |
 | the same, for the short-distance mass | E14 | m_t(m_t) = 161.44 ± 0.29 GeV | the same scan, converted |
 | the same, read for α_s | E2 | α_s(M_Z) = 0.1220 at M_t 172.57 | lattice and collider α_s |
 | asymptotic safety of gravity | E5 | Higgs mass 126.3 + 4.1 (m_t − 171.2)/2.1 − … GeV | **came true** (0.59σ); now stands with E1 |
@@ -121,7 +121,7 @@ References without a link are cited from general knowledge and were not rechecke
 | 2 | [The seed as an inverse problem](docs/seed-function.md) | equations, what is already derived, the mass hyperbola, Higgs criticality as a template, ten families of seed functions |
 | 3 | [Synthesis](docs/synthesis.md) | the analytic map: what is measured, derived, from memory or hypothesis |
 | 4 | [The sealed envelope](docs/predictions.md) | the fourteen rows and every outcome line under them |
-| 5 | [The desert, as chartered here](docs/desert-project.md) | the formula D, the budget and the meter; the work itself continues in [DESSERT](https://github.com/clickbytes/dessert) |
+| 5 | [FOUNDATION](docs/foundation.md) · [the desert, as chartered here](docs/desert-project.md) | the formula D, the budget and the meter; the work itself continues in [DESSERT](https://github.com/clickbytes/dessert) |
 | 6 | [Plan](docs/plan-graph.md) · [whole tree](docs/plan-tree-full.md) | the only live plan, and the whole plan as one generated tree |
 | 7 | [Review of the whole project](docs/review-156.md) | omissions, statistics, where to look next |
 | 8 | [Framework core](docs/framework-core.md) | how the work runs: one step, weight of results, who decides |
