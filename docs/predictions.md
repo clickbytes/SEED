@@ -17,6 +17,8 @@ Two of the three rows rest on one condition (E1 and E2 are one test). E3 is prio
 
 ## Notes added later (the rows above are not changed)
 
+- 2026-12-09, no row changed: every sealed row, E1 to E15, set against the worlds A, B and C, the forms of FOUNDATION and the instability scale in [sealed-rows-map.md](sealed-rows-map.md).
+
 - 2026-12-07, review 149: for E1, the LHC has seen an excess at the top-pair threshold consistent with toponium (CMS 2025, ATLAS 2025 at 7.7 sigma, CMS single-lepton channel); no collaboration has extracted a top mass from it yet, but the threshold is a route to the pole mass that may come before an electron-positron collider. For E4, JUNO's first 59 days (November 2025) give sin²θ12 = 0.3092 ± 0.0087 and Δm²21 = (7.50 ± 0.12) × 10⁻⁵ eV², no ordering yet. Published predictions for E4 exist outside this repository (modular flavour symmetry); see `review-149.md`. Read from search summaries.
 
 ## Rows added later
