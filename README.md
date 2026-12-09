@@ -217,3 +217,9 @@ Assumed and derived are kept apart. A negative result is kept and a withdrawal s
 ## Limitations
 
 The corpora are finite and textbook-oriented, and several formulas may encode one principle. Results depend on grammar, tokenisation and the choice of random baseline. P-values are local to each reported test, not a significance level for the whole programme. The FOUNDATION rows rest on three-loop running with published matching fits, a Planck mass of 1.22 × 10¹⁹ GeV and a top-mass definition (Monte Carlo, pole or MS-bar) that is itself uncertain by about 0.3 GeV; the papers behind the later iterations were read by agents, and the level of each reading is recorded. Earlier documents keep their historical interpretations next to later corrections; see the [critical review](docs/critical-review.md).
+
+## Licence
+
+Public domain. Everything written for this project (text, data and code) is dedicated to the public domain under [CC0 1.0](LICENSE): no rights are claimed, and anyone may copy, change and use it for any purpose without asking. Third-party material keeps its own licence; it is listed in [`CREDITS.md`](CREDITS.md) and marked file by file in [`REUSE.toml`](REUSE.toml).
+
+If you think I deserve a contribution, please put my name somewhere in credits list. That should warm my heart <3
