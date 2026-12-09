@@ -181,7 +181,7 @@ Projects of the same lab that this one continues, uses or is used by. The list i
 | [DESSERT](https://github.com/clickbytes/dessert) | continued by | A fork by shared history from SEED commit b99c7de, with SEED as a read-only submodule. SEED states the condition; DESSERT studies what it assumes. |
 | [Mass Confusion](https://github.com/clickbytes/mass-confusion) | imported by | Reads SEED's rows E1, E12 and E14 as secondary sources (S-0015) and the owner's lambda as the working core of its context. |
 | [Quasars](https://github.com/clickbytes/quasars) | spun off as | Started from the owner's question inside SEED and moved to its own repository. |
-| [THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY) | imported by | Takes SEED's row E1 and the running of the Higgs self-coupling (change 5, the renormalisation scale); its proposition D3 reproduces E1. |
+| [SPECIAL-THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | imported by | Takes SEED's row E1 and the running of the Higgs self-coupling (change 5, the renormalisation scale); its proposition D3 reproduces E1. |
 | [HRCM (time-matters)](https://github.com/clickbytes/time-matters) | imported by | Relies on SEED for the change of renormalisation scale (issue 36). |
 
 <!-- related:end -->
