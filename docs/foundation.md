@@ -6,7 +6,7 @@ The one page that says what FOUNDATION is, what follows from it, what does not, 
 
 > **FOUNDATION** is the condition on the Higgs sector at the Planck scale: the Higgs quartic and its rate of change vanish there, λ_H(M_Pl) = 0 (**F1**) and β_λ(M_Pl) = 0 (**F2**), with M_Pl = 1.22 × 10¹⁹ GeV.
 
-It is a postulate (O4 of [THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY)), known from Froggatt and Nielsen (1995, for λ) and Shaposhnikov and Wetterich (2009). It is not derived here. λ_H is the Higgs quartic (V = λ_H|H|⁴, m_h² = 2λ_H v²); the seed parameter λ of [seed-function.md](seed-function.md) is a different object.
+It is a postulate (O4 of [SPECIAL-THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY)), known from Froggatt and Nielsen (1995, for λ) and Shaposhnikov and Wetterich (2009). It is not derived here. λ_H is the Higgs quartic (V = λ_H|H|⁴, m_h² = 2λ_H v²); the seed parameter λ of [seed-function.md](seed-function.md) is a different object.
 
 ## The forms in use, and what depends on the end scale
 
@@ -14,12 +14,12 @@ Four forms of the condition are in use across the lab (added 2026-12-09, from th
 
 | Form | Statement | Used by |
 |---|---|---|
-| F1 at an end point | λ_H(μ_end) = 0 | this page, THEORY-OF-OBJECTIVITY, SEED rows E1 and E14 |
-| F2 at an end point | β_λ(μ_end) = 0 | this page, THEORY-OF-OBJECTIVITY L11 |
+| F1 at an end point | λ_H(μ_end) = 0 | this page, SPECIAL-THEORY-OF-OBJECTIVITY, SEED rows E1 and E14 |
+| F2 at an end point | β_λ(μ_end) = 0 | this page, SPECIAL-THEORY-OF-OBJECTIVITY L11 |
 | tangency | min over μ of λ_H(μ) = 0: the quartic touches zero and does not cross it | DESSERT P14 and P15 (patches, not yet on `main`) |
 | V2 with a resident | the same condition on the flattest direction λ̃_H = λ_H − λ_Hσ²/λ_σ of the potential of a Standard Model singlet σ | AVED (C-0006); AVED withdrew F1 as its own claim (C-0001) |
 
-Moving the end point among M_Pl, M_Pl/√2 and M_Pl/√(8π) changes the critical top mass of F1 by only 0.03 GeV, but changes β_λ at the end point of F2 by a factor of about 1.9 (exploratory). So **F2 at an end point depends on a convention, and so does everything derived from it**, among them the two-resident result y_N = 0.27 and M_N = 4.5 × 10¹³ GeV of THEORY-OF-OBJECTIVITY L11 (now SPECIAL-THEORY-OF-OBJECTIVITY), which under tangency fixes no mass at all. Tangency does not depend on the end scale: where it touches zero is a property of the running (about 4.8 × 10¹⁷ GeV for the Standard Model at the critical top mass, exploratory). This page keeps the definition above, which is the one the sealed rows use.
+Moving the end point among M_Pl, M_Pl/√2 and M_Pl/√(8π) changes the critical top mass of F1 by only 0.03 GeV, but changes β_λ at the end point of F2 by a factor of about 1.9 (exploratory). So **F2 at an end point depends on a convention, and so does everything derived from it**, among them the two-resident result y_N = 0.27 and M_N = 4.5 × 10¹³ GeV of SPECIAL-THEORY-OF-OBJECTIVITY L11, which under tangency fixes no mass at all. Tangency does not depend on the end scale: where it touches zero is a property of the running (about 4.8 × 10¹⁷ GeV for the Standard Model at the critical top mass, exploratory). This page keeps the definition above, which is the one the sealed rows use.
 
 ## What follows from F1 in the Standard Model alone
 
@@ -35,7 +35,7 @@ A second reading is DESSERT's study P7. With the 2026 PDG average of the Monte C
 
 ## What does not follow
 
-F2 is not met. In the Standard Model with F1 met by a lower top mass, β_λ(M_Pl) = +1.3 × 10⁻⁴ (THEORY-OF-OBJECTIVITY, D3). With a resident that meets F1 at the measured top mass, DESSERT finds β_λ(M_Pl) = +7.0 × 10⁻⁵ at every mass of the resident, about seven standard errors above zero (P9, P10; the Standard Model's own value at that top mass is +16.7 × 10⁻⁵). The shift comes from λ going to zero, not from where the resident sits. So **F2 adds no condition on the resident's parameters, and F1 and F2 together predict no mass for one resident.** (With two residents, a singlet with a vacuum value and one seesaw neutrino, they fix y_N, and so M_N, but only if F2 is imposed at an end point: see the section above and THEORY-OF-OBJECTIVITY L11. Under tangency they fix nothing: the same pair leaves a family, y_N from 0 to 0.27, and L11's 0.273 is its edge, where the touching point reaches M_Pl; at the reduced Planck mass the edge is 0.171, M_N 2.6 times lower. SPECIAL-THEORY-OF-OBJECTIVITY, the paragraph after L11 in `docs/theory-space.md`, computed 2026-12-09.) Whether F2 should be demanded at all is open (P9, "what this does not show").
+F2 is not met. In the Standard Model with F1 met by a lower top mass, β_λ(M_Pl) = +1.3 × 10⁻⁴ (SPECIAL-THEORY-OF-OBJECTIVITY, D3). With a resident that meets F1 at the measured top mass, DESSERT finds β_λ(M_Pl) = +7.0 × 10⁻⁵ at every mass of the resident, about seven standard errors above zero (P9, P10; the Standard Model's own value at that top mass is +16.7 × 10⁻⁵). The shift comes from λ going to zero, not from where the resident sits. So **F2 adds no condition on the resident's parameters, and F1 and F2 together predict no mass for one resident.** (With two residents, a singlet with a vacuum value and one seesaw neutrino, they fix y_N, and so M_N, but only if F2 is imposed at an end point: see the section above and SPECIAL-THEORY-OF-OBJECTIVITY L11. Under tangency they fix nothing: the same pair leaves a family, y_N from 0 to 0.27, and L11's 0.273 is its edge, where the touching point reaches M_Pl; at the reduced Planck mass the edge is 0.171, M_N 2.6 times lower. SPECIAL-THEORY-OF-OBJECTIVITY, the paragraph after L11 in `docs/theory-space.md`, computed 2026-12-09.) Whether F2 should be demanded at all is open (P9, "what this does not show").
 
 ## What it needs
 
