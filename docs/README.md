@@ -47,6 +47,7 @@ Start with the top-level [README](../README.md) for the findings, then this page
 | [candidates-by-scale.md](candidates-by-scale.md) | every free input by field of physics and energy scale (iteration 148): which fields feel which inputs, the shared core of five, the trends and where a registered test would pay |
 | [predictions.md](predictions.md) | the sealed envelope (iteration 147): what the living leads predict for quantities not yet measured well, and what would kill each; rows are added, never changed |
 | [sealed-rows-map.md](sealed-rows-map.md) | the sealed rows E1 to E15 against the lab's question tree: which world each tests, which form of FOUNDATION it assumes, whether it rests on the instability scale, what decides it (2026-12-09) |
+| [proposal-world-b-row.md](proposal-world-b-row.md) | a proposal, not a sealed row: a joint row that singles out world B (critical top mass with Σm_ν beyond E15's kill line); E8 against B's seesaw bound (2026-12-09) |
 | [uncertainty-sources.md](uncertainty-sources.md) | the nine kinds of uncertainty to check in every result, with the error budget of lead 43 as a worked case |
 | [plan-lambda.md](plan-lambda.md) | branch Λ (2026-12-07, owner's "λ as the main parameter"): the Higgs quartic as a free input or a Planck-scale boundary condition; hypotheses H-Λ0 to H-Λ4, prior art, steps Λ0 to Λ6 with gates and readings fixed in advance |
 | [analysis-120.md](analysis-120.md) | full analysis after iteration 120: three questions, the ladder of necessity, every direction graded, the programme and the watch list |
