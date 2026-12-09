@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "SEED and FOUNDATION"
+message: "This is an unpublished research computation that has not been peer reviewed. Cite the version you read, by tag."
+type: software
+abstract: >-
+  A computational research notebook: a search for shared mathematical structure
+  across physical laws (dimensions, canonical forms, Buckingham-Pi, mining, a
+  meter with null controls), the seed as the set of inputs of the Standard
+  Model, and the FOUNDATION, a sealed numerical prediction for the Higgs
+  self-coupling. Every statement says whether it was measured, computed,
+  imported or is open.
+authors:
+  - name: "Paweł Potępa"
+repository-code: "https://github.com/clickbytes/SEED"
+license: CC0-1.0
+version: "0.26"
+date-released: "2026-12-07"

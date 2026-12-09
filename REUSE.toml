@@ -1,0 +1,81 @@
+version = 1
+
+# Everything written for this project is CC0 1.0 (see LICENSE).
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "NOASSERTION"
+SPDX-License-Identifier = "CC0-1.0"
+
+# Third-party material keeps its own licence. One block per file or folder, e.g.:
+# [[annotations]]
+# path = "data/example/**"
+# precedence = "override"
+# SPDX-FileCopyrightText = "Authors of the source (year)"
+# SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "data/wikipedia/**"
+precedence = "override"
+SPDX-FileCopyrightText = "Wikipedia contributors"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "data/wikipedia-lagrangian/**"
+precedence = "override"
+SPDX-FileCopyrightText = "Wikipedia contributors"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "data/ionization/**"
+precedence = "override"
+SPDX-FileCopyrightText = "Wikipedia contributors"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "data/quarks/**"
+precedence = "override"
+SPDX-FileCopyrightText = "Wikipedia contributors"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "data/feynman-units/**"
+precedence = "override"
+SPDX-FileCopyrightText = "Udrescu and Tegmark (2019), AI Feynman; jpbruneton/QDSR"
+SPDX-License-Identifier = "LicenseRef-not-verified"
+
+[[annotations]]
+path = "data/feynman/**"
+precedence = "override"
+SPDX-FileCopyrightText = "Udrescu and Tegmark (2019), AI Feynman; PySR copy"
+SPDX-License-Identifier = "LicenseRef-not-verified"
+
+[[annotations]]
+path = "data/physics-formulae-patterns/**"
+precedence = "override"
+SPDX-FileCopyrightText = "Constantin, Bartlett, Desmond and Ferreira (2024), physics-formulae-patterns"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "data/odebench/**"
+precedence = "override"
+SPDX-FileCopyrightText = "d'Ascoli et al. (2023), ODEBench"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "data/qudt/**"
+precedence = "override"
+SPDX-FileCopyrightText = "QUDT.org"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "data/codata-2022/**"
+precedence = "override"
+SPDX-FileCopyrightText = "NIST (CODATA 2022)"
+SPDX-License-Identifier = "LicenseRef-NIST-public-data"
+
+[[annotations]]
+path = "data/xray/**"
+precedence = "override"
+SPDX-FileCopyrightText = "xraydb package authors"
+SPDX-License-Identifier = "LicenseRef-not-verified"
