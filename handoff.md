@@ -1,3 +1,20 @@
+# Handoff
+
+## State on 2026-12-09
+
+No iteration ran in this repository since iteration 165; the numbers to take next (section 6 below) are unchanged. What changed around it, from the lab's log (`LOG.md` of clickbytes/clickbytes, entries of 2026-12-08 and 2026-12-09):
+
+- **Merged here:** #188 (`docs/seed-function.md` §9, the quantum world as a generator G(α, β); §3, the sum of the two lengths), #190 (`CONTRIBUTORS.md`), #191 (`docs/foundation.md`: the four forms of FOUNDATION, F1 and F2 at an end point, tangency, V2 with a resident; "no mass" limited to one resident; the SMASH row pending the instability scale; the νMSM note under the E15 pointer). Issue #189 (`foundation.md` wording) closed as out of date.
+- **README rewritten** ("SEED and FOUNDATION"), with the related-projects block generated from the lab's `relations.toml`; the old README is in `docs/history/readme-iter-138.md`.
+- **The forms of FOUNDATION** (workspace `physics/JUNCTION.md`, exploratory): moving the end point among M_Pl, M_Pl/√2 and M_Pl/√(8π) moves F1's critical top mass by 0.03 GeV but F2's β_λ by a factor 1.9; tangency gives M_t = 170.776 GeV, touching at 4.8 × 10¹⁷ GeV, independent of the end scale. THEORY-OF-OBJECTIVITY marked L11 (y_N = 0.27, M_N = 4.5 × 10¹³ GeV) as conditional on F2 at an end point and merged a proposal that the objective form is tangency (its #5 and #6).
+- **The instability scale is disputed** (claim 11 of AVED): at SMASH's inputs DESSERT's engine gives 1.48 × 10¹¹ GeV, SMASH prints 6.5 × 10¹² GeV, 1.6 decades apart; AVED's gate G1 failed, and the cause is the first item of the lab's run of 2026-12-09. This touches DESSERT P10's window under row E12 here, not the text of any sealed row.
+- **Three worlds** (workspace `physics/ALIGNMENT.md`): A, the desert literally empty (νMSM, Higgs inflation); B, empty by the meter (|D| < B, a seesaw below about 10^13.5 GeV); C, populated (SMASH, AVED's V2). E15 (sealed in DESSERT) tests world A only.
+- **DESSERT** (the fork of project DESERT): P13 at state `idea` (the gauge couplings as a second meter); P14 and P15 (tangency) exist as patches, not on its `main`; P16 to P20 only in the owner's files. A note under E15 and README notes were delivered as a patch, not applied.
+- **AVED** released 0.2.0 to 0.8.0: V2 bounds the Yukawa couplings (y4 ≈ 0.0105 to 0.0110), the KSVZ quark moves r by −1.4 to −4.3 %, the hashes of its sealed file are published; n_s rejects its Einstein end by 2.6 to 3.6σ only in data sets with DESI. Its CI does not run the numerical tests yet.
+- **New page:** [`docs/sealed-rows-map.md`](docs/sealed-rows-map.md), every sealed row against the worlds, the forms of FOUNDATION and the instability scale. No sealed row assumes tangency or V2, and none uses the value of the instability scale in its own text.
+
+The text below is the handoff of 2026-12-07, kept as it was.
+
 # Handoff: where we stopped (2026-12-07, after iteration 165)
 
 For whoever picks this up next, a person or a session. The owner speaks Polish in chat; everything in the repository is in English. Read this page first, then [`docs/framework-core.md`](docs/framework-core.md) (how the work runs) and [`docs/plan-graph.md`](docs/plan-graph.md) (what to do next).
