@@ -1,0 +1,66 @@
+[
+  {
+    "clebsches": [
+      -0.5,
+      -1.5,
+      -3
+    ],
+    "double_ratio": 10.982862311979995,
+    "box": [
+      10.898997453158158,
+      11.063436280211079
+    ],
+    "overlaps": true,
+    "fractional_correction": -0.03668099449271589,
+    "diagnostic_sin2_atmospheric": 1.6541957401928655,
+    "lower_atmospheric_box_bound": 1.320899582776086
+  },
+  {
+    "clebsches": [
+      -0.5,
+      1.5,
+      -3
+    ],
+    "double_ratio": 10.982862311979995,
+    "box": [
+      10.898997453158158,
+      11.063436280211079
+    ],
+    "overlaps": true,
+    "fractional_correction": -0.03668099449271589,
+    "diagnostic_sin2_atmospheric": 1.6541957401928686,
+    "lower_atmospheric_box_bound": 1.320899582776086
+  },
+  {
+    "clebsches": [
+      -0.5,
+      6,
+      6
+    ],
+    "double_ratio": 11.397695381217085,
+    "box": [
+      11.276799447493545,
+      11.51846373097316
+    ],
+    "overlaps": false,
+    "fractional_correction": -0.07174216838297087,
+    "diagnostic_sin2_atmospheric": 0.41253796151350475,
+    "lower_atmospheric_box_bound": 0.3009367955162224
+  },
+  {
+    "clebsches": [
+      1,
+      -3,
+      6
+    ],
+    "double_ratio": 10.982862311979995,
+    "box": [
+      10.898997453158158,
+      11.063436280211079
+    ],
+    "overlaps": true,
+    "fractional_correction": -0.03668099449271589,
+    "diagnostic_sin2_atmospheric": 1.6541957401928655,
+    "lower_atmospheric_box_bound": 1.320899582776086
+  }
+]

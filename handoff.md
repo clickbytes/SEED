@@ -2,6 +2,8 @@
 
 ## Quark flavour search on 2026-12-10
 
+[Iteration 173](docs/iterations/iter-173-report.md) removes the four Table 5 SU(5) textures under exact down-only Cabibbo, direct matching and zero lepton 1–3 rotation. The next local iteration is 174, probe 213. A broader search can vary physically motivated up-sector mixing or matching while charging those choices.
+
 [Iteration 172](docs/iterations/iter-172-report.md) finds that E16 plus a CP phase would need conditional phase uncertainty below 0.30 degrees after 16 trials even with perfect atmospheric-angle readout. Allocate the next RL search to a family with more conditional outputs. Next local iteration 173 and probe 212.
 
 [Iteration 171](docs/iterations/iter-171-report.md) registers E16 from the exact low-energy Cabibbo benchmark. Its future beam test is pending. With the frozen reactor uncertainty, this observable supplies at most 5.10 gross bits under the registered comparison. A mechanism predicting multiple independent coordinates is needed to improve the search. Next local iteration 172 and probe 211.
