@@ -1,0 +1,7 @@
+# Iteration 201 · stress the relative phase between the two lepton matrices
+
+Probe 240. Keep the three feasible linked components of [200](iter-200-report.md). Add one effective mismatch: multiply row one of the light charged-lepton Yukawa E by exp(iη) while leaving the quark matrices and the neutrino basis unchanged. This alters relative lepton mixing, preserves charged singular values and the quark determinant, and keeps |Uτ1|²=1/6. It is not a calculated threshold correction. Fix the quark CP orientation exactly as in 200.
+
+At a baseline witness, H=EE†. Taking η=−2 arg(H12) wrapped into [−π,π] conjugates H. Simultaneously conjugate the CSD2 neutrino coefficient, i.e. α→2π−α. With unchanged quark orientation this should produce the reflected lepton phase, identical fit gate and identical mββ. Verify these statements directly at each of the three witnesses. This constructs a reference alternative in a larger model, independent of the optimizer.
+
+Then allow η∈[−π,π] and seek the smallest |η| with the previous joint gate passing and oriented lepton phase in [180°,360°). Initialize with the exact reflected witness and use 80 population, 240 iterations, the usual crossover and mutation, and four seeds 20101–20104. Retain the θ, mass and CKM constraints from 199, not the current experimental CP interval. Report the least deformation reached and identify whether it lies within 5°, 15° or 30°. This is a constructive upper bound on the minimal necessary deformation. Finite optimization supplies no lower bound and no evidence bits or sealed row.
