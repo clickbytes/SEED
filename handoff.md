@@ -2,6 +2,8 @@
 
 ## Quark flavour search on 2026-12-10
 
+[Iteration 181](docs/iterations/iter-181-report.md) recovers both alignments at common continuous inputs for operator (6,2,3/2). The phase ranges reached are separated by about 3° while the effective masses overlap. Next iteration 182, probe 221. Test whether the phase separation survives matching changes and whether more independently testable observables can break this ambiguity.
+
 [Iteration 180](docs/iterations/iter-180-report.md) finishes Table 1 and finds one operator class, (6,2,3/2), overlapping alignment 102 only on the current grid. Next iteration 181, probe 220. Verify with a continuous simultaneous fit and determine whether any additional independent prediction can pay its trial and uncertainty costs.
 
 [Iteration 179](docs/iterations/iter-179-report.md) couples the first 15 published operators to the CSD2 grid. Three match the double mass ratio but all predict charged rotations smaller than those selected by neutrino data. Next iteration 180, probe 219. Finish the table and deduplicate common overall factors before any wider operator search.
