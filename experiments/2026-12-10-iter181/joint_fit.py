@@ -61,18 +61,30 @@ def evaluate(points, alignment, match_width=None, operator=(6, 2, 1.5)):
     return np.column_stack((gate, phase, 1000*mee, q, mix, np.degrees(angle), epsilon))
 
 
-def optimize(alignment, seed, column=0, sign=1, match_width=None, target=None):
+def optimize(alignment, seed, column=0, sign=1, match_width=None, target=None,
+             fixed_gamma=None, gamma_distance=False):
     rng = np.random.default_rng(seed)
     dimensions = 5 if match_width is None else 6
+    if fixed_gamma is not None:
+        dimensions -= 1
     current = rng.uniform(size=(SIZE, dimensions))
 
-    def rank(data):
+    def full_coordinates(points):
+        if fixed_gamma is None:
+            return points
+        return np.insert(points,4,fixed_gamma/(2*np.pi),axis=1)
+
+    def rank(data, points):
+        if gamma_distance:
+            phase = points[:,4]
+            distance = np.minimum.reduce((phase,abs(phase-0.5),1-phase))*360
+            return np.where(data[:,0] <= 1, distance, 1000+data[:,0])
         if column == 0:
             return data[:,0]
         objective = sign*data[:,column] if target is None else (data[:,column]-target)**2
         return np.where(data[:,0] <= 1, objective, 1000+data[:,0])
 
-    data = evaluate(current, alignment, match_width)
+    data = evaluate(full_coordinates(current), alignment, match_width)
     target_rows = np.arange(SIZE)[:,None]
     for _ in range(180):
         order = rng.permutation(SIZE)
@@ -83,17 +95,18 @@ def optimize(alignment, seed, column=0, sign=1, match_width=None, target=None):
         crossover = rng.random(current.shape) < 0.85
         crossover[target_rows[:,0],rng.integers(dimensions,size=SIZE)] = True
         trial = np.where(crossover, mutant, current)
-        evaluated = evaluate(trial, alignment, match_width)
-        improves = rank(evaluated) <= rank(data)
+        evaluated = evaluate(full_coordinates(trial), alignment, match_width)
+        improves = rank(evaluated, trial) <= rank(data, current)
         current[improves] = trial[improves]
         data[improves] = evaluated[improves]
-    index = rank(data).argmin()
-    result = {"seed": seed, "inputs": (LOW+(HIGH-LOW)*current[index,:5]).tolist(),
+    index = rank(data, current).argmin()
+    chosen = full_coordinates(current)[index]
+    result = {"seed": seed, "inputs": (LOW+(HIGH-LOW)*chosen[:5]).tolist(),
             "gate": data[index,0], "folded_delta": data[index,1], "mee_meV": data[index,2],
             "Q": data[index,3], "squared_sines": data[index,4:7].tolist(),
             "charged_angle": data[index,7], "epsilon": data[index,8]}
     if match_width is not None:
-        result["eta"] = match_width*(2*current[index,5]-1)
+        result["eta"] = match_width*(2*chosen[5]-1)
     return result
 
 

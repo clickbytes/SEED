@@ -2,6 +2,8 @@
 
 ## Quark flavour search on 2026-12-10
 
+[Iteration 193](docs/iterations/iter-193-report.md) imposes a strict bare-zero and no-cancellation strong-CP condition on the surviving coupled CSD2 operator. Neither charged-lepton phase sign passes, while free-phase fits survive. Next iteration 194, probe 233. Check analytically or specify a physical determinant cancellation before expanding this extension.
+
 [Iteration 192](docs/iterations/iter-192-report.md) locally registers E18, a direct-isospin α test of the exact high-scale texture plus SM transport. The fixed band is 88.4°–89.3°. Next iteration 193, probe 232. No qualifying independent release has been evaluated.
 
 [Iteration 191](docs/iterations/iter-191-report.md) imposes the exact high-scale up texture and transports it with one-loop SM flavour matrices. Refitting the low moduli and masses gives alpha shifts at most 0.02255°. Next iteration 192, probe 231. A direct future benchmark can use the exact texture and SM transport assumptions, while wider physical models still need matching uncertainties.
