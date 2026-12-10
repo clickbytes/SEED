@@ -1,0 +1,36 @@
+{
+  "baseline": 88.84608534459878,
+  "scans": [
+    {
+      "phase_width": 1,
+      "rotation_radius": 0,
+      "points": 4987,
+      "alpha_range": [
+        87.62743400279749,
+        90.06384898166162
+      ],
+      "max_error": 2.842170943040401e-14
+    },
+    {
+      "phase_width": 0,
+      "rotation_radius": 1e-05,
+      "points": 4987,
+      "alpha_range": [
+        88.49217424809419,
+        89.24844822792676
+      ],
+      "max_error": 2.842170943040401e-14
+    },
+    {
+      "phase_width": 3,
+      "rotation_radius": 0.0001,
+      "points": 4987,
+      "alpha_range": [
+        84.03205599424325,
+        94.02392230621165
+      ],
+      "max_error": 2.842170943040401e-14
+    }
+  ],
+  "relative_phase_at_direct_centre": 85.2946547763571
+}

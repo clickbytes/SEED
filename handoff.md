@@ -2,6 +2,8 @@
 
 ## Quark flavour search on 2026-12-10
 
+[Iteration 189](docs/iterations/iter-189-report.md) refits the quark phase under texture deviations and observes that 1° of relative phase variation already lifts the input-only precision. Next iteration 190, probe 229. A mechanism constraining the residual phase and additional flavour observables is needed before sealing the narrow α value.
+
 [Iteration 188](docs/iterations/iter-188-report.md) reconstructs an exact quark phase benchmark using direct inputs and identifies a correlated ratio/γ test and the more stable α prediction. Next iteration 189, probe 228. Audit theoretical corrections to α and inspect direct independent determinations before any prospective registration.
 
 [Iteration 187](docs/iterations/iter-187-report.md) calculates the prospective information budget of E17. Even a perfectly centred exact-model measurement needs σ(T) below 8.305e-5 before any trial or description charge. Next iteration 188, probe 227. Seek joint prospective predictions beyond the common CSD2 invariant.
