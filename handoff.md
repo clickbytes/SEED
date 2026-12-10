@@ -2,6 +2,8 @@
 
 ## Quark flavour search on 2026-12-11
 
+[Iteration 195](docs/iterations/iter-195-report.md) certifies a distance greater than 45° from either real charged phase in the enlarged CSD2 box. Next iteration 196, probe 235. Any determinant-compensation proposal for this benchmark has to handle an order-one phase.
+
 [Iteration 194](docs/iterations/iter-194-report.md) certifies continuous failure of the strict no-compensation strong-CP extension for the real charged-lepton CSD2 correction. Next iteration 195, probe 234. A physical strong-CP mechanism must change the phase constraint before this extension warrants more RL trials.
 
 ## Quark flavour search on 2026-12-10

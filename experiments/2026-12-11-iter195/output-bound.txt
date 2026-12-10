@@ -1,0 +1,194 @@
+[
+  {
+    "width": 15,
+    "alignment": 0,
+    "cos_gamma_sign": -1,
+    "sin_alpha_sign": -1,
+    "visited": 197,
+    "unresolved": 0
+  },
+  {
+    "width": 30,
+    "alignment": 0,
+    "cos_gamma_sign": -1,
+    "sin_alpha_sign": -1,
+    "visited": 227,
+    "unresolved": 0
+  },
+  {
+    "width": 45,
+    "alignment": 0,
+    "cos_gamma_sign": -1,
+    "sin_alpha_sign": -1,
+    "visited": 249,
+    "unresolved": 0
+  },
+  {
+    "width": 15,
+    "alignment": 0,
+    "cos_gamma_sign": -1,
+    "sin_alpha_sign": 1,
+    "visited": 247,
+    "unresolved": 0
+  },
+  {
+    "width": 30,
+    "alignment": 0,
+    "cos_gamma_sign": -1,
+    "sin_alpha_sign": 1,
+    "visited": 389,
+    "unresolved": 0
+  },
+  {
+    "width": 45,
+    "alignment": 0,
+    "cos_gamma_sign": -1,
+    "sin_alpha_sign": 1,
+    "visited": 1045,
+    "unresolved": 0
+  },
+  {
+    "width": 15,
+    "alignment": 0,
+    "cos_gamma_sign": 1,
+    "sin_alpha_sign": -1,
+    "visited": 55,
+    "unresolved": 0
+  },
+  {
+    "width": 30,
+    "alignment": 0,
+    "cos_gamma_sign": 1,
+    "sin_alpha_sign": -1,
+    "visited": 57,
+    "unresolved": 0
+  },
+  {
+    "width": 45,
+    "alignment": 0,
+    "cos_gamma_sign": 1,
+    "sin_alpha_sign": -1,
+    "visited": 79,
+    "unresolved": 0
+  },
+  {
+    "width": 15,
+    "alignment": 0,
+    "cos_gamma_sign": 1,
+    "sin_alpha_sign": 1,
+    "visited": 55,
+    "unresolved": 0
+  },
+  {
+    "width": 30,
+    "alignment": 0,
+    "cos_gamma_sign": 1,
+    "sin_alpha_sign": 1,
+    "visited": 77,
+    "unresolved": 0
+  },
+  {
+    "width": 45,
+    "alignment": 0,
+    "cos_gamma_sign": 1,
+    "sin_alpha_sign": 1,
+    "visited": 91,
+    "unresolved": 0
+  },
+  {
+    "width": 15,
+    "alignment": 1,
+    "cos_gamma_sign": -1,
+    "sin_alpha_sign": -1,
+    "visited": 211,
+    "unresolved": 0
+  },
+  {
+    "width": 30,
+    "alignment": 1,
+    "cos_gamma_sign": -1,
+    "sin_alpha_sign": -1,
+    "visited": 521,
+    "unresolved": 0
+  },
+  {
+    "width": 45,
+    "alignment": 1,
+    "cos_gamma_sign": -1,
+    "sin_alpha_sign": -1,
+    "visited": 1485,
+    "unresolved": 0
+  },
+  {
+    "width": 15,
+    "alignment": 1,
+    "cos_gamma_sign": -1,
+    "sin_alpha_sign": 1,
+    "visited": 161,
+    "unresolved": 0
+  },
+  {
+    "width": 30,
+    "alignment": 1,
+    "cos_gamma_sign": -1,
+    "sin_alpha_sign": 1,
+    "visited": 199,
+    "unresolved": 0
+  },
+  {
+    "width": 45,
+    "alignment": 1,
+    "cos_gamma_sign": -1,
+    "sin_alpha_sign": 1,
+    "visited": 265,
+    "unresolved": 0
+  },
+  {
+    "width": 15,
+    "alignment": 1,
+    "cos_gamma_sign": 1,
+    "sin_alpha_sign": -1,
+    "visited": 251,
+    "unresolved": 0
+  },
+  {
+    "width": 30,
+    "alignment": 1,
+    "cos_gamma_sign": 1,
+    "sin_alpha_sign": -1,
+    "visited": 323,
+    "unresolved": 0
+  },
+  {
+    "width": 45,
+    "alignment": 1,
+    "cos_gamma_sign": 1,
+    "sin_alpha_sign": -1,
+    "visited": 539,
+    "unresolved": 0
+  },
+  {
+    "width": 15,
+    "alignment": 1,
+    "cos_gamma_sign": 1,
+    "sin_alpha_sign": 1,
+    "visited": 241,
+    "unresolved": 0
+  },
+  {
+    "width": 30,
+    "alignment": 1,
+    "cos_gamma_sign": 1,
+    "sin_alpha_sign": 1,
+    "visited": 257,
+    "unresolved": 0
+  },
+  {
+    "width": 45,
+    "alignment": 1,
+    "cos_gamma_sign": 1,
+    "sin_alpha_sign": 1,
+    "visited": 363,
+    "unresolved": 0
+  }
+]
