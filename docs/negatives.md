@@ -181,6 +181,8 @@ No second independent source with units or Lagrangians: Wikidata has 13 statemen
 
 Separate model in [iteration 169](iterations/iter-169-report.md): the frozen S3 texture misses the Lambda_b ratio; the two-parameter grid ends at its boundary with no acceptable s23 fit.
 
+The [analytic continuation](iterations/iter-170-report.md) excludes the full small-deformation branch at M_Z within the stated input box, even for independent breaking strengths and arbitrary relative diagonal phases.
+
 Follow-up instrument control: after exact sector pruning, learning gives no measured gain over an ordered search on the 32 paired clean and perturbed plants. [Iteration 167](iterations/iter-167-report.md).
 
 Continuous follow-up: every up-sector log interval from 0.16 to 0.32 is excluded by at least one of the first two mass ratios. [Iteration 168](iterations/iter-168-report.md).

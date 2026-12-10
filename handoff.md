@@ -2,6 +2,8 @@
 
 ## Quark flavour search on 2026-12-10
 
+The published permutation texture reproduces its original benchmark. [Iteration 169](docs/iterations/iter-169-report.md) compares it with modern masses. [Iteration 170](docs/iterations/iter-170-report.md) closes its small-deformation branch using an inequality and a separate decay observable. Next local iteration 171 and probe 210.
+
 Iterations [166](docs/iterations/iter-166-report.md) to [168](docs/iterations/iter-168-report.md) close the two-suppression Fourier family over the registered continuous range using up-sector masses alone. The discovery goal remains active. A different family needs its own mechanism and registration. The two hidden CKM coordinates have not been compared with any selected model in these runs. Next local iteration 169 and probe 208.
 
 ## State on 2026-12-09

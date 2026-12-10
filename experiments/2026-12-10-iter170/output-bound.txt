@@ -1,0 +1,29 @@
+{
+  "control": {
+    "random": 4096,
+    "endpoint_cases": 4,
+    "random_passing_v": 3803,
+    "maximum_violation": {
+      "k_squared_upper": 0.0,
+      "middle_component": 1.2212453270876722e-15,
+      "heavy_component": 5.637851296924623e-18,
+      "down_first_row": 5.421010862427522e-19,
+      "cofactor_triangle": 2.168404344971009e-19,
+      "individual_bound": 0.0,
+      "box_bound": 0.0
+    }
+  },
+  "upper_R_for_widths_0_to_3": [
+    0.05665106047221114,
+    0.05782469910874094,
+    0.059017410903832536,
+    0.06023010150855655
+  ],
+  "primary_lower": 0.062029437251522865,
+  "secondary_lower": 0.08,
+  "excluded_on_primary": true,
+  "excluded_on_secondary": true,
+  "v_at_primary_lower": 0.028833822781678592,
+  "necessary_kappa_at_lower": 1.450314098085985,
+  "necessary_kappa_at_central": null
+}
