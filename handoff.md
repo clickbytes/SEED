@@ -1,5 +1,9 @@
 # Handoff
 
+## Quark flavour search on 2026-12-11
+
+[Iteration 194](docs/iterations/iter-194-report.md) certifies continuous failure of the strict no-compensation strong-CP extension for the real charged-lepton CSD2 correction. Next iteration 195, probe 234. A physical strong-CP mechanism must change the phase constraint before this extension warrants more RL trials.
+
 ## Quark flavour search on 2026-12-10
 
 [Iteration 193](docs/iterations/iter-193-report.md) imposes a strict bare-zero and no-cancellation strong-CP condition on the surviving coupled CSD2 operator. Neither charged-lepton phase sign passes, while free-phase fits survive. Next iteration 194, probe 233. Check analytically or specify a physical determinant cancellation before expanding this extension.

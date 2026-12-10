@@ -1,0 +1,33 @@
+{
+  "upper_charged_tangent": 0.09346984602591353,
+  "cases": [
+    {
+      "alignment": 0,
+      "sign": -1,
+      "visited": 69,
+      "deepest_level": 9,
+      "unresolved": 0
+    },
+    {
+      "alignment": 0,
+      "sign": 1,
+      "visited": 31,
+      "deepest_level": 5,
+      "unresolved": 0
+    },
+    {
+      "alignment": 1,
+      "sign": -1,
+      "visited": 65,
+      "deepest_level": 7,
+      "unresolved": 0
+    },
+    {
+      "alignment": 1,
+      "sign": 1,
+      "visited": 81,
+      "deepest_level": 8,
+      "unresolved": 0
+    }
+  ]
+}
