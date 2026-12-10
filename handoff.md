@@ -2,6 +2,8 @@
 
 ## Quark flavour search on 2026-12-10
 
+[Iteration 187](docs/iterations/iter-187-report.md) calculates the prospective information budget of E17. Even a perfectly centred exact-model measurement needs σ(T) below 8.305e-5 before any trial or description charge. Next iteration 188, probe 227. Seek joint prospective predictions beyond the common CSD2 invariant.
+
 [Iteration 186](docs/iterations/iter-186-report.md) locally registers E17, the shared CSD2 observable T=1/6 for an independent fresh beam constraint. This benchmark remains below the discovery standard until independent data and a trial-adjusted physical score are available. Next iteration 187, probe 226.
 
 [Iteration 185](docs/iterations/iter-185-report.md) profiles the second phase across all 29 catalogue classes. Rare-branch retrieval is 5/12 for RL versus 1/12 for uniform with the same oracle. Next iteration 186, probe 225. Evaluate a transferable independent physical prediction or test policy transfer outside this fixed reduced grid.

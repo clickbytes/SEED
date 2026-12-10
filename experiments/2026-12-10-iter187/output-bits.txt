@@ -1,0 +1,28 @@
+{
+  "reference_density_at_T": 4.691109278630613,
+  "centre_bits": {
+    "0.01": {
+      "exact_centre_bits": 3.0695880537529527,
+      "stress_centre_bits": 2.7059144392164276
+    },
+    "0.005": {
+      "exact_centre_bits": 4.083748637901869,
+      "stress_centre_bits": 3.016741430355232
+    },
+    "0.001": {
+      "exact_centre_bits": 6.409932295444568,
+      "stress_centre_bits": 3.034544487581229
+    },
+    "0.0001": {
+      "exact_centre_bits": 9.732033459040192,
+      "stress_centre_bits": 3.0347175562894897
+    }
+  },
+  "sigma_crossings": {
+    "1": 8.304895966889403e-05,
+    "16": 5.1905642979822375e-06,
+    "29": 2.8637596191799968e-06,
+    "207360": 4.0050650643164557e-10
+  },
+  "stress_zero_width_centre_bits": 3.034719303490011
+}
