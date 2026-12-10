@@ -1,0 +1,17 @@
+# Iteration 168 · continuous suppressions inside the original quark range
+
+The discrete family in [166](iter-166-report.md) failed. The [167 instrument](iter-167-report.md) validated exact pruning by independent mass sectors. Does a three-error fit exist between the grid points? Use the same charges, two Fourier matrices, phase choices, six training quantities and log widths, extending only p and q to the closed interval [0.16,0.32]. Subsequent branches must count the earlier search; no reserved physical data are opened here.
+
+## Numerical bounds
+
+Write t = log(epsilon), Y(t)=exp(tL) C exp(tR) with nonnegative diagonal charge matrices. Over a log interval of half-width h, each ordered singular value changes by a factor bounded through left/right diagonal multiplication (singular-value min-max principle). In a fixed direction all singular values are nondecreasing. Hence the absolute log drift of any singular-value *ratio* between the centre and the interval is at most (max L + max R)h.
+
+For mixing, work in a smooth local phase convention. In the basis of left singular vectors, the off-diagonal entries of the derivative of YY† are (s_i²+s_j²)L'ij + 2s_i s_j R'ij. The rotation generator divides this by the squared singular-value gap. If all smaller/larger ratios across an interval are bounded by r<1, each column of the left singular frame has derivative norm at most sqrt(2) [(1+r²) max L + 2r max R]/(1-r²). Obtain r from the largest adjacent ratio at the centre times exp((max L+max R)h). When r>=1 the mixing bound is uninformative. Each CKM modulus changes by at most the sum of the up/down column drift bounds. Bound s12 and s23 by dividing the modulus intervals by the interval for sqrt(1-|Vub|²). No measured s13 enters this calculation. Allow 1e-8 absolute log slack for mass residual bounds and 1e-8 absolute slack on modulus bounds. This is floating-point interval screening with analytic drift bounds, not a proof with directed rounding.
+
+## Gates and interpretation
+
+- G0: in each of 100 random sector cells (seed 16801) compare centre-to-endpoint mass drifts and left singular-vector distances (optimally rephase the column) to the analytic bounds. Require all bounds, including midpoint charge conventions, to hold. The previous instrument controls remain in force.
+- Partition each continuous log interval into 128 bins of equal width. Prune each sector by its two mass ratios. Pair retained bins only at identical left charges, and test both phases. For surviving rectangles check all six central values, prune only using the bounds above, otherwise bisect the wider axis (first p for ties). Process depth first in charge/grid order. A centre passing all six registered tolerances is a witness; verify it with an independent SVD call. Kill on complete numerical exclusion. Stop as inconclusive after 300,000 tested rectangles or if any unresolved rectangle reaches 32 additional bisections. Report cells, witness or inconclusive boxes, gate results and a reproducible script.
+- This iteration can reject this continuous model or nominate a retrospective training witness. A witness requires new search-wide calibration followed by prospective assessment; the two reserved coordinates stay unopened in either case. None of the three outcomes completes the discovery goal.
+
+Probe 207. The external data and prior flavour search literature are those of [the original registration](iter-166.md). The bounds above follow from this factorised decoder and standard Hermitian eigensystem differentiation.
