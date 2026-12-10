@@ -60,20 +60,23 @@ def reconstruct(points, up_left, mirror):
     return model,valid&(r<=2),valid
 
 
-def evaluate(points,up_left,alignment,mirror):
+def evaluate(points,up_left,alignment,mirror,operator=(6,2,1.5)):
     physical = LOW+(HIGH-LOW)*points
     model,valid,mixing_valid = reconstruct(physical,up_left,mirror)
-    scored = SHARED["evaluate"](model,alignment,up_left)
+    scored = SHARED["evaluate"](model,alignment,up_left,operator)
     residual = abs(scored[:,[7,15,8]]-physical[:,:3])
     assert np.max(residual[mixing_valid],initial=0)<1e-10
     joint = CHECK["joint"](scored)
     return np.where(valid,joint,1000+model[:,2]),model,scored
 
 
-def fit(up_left,alignment,mirror,seed):
+def fit(up_left,alignment,mirror,seed,operator=(6,2,1.5),anchor=None):
     rng = np.random.default_rng(seed)
     current = rng.random((SIZE,7))
-    score,model,values = evaluate(current,up_left,alignment,mirror)
+    if anchor is not None:
+        current[0] = anchor
+        current[1:12] = np.clip(anchor+rng.normal(0,0.06,(11,7)),0,1)
+    score,model,values = evaluate(current,up_left,alignment,mirror,operator)
     for _ in range(240):
         order = rng.permutation(SIZE)
         position = order.argsort()[:,None]
@@ -83,7 +86,7 @@ def fit(up_left,alignment,mirror,seed):
         crossover = rng.random(current.shape)<0.85
         crossover[np.arange(SIZE),rng.integers(7,size=SIZE)] = True
         trial = np.where(crossover,donor,current)
-        next_score,next_model,next_values = evaluate(trial,up_left,alignment,mirror)
+        next_score,next_model,next_values = evaluate(trial,up_left,alignment,mirror,operator)
         better = next_score <= score
         current[better],score[better] = trial[better],next_score[better]
         model[better],values[better] = next_model[better],next_values[better]

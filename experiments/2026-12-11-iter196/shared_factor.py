@@ -20,14 +20,15 @@ HIGH = np.array([0.42,0.42,2,np.pi/2,2*np.pi,0.0308,2*np.pi])
 SIZE = 80
 
 
-def blocks(values):
+def blocks(values,operator=(6,2,1.5)):
     y,z,r,beta,phase,_,_ = values.T
     direction = np.column_stack((np.cos(beta),np.sin(beta)*np.exp(1j*phase)))
     projector = direction.conj()[:,:,None]*direction[:,None,:]
     factor = np.eye(2)-(1-1/np.hypot(1,r))[:,None,None]*projector
     zero,one = np.zeros_like(y),np.ones_like(y)
     down = np.stack((zero,z,y,one),axis=-1).reshape(-1,2,2)
-    lepton = np.stack((zero,2*y,1.5*z,6*one),axis=-1).reshape(-1,2,2)
+    cx,cy,cz = operator
+    lepton = np.stack((zero,cy*y,cz*z,cx*one),axis=-1).reshape(-1,2,2)
     return down,down @ factor,factor.swapaxes(-1,-2) @ lepton,r[:,None]*direction
 
 
@@ -53,8 +54,8 @@ def control():
     return float(discrepancy)
 
 
-def evaluate(points,alignment,up_left=UP_LEFT):
-    _,down,lepton,_ = blocks(points)
+def evaluate(points,alignment,up_left=UP_LEFT,operator=(6,2,1.5)):
+    _,down,lepton,_ = blocks(points,operator)
     wd,md,_ = np.linalg.svd(down)
     we,me,_ = np.linalg.svd(lepton)
     down_left = np.zeros((len(points),3,3),dtype=complex)
