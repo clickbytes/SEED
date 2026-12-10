@@ -2,6 +2,8 @@
 
 ## Quark flavour search on 2026-12-10
 
+[Iteration 172](docs/iterations/iter-172-report.md) finds that E16 plus a CP phase would need conditional phase uncertainty below 0.30 degrees after 16 trials even with perfect atmospheric-angle readout. Allocate the next RL search to a family with more conditional outputs. Next local iteration 173 and probe 212.
+
 [Iteration 171](docs/iterations/iter-171-report.md) registers E16 from the exact low-energy Cabibbo benchmark. Its future beam test is pending. With the frozen reactor uncertainty, this observable supplies at most 5.10 gross bits under the registered comparison. A mechanism predicting multiple independent coordinates is needed to improve the search. Next local iteration 172 and probe 211.
 
 The published permutation texture reproduces its original benchmark. [Iteration 169](docs/iterations/iter-169-report.md) compares it with modern masses. [Iteration 170](docs/iterations/iter-170-report.md) closes its small-deformation branch using an inequality and a separate decay observable. Next local iteration 171 and probe 210.

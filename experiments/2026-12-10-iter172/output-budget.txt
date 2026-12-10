@@ -1,0 +1,50 @@
+[
+  {
+    "future_x_width": 0,
+    "trials": 1,
+    "phase_conditional_width_degrees_at_threshold": 4.8060654904245945,
+    "additional_independent_three_bit_coordinates": 2
+  },
+  {
+    "future_x_width": 0,
+    "trials": 16,
+    "phase_conditional_width_degrees_at_threshold": 0.30037909315153716,
+    "additional_independent_three_bit_coordinates": 3
+  },
+  {
+    "future_x_width": 0,
+    "trials": 512,
+    "phase_conditional_width_degrees_at_threshold": 0.009386846660985536,
+    "additional_independent_three_bit_coordinates": 5
+  },
+  {
+    "future_x_width": 0,
+    "trials": 28800,
+    "phase_conditional_width_degrees_at_threshold": 0.00016687727397307595,
+    "additional_independent_three_bit_coordinates": 7
+  },
+  {
+    "future_x_width": 0.015,
+    "trials": 1,
+    "phase_conditional_width_degrees_at_threshold": 2.946769935340466,
+    "additional_independent_three_bit_coordinates": 2
+  },
+  {
+    "future_x_width": 0.015,
+    "trials": 16,
+    "phase_conditional_width_degrees_at_threshold": 0.18417312095877914,
+    "additional_independent_three_bit_coordinates": 4
+  },
+  {
+    "future_x_width": 0.015,
+    "trials": 512,
+    "phase_conditional_width_degrees_at_threshold": 0.005755410029961848,
+    "additional_independent_three_bit_coordinates": 5
+  },
+  {
+    "future_x_width": 0.015,
+    "trials": 28800,
+    "phase_conditional_width_degrees_at_threshold": 0.00010231840053265491,
+    "additional_independent_three_bit_coordinates": 7
+  }
+]

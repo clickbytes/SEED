@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Iteration 172, probe 211. The joint information audit quantifies the precision required for E16 plus a CP phase. [Report](iterations/iter-172-report.md).
 - Iteration 171, probe 210. E16 registers a quark–lepton atmospheric mixing forecast, with 5.10 gross bits at best for the frozen inputs. [Report](iterations/iter-171-report.md).
 - Iteration 170, probe 209: an analytic bound closes the hierarchical branch of the permutation texture without limiting Z. [Report](iterations/iter-170-report.md).
 - Iteration 169, probe 208: the published S3 quark texture passes its historical fixture and misses the direct decay ratio with updated masses. [Report](iterations/iter-169-report.md).
