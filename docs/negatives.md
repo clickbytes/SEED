@@ -177,6 +177,10 @@ No second independent source with units or Lagrangians: Wikidata has 13 statemen
 
 - **Relaxation (class M7) takes v as an input** (closed by citation). The field stops where gM²f ~ Λ⁴, so v follows from free parameters, one of which is chosen to give 246 GeV; the cutoff is at most about 10⁸ to 2 × 10⁹ GeV, so v/M_Pl is not addressed. It makes a small v technically natural at the cost of extremely long inflation.
 
+## Iteration 166: two quark suppression factors with fixed Fourier coefficients
+
+All 28,800 registered assignments miss at least one of the six training quantities by over 20 marginal log-error units. RL recovered 6 of 16 planted cases at the registered budget. No reserved observable was scored. [Report](iterations/iter-166-report.md).
+
 ## Iteration 163: a census of special points cannot decide lead 48
 
 - **Counting how many inputs sit near special values does not test "nature near critical points"** (closed by citation). The null needs a measure on parameter space, which the authors of the mechanism say cannot be assigned, and the prior sets the verdict: θ_QCD below 10⁻¹⁰ has p = 3 × 10⁻¹¹ under a uniform prior and 0.49 under a log-uniform one. The census was not run; the lead's testable form is row E13.
