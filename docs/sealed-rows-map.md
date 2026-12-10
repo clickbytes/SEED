@@ -43,3 +43,7 @@ Committed on its own before the table (commit `52ccc47`):
 - "Only E12 (SMASH) touches the instability scale Λ_I, through an outcome line rather than its own text; E13 touches the instability of the Higgs potential but not the number Λ_I." **Held.**
 - "E15 alone tests world A only; no row separates world A from world B by itself except E15." **Held.**
 - "Most rows (E3, E4, E6 to E9, E11) are independent of the desert and of FOUNDATION." **Held**, with a refinement: E6, E7 and E8 are independent of the desert but stand against world A through Σm.
+
+## Addition on 2026-12-10
+
+E16 constrains atmospheric mixing through a quark–lepton angle equality at low energy. The formula uses neither the Higgs instability scale nor a desert assumption. Fresh beam data can reject the equality for either mass ordering. [E16 forecast and decision rule](iterations/iter-171-report.md).

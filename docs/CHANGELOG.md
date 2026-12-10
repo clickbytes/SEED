@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Iteration 171, probe 210. E16 registers a quark–lepton atmospheric mixing forecast, with 5.10 gross bits at best for the frozen inputs. [Report](iterations/iter-171-report.md).
 - Iteration 170, probe 209: an analytic bound closes the hierarchical branch of the permutation texture without limiting Z. [Report](iterations/iter-170-report.md).
 - Iteration 169, probe 208: the published S3 quark texture passes its historical fixture and misses the direct decay ratio with updated masses. [Report](iterations/iter-169-report.md).
 - Iteration 168, probe 207: up-sector mass ratios exclude the continuous two-suppression Fourier family over the original range. [Report](iterations/iter-168-report.md).

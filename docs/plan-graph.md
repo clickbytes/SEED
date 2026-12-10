@@ -1,4 +1,4 @@
-# Plan graph (2026-12-10, after iteration 170): the only live plan
+# Plan graph (2026-12-10, after iteration 171): the only live plan
 
 Grown from [review 156](review-156.md) at the owner's request ("from this a graph plan, a tree, should grow"). It follows the process of [`framework-core.md`](framework-core.md). It replaces `plan.md`, `plan-tree.md`, `roadmap.md` and `next-steps.md`, which are kept as history. After every merge, the node that changed gets its new status here (framework core, step 10).
 
@@ -46,6 +46,7 @@ flowchart LR
   R167 --> R168["Continuous p and q, it. 168<br/>up mass ratios exclude the family"]:::done
   C --> R169["Published permutation texture, it. 169<br/>decay ratio fails"]:::done
   R169 --> R170["Hierarchical branch, it. 170<br/>analytic bound on Vub/Vcb"]:::done
+  C --> R171["Cabibbo and atmospheric neutrino mixing, it. 171<br/>E16 awaits an independent beam test"]:::live
   C --> C2["lead 48 symmetric points<br/>τ near i, λ, θ, Λ near zero"]:::live
   C --> S4["S4 lead 42 spectral seed<br/>against τ, in bits"]:::owner
   C1 --> S3["S3 NuFIT 6.0 table 1<br/>outcome lines, it. 161"]:::done
