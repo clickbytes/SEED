@@ -4,7 +4,7 @@
 
 **Status: a computational research notebook, not a theory.** Evidence through iteration 165 (2026-12-07). Unpublished and not peer reviewed. Nothing new has been found in the structure of known laws. One candidate relation, the FOUNDATION, carries sealed numerical predictions that no measurement has yet decided. This repository says of every statement whether it was measured, computed, imported or is open.
 
-**Where things stand:** [handoff.md](handoff.md) (the state in five lines, what waits for the owner) · [docs/predictions.md](docs/predictions.md) (the sealed envelope) · [docs/plan-graph.md](docs/plan-graph.md) (the only live plan). Whole-project report through iteration 138: [docs/report.md](docs/report.md).
+**Research status** — [research map](docs/research-map.md) · [handoff](handoff.md) · [prediction register](docs/predictions.md) · [plan graph](docs/plan-graph.md). The [whole-project report](docs/report.md) covers the earlier synthesis through iteration 138.
 
 Author: Paweł Potępa (clickbytes).
 
@@ -120,7 +120,7 @@ References without a link are cited from general knowledge and were not rechecke
 | 1 | [Summary](docs/summary.md) | numbered summary of everything established |
 | 2 | [The seed as an inverse problem](docs/seed-function.md) | equations, what is already derived, the mass hyperbola, Higgs criticality as a template, ten families of seed functions |
 | 3 | [Synthesis](docs/synthesis.md) | the analytic map: what is measured, derived, from memory or hypothesis |
-| 4 | [The sealed envelope](docs/predictions.md) | the fourteen rows and every outcome line under them |
+| 4 | [The sealed envelope](docs/predictions.md) | forecasts E1–E18, outcome lines, and the E15 pointer to DESSERT |
 | 5 | [FOUNDATION](docs/foundation.md) · [the desert, as chartered here](docs/desert-project.md) | the formula D, the budget and the meter; the work itself continues in [DESSERT](https://github.com/clickbytes/dessert) |
 | 6 | [Plan](docs/plan-graph.md) · [whole tree](docs/plan-tree-full.md) | the only live plan, and the whole plan as one generated tree |
 | 7 | [Review of the whole project](docs/review-156.md) | omissions, statistics, where to look next |
@@ -152,6 +152,8 @@ python -m venv .venv
 Each claim links to an iteration report, which points to its dated script and saved output in `experiments/`. To rerun a recent result, for example iteration 164 (the FOUNDATION for the MS-bar top mass): `.venv\Scripts\python.exe experiments/2026-12-07-iter164/short_distance.py`. The GPU engine is built with `src\seed\rgegpu\build.bat`; without it the same calls run on the CPU. More commands: [docs/summary.md](docs/summary.md), `seed.cli --help`.
 
 ## How the work is done
+
+The [research map](docs/research-map.md) defines the standing permutation and branch checks. [AGENTS.md](AGENTS.md) and [CLAUDE.md](CLAUDE.md) mirror the entry instructions. Run `python scripts/check_research_round.py <iteration>` to verify a mapped round.
 
 ```mermaid
 flowchart LR
@@ -194,7 +196,8 @@ SEED/
 ├── handoff.md                where the work stopped, what waits for the owner
 ├── findings/                 results with scope, controls, caveats and withdrawals (F001 to F008)
 ├── docs/
-│   ├── predictions.md        the sealed envelope: rows E1 to E14 and their outcome lines
+│   ├── predictions.md        the sealed envelope and its outcome lines
+│   ├── research-map.md       research leads and current execution records
 │   ├── seed-function.md      the seed as an inverse problem
 │   ├── synthesis.md          what is measured, derived, from memory or hypothesis
 │   ├── plan-graph.md         the only live plan; plan-tree-full.md is generated

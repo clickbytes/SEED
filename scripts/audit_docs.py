@@ -5,6 +5,7 @@ Run: python scripts/audit_docs.py   (exit 1 on any problem)
 from __future__ import annotations
 
 import re
+import runpy
 import sys
 from pathlib import Path
 
@@ -43,6 +44,7 @@ def audit() -> list[str]:
         if md.name not in fidx:
             problems.append(f"findings/{md.name} is not listed in findings/README.md")
     problems += report_path_problems(ROOT / "docs/report.md")
+    problems += runpy.run_path(str(ROOT / "scripts/check_research_round.py"))["check"]()
     return problems
 
 

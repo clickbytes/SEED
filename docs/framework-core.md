@@ -17,6 +17,8 @@ A new idea enters at L3 as a node of the plan graph and leaves through L5. A new
 
 ## 2. One step of work (an iteration)
 
+Use the [research map](research-map.md) for standing lead and variant bookkeeping. [AGENTS.md](../AGENTS.md) and [CLAUDE.md](../CLAUDE.md) point to the same workflow. The round checker enforces the map entry, probe, plan, report and reproduction record for mapped rounds.
+
 | # | step | writes | required |
 |---|---|---|---|
 | 1 | the question, in one sentence, with the owner's words if the owner asked it | plan header | always |

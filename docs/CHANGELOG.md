@@ -1,6 +1,14 @@
 # Changelog
 
 ## Unreleased
+
+## v0.27 (2026-12-11)
+
+- Added the [research map](research-map.md), mirrored agent instructions, a bounded expression catalogue and a round audit.
+- Preserved the interrupted [iteration 202](iterations/iter-202-report.md) as paused, with its resumption action and no recorded run.
+- Recorded the [reciprocal CSD2 reproduction](iterations/iter-203-report.md). The larger root is disjoint from the atmospheric gate in both alignments.
+- Consolidated the flavour programme through iteration 201. This includes the [rare-branch phase solver](iterations/iter-184-report.md), the [continuous strong-CP phase bound](iterations/iter-195-report.md), the [shared vectorlike catalogue](iterations/iter-199-report.md), and its [lepton matching sensitivity](iterations/iter-201-report.md).
+- The [prediction register](predictions.md) now records E16, E17 and E18 with independent decision rules. Qualifying measurements remain pending.
 - Iteration 172, probe 211. The joint information audit quantifies the precision required for E16 plus a CP phase. [Report](iterations/iter-172-report.md).
 - Iteration 171, probe 210. E16 registers a quark–lepton atmospheric mixing forecast, with 5.10 gross bits at best for the frozen inputs. [Report](iterations/iter-171-report.md).
 - Iteration 170, probe 209: an analytic bound closes the hierarchical branch of the permutation texture without limiting Z. [Report](iterations/iter-170-report.md).

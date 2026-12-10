@@ -1,5 +1,9 @@
 # Handoff
 
+## v0.27 research consolidation
+
+Start with the [research map](docs/research-map.md). [Iteration 202](docs/iterations/iter-202-report.md) remains paused before execution. [Iteration 203](docs/iterations/iter-203-report.md) records the reciprocal CSD2 branch check already explored in chat. E16–E18 retain their prospective decision rules. Next unclaimed iteration 204, probe 243.
+
 ## Quark flavour search on 2026-12-11
 
 [Iteration 201](docs/iterations/iter-201-report.md) recovers the other lepton CP branch with matching phase shifts of 1.93°–2.19° after refitting. Next iteration 202, probe 241. Continue the newly found branch to zero mismatch or derive a physical constraint on the matching phase before using the lepton phase as a discriminator.

@@ -1,0 +1,22 @@
+{
+  "atmospheric_gate": [
+    0.43799999999999994,
+    0.502
+  ],
+  "results": {
+    "102": {
+      "atmospheric_enclosure": [
+        0.13364378174424993,
+        0.24008207549021068
+      ],
+      "disjoint": true
+    },
+    "120": {
+      "atmospheric_enclosure": [
+        0.9592858195942532,
+        0.989923303058917
+      ],
+      "disjoint": true
+    }
+  }
+}

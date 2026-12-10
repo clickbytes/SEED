@@ -10,8 +10,8 @@ import json
 import sys
 from pathlib import Path
 
-ROOT = "Is there a short rule behind the free numbers of physics?\nNo candidate passes through iteration 171"
-TITLE = "SEED: the whole plan (after iteration 171)"
+ROOT = "Is there a short rule behind the free numbers of physics?\nNo candidate passes through iteration 203"
+TITLE = "SEED: the whole plan (after iteration 203)"
 SUMMARY = ("One question, nine branches. Most branches are answered: formulas share only known physics, "
            "numerology is closed, and symmetry fixes the structure, not the values. What lives: λ = 0 at the "
            "Planck scale (top mass 170.97 ± 0.48 GeV), inflation, and the modulus τ for the neutrinos. Each now "
@@ -78,6 +78,11 @@ BRANCHES = [
         ("Permutation flavour model: external decay ratio (it. 169)", "closed"),
         ("Analytic CKM bound for the hierarchical branch (it. 170)", "closed"),
         ("Cabibbo to atmospheric mixing: E16 awaits beam data (it. 171)", "live"),
+        ("CSD2 tau invariant: E17 awaits beam data (it. 186)", "live"),
+        ("Quark texture: E18 awaits direct alpha data (it. 192)", "live"),
+        ("Shared vectorlike catalogue: joint fits found (it. 199)", "done"),
+        ("Matching-phase continuation paused (it. 202)", "owner"),
+        ("Reciprocal CSD2 root fails atmospheric gate (it. 203)", "closed"),
         ("✗ 08 discrete rule: not forced", "closed"),
         ("09 one field: Higgs inflation", "live"),
         ("✗ 10 combination: −8.15 bits (it. 155)", "closed"),

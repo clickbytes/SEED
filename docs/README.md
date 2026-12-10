@@ -2,9 +2,10 @@
 
 Start with the top-level [README](../README.md) for the findings, then this page for everything else. Grouped by what you need.
 
-## Start here (2026-12-07, after iteration 163)
+## Start here
 | page | what it is |
 |---|---|
+| [research-map.md](research-map.md) | 36 research leads, the round procedure, and execution status for mapped rounds |
 | [../handoff.md](../handoff.md) | where we stopped: the state in five lines, what the last session did, next steps in order, what waits for the owner, the numbers to take next, how to work on this machine |
 | [framework-core.md](framework-core.md) | how the work runs: layers of frameworks, one step of work, weight of results, read levels, numbering, who decides, which pages are canonical and which are history |
 | [review-156.md](review-156.md) | full review after iteration 155: everything the project knows, the λ and seed programmes complete, the envelope, the live leads, every open step |
