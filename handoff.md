@@ -2,6 +2,8 @@
 
 ## Quark flavour search on 2026-12-11
 
+[Iteration 200](docs/iterations/iter-200-report.md) profiles truly withheld lepton quantities in the three vectorlike components. All reached phases are 97.22°–115.84° after fixing quark CP orientation; the effective masses separate by alignment in the reached ranges. Next iteration 201, probe 240. Check the phase-sign linkage and robustness before considering an experimental seal.
+
 [Iteration 199](docs/iterations/iter-199-report.md) recovers joint feasible fits for two operator classes and both CSD2 alignments after continuous refinement. Next iteration 200, probe 239. Profile a genuinely withheld prediction and model radiative or matching uncertainty before any additional sealing.
 
 [Iteration 198](docs/iterations/iter-198-report.md) inverts the shared vectorlike factor after conditioning on CKM and the down mass ratio. Best joint gate 1.40542, with tension remaining in charged and neutrino outputs. Next iteration 199, probe 238. Use the reduced coordinates to test continuous feasibility or catalogue expansion with the same held-out measurements.

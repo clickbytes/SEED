@@ -70,13 +70,14 @@ def evaluate(points,up_left,alignment,mirror,operator=(6,2,1.5)):
     return np.where(valid,joint,1000+model[:,2]),model,scored
 
 
-def fit(up_left,alignment,mirror,seed,operator=(6,2,1.5),anchor=None):
+def fit(up_left,alignment,mirror,seed,operator=(6,2,1.5),anchor=None,ranker=None):
     rng = np.random.default_rng(seed)
     current = rng.random((SIZE,7))
     if anchor is not None:
         current[0] = anchor
         current[1:12] = np.clip(anchor+rng.normal(0,0.06,(11,7)),0,1)
     score,model,values = evaluate(current,up_left,alignment,mirror,operator)
+    ranked = score.copy() if ranker is None else ranker(model,values,score)
     for _ in range(240):
         order = rng.permutation(SIZE)
         position = order.argsort()[:,None]
@@ -87,10 +88,12 @@ def fit(up_left,alignment,mirror,seed,operator=(6,2,1.5),anchor=None):
         crossover[np.arange(SIZE),rng.integers(7,size=SIZE)] = True
         trial = np.where(crossover,donor,current)
         next_score,next_model,next_values = evaluate(trial,up_left,alignment,mirror,operator)
-        better = next_score <= score
+        next_rank = next_score if ranker is None else ranker(next_model,next_values,next_score)
+        better = next_rank <= ranked
         current[better],score[better] = trial[better],next_score[better]
         model[better],values[better] = next_model[better],next_values[better]
-    index = score.argmin()
+        ranked[better] = next_rank[better]
+    index = ranked.argmin()
     return {"seed":seed,"score":float(score[index]),"original_gate":float(values[index,0]),
             "conditioned_inputs":(LOW+(HIGH-LOW)*current[index]).tolist(),
             "physical_inputs":model[index].tolist(),"held_out":values[index,13:].tolist(),
