@@ -1,0 +1,199 @@
+[
+  {
+    "ratio": 0.0299,
+    "valid_phase_count": 96,
+    "max_svd_error": 6.591949208711867e-17,
+    "eligible": [
+      228,
+      198
+    ],
+    "best_loss": 0.01378892929587198,
+    "best_angles": [
+      0.3100121121229184,
+      0.47213710139041604,
+      0.02252017534208313
+    ],
+    "best_indices": [
+      0,
+      26,
+      11,
+      27
+    ],
+    "samplers": {
+      "rl": {
+        "eligible_runs": 6,
+        "median_loss": 0.813880872162656,
+        "runs": [
+          {
+            "seed": 17601,
+            "best_loss": 0.9287797794792387,
+            "eligible": false
+          },
+          {
+            "seed": 17602,
+            "best_loss": 0.7836531970294736,
+            "eligible": false
+          },
+          {
+            "seed": 17603,
+            "best_loss": 0.3699970725526872,
+            "eligible": true
+          },
+          {
+            "seed": 17604,
+            "best_loss": 1.098639846345775,
+            "eligible": false
+          },
+          {
+            "seed": 17605,
+            "best_loss": 1.0386782591045098,
+            "eligible": false
+          },
+          {
+            "seed": 17606,
+            "best_loss": 0.762789863558937,
+            "eligible": true
+          },
+          {
+            "seed": 17607,
+            "best_loss": 0.49829861570911205,
+            "eligible": true
+          },
+          {
+            "seed": 17608,
+            "best_loss": 0.8441085472958384,
+            "eligible": true
+          },
+          {
+            "seed": 17609,
+            "best_loss": 0.4883453229418505,
+            "eligible": true
+          },
+          {
+            "seed": 17610,
+            "best_loss": 0.7548687434077741,
+            "eligible": true
+          },
+          {
+            "seed": 17611,
+            "best_loss": 1.3610932251402708,
+            "eligible": false
+          },
+          {
+            "seed": 17612,
+            "best_loss": 1.0299177084168276,
+            "eligible": false
+          }
+        ]
+      },
+      "uniform": {
+        "eligible_runs": 5,
+        "median_loss": 0.9818252619007689,
+        "runs": [
+          {
+            "seed": 17601,
+            "best_loss": 1.398141073314785,
+            "eligible": false
+          },
+          {
+            "seed": 17602,
+            "best_loss": 0.05376625721447453,
+            "eligible": true
+          },
+          {
+            "seed": 17603,
+            "best_loss": 0.9644245410004221,
+            "eligible": false
+          },
+          {
+            "seed": 17604,
+            "best_loss": 0.3766966778470636,
+            "eligible": true
+          },
+          {
+            "seed": 17605,
+            "best_loss": 1.566101332183304,
+            "eligible": false
+          },
+          {
+            "seed": 17606,
+            "best_loss": 0.9992259828011157,
+            "eligible": false
+          },
+          {
+            "seed": 17607,
+            "best_loss": 0.05376625721447453,
+            "eligible": true
+          },
+          {
+            "seed": 17608,
+            "best_loss": 1.0529028604562751,
+            "eligible": false
+          },
+          {
+            "seed": 17609,
+            "best_loss": 0.9005538018438554,
+            "eligible": true
+          },
+          {
+            "seed": 17610,
+            "best_loss": 0.7884592665508802,
+            "eligible": true
+          },
+          {
+            "seed": 17611,
+            "best_loss": 1.2300001347143072,
+            "eligible": false
+          },
+          {
+            "seed": 17612,
+            "best_loss": 1.4617548099356346,
+            "eligible": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "ratio": 0.028999999999999998,
+    "valid_phase_count": 96,
+    "max_svd_error": 7.28583859910259e-17,
+    "eligible": [
+      228,
+      196
+    ],
+    "best_loss": 0.7114296624877814,
+    "best_angles": [
+      0.3100132744594468,
+      0.46468751774680206,
+      0.02251852870097563
+    ],
+    "best_indices": [
+      0,
+      71,
+      11,
+      69
+    ]
+  },
+  {
+    "ratio": 0.0308,
+    "valid_phase_count": 96,
+    "max_svd_error": 9.367506770274758e-17,
+    "eligible": [
+      198,
+      204
+    ],
+    "best_loss": 0.6989938224333974,
+    "best_angles": [
+      0.30969211644499534,
+      0.4712945542459716,
+      0.022565754955993268
+    ],
+    "best_indices": [
+      1,
+      31,
+      13,
+      69
+    ]
+  }
+]

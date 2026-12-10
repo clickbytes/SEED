@@ -39,7 +39,7 @@ def oracle():
 
 def search(loss, eligible, seed, learn):
     rng = np.random.default_rng(seed)
-    logits = [np.zeros(n) for n in SHAPE]
+    logits = [np.zeros(n) for n in loss.shape]
     best = float("inf")
     hit = False
     for _ in range(48):

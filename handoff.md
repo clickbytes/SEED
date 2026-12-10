@@ -2,6 +2,8 @@
 
 ## Quark flavour search on 2026-12-10
 
+[Iteration 177](docs/iterations/iter-177-report.md) recovers viable points in both CSD2 alignments by solving the amplitude at fixed mass ratio and refining the remaining grids. Next iteration 178, probe 217. Profile the withheld phase and Majorana mass across the full eligible region and test the information budget.
+
 [Iteration 176](docs/iterations/iter-176-report.md) runs RL and uniform policies against the exhaustive 207,360-point reduced CSD2 grid. No point passes the coordinate gate. Next local iteration 177, probe 216. Condition the subordinate amplitude continuously on the observed mass ratio before using the next policy.
 
 [Iteration 175](docs/iterations/iter-175-report.md) reproduces the common CSD2 invariant in two alignments. Next local iteration 176 and probe 215. Use the atmospheric and solar correlations beyond the shared massless-state relation when constructing the alignment policy.
