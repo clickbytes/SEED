@@ -15,16 +15,18 @@ HIGH = np.array([0.2241, 0.2148, 0.0308, 2*np.pi, 2*np.pi])
 SIZE = 80
 
 
-def evaluate(points, alignment, match_width=None):
+def evaluate(points, alignment, match_width=None, operator=(6, 2, 1.5)):
     down_proxy, tan_d, ratio, alpha, gamma = (LOW + (HIGH-LOW)*points[:,:5]).T
     r = np.tan(down_proxy)**2
     z, y, x = QUARK["entries"](r, tan_d/np.hypot(1, tan_d))
-    e12, e21, e22 = 2*y, 1.5*z, 6*x
+    cx, cy, cz = operator
+    e12, e21, e22 = cy*y, cz*z, cx*x
+    p = cy*cz
     if match_width is not None:
         factor = np.exp(match_width*(2*points[:,5]-1))
         e12, e21 = e12*factor, e21/factor
-        assert np.max(abs(e12*e21-3*r)) < 1e-10
-    q = QUARK["double_ratio"](e12**2+e21**2+e22**2, 3, r)
+        assert np.max(abs(e12*e21-p*r)) < 1e-10
+    q = QUARK["double_ratio"](e12**2+e21**2+e22**2, p, r)
     angle = 0.5*np.arctan2(2*e12*e22, e21**2+e22**2-e12**2)
     c, s = np.cos(angle), np.sin(angle)*np.exp(1j*gamma)
     a = np.array([0, 1, -1])

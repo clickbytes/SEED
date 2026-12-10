@@ -2,6 +2,8 @@
 
 ## Quark flavour search on 2026-12-10
 
+[Iteration 185](docs/iterations/iter-185-report.md) profiles the second phase across all 29 catalogue classes. Rare-branch retrieval is 5/12 for RL versus 1/12 for uniform with the same oracle. Next iteration 186, probe 225. Evaluate a transferable independent physical prediction or test policy transfer outside this fixed reduced grid.
+
 [Iteration 184](docs/iterations/iter-184-report.md) removes one phase action analytically and retrieves the rare branch on 9 of 12 seeded runs, versus none with balanced discrete sampling. Next iteration 185, probe 224. Train any next policy over reduced bases and benchmark it against the simpler analytic sampler.
 
 [Iteration 183](docs/iterations/iter-183-report.md) finds a severe retrieval imbalance in a joint quark–CSD2 oracle: 1,586 favourable 102 actions, two favourable 120 actions. Neither tested RL policy found the rare branch. Next iteration 184, probe 223. Compare explicit branch budgets and physics-based phase localization before expanding the operator search.

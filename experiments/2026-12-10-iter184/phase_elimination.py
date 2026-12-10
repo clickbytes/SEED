@@ -12,11 +12,13 @@ FIT = POLICY["FIT"]
 TAU = 2*np.pi
 
 
-def inequalities(bases, alignment):
+def inequalities(bases, alignment, operator=(6, 2, 1.5)):
     down, tangent, ratio, alpha, _ = (FIT["LOW"]+(FIT["HIGH"]-FIT["LOW"])*bases[:,:5]).T
     r = np.tan(down)**2
     z, y, x = FIT["QUARK"]["entries"](r, tangent/np.hypot(1, tangent))
-    e12, e21, e22 = 2*y*np.exp(0.02*(2*bases[:,5]-1)), 1.5*z*np.exp(-0.02*(2*bases[:,5]-1)), 6*x
+    cx, cy, cz = operator
+    eta = 0.02*(2*bases[:,5]-1)
+    e12, e21, e22 = cy*y*np.exp(eta), cz*z*np.exp(-eta), cx*x
     theta = 0.5*np.arctan2(2*e12*e22, e21**2+e22**2-e12**2)
     c, s = np.cos(theta)[:,None], np.sin(theta)[:,None]
     a = np.array([0,1,-1])
@@ -40,7 +42,7 @@ def inequalities(bases, alignment):
                               p2-lower[0]*(1-p3), upper[0]*(1-p3)-p2))
     waves = np.column_stack((b3,-b3,-(1-lower[1])*b3,(1-upper[1])*b3,
                              b2+lower[0]*b3,-b2-upper[0]*b3))
-    q = FIT["QUARK"]["double_ratio"](e12**2+e21**2+e22**2, 3, r)
+    q = FIT["QUARK"]["double_ratio"](e12**2+e21**2+e22**2, cy*cz, r)
     valid = (q >= 10.25) & (q <= 10.91) & (eps >= 0.06) & (eps <= 0.20)
     return offset, waves, valid
 

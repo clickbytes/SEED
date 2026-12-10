@@ -11,19 +11,22 @@ FIT = runpy.run_path(str(Path(__file__).parent.parent / "2026-12-10-iter181" / "
 SIZES = (2, 16, 3, 96, 96)
 
 
-def quark_nodes():
+def quark_nodes(operator=(6, 2, 1.5)):
     axis = np.linspace(0, 1, 21)
     points = np.stack(np.meshgrid(axis, axis, axis, indexing="ij"), axis=-1).reshape(-1, 3)
     down, tangent, eta = (np.array([0.2169, 0.2016, -0.02])
                           + points*np.array([0.0072, 0.0132, 0.04])).T
     r = np.tan(down)**2
     z, y, x = FIT["QUARK"]["entries"](r, tangent/np.hypot(1, tangent))
-    a, b, d = 2*y*np.exp(eta), 1.5*z*np.exp(-eta), 6*x
-    q = FIT["QUARK"]["double_ratio"](a*a+b*b+d*d, 3, r)
+    cx, cy, cz = operator
+    a, b, d = cy*y*np.exp(eta), cz*z*np.exp(-eta), cx*x
+    q = FIT["QUARK"]["double_ratio"](a*a+b*b+d*d, cy*cz, r)
     angle = 0.5*np.arctan2(2*a*d, b*b+d*d-a*a)
     accepted = np.flatnonzero((q >= 10.25) & (q <= 10.91))
     ordered = accepted[np.argsort(angle[accepted], kind="stable")]
-    indices = ordered[np.linspace(0, len(ordered)-1, 16).round().astype(int)]
+    if not len(ordered):
+        return points[:0], 0
+    indices = ordered[np.linspace(0, len(ordered)-1, min(16,len(ordered))).round().astype(int)]
     return points[indices], len(ordered)
 
 
