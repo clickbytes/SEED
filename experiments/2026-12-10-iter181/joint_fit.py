@@ -15,11 +15,15 @@ HIGH = np.array([0.2241, 0.2148, 0.0308, 2*np.pi, 2*np.pi])
 SIZE = 80
 
 
-def evaluate(points, alignment):
-    down_proxy, tan_d, ratio, alpha, gamma = (LOW + (HIGH-LOW)*points).T
+def evaluate(points, alignment, match_width=None):
+    down_proxy, tan_d, ratio, alpha, gamma = (LOW + (HIGH-LOW)*points[:,:5]).T
     r = np.tan(down_proxy)**2
     z, y, x = QUARK["entries"](r, tan_d/np.hypot(1, tan_d))
     e12, e21, e22 = 2*y, 1.5*z, 6*x
+    if match_width is not None:
+        factor = np.exp(match_width*(2*points[:,5]-1))
+        e12, e21 = e12*factor, e21/factor
+        assert np.max(abs(e12*e21-3*r)) < 1e-10
     q = QUARK["double_ratio"](e12**2+e21**2+e22**2, 3, r)
     angle = 0.5*np.arctan2(2*e12*e22, e21**2+e22**2-e12**2)
     c, s = np.cos(angle), np.sin(angle)*np.exp(1j*gamma)
@@ -55,16 +59,18 @@ def evaluate(points, alignment):
     return np.column_stack((gate, phase, 1000*mee, q, mix, np.degrees(angle), epsilon))
 
 
-def optimize(alignment, seed, column=0, sign=1):
+def optimize(alignment, seed, column=0, sign=1, match_width=None, target=None):
     rng = np.random.default_rng(seed)
-    current = rng.uniform(size=(SIZE, 5))
+    dimensions = 5 if match_width is None else 6
+    current = rng.uniform(size=(SIZE, dimensions))
 
     def rank(data):
         if column == 0:
             return data[:,0]
-        return np.where(data[:,0] <= 1, sign*data[:,column], 1000+data[:,0])
+        objective = sign*data[:,column] if target is None else (data[:,column]-target)**2
+        return np.where(data[:,0] <= 1, objective, 1000+data[:,0])
 
-    data = evaluate(current, alignment)
+    data = evaluate(current, alignment, match_width)
     target_rows = np.arange(SIZE)[:,None]
     for _ in range(180):
         order = rng.permutation(SIZE)
@@ -73,17 +79,20 @@ def optimize(alignment, seed, column=0, sign=1):
         a, b, c = current[order[(positions+offsets) % SIZE]].transpose(1,0,2)
         mutant = np.clip(a+0.7*(b-c), 0, 1)
         crossover = rng.random(current.shape) < 0.85
-        crossover[target_rows[:,0],rng.integers(5,size=SIZE)] = True
+        crossover[target_rows[:,0],rng.integers(dimensions,size=SIZE)] = True
         trial = np.where(crossover, mutant, current)
-        evaluated = evaluate(trial, alignment)
+        evaluated = evaluate(trial, alignment, match_width)
         improves = rank(evaluated) <= rank(data)
         current[improves] = trial[improves]
         data[improves] = evaluated[improves]
     index = rank(data).argmin()
-    return {"seed": seed, "inputs": (LOW+(HIGH-LOW)*current[index]).tolist(),
+    result = {"seed": seed, "inputs": (LOW+(HIGH-LOW)*current[index,:5]).tolist(),
             "gate": data[index,0], "folded_delta": data[index,1], "mee_meV": data[index,2],
             "Q": data[index,3], "squared_sines": data[index,4:7].tolist(),
             "charged_angle": data[index,7], "epsilon": data[index,8]}
+    if match_width is not None:
+        result["eta"] = match_width*(2*current[index,5]-1)
+    return result
 
 
 if __name__ == "__main__":
