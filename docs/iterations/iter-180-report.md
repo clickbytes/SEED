@@ -1,0 +1,7 @@
+# Iteration 180 · one operator class intersects the CSD2 grid
+
+The [registered catalogue screen](iter-180.md) reduces 37 published triples to 29 classes under common rescaling. Four classes had a mass double ratio in the target range somewhere on the finer 257×257 mesh. The fine envelopes included the earlier 65×65 samples. Three accepted classes miss both neutrino angle grids. The operator triple (6,2,3/2) is the only one with overlap, at charged-lepton angles 4.7361°–5.1072°. It retains 82 grid points in CSD2 alignment 102 and zero in alignment 120. The nearest eligible alignment 120 angle on the existing grid is 0.3359° above the screened interval. [Original catalogue](https://arxiv.org/pdf/1808.09364#page=20).
+
+The 82 points have effective Majorana mass **2.966–3.164 meV** at the frozen scale. Their phases lie in **99.45°–114.51°** or **245.49°–260.55°**. Both reflection branches survive with 41 points each. These observables were absent from the selection. The published full fit also examined this triple, so the profile is a reduced-model comparison. The charged-angle intersection uses an envelope from a separate quark mesh. It does not show exact simultaneity at matched inputs or exclude alignment 120 off-grid. A continuous common fit and explicit matching uncertainties are required before treating the intervals as forecasts. No evidence bits or sealed row are assigned.
+
+Run `python experiments/2026-12-10-iter180/catalogue.py`. [Full output](../../experiments/2026-12-10-iter180/output-catalogue.txt).

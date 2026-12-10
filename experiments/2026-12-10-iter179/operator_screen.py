@@ -19,9 +19,9 @@ TRIPLES = [
 ]
 
 
-def main():
-    r_axis = np.linspace(np.tan(0.2169)**2, np.tan(0.2241)**2, 65)
-    tangents = np.linspace(0.2016, 0.2148, 65)
+def screen(triples, mesh):
+    r_axis = np.linspace(np.tan(0.2169)**2, np.tan(0.2241)**2, mesh)
+    tangents = np.linspace(0.2016, 0.2148, mesh)
     r, s = np.meshgrid(r_axis, tangents/np.hypot(1, tangents), indexing="ij")
     z, y, x = QUARK["entries"](r, s)
     populations = [
@@ -30,7 +30,7 @@ def main():
     ]
     populations = sum(populations)
     results = []
-    for cx, cy, cz in TRIPLES:
+    for cx, cy, cz in triples:
         e = np.stack((np.zeros_like(x), cy*y, cz*z, cx*x), axis=-1).reshape(*x.shape, 2, 2)
         left, singular, _ = np.linalg.svd(e)
         trace = (cy*y)**2 + (cz*z)**2 + (cx*x)**2
@@ -53,8 +53,8 @@ def main():
             "q_pass": int(accepted.sum()), "distance_to_q_band": float(distance.min()),
             "charged_angle_envelope_deg": interval, "csd2_grid_overlap": overlaps,
         })
-    print(json.dumps(results, indent=2))
+    return results
 
 
 if __name__ == "__main__":
-    main()
+    print(json.dumps(screen(TRIPLES, 65), indent=2))

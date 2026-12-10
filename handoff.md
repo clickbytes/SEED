@@ -2,6 +2,8 @@
 
 ## Quark flavour search on 2026-12-10
 
+[Iteration 180](docs/iterations/iter-180-report.md) finishes Table 1 and finds one operator class, (6,2,3/2), overlapping alignment 102 only on the current grid. Next iteration 181, probe 220. Verify with a continuous simultaneous fit and determine whether any additional independent prediction can pay its trial and uncertainty costs.
+
 [Iteration 179](docs/iterations/iter-179-report.md) couples the first 15 published operators to the CSD2 grid. Three match the double mass ratio but all predict charged rotations smaller than those selected by neutrino data. Next iteration 180, probe 219. Finish the table and deduplicate common overall factors before any wider operator search.
 
 [Iteration 178](docs/iterations/iter-178-report.md) profiles withheld δ and the effective Majorana mass at all eligible CSD2 points. The ranges substantially overlap between the alignments. Next local iteration 179, probe 218. Look for an additional constraint from the coupled quark and charged-lepton operators before spending trials on finer unconstrained scans.
