@@ -2,6 +2,8 @@
 
 ## Quark flavour search on 2026-12-10
 
+[Iteration 174](docs/iterations/iter-174-report.md) allows up contributions to Cabibbo via the exact CKM sum rule. All four restricted SU(5) rows still fail joint feasibility. Next local iteration 175 and probe 214. A natural wider family with independent lepton outputs is the published SU(5) CSD2 construction, which needs its own matching and controls.
+
 [Iteration 173](docs/iterations/iter-173-report.md) removes the four Table 5 SU(5) textures under exact down-only Cabibbo, direct matching and zero lepton 1–3 rotation. The next local iteration is 174, probe 213. A broader search can vary physically motivated up-sector mixing or matching while charging those choices.
 
 [Iteration 172](docs/iterations/iter-172-report.md) finds that E16 plus a CP phase would need conditional phase uncertainty below 0.30 degrees after 16 trials even with perfect atmospheric-angle readout. Allocate the next RL search to a family with more conditional outputs. Next local iteration 173 and probe 212.

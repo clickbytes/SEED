@@ -21,12 +21,11 @@ def double_ratio(trace, p, r):
     return (trace + np.sqrt(np.maximum(0, trace**2 - 4 * (p*r)**2))) / (2 * p)
 
 
-def main():
+def screen(s_center, s0, s1):
     rng = np.random.default_rng(17301)
     r0, r1 = (math.tan(0.2205 + k * 0.0012)**2 for k in (-3, 3))
-    s0, s1 = (0.2251 + k * 0.0008 for k in (-3, 3))
     r = np.r_[math.tan(0.2205)**2, rng.uniform(r0, r1, 4096)]
-    s = np.r_[0.2251, rng.uniform(s0, s1, 4096)]
+    s = np.r_[s_center, rng.uniform(s0, s1, 4096)]
     b, bp, c = entries(r, s)
     zero = np.zeros_like(b)
     down = np.stack((zero, b, bp, c), axis=-1).reshape(-1, 2, 2)
@@ -69,8 +68,8 @@ def main():
             "diagnostic_sin2_atmospheric": float(tan13_sq * (1-angle_sine**2) / angle_sine**2),
             "lower_atmospheric_box_bound": float(min_atmospheric),
         })
-    print(json.dumps(results, indent=2))
+    return results
 
 
 if __name__ == "__main__":
-    main()
+    print(json.dumps(screen(0.2251, 0.2251 - 3 * 0.0008, 0.2251 + 3 * 0.0008), indent=2))
