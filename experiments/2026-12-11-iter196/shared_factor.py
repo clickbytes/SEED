@@ -53,13 +53,13 @@ def control():
     return float(discrepancy)
 
 
-def evaluate(points,alignment):
+def evaluate(points,alignment,up_left=UP_LEFT):
     _,down,lepton,_ = blocks(points)
     wd,md,_ = np.linalg.svd(down)
     we,me,_ = np.linalg.svd(lepton)
     down_left = np.zeros((len(points),3,3),dtype=complex)
     down_left[:,:2,:2],down_left[:,2,2] = wd[:,:,::-1],1
-    ckm = UP_LEFT.conj().T @ down_left
+    ckm = up_left.conj().T @ down_left
     assert np.max(abs(ckm @ ckm.conj().swapaxes(-1,-2)-np.eye(3))) < 1e-10
     np.testing.assert_allclose(abs(ckm[:,(0,1),2]),
                                np.broadcast_to(CKM_CENTRE[1:],(len(points),2)),
@@ -95,11 +95,19 @@ def evaluate(points,alignment):
     return np.column_stack((gate,deviations,k,r_d,q,angles,alpha_q,gamma,abs(td/ts)))
 
 
-def fit(alignment,seed):
+def fit(alignment,seed,up_left=UP_LEFT,objective=None,anchor=None):
     rng = np.random.default_rng(seed)
     population = rng.random((SIZE,7))
+    if anchor is not None:
+        normalized = (np.asarray(anchor)-LOW)/(HIGH-LOW)
+        population[0] = normalized
+        population[1:12] = np.clip(normalized+rng.normal(0,0.06,(11,7)),0,1)
+
     def evaluate_unit(x):
-        return evaluate(LOW+(HIGH-LOW)*x,alignment)
+        return evaluate(LOW+(HIGH-LOW)*x,alignment,up_left)
+
+    def rank(data):
+        return data[:,0] if objective is None else objective(data)
 
     values = evaluate_unit(population)
     for _ in range(240):
@@ -112,9 +120,9 @@ def fit(alignment,seed):
         crossover[np.arange(SIZE),rng.integers(7,size=SIZE)] = True
         trial = np.where(crossover,donor,population)
         trial_values = evaluate_unit(trial)
-        win = trial_values[:,0] <= values[:,0]
+        win = rank(trial_values) <= rank(values)
         population[win],values[win] = trial[win],trial_values[win]
-    best = values[:,0].argmin()
+    best = rank(values).argmin()
     return {"seed":seed,"inputs":(LOW+(HIGH-LOW)*population[best]).tolist(),
             "gate":values[best,0],"scaled_residuals":values[best,1:7].tolist(),
             "fit":values[best,7:13].tolist(),"held_out":values[best,13:].tolist()}
