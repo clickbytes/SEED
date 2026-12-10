@@ -14,7 +14,7 @@ YUKAWA_WIDTH = np.array([0.15e-6,0.06e-3,0.004])
 PHASE = np.array([1j,1,1])
 
 
-def decode(moduli, yukawas, signs):
+def decode(moduli, yukawas, signs, return_texture=False):
     k,u,v = moduli.T
     eigen = (yukawas/yukawas[:,2,None])*np.array((*signs,1))
     w = np.column_stack((u,v,np.sqrt(1-u*u-v*v)))
@@ -39,6 +39,8 @@ def decode(moduli, yukawas, signs):
     sd,cd = np.sqrt(sd2),np.sqrt(1-sd2)
     zero,one = np.zeros_like(sd),np.ones_like(sd)
     down = np.stack((cd,sd,zero,-sd,cd,zero,zero,zero,one),axis=-1).reshape(-1,3,3)
+    if return_texture:
+        return complex_y*yukawas[:,2,None,None],sd
     vmat = (orthogonal.swapaxes(-1,-2)*PHASE) @ down
     j = (vmat[:,0,0]*vmat[:,1,1]*vmat[:,0,1].conj()*vmat[:,1,0].conj()).imag
     vmat = np.where((j<0)[:,None,None],vmat.conj(),vmat)
