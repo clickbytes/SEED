@@ -2,6 +2,8 @@
 
 ## Quark flavour search on 2026-12-11
 
+[Iteration 198](docs/iterations/iter-198-report.md) inverts the shared vectorlike factor after conditioning on CKM and the down mass ratio. Best joint gate 1.40542, with tension remaining in charged and neutrino outputs. Next iteration 199, probe 238. Use the reduced coordinates to test continuous feasibility or catalogue expansion with the same held-out measurements.
+
 [Iteration 197](docs/iterations/iter-197-report.md) profiles all sign branches and finds no passing joint fit with the three direct quark outputs. Next iteration 198, probe 237. Check whether analytic reduction of the down rotation can certify the mismatch or recover a missed region.
 
 [Iteration 196](docs/iterations/iter-196-report.md) finds one feasible CSD2-120 point in an effective shared vectorlike projection that preserves real determinants at tree level. Next iteration 197, probe 236. Check how tightly independent CKM quantities are predicted across the feasible region, and treat radiative CP separately.
