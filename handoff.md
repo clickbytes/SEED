@@ -2,6 +2,8 @@
 
 ## Quark flavour search on 2026-12-11
 
+[Iteration 201](docs/iterations/iter-201-report.md) recovers the other lepton CP branch with matching phase shifts of 1.93°–2.19° after refitting. Next iteration 202, probe 241. Continue the newly found branch to zero mismatch or derive a physical constraint on the matching phase before using the lepton phase as a discriminator.
+
 [Iteration 200](docs/iterations/iter-200-report.md) profiles truly withheld lepton quantities in the three vectorlike components. All reached phases are 97.22°–115.84° after fixing quark CP orientation; the effective masses separate by alignment in the reached ranges. Next iteration 201, probe 240. Check the phase-sign linkage and robustness before considering an experimental seal.
 
 [Iteration 199](docs/iterations/iter-199-report.md) recovers joint feasible fits for two operator classes and both CSD2 alignments after continuous refinement. Next iteration 200, probe 239. Profile a genuinely withheld prediction and model radiative or matching uncertainty before any additional sealing.

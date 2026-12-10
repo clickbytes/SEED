@@ -12,8 +12,8 @@ INVERSE = runpy.run_path(str(ROOT / "2026-12-11-iter198" / "inverse_factor.py"))
 PAST = json.loads((ROOT / "2026-12-11-iter199" / "output-catalogue.txt").read_text())
 
 
-def held_out(points,left,alignment,operator):
-    _,down,lepton,_ = INVERSE["SHARED"]["blocks"](points,operator)
+def held_out(points,left,alignment,operator,lepton_phase=None):
+    _,down,lepton,_ = INVERSE["SHARED"]["blocks"](points,operator,lepton_phase)
     wd = np.linalg.svd(down)[0][:,:,::-1]
     we = np.linalg.svd(lepton)[0][:,:,::-1]
     d_left = np.zeros((len(points),3,3),dtype=complex)

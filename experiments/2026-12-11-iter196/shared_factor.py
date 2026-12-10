@@ -20,7 +20,7 @@ HIGH = np.array([0.42,0.42,2,np.pi/2,2*np.pi,0.0308,2*np.pi])
 SIZE = 80
 
 
-def blocks(values,operator=(6,2,1.5)):
+def blocks(values,operator=(6,2,1.5),lepton_phase=None):
     y,z,r,beta,phase,_,_ = values.T
     direction = np.column_stack((np.cos(beta),np.sin(beta)*np.exp(1j*phase)))
     projector = direction.conj()[:,:,None]*direction[:,None,:]
@@ -29,7 +29,10 @@ def blocks(values,operator=(6,2,1.5)):
     down = np.stack((zero,z,y,one),axis=-1).reshape(-1,2,2)
     cx,cy,cz = operator
     lepton = np.stack((zero,cy*y,cz*z,cx*one),axis=-1).reshape(-1,2,2)
-    return down,down @ factor,factor.swapaxes(-1,-2) @ lepton,r[:,None]*direction
+    effective_lepton = factor.swapaxes(-1,-2) @ lepton
+    if lepton_phase is not None:
+        effective_lepton[:,0] *= np.exp(1j*lepton_phase)[:,None]
+    return down,down @ factor,effective_lepton,r[:,None]*direction
 
 
 def control():
@@ -54,8 +57,8 @@ def control():
     return float(discrepancy)
 
 
-def evaluate(points,alignment,up_left=UP_LEFT,operator=(6,2,1.5)):
-    _,down,lepton,_ = blocks(points,operator)
+def evaluate(points,alignment,up_left=UP_LEFT,operator=(6,2,1.5),lepton_phase=None):
+    _,down,lepton,_ = blocks(points,operator,lepton_phase)
     wd,md,_ = np.linalg.svd(down)
     we,me,_ = np.linalg.svd(lepton)
     down_left = np.zeros((len(points),3,3),dtype=complex)

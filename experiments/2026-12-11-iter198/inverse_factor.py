@@ -60,10 +60,10 @@ def reconstruct(points, up_left, mirror):
     return model,valid&(r<=2),valid
 
 
-def evaluate(points,up_left,alignment,mirror,operator=(6,2,1.5)):
+def evaluate(points,up_left,alignment,mirror,operator=(6,2,1.5),lepton_phase=None):
     physical = LOW+(HIGH-LOW)*points
     model,valid,mixing_valid = reconstruct(physical,up_left,mirror)
-    scored = SHARED["evaluate"](model,alignment,up_left,operator)
+    scored = SHARED["evaluate"](model,alignment,up_left,operator,lepton_phase)
     residual = abs(scored[:,[7,15,8]]-physical[:,:3])
     assert np.max(residual[mixing_valid],initial=0)<1e-10
     joint = CHECK["joint"](scored)
