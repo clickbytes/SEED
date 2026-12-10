@@ -2,6 +2,8 @@
 
 ## Quark flavour search on 2026-12-10
 
+[Iteration 183](docs/iterations/iter-183-report.md) finds a severe retrieval imbalance in a joint quark–CSD2 oracle: 1,586 favourable 102 actions, two favourable 120 actions. Neither tested RL policy found the rare branch. Next iteration 184, probe 223. Compare explicit branch budgets and physics-based phase localization before expanding the operator search.
+
 [Iteration 182](docs/iterations/iter-182-report.md) demonstrates a common feasible CP phase for both alignments with a determinant-preserving matching deformation of about 2%. Next iteration 183, probe 222. A physical constraint on the matching direction or an independent prediction is needed before using the phase gap as a discriminator.
 
 [Iteration 181](docs/iterations/iter-181-report.md) recovers both alignments at common continuous inputs for operator (6,2,3/2). The phase ranges reached are separated by about 3° while the effective masses overlap. Next iteration 182, probe 221. Test whether the phase separation survives matching changes and whether more independently testable observables can break this ambiguity.

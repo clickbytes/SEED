@@ -1,0 +1,414 @@
+{
+  "eligible_quark_nodes": 3221,
+  "sampled_quark_nodes": [
+    [
+      0.75,
+      1.0,
+      0.0
+    ],
+    [
+      0.9,
+      1.0,
+      0.35000000000000003
+    ],
+    [
+      0.8,
+      0.5,
+      0.0
+    ],
+    [
+      0.75,
+      0.65,
+      0.45
+    ],
+    [
+      0.8,
+      0.45,
+      0.2
+    ],
+    [
+      0.8500000000000001,
+      0.4,
+      0.15000000000000002
+    ],
+    [
+      1.0,
+      0.4,
+      0.0
+    ],
+    [
+      0.7000000000000001,
+      0.30000000000000004,
+      0.45
+    ],
+    [
+      0.9,
+      0.6000000000000001,
+      0.65
+    ],
+    [
+      0.9,
+      0.5,
+      0.6000000000000001
+    ],
+    [
+      0.8,
+      0.45,
+      0.8
+    ],
+    [
+      0.75,
+      0.05,
+      0.4
+    ],
+    [
+      0.8500000000000001,
+      0.25,
+      0.65
+    ],
+    [
+      0.9500000000000001,
+      0.4,
+      0.8500000000000001
+    ],
+    [
+      0.9500000000000001,
+      0.1,
+      0.6000000000000001
+    ],
+    [
+      1.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "grid_size": 884736,
+  "eligible_counts": [
+    1586,
+    2
+  ],
+  "min_gates": [
+    0.8929252937483508,
+    0.9143007376420976
+  ],
+  "policies": {
+    "uniform": {
+      "runs": [
+        {
+          "seed": 18301,
+          "best_gate": 0.9589991063094382,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18302,
+          "best_gate": 0.8929252937483508,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18303,
+          "best_gate": 0.9077535668519576,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18304,
+          "best_gate": 0.8929252937483508,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18305,
+          "best_gate": 0.8929252937483508,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18306,
+          "best_gate": 0.9077535668519576,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18307,
+          "best_gate": 0.9626044685172404,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18308,
+          "best_gate": 0.9302652575775049,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18309,
+          "best_gate": 0.8929252937483508,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18310,
+          "best_gate": 0.8929252937483508,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18311,
+          "best_gate": 0.9302652575775049,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18312,
+          "best_gate": 1.027698287142005,
+          "seen": [
+            false,
+            false
+          ]
+        }
+      ],
+      "per_alignment_hits": [
+        11,
+        0
+      ],
+      "both": 0,
+      "median_best_gate": 0.9077535668519576
+    },
+    "factorized": {
+      "runs": [
+        {
+          "seed": 18301,
+          "best_gate": 0.9302652575775049,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18302,
+          "best_gate": 0.8929252937483508,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18303,
+          "best_gate": 0.8929252937483508,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18304,
+          "best_gate": 0.8929252937483508,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18305,
+          "best_gate": 0.8929252937483508,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18306,
+          "best_gate": 0.9077834896951077,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18307,
+          "best_gate": 0.9077834896951077,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18308,
+          "best_gate": 0.9077834896951077,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18309,
+          "best_gate": 0.8929252937483508,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18310,
+          "best_gate": 0.8929252937483508,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18311,
+          "best_gate": 0.9077535668519576,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18312,
+          "best_gate": 0.9077535668519576,
+          "seen": [
+            true,
+            false
+          ]
+        }
+      ],
+      "per_alignment_hits": [
+        12,
+        0
+      ],
+      "both": 0,
+      "median_best_gate": 0.9003394303001542
+    },
+    "conditional": {
+      "runs": [
+        {
+          "seed": 18301,
+          "best_gate": 0.9302652575775049,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18302,
+          "best_gate": 0.9077535668519576,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18303,
+          "best_gate": 0.8929252937483508,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18304,
+          "best_gate": 0.9236889830856864,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18305,
+          "best_gate": 0.8929252937483508,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18306,
+          "best_gate": 0.9077834896951077,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18307,
+          "best_gate": 0.9077834896951077,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18308,
+          "best_gate": 0.9077834896951077,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18309,
+          "best_gate": 0.8929252937483508,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18310,
+          "best_gate": 0.8929252937483508,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18311,
+          "best_gate": 0.9077535668519576,
+          "seen": [
+            true,
+            false
+          ]
+        },
+        {
+          "seed": 18312,
+          "best_gate": 0.9077535668519576,
+          "seen": [
+            true,
+            false
+          ]
+        }
+      ],
+      "per_alignment_hits": [
+        12,
+        0
+      ],
+      "both": 0,
+      "median_best_gate": 0.9077535668519576
+    }
+  }
+}
