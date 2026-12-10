@@ -1,0 +1,26 @@
+# Iteration 166 · reinforcement learning for a two-parameter quark hierarchy
+
+The owner asked for reinforcement learning over hierarchical SEED candidates with discovery as the stopping condition. First branch: can two suppression factors and a restricted flavour texture predict mixing observables withheld from the reward?
+
+## What was read
+
+- [Krippendorf, Kroepsch and Syvaeri](https://arxiv.org/abs/2103.04759), abstract. RL fitting of Froggatt–Nielsen quark models is prior art. A successful fit is an instrument result.
+- [Antusch, Hinze and Saad](https://arxiv.org/html/2510.01312v2), SM inputs at the Z mass, equations (4) and (5), as transcribed in the repository's [CKM study](../../research/electron-proton-seed/a4-composite-seed/PLAN-RESULTS.md). The reference data, including the two reserved coordinates, have been seen by researchers and appeared in prior SEED work. This is a retrospective screen.
+- [SEED framework](../seed-framework.md), sections 1 and 5, and [iteration 142](iter-142-report.md). Integer powers are meaningful here only within the stated factorised hypothesis.
+
+## Decoder, data and register
+
+At the Z mass, use a charge-suppressed Yukawa matrix for each sector. The left charges are (a+b,b,0), a,b in {1,2}. The right charges are (i+j,j,0): up i in {1,2,3,4}, j in {0,1,2,3}; down i,j in {0,1,2}. The two suppression factors p,q each take {0.16,0.20,0.24,0.28,0.32}. For sector f the matrix is diag(e_f^L) C_f diag(e_f^R), up to a sector normalisation. C_up is the unitary 3-point Fourier matrix with positive phases. C_down = diag(1,exp(i phi),1) conjugate(C_up), phi in {0,pi/2}. The Fourier coefficients and the grid are exploratory restrictions. A flavour symmetry has not derived these coefficients. There are 28,800 assignments including the cases p=q. No fitted continuous coefficients.
+
+Order singular values from light to heavy. Four adjacent Yukawa ratios, s12 and s23 are training data. Two heavy normalisations cancel. No absolute top mass or FOUNDATION prediction follows. The reserved coordinates are s13 and the CKM phase delta. Neither enters reward, model selection or tuning. Do not compare their measured values to the winner unless all screening gates pass.
+
+## Agent, controls and decisions fixed before running
+
+1. Generate one assignment per episode by sampling the nine categorical choices in the order a,b,up i,up j,down i,down j,p,q,phi. Use a categorical REINFORCE policy conditional on the previous choice, a per-batch baseline, entropy-preserving uniform exploration (5%), 64 updates of 64 episodes, step size 0.25, and standardised terminal returns. Reward = minus log(1 + maximum absolute log residual / marginal log error). For a ratio, add the two relative Yukawa errors conservatively. Log errors are first-order approximations. The score is a discrepancy, not a chi-square statistic.
+2. Compare with uniform random sampling at the same budget. Run eight paired seeds (16600 to 16607). Report unique trials, best scores, medians, and the exhaustive optimum over all assignments. Ties in the reference choose the first assignment in the listed order. The exact reference bounds this finite family's power even if RL misses the optimum.
+3. G0: identity and a rotated complex unitary CKM example must reproduce its coordinates; the exhaustive search must recover 16 planted noiseless outputs with worst training residual below 1e-8 error units. Draw plant indices from RNG seed 16691. Run paired learned and uniform policies on each plant; report recovery within 3 marginal error units. Require at least 8 of 16 RL recoveries to call the learned policy a usable retriever.
+4. G1: require at least one RL-selected best training model with all six training residuals within 3 marginal error units. The eight runs collectively nominate one winner by training discrepancy (lexicographically first on ties).
+5. G2: for 2,047 structured null data sets, perturb each log Yukawa independently by a uniform draw in [-ln 2,ln 2], then build adjacent ratios from the shared masses. Perturb each of the two log mixing angles (sines) by the same uniform law. Use seed 16692. Reuse the observed relative error widths. Re-search the entire grid for each null and compare with the observed exhaustive best, counting ties. Require add-one p <= 0.001. This is conditional on the specified hierarchical null. The exhaustive test covers all agent restarts. Stop this branch if G0, G1 or G2 fails. Always record the exhaustive negative bound if available.
+6. Only on passage of the three gates, compare the frozen winner with both reserved observables. Require absolute error within 3 published marginal errors for each (use the wrapped CP phase), then recheck stability under input perturbations and count all rule, grid and search costs by the SEED bit rule before nominating a lead. A known holdout or synthetic recovery cannot complete the discovery goal. A prospective, measured success, a mechanism, robust uncertainties and more than 10 net bits remain necessary. Finite-grid rejection leaves continuous and other flavour models open.
+
+Records: probe 205, report in this folder, raw machine-readable output under experiments/2026-12-10-iter166/. No prediction is sealed by this plan.
