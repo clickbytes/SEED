@@ -179,6 +179,8 @@ No second independent source with units or Lagrangians: Wikidata has 13 statemen
 
 ## Iteration 166: two quark suppression factors with fixed Fourier coefficients
 
+Follow-up instrument control: after exact sector pruning, learning gives no measured gain over an ordered search on the 32 paired clean and perturbed plants. [Iteration 167](iterations/iter-167-report.md).
+
 All 28,800 registered assignments miss at least one of the six training quantities by over 20 marginal log-error units. RL recovered 6 of 16 planted cases at the registered budget. No reserved observable was scored. [Report](iterations/iter-166-report.md).
 
 ## Iteration 163: a census of special points cannot decide lead 48

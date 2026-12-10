@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Iteration 167, probe 206: exact sector bounds restore synthetic quark retrieval to 32/32; ordered search matches the RL hit count. [Report](iterations/iter-167-report.md).
 - Iteration 166, probe 205: a categorical policy-gradient search and an exhaustive control reject the registered two-suppression quark grid. [Report](iterations/iter-166-report.md).
 - `docs/foundation.md` (no iteration, nothing run): the two-resident result under tangency (no mass; L11 is the edge of a family), from SPECIAL-THEORY-OF-OBJECTIVITY's computation of 2026-12-09.
 - `docs/proposal-world-b-row.md` (no iteration, nothing run; the lab run of 2026-12-09, second round): a proposal, not a sealed row, for a row that singles out world B: the critical top mass of E1/E14 together with Σm_ν beyond E15's kill line (or m_ββ above E15's range); it has no kill line of its own, and its neutrino leg needs evolving dark energy under today's bound. E8 does not conflict with B as a whole: its lightest heavy neutrino (1.5e13 to 6.5e13 GeV) straddles DESSERT P5's thresholds, and only the lower part fits B. Prediction committed first. Linked from `docs/sealed-rows-map.md` and `docs/README.md`.

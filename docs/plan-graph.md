@@ -42,6 +42,7 @@ flowchart LR
 
   C --> C1["one τ for the leptons<br/>E6, E7, it. 151"]:::live
   C --> R166["Quark flavour RL, it. 166<br/>28,800 textures fail the training gate"]:::done
+  R166 --> R167["Synthetic retrieval, it. 167<br/>sector bounds recover all 32 plants"]:::done
   C --> C2["lead 48 symmetric points<br/>τ near i, λ, θ, Λ near zero"]:::live
   C --> S4["S4 lead 42 spectral seed<br/>against τ, in bits"]:::owner
   C1 --> S3["S3 NuFIT 6.0 table 1<br/>outcome lines, it. 161"]:::done

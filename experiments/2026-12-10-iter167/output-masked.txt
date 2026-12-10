@@ -1,0 +1,1062 @@
+{
+  "clean": {
+    "summary": {
+      "policy": {
+        "hits": 32,
+        "median_calls": 502.0
+      },
+      "uniform": {
+        "hits": 32,
+        "median_calls": 502.0
+      },
+      "ordered": {
+        "hits": 32,
+        "median_calls": 501.0
+      }
+    },
+    "cases": [
+      {
+        "index": 20798,
+        "survivors": 2,
+        "policy": {
+          "calls": 503,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 503,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 1595,
+        "survivors": 2,
+        "policy": {
+          "calls": 501,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 501,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      },
+      {
+        "index": 2464,
+        "survivors": 2,
+        "policy": {
+          "calls": 502,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 502,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 27331,
+        "survivors": 2,
+        "policy": {
+          "calls": 501,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 501,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      },
+      {
+        "index": 9097,
+        "survivors": 2,
+        "policy": {
+          "calls": 501,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 501,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      },
+      {
+        "index": 17819,
+        "survivors": 8,
+        "policy": {
+          "calls": 514,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 514,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      },
+      {
+        "index": 18233,
+        "survivors": 4,
+        "policy": {
+          "calls": 501,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 501,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      },
+      {
+        "index": 28632,
+        "survivors": 2,
+        "policy": {
+          "calls": 501,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 501,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 691,
+        "survivors": 2,
+        "policy": {
+          "calls": 501,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 501,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      },
+      {
+        "index": 17845,
+        "survivors": 4,
+        "policy": {
+          "calls": 502,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 502,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      },
+      {
+        "index": 2867,
+        "survivors": 2,
+        "policy": {
+          "calls": 501,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 501,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      },
+      {
+        "index": 24812,
+        "survivors": 2,
+        "policy": {
+          "calls": 502,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 502,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 7856,
+        "survivors": 4,
+        "policy": {
+          "calls": 505,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 505,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 4977,
+        "survivors": 2,
+        "policy": {
+          "calls": 501,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 501,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 14198,
+        "survivors": 4,
+        "policy": {
+          "calls": 507,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 507,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 12654,
+        "survivors": 2,
+        "policy": {
+          "calls": 502,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 502,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 15921,
+        "survivors": 4,
+        "policy": {
+          "calls": 504,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 504,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      },
+      {
+        "index": 22755,
+        "survivors": 4,
+        "policy": {
+          "calls": 503,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 503,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      },
+      {
+        "index": 11524,
+        "survivors": 2,
+        "policy": {
+          "calls": 502,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 502,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 532,
+        "survivors": 2,
+        "policy": {
+          "calls": 502,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 502,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 56,
+        "survivors": 2,
+        "policy": {
+          "calls": 501,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 501,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 25057,
+        "survivors": 2,
+        "policy": {
+          "calls": 505,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 505,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      },
+      {
+        "index": 27314,
+        "survivors": 2,
+        "policy": {
+          "calls": 502,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 502,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 5416,
+        "survivors": 2,
+        "policy": {
+          "calls": 501,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 501,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 7330,
+        "survivors": 2,
+        "policy": {
+          "calls": 501,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 501,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 13362,
+        "survivors": 4,
+        "policy": {
+          "calls": 509,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 509,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 9963,
+        "survivors": 4,
+        "policy": {
+          "calls": 504,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 504,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      },
+      {
+        "index": 14789,
+        "survivors": 2,
+        "policy": {
+          "calls": 503,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 503,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      },
+      {
+        "index": 23646,
+        "survivors": 8,
+        "policy": {
+          "calls": 515,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 515,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 7039,
+        "survivors": 2,
+        "policy": {
+          "calls": 501,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 501,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      },
+      {
+        "index": 26056,
+        "survivors": 2,
+        "policy": {
+          "calls": 503,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 503,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 9981,
+        "survivors": 2,
+        "policy": {
+          "calls": 501,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 501,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      }
+    ]
+  },
+  "perturbed": {
+    "summary": {
+      "policy": {
+        "hits": 32,
+        "median_calls": 502.0
+      },
+      "uniform": {
+        "hits": 32,
+        "median_calls": 502.0
+      },
+      "ordered": {
+        "hits": 32,
+        "median_calls": 501.5
+      }
+    },
+    "cases": [
+      {
+        "index": 20798,
+        "survivors": 2,
+        "policy": {
+          "calls": 503,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 503,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 1595,
+        "survivors": 2,
+        "policy": {
+          "calls": 501,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 501,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      },
+      {
+        "index": 2464,
+        "survivors": 2,
+        "policy": {
+          "calls": 502,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 502,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 27331,
+        "survivors": 2,
+        "policy": {
+          "calls": 501,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 501,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      },
+      {
+        "index": 9097,
+        "survivors": 2,
+        "policy": {
+          "calls": 501,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 501,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      },
+      {
+        "index": 17819,
+        "survivors": 8,
+        "policy": {
+          "calls": 514,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 514,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      },
+      {
+        "index": 18233,
+        "survivors": 4,
+        "policy": {
+          "calls": 501,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 501,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      },
+      {
+        "index": 28632,
+        "survivors": 2,
+        "policy": {
+          "calls": 501,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 501,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 691,
+        "survivors": 2,
+        "policy": {
+          "calls": 501,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 501,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      },
+      {
+        "index": 17845,
+        "survivors": 4,
+        "policy": {
+          "calls": 502,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 502,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      },
+      {
+        "index": 2867,
+        "survivors": 2,
+        "policy": {
+          "calls": 501,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 501,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      },
+      {
+        "index": 24812,
+        "survivors": 2,
+        "policy": {
+          "calls": 502,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 502,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 7856,
+        "survivors": 4,
+        "policy": {
+          "calls": 505,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 505,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 503,
+          "hit": true
+        }
+      },
+      {
+        "index": 4977,
+        "survivors": 2,
+        "policy": {
+          "calls": 501,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 501,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 14198,
+        "survivors": 4,
+        "policy": {
+          "calls": 507,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 507,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 12654,
+        "survivors": 2,
+        "policy": {
+          "calls": 502,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 502,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 15921,
+        "survivors": 4,
+        "policy": {
+          "calls": 504,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 504,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 504,
+          "hit": true
+        }
+      },
+      {
+        "index": 22755,
+        "survivors": 4,
+        "policy": {
+          "calls": 503,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 503,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      },
+      {
+        "index": 11524,
+        "survivors": 2,
+        "policy": {
+          "calls": 502,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 502,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 532,
+        "survivors": 2,
+        "policy": {
+          "calls": 502,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 502,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 56,
+        "survivors": 2,
+        "policy": {
+          "calls": 501,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 501,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 25057,
+        "survivors": 2,
+        "policy": {
+          "calls": 505,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 505,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      },
+      {
+        "index": 27314,
+        "survivors": 2,
+        "policy": {
+          "calls": 502,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 502,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 5416,
+        "survivors": 2,
+        "policy": {
+          "calls": 501,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 501,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 7330,
+        "survivors": 2,
+        "policy": {
+          "calls": 501,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 501,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 13362,
+        "survivors": 4,
+        "policy": {
+          "calls": 509,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 509,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 9963,
+        "survivors": 4,
+        "policy": {
+          "calls": 504,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 504,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      },
+      {
+        "index": 14789,
+        "survivors": 2,
+        "policy": {
+          "calls": 503,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 503,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      },
+      {
+        "index": 23646,
+        "survivors": 8,
+        "policy": {
+          "calls": 515,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 515,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 7039,
+        "survivors": 4,
+        "policy": {
+          "calls": 506,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 506,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      },
+      {
+        "index": 26056,
+        "survivors": 2,
+        "policy": {
+          "calls": 503,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 503,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 501,
+          "hit": true
+        }
+      },
+      {
+        "index": 9981,
+        "survivors": 2,
+        "policy": {
+          "calls": 501,
+          "hit": true
+        },
+        "uniform": {
+          "calls": 501,
+          "hit": true
+        },
+        "ordered": {
+          "calls": 502,
+          "hit": true
+        }
+      }
+    ]
+  }
+}
