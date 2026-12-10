@@ -2,6 +2,8 @@
 
 ## Quark flavour search on 2026-12-11
 
+[Iteration 196](docs/iterations/iter-196-report.md) finds one feasible CSD2-120 point in an effective shared vectorlike projection that preserves real determinants at tree level. Next iteration 197, probe 236. Check how tightly independent CKM quantities are predicted across the feasible region, and treat radiative CP separately.
+
 [Iteration 195](docs/iterations/iter-195-report.md) certifies a distance greater than 45° from either real charged phase in the enlarged CSD2 box. Next iteration 196, probe 235. Any determinant-compensation proposal for this benchmark has to handle an order-one phase.
 
 [Iteration 194](docs/iterations/iter-194-report.md) certifies continuous failure of the strict no-compensation strong-CP extension for the real charged-lepton CSD2 correction. Next iteration 195, probe 234. A physical strong-CP mechanism must change the phase constraint before this extension warrants more RL trials.
