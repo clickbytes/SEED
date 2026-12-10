@@ -63,9 +63,9 @@ def observables(state):
     return outputs,float(alpha),values[2,::-1]
 
 
-def shoot(scale,signs,steps,initial=None):
+def shoot(scale,signs,steps,initial=None,target=TARGET):
     t = math.log(scale/MZ)
-    low = build(TARGET,LEPTON,signs)
+    low = build(target,LEPTON,signs)
     up = transport(low,0,t,steps)
     guess,_,leptons = observables(up)
     values = np.log(guess if initial is None else initial)
@@ -74,7 +74,7 @@ def shoot(scale,signs,steps,initial=None):
         high = build(np.exp(log_value),leptons,signs)
         state = transport(high,t,0,steps)
         fitted,alpha,leptons_low = observables(state)
-        return np.log(fitted/TARGET),state,alpha,leptons_low
+        return np.log(fitted/target),state,alpha,leptons_low
 
     for _ in range(8):
         error,state,alpha,leptons_low = residual(values)

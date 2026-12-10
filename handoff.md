@@ -2,6 +2,8 @@
 
 ## Quark flavour search on 2026-12-10
 
+[Iteration 192](docs/iterations/iter-192-report.md) locally registers E18, a direct-isospin α test of the exact high-scale texture plus SM transport. The fixed band is 88.4°–89.3°. Next iteration 193, probe 232. No qualifying independent release has been evaluated.
+
 [Iteration 191](docs/iterations/iter-191-report.md) imposes the exact high-scale up texture and transports it with one-loop SM flavour matrices. Refitting the low moduli and masses gives alpha shifts at most 0.02255°. Next iteration 192, probe 231. A direct future benchmark can use the exact texture and SM transport assumptions, while wider physical models still need matching uncertainties.
 
 [Iteration 190](docs/iterations/iter-190-report.md) reconstructs the literal tridiagonal up texture and gives |O13|≈1.38e-5 with alpha shifts below 0.1°. Next iteration 191, probe 230. Formalize which running or symmetry corrections can decorrelate the fixed imaginary phase from the induced rotation before a future alpha test.

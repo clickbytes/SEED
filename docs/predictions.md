@@ -60,3 +60,9 @@ At entry the central prediction is below all four NuFIT 6.1 three-sigma interval
 **Frozen target** \(T=|U_{\tau1}|^2=1/6\), normal ordering, unitary three-flavour mixing in the exact low-energy CSD2 texture with only a charged-lepton 1–2 rotation. The separate one-degree tau-tilt stress band is [0.1538634498, 0.1798759988], with unrounded endpoints in the saved calculation. This is a prospective test of a published mechanism from fresh exposure.
 
 The first qualifying independent DUNE or Hyper-K beam release must provide the joint confidence region or an appropriate collaboration profile. At 99.7%, absence of a normal-ordering point at T=1/6 rejects the exact benchmark. Separately test overlap with the stress band. The width and ordering gates for precise compatibility, and the eligibility and tie rules, are frozen in [iteration 186](iterations/iter-186.md). The current phase comparison is retrospective. [Report and controls](iterations/iter-186-report.md).
+
+## E18 · direct quark angle from the literal imaginary-entry texture (local registration, 2026-12-10)
+
+**Frozen band** \(\alpha\in[88.4^\circ,89.3^\circ]\) for the exact imaginary-entry texture with all four sign branches, the specified direct moduli, and one-loop SM transport from the two registered scales. This is a fixed engineering tolerance checked over the registered samples. Threshold and higher-dimensional texture corrections are outside the benchmark.
+
+The first qualifying independent Belle II or LHCb direct isospin analysis with new charmless \(B\)-decay exposure supplies the decision. A disjoint calibrated 99.7% allowed set rejects the band. The width, uniqueness and eligibility requirements for precise compatibility are frozen in the [protocol](iterations/iter-192.md). This is a prospective test of a published texture, with independent confirmation pending. [Report and controls](iterations/iter-192-report.md).
