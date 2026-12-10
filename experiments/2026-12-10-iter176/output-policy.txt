@@ -1,0 +1,156 @@
+{
+  "support": 207360,
+  "eligible_count": 0,
+  "eligible_by_alignment": [
+    0,
+    0
+  ],
+  "optimum_loss": 1.3781656426398572,
+  "optimum_actions": [
+    0,
+    6,
+    6,
+    3,
+    7
+  ],
+  "optimum_observables": [
+    0.3046206515274715,
+    0.4558467126970382,
+    0.02380892561651062,
+    0.028867622365995323
+  ],
+  "samplers": {
+    "rl": {
+      "median_best_loss": 2.205282695010343,
+      "eligible_runs": 0,
+      "runs": [
+        {
+          "seed": 17601,
+          "best_loss": 1.537470271901606,
+          "eligible": false
+        },
+        {
+          "seed": 17602,
+          "best_loss": 1.537470271901606,
+          "eligible": false
+        },
+        {
+          "seed": 17603,
+          "best_loss": 1.4091422598889058,
+          "eligible": false
+        },
+        {
+          "seed": 17604,
+          "best_loss": 2.2027225482672352,
+          "eligible": false
+        },
+        {
+          "seed": 17605,
+          "best_loss": 2.2890461538552986,
+          "eligible": false
+        },
+        {
+          "seed": 17606,
+          "best_loss": 2.345047650196606,
+          "eligible": false
+        },
+        {
+          "seed": 17607,
+          "best_loss": 1.537470271901619,
+          "eligible": false
+        },
+        {
+          "seed": 17608,
+          "best_loss": 2.2078428417534504,
+          "eligible": false
+        },
+        {
+          "seed": 17609,
+          "best_loss": 2.1256928308047374,
+          "eligible": false
+        },
+        {
+          "seed": 17610,
+          "best_loss": 2.7113403578631803,
+          "eligible": false
+        },
+        {
+          "seed": 17611,
+          "best_loss": 2.461426458910136,
+          "eligible": false
+        },
+        {
+          "seed": 17612,
+          "best_loss": 2.5930172704513983,
+          "eligible": false
+        }
+      ]
+    },
+    "uniform": {
+      "median_best_loss": 2.069679310213994,
+      "eligible_runs": 0,
+      "runs": [
+        {
+          "seed": 17601,
+          "best_loss": 2.711340357863172,
+          "eligible": false
+        },
+        {
+          "seed": 17602,
+          "best_loss": 1.9303692739626177,
+          "eligible": false
+        },
+        {
+          "seed": 17603,
+          "best_loss": 1.4091422598889058,
+          "eligible": false
+        },
+        {
+          "seed": 17604,
+          "best_loss": 2.446874073559567,
+          "eligible": false
+        },
+        {
+          "seed": 17605,
+          "best_loss": 2.59577099894911,
+          "eligible": false
+        },
+        {
+          "seed": 17606,
+          "best_loss": 1.4091422598889203,
+          "eligible": false
+        },
+        {
+          "seed": 17607,
+          "best_loss": 2.2078428417534504,
+          "eligible": false
+        },
+        {
+          "seed": 17608,
+          "best_loss": 2.662310404589276,
+          "eligible": false
+        },
+        {
+          "seed": 17609,
+          "best_loss": 1.9315157786745372,
+          "eligible": false
+        },
+        {
+          "seed": 17610,
+          "best_loss": 2.9898991934062797,
+          "eligible": false
+        },
+        {
+          "seed": 17611,
+          "best_loss": 1.7426793133493996,
+          "eligible": false
+        },
+        {
+          "seed": 17612,
+          "best_loss": 1.9280920687829022,
+          "eligible": false
+        }
+      ]
+    }
+  }
+}

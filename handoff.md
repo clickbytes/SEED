@@ -2,6 +2,8 @@
 
 ## Quark flavour search on 2026-12-10
 
+[Iteration 176](docs/iterations/iter-176-report.md) runs RL and uniform policies against the exhaustive 207,360-point reduced CSD2 grid. No point passes the coordinate gate. Next local iteration 177, probe 216. Condition the subordinate amplitude continuously on the observed mass ratio before using the next policy.
+
 [Iteration 175](docs/iterations/iter-175-report.md) reproduces the common CSD2 invariant in two alignments. Next local iteration 176 and probe 215. Use the atmospheric and solar correlations beyond the shared massless-state relation when constructing the alignment policy.
 
 [Iteration 174](docs/iterations/iter-174-report.md) allows up contributions to Cabibbo via the exact CKM sum rule. All four restricted SU(5) rows still fail joint feasibility. Next local iteration 175 and probe 214. A natural wider family with independent lepton outputs is the published SU(5) CSD2 construction, which needs its own matching and controls.
