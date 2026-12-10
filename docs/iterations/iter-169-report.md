@@ -1,0 +1,9 @@
+# Iteration 169 · the published permutation model underpredicts a direct decay ratio
+
+[Registration](iter-169.md) `8919359`, probe 208. [Code](../../experiments/2026-12-10-iter169/permutation.py) and [JSON record](../../experiments/2026-12-10-iter169/output-permutation.txt). Run `python experiments/2026-12-10-iter169/permutation.py`. The control alone is available with `--control`.
+
+The original published inputs give (|Vus|, |Vcb|, |Vub|) = (0.22103, 0.03969, 0.003398), and both internal deformation parameters pass their registered reproduction tolerances. With the published shape and phase frozen, updated common-scale M_Z masses give s12=0.22293, s23=0.02095 and R=|Vub/Vcb|=0.04475. The R envelope over the central values and 64 one-marginal-error corners is [0.04390,0.04560]. A separate set of full-SM masses at the original top scale gives R=0.04485. These are mass-input checks with different determinations and scales. They are not independent measurements of R.
+
+The Lambda_b diagnostic is 0.079 with errors 0.004 and 0.004, and the Belle inclusive GGOU cross-check is 0.101(7). Neither three-error interval intersects the frozen envelope. [PDG equations 75.49–51](https://pdg.lbl.gov/2026/reviews/rpp2026-rev-vcb-vub.pdf#page=21).
+
+Allowing Z and Phi to change in the registered central-input grid admits all 4,097 Z points after analytic matching of s12. None passes s23 within three marginal errors. The optimum is at the upper search boundary Z=10, 12.23 s23 errors away. Neither uniform nor learned sampling produced a hit in any of eight 512-call runs. No R envelope for acceptable refits exists on this grid. The historical point was fitted by the authors, the modern diagnostic was already published, and the global mixing fit may have overlapping inputs. Nothing has been sealed or counted as a discovery. The finite Z range leaves the general texture question open.

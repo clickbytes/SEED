@@ -1,0 +1,121 @@
+{
+  "control": {
+    "deltas": [
+      4.7056514370588716e-05,
+      0.0022485644348045368
+    ],
+    "us_cb_ub": [
+      0.2210333706567108,
+      0.03968561264309779,
+      0.003398125034356123
+    ]
+  },
+  "names": [
+    "s12",
+    "s23",
+    "abs(Vub/Vcb)"
+  ],
+  "mz": [
+    0.22293434732351144,
+    0.02094976082650116,
+    0.04474791376674922
+  ],
+  "mt_check": [
+    0.2228875086504682,
+    0.0210600110973331,
+    0.04484954047048289
+  ],
+  "mz_corner_bounds": [
+    [
+      0.2201419056592205,
+      0.020327931364042484,
+      0.04390363713510963
+    ],
+    [
+      0.22575853428998488,
+      0.021575158618785267,
+      0.04560469029697026
+    ]
+  ],
+  "frozen_overlap": {
+    "Lambda_b": false,
+    "Belle_GGOU": false
+  },
+  "free": {
+    "feasible": 4097,
+    "accepted": 0,
+    "z_best": 10.0,
+    "phi_best_deg": 92.93616267556389,
+    "best_error": 12.229378388133377,
+    "trials": {
+      "policy": [
+        {
+          "calls": 512,
+          "hit": false
+        },
+        {
+          "calls": 512,
+          "hit": false
+        },
+        {
+          "calls": 512,
+          "hit": false
+        },
+        {
+          "calls": 512,
+          "hit": false
+        },
+        {
+          "calls": 512,
+          "hit": false
+        },
+        {
+          "calls": 512,
+          "hit": false
+        },
+        {
+          "calls": 512,
+          "hit": false
+        },
+        {
+          "calls": 512,
+          "hit": false
+        }
+      ],
+      "uniform": [
+        {
+          "calls": 512,
+          "hit": false
+        },
+        {
+          "calls": 512,
+          "hit": false
+        },
+        {
+          "calls": 512,
+          "hit": false
+        },
+        {
+          "calls": 512,
+          "hit": false
+        },
+        {
+          "calls": 512,
+          "hit": false
+        },
+        {
+          "calls": 512,
+          "hit": false
+        },
+        {
+          "calls": 512,
+          "hit": false
+        },
+        {
+          "calls": 512,
+          "hit": false
+        }
+      ]
+    }
+  }
+}

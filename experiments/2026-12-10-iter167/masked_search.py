@@ -28,7 +28,7 @@ def sector_catalogue(assignments):
     return np.column_stack(ratios), count
 
 
-def random_search(indices, evaluate, seed, budget, learning):
+def random_search(indices, evaluate, seed, budget, learning, threshold=3):
     """Only evaluated candidates contribute a reward. Stop on the first hit."""
     rng = np.random.default_rng(seed)
     logits = np.zeros(len(indices))
@@ -42,7 +42,7 @@ def random_search(indices, evaluate, seed, budget, learning):
         for action in actions:
             score = evaluate(indices[action])
             calls += 1
-            if score <= 3:
+            if score <= threshold:
                 return calls, True
             rewards.append(-np.log1p(score))
         if learning:
