@@ -1,0 +1,36 @@
+{
+  "endpoint_controls": 100,
+  "mass_cells": 12800,
+  "surviving_sectors": [
+    {
+      "a": 1,
+      "b": 1,
+      "up": 0,
+      "down": 0
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "up": 0,
+      "down": 3
+    },
+    {
+      "a": 2,
+      "b": 1,
+      "up": 0,
+      "down": 0
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "up": 0,
+      "down": 3
+    }
+  ],
+  "initial_rectangles": 0,
+  "tested": 0,
+  "pruned": 0,
+  "bisections": 0,
+  "max_depth": 0,
+  "outcome": "numerically excluded"
+}

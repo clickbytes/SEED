@@ -181,6 +181,8 @@ No second independent source with units or Lagrangians: Wikidata has 13 statemen
 
 Follow-up instrument control: after exact sector pruning, learning gives no measured gain over an ordered search on the 32 paired clean and perturbed plants. [Iteration 167](iterations/iter-167-report.md).
 
+Continuous follow-up: every up-sector log interval from 0.16 to 0.32 is excluded by at least one of the first two mass ratios. [Iteration 168](iterations/iter-168-report.md).
+
 All 28,800 registered assignments miss at least one of the six training quantities by over 20 marginal log-error units. RL recovered 6 of 16 planted cases at the registered budget. No reserved observable was scored. [Report](iterations/iter-166-report.md).
 
 ## Iteration 163: a census of special points cannot decide lead 48

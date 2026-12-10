@@ -1,5 +1,9 @@
 # Handoff
 
+## Quark flavour search on 2026-12-10
+
+Iterations [166](docs/iterations/iter-166-report.md) to [168](docs/iterations/iter-168-report.md) close the two-suppression Fourier family over the registered continuous range using up-sector masses alone. The discovery goal remains active. A different family needs its own mechanism and registration. The two hidden CKM coordinates have not been compared with any selected model in these runs. Next local iteration 169 and probe 208.
+
 ## State on 2026-12-09
 
 No iteration ran in this repository since iteration 165; the numbers to take next (section 6 below) are unchanged. What changed around it, from the lab's log (`LOG.md` of clickbytes/clickbytes, entries of 2026-12-08 and 2026-12-09):

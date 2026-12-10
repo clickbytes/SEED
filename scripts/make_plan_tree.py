@@ -10,8 +10,8 @@ import json
 import sys
 from pathlib import Path
 
-ROOT = "Is there a short rule behind the free numbers of physics?\nNot found yet: no candidate passes (it. 165)"
-TITLE = "SEED: the whole plan (after iteration 165)"
+ROOT = "Is there a short rule behind the free numbers of physics?\nNo candidate passes through iteration 168"
+TITLE = "SEED: the whole plan (after iteration 168)"
 SUMMARY = ("One question, nine branches. Most branches are answered: formulas share only known physics, "
            "numerology is closed, and symmetry fixes the structure, not the values. What lives: λ = 0 at the "
            "Planck scale (top mass 170.97 ± 0.48 GeV), inflation, and the modulus τ for the neutrinos. Each now "
@@ -72,6 +72,9 @@ BRANCHES = [
         ("05 critical point: λ = 0 at M_Pl", "live"),
         ("06 spectral seed, lead 42 (S4)", "owner"),
         ("07 geometry: the modulus τ", "live"),
+        ("Quark RL: 28,800 Fourier assignments fail (it. 166)", "closed"),
+        ("Mass screening: 32/32 planted targets (it. 167)", "done"),
+        ("Continuous p,q: up mass ratios exclude this family (it. 168)", "closed"),
         ("✗ 08 discrete rule: not forced", "closed"),
         ("09 one field: Higgs inflation", "live"),
         ("✗ 10 combination: −8.15 bits (it. 155)", "closed"),

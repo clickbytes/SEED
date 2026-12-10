@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Iteration 168, probe 207: up-sector mass ratios exclude the continuous two-suppression Fourier family over the original range. [Report](iterations/iter-168-report.md).
 - Iteration 167, probe 206: exact sector bounds restore synthetic quark retrieval to 32/32; ordered search matches the RL hit count. [Report](iterations/iter-167-report.md).
 - Iteration 166, probe 205: a categorical policy-gradient search and an exhaustive control reject the registered two-suppression quark grid. [Report](iterations/iter-166-report.md).
 - `docs/foundation.md` (no iteration, nothing run): the two-resident result under tangency (no mass; L11 is the edge of a family), from SPECIAL-THEORY-OF-OBJECTIVITY's computation of 2026-12-09.
