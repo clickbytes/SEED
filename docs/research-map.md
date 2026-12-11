@@ -28,7 +28,7 @@ For a finite structural catalogue run `python scripts/generate_research_variants
 | T10 | Inverse matrices | In the seesaw, distinguish spectrum constraints from eigenvector constraints. [Mass-ratio elimination](iterations/iter-177-report.md). |
 | T11 | Zeros, determinants and poles | The strict strong-CP CSD2 restriction fails in the tested continuous domain. A compensating determinant must handle a phase greater than 45°. [Interval result](iterations/iter-195-report.md). |
 | T12 | Bifurcations and branches | Compare continuation and certified bounds near branch mergers and thin allowed regions. |
-| T13 | Periodic phase and conjugation | Vectorlike lepton phase selection is sensitive to small matching changes. The continuation to zero mismatch is paused. [Iteration 201](iterations/iter-201-report.md) · [paused round](iterations/iter-202-report.md). |
+| T13 | Periodic phase and conjugation | Both lepton CP halves have valid zero-mismatch witnesses. An expanded catalogue adds a viable operator class. [Continuation](iterations/iter-202-report.md) · [conditioned search](iterations/iter-206-report.md) · [expanded catalogue](iterations/iter-209-report.md). |
 | T14 | One spectral operator | Seek a mechanism predicting both eigenvalues and an omitted mixing angle. [Spectral lead](seed-framework.md). |
 | T15 | Low rank and texture zeros | The literal imaginary-entry quark texture gives a stable alpha benchmark in one-loop SM transport, conditional on its boundary texture. [Transport](iterations/iter-191-report.md). |
 | T16 | Family symmetry | Compare common symmetry assignments on held-out masses and angles, with theory errors charged. |
@@ -59,5 +59,21 @@ Add a row here when mapping a closed or interrupted round. Older rounds remain i
 
 | Iteration | Probe | Lead | Status | Record |
 |---:|---:|---|---|---|
-| 202 | 241 | T13 | paused | [Continuation pending](iterations/iter-202-report.md) |
+| 202 | 241 | T13 | complete | [Zero-mismatch continuation](iterations/iter-202-report.md) |
 | 203 | 242 | T04 | complete | [Reciprocal branch check](iterations/iter-203-report.md) |
+| 204 | 243 | T13 | complete | [Independent forward controls](iterations/iter-204-report.md) |
+| 205 | 244 | T13 | complete | [Fixed-witness Majorana stress](iterations/iter-205-report.md) |
+| 206 | 245 | T13 | complete | [Analytically conditioned search](iterations/iter-206-report.md) |
+| 207 | 246 | T13 | complete | [Local Majorana envelopes](iterations/iter-207-report.md) |
+| 208 | 247 | T13 | complete | [Measurement sensitivity](iterations/iter-208-report.md) |
+| 209 | 248 | T13 | complete | [Expanded operator catalogue](iterations/iter-209-report.md) |
+| 210 | 249 | T13 | complete | [Negative quark-mirror bound](iterations/iter-210-report.md) |
+| 211 | 250 | T13 | complete | [New-class Majorana profiles overturn the restricted gap](iterations/iter-211-report.md) |
+| 212 | 251 | T13 | complete | [Catalogue-wide quadratic root enclosures](iterations/iter-212-report.md) |
+| 213 | 252 | T13 | complete | [Independent control of the catalogue expansion](iterations/iter-213-report.md) |
+| 214 | 253 | T13 | complete | [Common Majorana mass target at exact matching](iterations/iter-214-report.md) |
+| 215 | 254 | T13 | complete | [Joint mass and CP target at exact matching](iterations/iter-215-report.md) |
+| 216 | 255 | T13 | complete | [Stratified continuation beyond first-pass hits](iterations/iter-216-report.md) |
+| 217 | 256 | T13 | complete | [Equal-depth refinement of remaining classes](iterations/iter-217-report.md) |
+| 218 | 257 | T13 | complete | [Remaining root intervals inconclusive](iterations/iter-218-report.md) |
+| 219 | 258 | T13 | complete | [Common mass, CP phase and atmospheric angle](iterations/iter-219-report.md) |

@@ -1,0 +1,3 @@
+# Iteration 204 · independent forward audit of the zero-mismatch endpoints
+
+Probe 243. Independently reconstruct the light down and charged-lepton blocks, their left rotations, CKM, and PMNS. Select the lowest passing second-half witness in each of the three 206 components and the lowest passing zero-mismatch endpoint per 202 component. Use two distinct quark Jarlskog quartets, the PMNS |Uμ1| cosine relation in place of the production tau relation, and a Takagi mass sum in place of the direct matrix-entry effective mass. Check matrix unitarity, phase and effective mass, all selected gates, and the full triangular determinant with the sign convention of 197. This is a fixed-witness review of computations, with no score from new data.

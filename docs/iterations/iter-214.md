@@ -1,0 +1,3 @@
+# Iteration 214 — A common Majorana mass at exact matching
+
+Probe 253. Fix a target of 3.000 meV before searching, inside both reached intervals from [211](iter-211-report.md). At exact zero matching mismatch, require a point from each alignment of the new class (3,9/2,1/6) with the original joint gate at most 1 and mass within 0.000001 meV of the target. Independently reconstruct the mass and gate at both points using the SVD/Takagi control from 204. A pair of valid points demonstrates numerical degeneracy of this observable, not equality of the complete observables or proof that all masses are degenerate.

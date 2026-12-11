@@ -2,11 +2,15 @@
 
 ## v0.27 research consolidation
 
-Start with the [research map](docs/research-map.md). [Iteration 202](docs/iterations/iter-202-report.md) remains paused before execution. [Iteration 203](docs/iterations/iter-203-report.md) records the reciprocal CSD2 branch check already explored in chat. E16–E18 retain their prospective decision rules. Next unclaimed iteration 204, probe 243.
+Start with the [research map](docs/research-map.md) and [research block graph](docs/iterations/phase-research-block.md). Iteration 202 was initially paused in the v0.27 snapshot and has since been resumed. Both lepton CP halves have zero-mismatch witnesses, independently checked in [204](docs/iterations/iter-204-report.md) and recovered by a separate conditioned search in [206](docs/iterations/iter-206-report.md). The expanded catalogue adds a third viable class in [209](docs/iterations/iter-209-report.md). Iteration 203 separately records the reciprocal CSD2 branch check. E16–E18 retain their prospective decision rules. No result in this block is an external confirmation or a sealed forecast.
 
 ## Quark flavour search on 2026-12-11
 
-[Iteration 201](docs/iterations/iter-201-report.md) recovers the other lepton CP branch with matching phase shifts of 1.93°–2.19° after refitting. Next iteration 202, probe 241. Continue the newly found branch to zero mismatch or derive a physical constraint on the matching phase before using the lepton phase as a discriminator.
+Do not use the Majorana ranges of 207 or the precision threshold of 208 as catalogue-wide discrimination. The class added in 209 has exact-zero points inside the old gap and overlaps the reached extrema by alignment in [211](docs/iterations/iter-211-report.md).
+
+Both alignments reproduce a fixed common Majorana mass in [214](docs/iterations/iter-214-report.md), the joint mass/CP target in [215](docs/iterations/iter-215-report.md), and the mass/CP/atmospheric-angle triplet in [219](docs/iterations/iter-219-report.md). Next unclaimed iteration 220, probe 259. Compare other independent observables, such as the two remaining mixing angles together, with all feasible strata included. The restricted-domain mirror and root rules in [210](docs/iterations/iter-210-report.md) and [212](docs/iterations/iter-212-report.md) can prune future searches without pruning either lepton CP half.
+
+[Iteration 201](docs/iterations/iter-201-report.md) first recovered the other lepton CP branch with matching phase shifts of 1.93°–2.19° after refitting. [Iteration 202](docs/iterations/iter-202-report.md) subsequently continued that branch to exact zero mismatch. The PMNS phase alone does not distinguish the resulting branches in the tested model.
 
 [Iteration 200](docs/iterations/iter-200-report.md) profiles truly withheld lepton quantities in the three vectorlike components. All reached phases are 97.22°–115.84° after fixing quark CP orientation; the effective masses separate by alignment in the reached ranges. Next iteration 201, probe 240. Check the phase-sign linkage and robustness before considering an experimental seal.
 

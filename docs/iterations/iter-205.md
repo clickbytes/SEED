@@ -1,0 +1,3 @@
+# Iteration 205 · fixed-witness sensitivity of the effective Majorana mass
+
+Probe 244. Recompute the fixed zero-mismatch second-half witnesses of 206. Separately offset the mismatch of the recorded 200 and 201 extrema and feasible witnesses by −2°, −1°, 0°, +1° and +2°, holding the seven other coordinates fixed. Keep points passing the original joint gate and record failures. Use the existing mass evaluator with its two-term checks. Treat the results as local samples, not confidence intervals. Compare the reached values with published experimental sensitivities, with no scored search or claim of current experimental confirmation.

@@ -1,0 +1,3 @@
+# Iteration 216 — Stratified continuation beyond first-pass catalogue hits
+
+Probe 255. Iteration 209 only refined a shortlist of operator classes. At exact zero mismatch, repeat its fixed scan, retain the positive-cosine mirror by 210, and rank the other operator/alignment/sign/root strata by the scan's original gate. Refine the best eight previously unrefined strata per alignment, one fixed seed 21601 each and the 209 differential-evolution settings. Separately report passed additions by operator and by stratum. Do not equate lack of a passing point with exclusion or assign discovery evidence. Preserve the objective, threshold and parameter boxes of 209.

@@ -1,0 +1,1154 @@
+{
+  "iteration": 218,
+  "probe": 257,
+  "scope": "Three iter212-inconclusive classes; positive mirror only; all four signed CKM boxes; Q in [10.25,10.91]; z in [0.13,0.42].",
+  "method": "Bound A=H11, B=2cy Re(H12), and C by outward-padded intervals; enclose the quadratic roots t\u00b1 and compare against [(cx\u2212cy)/z] over the registered z interval. Overlap is inconclusive, not a feasibility claim.",
+  "padding": 1e-12,
+  "classes": [
+    {
+      "operator": [
+        3.0,
+        4.5,
+        0.16666666666666666
+      ],
+      "per_sign": [
+        {
+          "signs": [
+            1,
+            1
+          ],
+          "interval_enclosure": {
+            "coefficient_intervals": {
+              "A": [
+                0.00235821537347511,
+                0.04611826571950977
+              ],
+              "B": [
+                0.0,
+                1.8322285396280367
+              ],
+              "C": [
+                11.187838315872948,
+                12.563608510593179
+              ]
+            },
+            "discriminant_interval": [
+              -2.3176473427507225,
+              3.251528092178706
+            ],
+            "root_intervals": [
+              {
+                "root_label": "minus",
+                "t_interval": [
+                  -770.8006624332307,
+                  1e-12
+                ],
+                "required_t_from_z_interval": [
+                  -11.538461538461538,
+                  -3.5714285714285716
+                ],
+                "overlaps_required_t": true,
+                "status": "inconclusive_interval_overlap"
+              },
+              {
+                "root_label": "plus",
+                "t_interval": [
+                  -388.4777786280045,
+                  382.3228838052273
+                ],
+                "required_t_from_z_interval": [
+                  -11.538461538461538,
+                  -3.5714285714285716
+                ],
+                "overlaps_required_t": true,
+                "status": "inconclusive_interval_overlap"
+              }
+            ],
+            "status": "interval_roots_enclosed"
+          },
+          "sample_boundary_validation": {
+            "random_draws": 25000,
+            "boundary_points": -24984,
+            "root_branches": [
+              {
+                "root_index": 0,
+                "geometry_valid_count": 25016,
+                "within_z_count": 0,
+                "random_within_z_count": 0,
+                "boundary_within_z_count": 0,
+                "z_min": null,
+                "z_max": null,
+                "forward_checked_count": 0,
+                "passes_B_over_M_cap_count": 0,
+                "best_gate": null
+              },
+              {
+                "root_index": 1,
+                "geometry_valid_count": 25016,
+                "within_z_count": 25016,
+                "random_within_z_count": 25000,
+                "boundary_within_z_count": 16,
+                "z_min": 0.17350372273708617,
+                "z_max": 0.1994109836942719,
+                "forward_checked_count": 25016,
+                "passes_B_over_M_cap_count": 18418,
+                "best_gate": 0.8245293781275336,
+                "minimum_B_over_M": 1.3603463468881218
+              }
+            ]
+          }
+        },
+        {
+          "signs": [
+            1,
+            -1
+          ],
+          "interval_enclosure": {
+            "coefficient_intervals": {
+              "A": [
+                0.00235821537347511,
+                0.046106500838292555
+              ],
+              "B": [
+                0.0,
+                1.8319915903738484
+              ],
+              "C": [
+                11.188076636112129,
+                12.563608183790924
+              ]
+            },
+            "discriminant_interval": [
+              -2.317056045032742,
+              3.250657609909913
+            ],
+            "root_intervals": [
+              {
+                "root_label": "minus",
+                "t_interval": [
+                  -770.6992431520603,
+                  1e-12
+                ],
+                "required_t_from_z_interval": [
+                  -11.538461538461538,
+                  -3.5714285714285716
+                ],
+                "overlaps_required_t": true,
+                "status": "inconclusive_interval_overlap"
+              },
+              {
+                "root_label": "plus",
+                "t_interval": [
+                  -388.4275395241352,
+                  382.27170362792606
+                ],
+                "required_t_from_z_interval": [
+                  -11.538461538461538,
+                  -3.5714285714285716
+                ],
+                "overlaps_required_t": true,
+                "status": "inconclusive_interval_overlap"
+              }
+            ],
+            "status": "interval_roots_enclosed"
+          },
+          "sample_boundary_validation": {
+            "random_draws": 25000,
+            "boundary_points": -24984,
+            "root_branches": [
+              {
+                "root_index": 0,
+                "geometry_valid_count": 25016,
+                "within_z_count": 0,
+                "random_within_z_count": 0,
+                "boundary_within_z_count": 0,
+                "z_min": null,
+                "z_max": null,
+                "forward_checked_count": 0,
+                "passes_B_over_M_cap_count": 0,
+                "best_gate": null
+              },
+              {
+                "root_index": 1,
+                "geometry_valid_count": 25016,
+                "within_z_count": 25016,
+                "random_within_z_count": 25000,
+                "boundary_within_z_count": 16,
+                "z_min": 0.1734695281464451,
+                "z_max": 0.19941379890808714,
+                "forward_checked_count": 25016,
+                "passes_B_over_M_cap_count": 18439,
+                "best_gate": 0.6994837012905188,
+                "minimum_B_over_M": 1.3634408174059907
+              }
+            ]
+          }
+        },
+        {
+          "signs": [
+            -1,
+            1
+          ],
+          "interval_enclosure": {
+            "coefficient_intervals": {
+              "A": [
+                0.00235821537347511,
+                0.04611830663582542
+              ],
+              "B": [
+                0.0,
+                1.8322293636342897
+              ],
+              "C": [
+                11.187837487034479,
+                12.563608511729745
+              ]
+            },
+            "discriminant_interval": [
+              -2.3176493991866747,
+              3.251531119533251
+            ],
+            "root_intervals": [
+              {
+                "root_label": "minus",
+                "t_interval": [
+                  -770.8010151248965,
+                  1e-12
+                ],
+                "required_t_from_z_interval": [
+                  -11.538461538461538,
+                  -3.5714285714285716
+                ],
+                "overlaps_required_t": true,
+                "status": "inconclusive_interval_overlap"
+              },
+              {
+                "root_label": "plus",
+                "t_interval": [
+                  -388.4779533377155,
+                  382.3230617871819
+                ],
+                "required_t_from_z_interval": [
+                  -11.538461538461538,
+                  -3.5714285714285716
+                ],
+                "overlaps_required_t": true,
+                "status": "inconclusive_interval_overlap"
+              }
+            ],
+            "status": "interval_roots_enclosed"
+          },
+          "sample_boundary_validation": {
+            "random_draws": 25000,
+            "boundary_points": -24984,
+            "root_branches": [
+              {
+                "root_index": 0,
+                "geometry_valid_count": 25016,
+                "within_z_count": 0,
+                "random_within_z_count": 0,
+                "boundary_within_z_count": 0,
+                "z_min": null,
+                "z_max": null,
+                "forward_checked_count": 0,
+                "passes_B_over_M_cap_count": 0,
+                "best_gate": null
+              },
+              {
+                "root_index": 1,
+                "geometry_valid_count": 25016,
+                "within_z_count": 25016,
+                "random_within_z_count": 25000,
+                "boundary_within_z_count": 16,
+                "z_min": 0.17350378958865517,
+                "z_max": 0.1994109773502294,
+                "forward_checked_count": 25016,
+                "passes_B_over_M_cap_count": 18423,
+                "best_gate": 0.9473868360236882,
+                "minimum_B_over_M": 1.3565058228040798
+              }
+            ]
+          }
+        },
+        {
+          "signs": [
+            -1,
+            -1
+          ],
+          "interval_enclosure": {
+            "coefficient_intervals": {
+              "A": [
+                0.00235821537347511,
+                0.04610650652770011
+              ],
+              "B": [
+                0.0,
+                1.8319917049696022
+              ],
+              "C": [
+                11.188076520862268,
+                12.563608183948963
+              ]
+            },
+            "discriminant_interval": [
+              -2.3170563309798378,
+              3.2506580308739768
+            ],
+            "root_intervals": [
+              {
+                "root_label": "minus",
+                "t_interval": [
+                  -770.6992922015165,
+                  1e-12
+                ],
+                "required_t_from_z_interval": [
+                  -11.538461538461538,
+                  -3.5714285714285716
+                ],
+                "overlaps_required_t": true,
+                "status": "inconclusive_interval_overlap"
+              },
+              {
+                "root_label": "plus",
+                "t_interval": [
+                  -388.42756382127004,
+                  382.27172838024757
+                ],
+                "required_t_from_z_interval": [
+                  -11.538461538461538,
+                  -3.5714285714285716
+                ],
+                "overlaps_required_t": true,
+                "status": "inconclusive_interval_overlap"
+              }
+            ],
+            "status": "interval_roots_enclosed"
+          },
+          "sample_boundary_validation": {
+            "random_draws": 25000,
+            "boundary_points": -24984,
+            "root_branches": [
+              {
+                "root_index": 0,
+                "geometry_valid_count": 25016,
+                "within_z_count": 0,
+                "random_within_z_count": 0,
+                "boundary_within_z_count": 0,
+                "z_min": null,
+                "z_max": null,
+                "forward_checked_count": 0,
+                "passes_B_over_M_cap_count": 0,
+                "best_gate": null
+              },
+              {
+                "root_index": 1,
+                "geometry_valid_count": 25016,
+                "within_z_count": 25016,
+                "random_within_z_count": 25000,
+                "boundary_within_z_count": 16,
+                "z_min": 0.17346959652685098,
+                "z_max": 0.19941379410926083,
+                "forward_checked_count": 25016,
+                "passes_B_over_M_cap_count": 18380,
+                "best_gate": 0.7709308204237153,
+                "minimum_B_over_M": 1.3566399884846736
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "operator": [
+        3.0,
+        6.0,
+        0.16666666666666666
+      ],
+      "per_sign": [
+        {
+          "signs": [
+            1,
+            1
+          ],
+          "interval_enclosure": {
+            "coefficient_intervals": {
+              "A": [
+                0.00235821537347511,
+                0.04611826571950977
+              ],
+              "B": [
+                0.0,
+                2.4429713861707154
+              ],
+              "C": [
+                23.526188517769196,
+                25.75105099314502
+              ]
+            },
+            "discriminant_interval": [
+              -4.750375249035033,
+              5.7461899158823595
+            ],
+            "root_intervals": [
+              {
+                "root_label": "minus",
+                "t_interval": [
+                  -1026.2193634136138,
+                  1e-12
+                ],
+                "required_t_from_z_interval": [
+                  -23.076923076923077,
+                  -7.142857142857143
+                ],
+                "overlaps_required_t": true,
+                "status": "inconclusive_interval_overlap"
+              },
+              {
+                "root_label": "plus",
+                "t_interval": [
+                  -517.9703715040056,
+                  508.2489919096094
+                ],
+                "required_t_from_z_interval": [
+                  -23.076923076923077,
+                  -7.142857142857143
+                ],
+                "overlaps_required_t": true,
+                "status": "inconclusive_interval_overlap"
+              }
+            ],
+            "status": "interval_roots_enclosed"
+          },
+          "sample_boundary_validation": {
+            "random_draws": 25000,
+            "boundary_points": -24984,
+            "root_branches": [
+              {
+                "root_index": 0,
+                "geometry_valid_count": 25016,
+                "within_z_count": 0,
+                "random_within_z_count": 0,
+                "boundary_within_z_count": 0,
+                "z_min": null,
+                "z_max": null,
+                "forward_checked_count": 0,
+                "passes_B_over_M_cap_count": 0,
+                "best_gate": null
+              },
+              {
+                "root_index": 1,
+                "geometry_valid_count": 25016,
+                "within_z_count": 25016,
+                "random_within_z_count": 25000,
+                "boundary_within_z_count": 16,
+                "z_min": 0.2095978527942013,
+                "z_max": 0.23779498429031362,
+                "forward_checked_count": 25016,
+                "passes_B_over_M_cap_count": 24970,
+                "best_gate": 54.14234054046213,
+                "minimum_B_over_M": 0.21462229119539428
+              }
+            ]
+          }
+        },
+        {
+          "signs": [
+            1,
+            -1
+          ],
+          "interval_enclosure": {
+            "coefficient_intervals": {
+              "A": [
+                0.00235821537347511,
+                0.046106500838292555
+              ],
+              "B": [
+                0.0,
+                2.442655453831798
+              ],
+              "C": [
+                23.52661219819441,
+                25.751050666342763
+              ]
+            },
+            "discriminant_interval": [
+              -4.7491633565395865,
+              5.744642391848951
+            ],
+            "root_intervals": [
+              {
+                "root_label": "minus",
+                "t_interval": [
+                  -1026.0839342857205,
+                  1e-12
+                ],
+                "required_t_from_z_interval": [
+                  -23.076923076923077,
+                  -7.142857142857143
+                ],
+                "overlaps_required_t": true,
+                "status": "inconclusive_interval_overlap"
+              },
+              {
+                "root_label": "plus",
+                "t_interval": [
+                  -517.90338603218,
+                  508.1805482535418
+                ],
+                "required_t_from_z_interval": [
+                  -23.076923076923077,
+                  -7.142857142857143
+                ],
+                "overlaps_required_t": true,
+                "status": "inconclusive_interval_overlap"
+              }
+            ],
+            "status": "interval_roots_enclosed"
+          },
+          "sample_boundary_validation": {
+            "random_draws": 25000,
+            "boundary_points": -24984,
+            "root_branches": [
+              {
+                "root_index": 0,
+                "geometry_valid_count": 25016,
+                "within_z_count": 0,
+                "random_within_z_count": 0,
+                "boundary_within_z_count": 0,
+                "z_min": null,
+                "z_max": null,
+                "forward_checked_count": 0,
+                "passes_B_over_M_cap_count": 0,
+                "best_gate": null
+              },
+              {
+                "root_index": 1,
+                "geometry_valid_count": 25016,
+                "within_z_count": 25016,
+                "random_within_z_count": 25000,
+                "boundary_within_z_count": 16,
+                "z_min": 0.20952786190827905,
+                "z_max": 0.23780100606128668,
+                "forward_checked_count": 25016,
+                "passes_B_over_M_cap_count": 24953,
+                "best_gate": 53.145503449100154,
+                "minimum_B_over_M": 0.19621105395333244
+              }
+            ]
+          }
+        },
+        {
+          "signs": [
+            -1,
+            1
+          ],
+          "interval_enclosure": {
+            "coefficient_intervals": {
+              "A": [
+                0.00235821537347511,
+                0.04611830663582542
+              ],
+              "B": [
+                0.0,
+                2.4429724848457197
+              ],
+              "C": [
+                23.526187044278583,
+                25.751050994281584
+              ]
+            },
+            "discriminant_interval": [
+              -4.750379463797221,
+              5.746195297845996
+            ],
+            "root_intervals": [
+              {
+                "root_label": "minus",
+                "t_interval": [
+                  -1026.219834376476,
+                  1e-12
+                ],
+                "required_t_from_z_interval": [
+                  -23.076923076923077,
+                  -7.142857142857143
+                ],
+                "overlaps_required_t": true,
+                "status": "inconclusive_interval_overlap"
+              },
+              {
+                "root_label": "plus",
+                "t_interval": [
+                  -517.970604450287,
+                  508.24922992619014
+                ],
+                "required_t_from_z_interval": [
+                  -23.076923076923077,
+                  -7.142857142857143
+                ],
+                "overlaps_required_t": true,
+                "status": "inconclusive_interval_overlap"
+              }
+            ],
+            "status": "interval_roots_enclosed"
+          },
+          "sample_boundary_validation": {
+            "random_draws": 25000,
+            "boundary_points": -24984,
+            "root_branches": [
+              {
+                "root_index": 0,
+                "geometry_valid_count": 25016,
+                "within_z_count": 0,
+                "random_within_z_count": 0,
+                "boundary_within_z_count": 0,
+                "z_min": null,
+                "z_max": null,
+                "forward_checked_count": 0,
+                "passes_B_over_M_cap_count": 0,
+                "best_gate": null
+              },
+              {
+                "root_index": 1,
+                "geometry_valid_count": 25016,
+                "within_z_count": 25016,
+                "random_within_z_count": 25000,
+                "boundary_within_z_count": 16,
+                "z_min": 0.20959798959573459,
+                "z_max": 0.2377949707201055,
+                "forward_checked_count": 25016,
+                "passes_B_over_M_cap_count": 24965,
+                "best_gate": 53.00280163448561,
+                "minimum_B_over_M": 0.17559387965025794
+              }
+            ]
+          }
+        },
+        {
+          "signs": [
+            -1,
+            -1
+          ],
+          "interval_enclosure": {
+            "coefficient_intervals": {
+              "A": [
+                0.00235821537347511,
+                0.04610650652770011
+              ],
+              "B": [
+                0.0,
+                2.4426556066261362
+              ],
+              "C": [
+                23.526611993305767,
+                25.751050666500802
+              ]
+            },
+            "discriminant_interval": [
+              -4.749163942601622,
+              5.744643140229507
+            ],
+            "root_intervals": [
+              {
+                "root_label": "minus",
+                "t_interval": [
+                  -1026.083999783389,
+                  1e-12
+                ],
+                "required_t_from_z_interval": [
+                  -23.076923076923077,
+                  -7.142857142857143
+                ],
+                "overlaps_required_t": true,
+                "status": "inconclusive_interval_overlap"
+              },
+              {
+                "root_label": "plus",
+                "t_interval": [
+                  -517.9034184283597,
+                  508.18058135503037
+                ],
+                "required_t_from_z_interval": [
+                  -23.076923076923077,
+                  -7.142857142857143
+                ],
+                "overlaps_required_t": true,
+                "status": "inconclusive_interval_overlap"
+              }
+            ],
+            "status": "interval_roots_enclosed"
+          },
+          "sample_boundary_validation": {
+            "random_draws": 25000,
+            "boundary_points": -24984,
+            "root_branches": [
+              {
+                "root_index": 0,
+                "geometry_valid_count": 25016,
+                "within_z_count": 0,
+                "random_within_z_count": 0,
+                "boundary_within_z_count": 0,
+                "z_min": null,
+                "z_max": null,
+                "forward_checked_count": 0,
+                "passes_B_over_M_cap_count": 0,
+                "best_gate": null
+              },
+              {
+                "root_index": 1,
+                "geometry_valid_count": 25016,
+                "within_z_count": 25016,
+                "random_within_z_count": 25000,
+                "boundary_within_z_count": 16,
+                "z_min": 0.20952800190573906,
+                "z_max": 0.23780099579672695,
+                "forward_checked_count": 25016,
+                "passes_B_over_M_cap_count": 24925,
+                "best_gate": 52.667434160094125,
+                "minimum_B_over_M": 0.15333724372024368
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "operator": [
+        4.5,
+        9.0,
+        0.16666666666666666
+      ],
+      "per_sign": [
+        {
+          "signs": [
+            1,
+            1
+          ],
+          "interval_enclosure": {
+            "coefficient_intervals": {
+              "A": [
+                0.00235821537347511,
+                0.04611826571950977
+              ],
+              "B": [
+                0.0,
+                3.6644570792560733
+              ],
+              "C": [
+                61.116527819460366,
+                65.6259359582487
+              ]
+            },
+            "discriminant_interval": [
+              -12.106217410457178,
+              12.85174194380187
+            ],
+            "root_intervals": [
+              {
+                "root_label": "minus",
+                "t_interval": [
+                  -1537.049963355444,
+                  1e-12
+                ],
+                "required_t_from_z_interval": [
+                  -34.61538461538461,
+                  -10.714285714285715
+                ],
+                "overlaps_required_t": true,
+                "status": "inconclusive_interval_overlap"
+              },
+              {
+                "root_label": "plus",
+                "t_interval": [
+                  -776.955557256008,
+                  760.0944060994372
+                ],
+                "required_t_from_z_interval": [
+                  -34.61538461538461,
+                  -10.714285714285715
+                ],
+                "overlaps_required_t": true,
+                "status": "inconclusive_interval_overlap"
+              }
+            ],
+            "status": "interval_roots_enclosed"
+          },
+          "sample_boundary_validation": {
+            "random_draws": 25000,
+            "boundary_points": -24984,
+            "root_branches": [
+              {
+                "root_index": 0,
+                "geometry_valid_count": 25016,
+                "within_z_count": 0,
+                "random_within_z_count": 0,
+                "boundary_within_z_count": 0,
+                "z_min": null,
+                "z_max": null,
+                "forward_checked_count": 0,
+                "passes_B_over_M_cap_count": 0,
+                "best_gate": null
+              },
+              {
+                "root_index": 1,
+                "geometry_valid_count": 25016,
+                "within_z_count": 25016,
+                "random_within_z_count": 25000,
+                "boundary_within_z_count": 16,
+                "z_min": 0.16803275750930183,
+                "z_max": 0.1898581104377511,
+                "forward_checked_count": 25016,
+                "passes_B_over_M_cap_count": 5094,
+                "best_gate": 5.776930575163347,
+                "minimum_B_over_M": 1.7856943141906625
+              }
+            ]
+          }
+        },
+        {
+          "signs": [
+            1,
+            -1
+          ],
+          "interval_enclosure": {
+            "coefficient_intervals": {
+              "A": [
+                0.00235821537347511,
+                0.046106500838292555
+              ],
+              "B": [
+                0.0,
+                3.663983180747697
+              ],
+              "C": [
+                61.11748110041709,
+                65.62593563144644
+              ]
+            },
+            "discriminant_interval": [
+              -12.103129024821074,
+              12.848260014726698
+            ],
+            "root_intervals": [
+              {
+                "root_label": "minus",
+                "t_interval": [
+                  -1536.8465117877843,
+                  1e-12
+                ],
+                "required_t_from_z_interval": [
+                  -34.61538461538461,
+                  -10.714285714285715
+                ],
+                "overlaps_required_t": true,
+                "status": "inconclusive_interval_overlap"
+              },
+              {
+                "root_label": "plus",
+                "t_interval": [
+                  -776.8550790482694,
+                  759.9914327395161
+                ],
+                "required_t_from_z_interval": [
+                  -34.61538461538461,
+                  -10.714285714285715
+                ],
+                "overlaps_required_t": true,
+                "status": "inconclusive_interval_overlap"
+              }
+            ],
+            "status": "interval_roots_enclosed"
+          },
+          "sample_boundary_validation": {
+            "random_draws": 25000,
+            "boundary_points": -24984,
+            "root_branches": [
+              {
+                "root_index": 0,
+                "geometry_valid_count": 25016,
+                "within_z_count": 0,
+                "random_within_z_count": 0,
+                "boundary_within_z_count": 0,
+                "z_min": null,
+                "z_max": null,
+                "forward_checked_count": 0,
+                "passes_B_over_M_cap_count": 0,
+                "best_gate": null
+              },
+              {
+                "root_index": 1,
+                "geometry_valid_count": 25016,
+                "within_z_count": 25016,
+                "random_within_z_count": 25000,
+                "boundary_within_z_count": 16,
+                "z_min": 0.16793047969285294,
+                "z_max": 0.18986671957411222,
+                "forward_checked_count": 25016,
+                "passes_B_over_M_cap_count": 5007,
+                "best_gate": 5.730959458076447,
+                "minimum_B_over_M": 1.7892347712219439
+              }
+            ]
+          }
+        },
+        {
+          "signs": [
+            -1,
+            1
+          ],
+          "interval_enclosure": {
+            "coefficient_intervals": {
+              "A": [
+                0.00235821537347511,
+                0.04611830663582542
+              ],
+              "B": [
+                0.0,
+                3.6644587272685794
+              ],
+              "C": [
+                61.116524504106486,
+                65.62593595938526
+              ]
+            },
+            "discriminant_interval": [
+              -12.106228151352884,
+              12.851754053220048
+            ],
+            "root_intervals": [
+              {
+                "root_label": "minus",
+                "t_interval": [
+                  -1537.050670870247,
+                  1e-12
+                ],
+                "required_t_from_z_interval": [
+                  -34.61538461538461,
+                  -10.714285714285715
+                ],
+                "overlaps_required_t": true,
+                "status": "inconclusive_interval_overlap"
+              },
+              {
+                "root_label": "plus",
+                "t_interval": [
+                  -776.95590667543,
+                  760.094764194818
+                ],
+                "required_t_from_z_interval": [
+                  -34.61538461538461,
+                  -10.714285714285715
+                ],
+                "overlaps_required_t": true,
+                "status": "inconclusive_interval_overlap"
+              }
+            ],
+            "status": "interval_roots_enclosed"
+          },
+          "sample_boundary_validation": {
+            "random_draws": 25000,
+            "boundary_points": -24984,
+            "root_branches": [
+              {
+                "root_index": 0,
+                "geometry_valid_count": 25016,
+                "within_z_count": 0,
+                "random_within_z_count": 0,
+                "boundary_within_z_count": 0,
+                "z_min": null,
+                "z_max": null,
+                "forward_checked_count": 0,
+                "passes_B_over_M_cap_count": 0,
+                "best_gate": null
+              },
+              {
+                "root_index": 1,
+                "geometry_valid_count": 25016,
+                "within_z_count": 25016,
+                "random_within_z_count": 25000,
+                "boundary_within_z_count": 16,
+                "z_min": 0.16803295728580914,
+                "z_max": 0.1898580910360333,
+                "forward_checked_count": 25016,
+                "passes_B_over_M_cap_count": 5047,
+                "best_gate": 5.83870780170711,
+                "minimum_B_over_M": 1.785535852773282
+              }
+            ]
+          }
+        },
+        {
+          "signs": [
+            -1,
+            -1
+          ],
+          "interval_enclosure": {
+            "coefficient_intervals": {
+              "A": [
+                0.00235821537347511,
+                0.04610650652770011
+              ],
+              "B": [
+                0.0,
+                3.6639834099392043
+              ],
+              "C": [
+                61.11748063941764,
+                65.62593563160448
+              ]
+            },
+            "discriminant_interval": [
+              -12.103130518340997,
+              12.84826169858295
+            ],
+            "root_intervals": [
+              {
+                "root_label": "minus",
+                "t_interval": [
+                  -1536.8466101832053,
+                  1e-12
+                ],
+                "required_t_from_z_interval": [
+                  -34.61538461538461,
+                  -10.714285714285715
+                ],
+                "overlaps_required_t": true,
+                "status": "inconclusive_interval_overlap"
+              },
+              {
+                "root_label": "plus",
+                "t_interval": [
+                  -776.8551276425391,
+                  759.9914825406674
+                ],
+                "required_t_from_z_interval": [
+                  -34.61538461538461,
+                  -10.714285714285715
+                ],
+                "overlaps_required_t": true,
+                "status": "inconclusive_interval_overlap"
+              }
+            ],
+            "status": "interval_roots_enclosed"
+          },
+          "sample_boundary_validation": {
+            "random_draws": 25000,
+            "boundary_points": -24984,
+            "root_branches": [
+              {
+                "root_index": 0,
+                "geometry_valid_count": 25016,
+                "within_z_count": 0,
+                "random_within_z_count": 0,
+                "boundary_within_z_count": 0,
+                "z_min": null,
+                "z_max": null,
+                "forward_checked_count": 0,
+                "passes_B_over_M_cap_count": 0,
+                "best_gate": null
+              },
+              {
+                "root_index": 1,
+                "geometry_valid_count": 25016,
+                "within_z_count": 25016,
+                "random_within_z_count": 25000,
+                "boundary_within_z_count": 16,
+                "z_min": 0.16793068440612152,
+                "z_max": 0.18986670489981075,
+                "forward_checked_count": 25016,
+                "passes_B_over_M_cap_count": 5031,
+                "best_gate": 5.893415759116337,
+                "minimum_B_over_M": 1.7890713715696123
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "iter211_known_positive_mirror_witnesses": [
+    {
+      "alignment": "102",
+      "signs": [
+        -1,
+        1
+      ],
+      "mirror": 1,
+      "root_index": 1,
+      "half": 0,
+      "gate": 0.547454060712499,
+      "Q": 10.69737950559437,
+      "z": 0.19259769427567,
+      "t": -7.788255231410048,
+      "B_over_M": 1.9824767223412423,
+      "delta_degrees": 108.50292947734032,
+      "mee_meV": 3.1257513558732883,
+      "quadratic_root_gap": 0.0,
+      "valid": true
+    },
+    {
+      "alignment": "102",
+      "signs": [
+        -1,
+        1
+      ],
+      "mirror": 1,
+      "root_index": 1,
+      "half": 1,
+      "gate": 0.874175258381782,
+      "Q": 10.761134675254992,
+      "z": 0.19158166319227754,
+      "t": -7.829559337808607,
+      "B_over_M": 1.974738944566792,
+      "delta_degrees": 246.82943706358418,
+      "mee_meV": 3.149734196752557,
+      "quadratic_root_gap": 0.0,
+      "valid": true
+    },
+    {
+      "alignment": "120",
+      "signs": [
+        -1,
+        1
+      ],
+      "mirror": 1,
+      "root_index": 1,
+      "half": 0,
+      "gate": 0.6008690479920513,
+      "Q": 10.736047486517267,
+      "z": 0.1935564240806596,
+      "t": -7.749678199132848,
+      "B_over_M": 1.999689127888174,
+      "delta_degrees": 100.12609064278543,
+      "mee_meV": 2.628970108233643,
+      "quadratic_root_gap": 0.0,
+      "valid": true
+    },
+    {
+      "alignment": "120",
+      "signs": [
+        -1,
+        1
+      ],
+      "mirror": 1,
+      "root_index": 1,
+      "half": 1,
+      "gate": 0.9218159721802458,
+      "Q": 10.777648728811767,
+      "z": 0.19150085931318023,
+      "t": -7.8328630241126085,
+      "B_over_M": 1.9956154956826042,
+      "delta_degrees": 260.88543782513494,
+      "mee_meV": 2.546454793792628,
+      "quadratic_root_gap": 0.0,
+      "valid": true
+    }
+  ],
+  "summary": {
+    "classes": 3,
+    "sign_branch_root_interval_statuses": {
+      "root_excluded_by_z_bound": 0,
+      "inconclusive_interval_overlap": 24
+    },
+    "known_witnesses_revalidated": 4
+  }
+}

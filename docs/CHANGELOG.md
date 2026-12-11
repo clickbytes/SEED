@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+- Resumed the vectorlike-lepton phase continuation. Zero matching mismatch now has witnesses in both CP halves; independently reconstructed controls confirm the alternate branch ([202](iterations/iter-202-report.md), [204](iterations/iter-204-report.md), [206](iterations/iter-206-report.md)).
+- Profiled the Majorana mass in the matched classes and quantified the measurement requirements ([205](iterations/iter-205-report.md), [207](iterations/iter-207-report.md), [208](iterations/iter-208-report.md)).
+- Found a third viable operator class in the expanded catalogue and bounded the disallowed negative-cosine quark mirror ([209](iterations/iter-209-report.md), [210](iterations/iter-210-report.md)).
+- The new operator class has exact-zero witnesses inside the earlier Majorana gap, which is not an alignment discriminator across the expanded catalogue ([211](iterations/iter-211-report.md)).
+- Independently verified the new class in both alignments using SVD, Takagi and the full signed tree determinant ([213](iterations/iter-213-report.md)).
+- Restricted the quadratic root signs in 24 classes and excluded the equal-coefficient cases in the trace enclosure. Verified that both alignments attain the same fixed Majorana mass to the registered numerical tolerance ([212](iterations/iter-212-report.md), [214](iterations/iter-214-report.md)).
+- Independently verified two exact-zero points, one per alignment, at the same preregistered pair of Majorana mass and lepton CP phase within numerical tolerance ([215](iterations/iter-215-report.md)).
+- Refined sixteen previously unvisited catalogue strata and found six more feasible strata, but no additional operator class in that shortlist ([216](iterations/iter-216-report.md)).
+- Refined the best initial stratum per alignment for the other 26 classes. None passed in this numerical follow-up ([217](iterations/iter-217-report.md)).
+- Checked the remaining positive-mirror roots. The coarse z enclosures do not exclude any further root case ([218](iterations/iter-218-report.md)).
+- Verified that both alignments also attain the same registered mass, CP phase and atmospheric-angle triplet within tolerance ([219](iterations/iter-219-report.md)).
+
 ## v0.27 (2026-12-11)
 
 - Added the [research map](research-map.md), mirrored agent instructions, a bounded expression catalogue and a round audit.

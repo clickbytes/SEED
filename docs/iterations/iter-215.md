@@ -1,0 +1,3 @@
+# Iteration 215 — Joint phase and mass target
+
+Probe 254. Test whether the two alignments of the new class can also share the pair (3.000 meV, 105.0°) at exact zero mismatch. The phase target is chosen between the two independent 213 controls, not from a subsequent sweep. Use the same joint gate and fixed operator, down signs, mirror and inverse root as in 209. Minimize the maximum of the target offsets scaled by 0.001 meV and 0.1°. Record the best feasible candidate per alignment, verify the physical-coordinates reconstruction and classify the pair as numerically reproduced only if both offsets are within these tolerances in both alignments. Failure of the numerical search is not an exclusion. No evidence bits.

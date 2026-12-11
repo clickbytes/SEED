@@ -1,0 +1,231 @@
+{
+  "iteration": 210,
+  "probe": 249,
+  "claim": "For every geometry-valid point in the iter198 input box, mirror=-1 implies r_B > 2.",
+  "derivation": [
+    "s\u00b2 is affine in k\u00b2 and t_d\u00b2; t_d\u00b2 is monotone in R_CKM, so max(s\u00b2) is attained at one of four (k,R_CKM) corners.",
+    "For valid geometry S=s\u00b2(1-r_d\u00b2) <= s\u00b2_max(1-r_d_min\u00b2), hence H22=1-S >= 1-S_max.",
+    "Negative mirror and r_d<1 give Re(H12)<=0, so G11 >= H22/y\u00b2 and lambda_max(G)>=G11.",
+    "det(G)=r_d\u00b2/(y\u00b2z\u00b2), and r_B\u00b2=lambda_max(G)\u00b2/det(G)-1; using box extrema gives the reported uniform lower bound."
+  ],
+  "outward_padding": 1e-12,
+  "results": [
+    {
+      "signs": [
+        1,
+        1
+      ],
+      "mirror": -1,
+      "s2_corner_values": [
+        {
+          "k": 0.22176,
+          "R_CKM": 0.20067544467966322,
+          "t_d_squared": 5.912329926323568e-05,
+          "s_squared": 0.03870447464094363,
+          "x": 0.010071952726509098
+        },
+        {
+          "k": 0.22176,
+          "R_CKM": 0.21332455532033676,
+          "t_d_squared": 6.647695727184966e-05,
+          "s_squared": 0.04353682491808807,
+          "x": -0.014685095672428952
+        },
+        {
+          "k": 0.22686,
+          "R_CKM": 0.20067544467966322,
+          "t_d_squared": 5.912329926323568e-05,
+          "s_squared": 0.038696024509889786,
+          "x": 0.022058283629235204
+        },
+        {
+          "k": 0.22686,
+          "R_CKM": 0.21332455532033676,
+          "t_d_squared": 6.647695727184966e-05,
+          "s_squared": 0.04352837478703423,
+          "x": -0.002698764769702844
+        }
+      ],
+      "s2_max_raw": 0.04353682491808807,
+      "s2_max_padded": 0.04353682491908807,
+      "r_d_min": 0.048561459764664305,
+      "r_d_max": 0.051951364402471965,
+      "y_max": 0.42,
+      "z_min": 0.13,
+      "S_max_raw": 0.04343415570920805,
+      "S_max_padded": 0.04343415571020805,
+      "H22_lower_padded": 0.956565844288792,
+      "lambda_ratio_lower_padded": 5.699174749109032,
+      "r_B_lower_bound": 5.610756884849137,
+      "certifies_r_B_gt_2": true,
+      "random_draws": 25000,
+      "geometry_valid_random_draws": 25000,
+      "geometry_valid_box_corners": 32,
+      "minimum_sampled_exact_r_B": 37.847189461145106,
+      "sampled_bound_violation": 0.0
+    },
+    {
+      "signs": [
+        1,
+        -1
+      ],
+      "mirror": -1,
+      "s2_corner_values": [
+        {
+          "k": 0.22176,
+          "R_CKM": 0.20067544467966322,
+          "t_d_squared": 5.9123299263241246e-05,
+          "s_squared": 0.03871910901733829,
+          "x": -0.010721266821351234
+        },
+        {
+          "k": 0.22176,
+          "R_CKM": 0.21332455532033676,
+          "t_d_squared": 6.64769572718559e-05,
+          "s_squared": 0.043516606244778745,
+          "x": 0.01404255911449883
+        },
+        {
+          "k": 0.22686,
+          "R_CKM": 0.20067544467966322,
+          "t_d_squared": 5.9123299263241246e-05,
+          "s_squared": 0.03872753097074088,
+          "x": -0.02270759774390897
+        },
+        {
+          "k": 0.22686,
+          "R_CKM": 0.21332455532033676,
+          "t_d_squared": 6.64769572718559e-05,
+          "s_squared": 0.04352502819818134,
+          "x": 0.0020562281919410965
+        }
+      ],
+      "s2_max_raw": 0.04352502819818134,
+      "s2_max_padded": 0.04352502819918134,
+      "r_d_min": 0.048561459764664305,
+      "r_d_max": 0.051951364402471965,
+      "y_max": 0.42,
+      "z_min": 0.13,
+      "S_max_raw": 0.04342238680850757,
+      "S_max_padded": 0.043422386809507565,
+      "H22_lower_padded": 0.9565776131894924,
+      "lambda_ratio_lower_padded": 5.699244867671279,
+      "r_B_lower_bound": 5.610828108370226,
+      "certifies_r_B_gt_2": true,
+      "random_draws": 25000,
+      "geometry_valid_random_draws": 25000,
+      "geometry_valid_box_corners": 32,
+      "minimum_sampled_exact_r_B": 37.841615871163086,
+      "sampled_bound_violation": 0.0
+    },
+    {
+      "signs": [
+        -1,
+        1
+      ],
+      "mirror": -1,
+      "s2_corner_values": [
+        {
+          "k": 0.22176,
+          "R_CKM": 0.20067544467966322,
+          "t_d_squared": 5.912329926323553e-05,
+          "s_squared": 0.0387044465050639,
+          "x": 0.010070664020479892
+        },
+        {
+          "k": 0.22176,
+          "R_CKM": 0.21332455532033676,
+          "t_d_squared": 6.647695727184947e-05,
+          "s_squared": 0.04353686594513343,
+          "x": -0.014686370878385068
+        },
+        {
+          "k": 0.22686,
+          "R_CKM": 0.20067544467966322,
+          "t_d_squared": 5.912329926323553e-05,
+          "s_squared": 0.03869596288819551,
+          "x": 0.022056994899552387
+        },
+        {
+          "k": 0.22686,
+          "R_CKM": 0.21332455532033676,
+          "t_d_squared": 6.647695727184947e-05,
+          "s_squared": 0.04352838232826504,
+          "x": -0.0027000399993125724
+        }
+      ],
+      "s2_max_raw": 0.04353686594513343,
+      "s2_max_padded": 0.04353686594613343,
+      "r_d_min": 0.048561459764664305,
+      "r_d_max": 0.051951364402471965,
+      "y_max": 0.42,
+      "z_min": 0.13,
+      "S_max_raw": 0.04343419663950279,
+      "S_max_padded": 0.04343419664050279,
+      "H22_lower_padded": 0.9565658033584973,
+      "lambda_ratio_lower_padded": 5.699174505248242,
+      "r_B_lower_bound": 5.6107566371454345,
+      "certifies_r_B_gt_2": true,
+      "random_draws": 25000,
+      "geometry_valid_random_draws": 25000,
+      "geometry_valid_box_corners": 32,
+      "minimum_sampled_exact_r_B": 38.15303519224067,
+      "sampled_bound_violation": 0.0
+    },
+    {
+      "signs": [
+        -1,
+        -1
+      ],
+      "mirror": -1,
+      "s2_corner_values": [
+        {
+          "k": 0.22176,
+          "R_CKM": 0.20067544467966322,
+          "t_d_squared": 5.912329926324104e-05,
+          "s_squared": 0.038719079283158105,
+          "x": -0.010719987436347998
+        },
+        {
+          "k": 0.22176,
+          "R_CKM": 0.21332455532033676,
+          "t_d_squared": 6.647695727185566e-05,
+          "s_squared": 0.04351664519425445,
+          "x": 0.014043825193315113
+        },
+        {
+          "k": 0.22686,
+          "R_CKM": 0.20067544467966322,
+          "t_d_squared": 5.912329926324104e-05,
+          "s_squared": 0.038727467991889516,
+          "x": -0.022706318382218326
+        },
+        {
+          "k": 0.22686,
+          "R_CKM": 0.21332455532033676,
+          "t_d_squared": 6.647695727185566e-05,
+          "s_squared": 0.04352503390298585,
+          "x": 0.002057494247444785
+        }
+      ],
+      "s2_max_raw": 0.04352503390298585,
+      "s2_max_padded": 0.04352503390398585,
+      "r_d_min": 0.048561459764664305,
+      "r_d_max": 0.051951364402471965,
+      "y_max": 0.42,
+      "z_min": 0.13,
+      "S_max_raw": 0.04342239249985892,
+      "S_max_padded": 0.04342239250085892,
+      "H22_lower_padded": 0.9565776074981411,
+      "lambda_ratio_lower_padded": 5.6992448337624735,
+      "r_B_lower_bound": 5.610828073927078,
+      "certifies_r_B_gt_2": true,
+      "random_draws": 25000,
+      "geometry_valid_random_draws": 25000,
+      "geometry_valid_box_corners": 32,
+      "minimum_sampled_exact_r_B": 38.20540986905553,
+      "sampled_bound_violation": 0.0
+    }
+  ],
+  "conclusion": true
+}

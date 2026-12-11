@@ -27,7 +27,8 @@ def audit() -> list[str]:
     for d in sorted(p for p in (ROOT / "experiments").glob("20*-*") if p.is_dir()):
         if d.name in exempt:
             continue
-        if not (list(d.glob("output*.txt")) or list(d.glob("*.txt")) or list(d.glob("*.csv"))):
+        outputs = ("*.txt", "*.csv", "output*.json", "results.json", "*-results.json")
+        if not any(any(d.glob(pattern)) for pattern in outputs):
             problems.append(f"{d.name} has no output file")
     for md in list(ROOT.glob("findings/*.md")) + list(ROOT.glob("docs/*.md")) + list(ROOT.glob("docs/iterations/*.md")) + [ROOT / "README.md"]:
         for m in re.finditer(r"\]\(([^)#\s]+\.md)", md.read_text(encoding="utf-8")):

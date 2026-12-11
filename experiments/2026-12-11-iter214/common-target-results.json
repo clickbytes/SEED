@@ -1,0 +1,926 @@
+{
+  "protocol": {
+    "fixed_target_meV": 3.0,
+    "eta_deg": 0,
+    "alignments": [
+      "102",
+      "120"
+    ],
+    "cp_halves": [
+      0,
+      1
+    ],
+    "de_settings": {
+      "population": 80,
+      "generations": 240,
+      "seeds": [
+        21401,
+        21402
+      ]
+    },
+    "objective": "minimize |m_bb - target| among valid gate<=1 points in requested CP half",
+    "gate": "iter206 Q-conditioned original joint gate; exact eta=0",
+    "starts": "best rank fit among the refined iter209 witnesses per alignment",
+    "postcheck": "iter204 independent Takagi mass and reconstructed physical model gate"
+  },
+  "target_results": [
+    {
+      "alignment": "102",
+      "operator": [
+        3,
+        4.5,
+        0.16666666666666666
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "mirror": 1,
+      "half": 0,
+      "source_iter209_seed": 20902,
+      "fits": [
+        {
+          "seed": 21401,
+          "half": 0,
+          "root": 1,
+          "unit_coordinates": [
+            0.40103884584541427,
+            0.9582362794418974,
+            0.42498155184764086,
+            0.28542364637624273,
+            0.1423804488373197,
+            0.15851967342669254,
+            0.2855933310788115
+          ],
+          "gate": 0.916472558883827,
+          "rank": 0.916472558883827,
+          "feasible": true,
+          "delta_deg": 97.7780718276407,
+          "m_bb_meV": 2.999999574679792,
+          "target_residual_meV": 4.253202079418372e-07,
+          "physical_inputs": [
+            0.2127728574491104,
+            0.18888120420587845,
+            1.9198283639813365,
+            0.9550311053586121,
+            6.061383592627323,
+            0.02928533541216805,
+            1.7944358216628635
+          ],
+          "independent_takagi": {
+            "jq_quartet_12": -2.964816910312751e-05,
+            "jq_quartet_23": -2.9648169103168742e-05,
+            "jpmns_quartet": -0.03382334205535366,
+            "jpmns_orientation": -1,
+            "delta_raw_deg": 262.2219281723591,
+            "delta_from_j_and_moduli_deg": 97.77807182764087,
+            "delta_from_quartet_deg": 198.12334097336333,
+            "mee_meV": 2.999999574679781,
+            "epsilon": 0.11426785565143159,
+            "takagi_offdiag_max": 6.7946674919631045e-16,
+            "takagi_diag_imag_max": 2.7755575615628914e-17,
+            "unitarity_max": 4.440892098500626e-16,
+            "independent_gate": 0.916472558883827,
+            "shared_gate": 0.7152391023253675,
+            "held_out_quark_residuals": [
+              0.3143766934922834,
+              0.09862165276853574,
+              0.916472558883827
+            ],
+            "held_out_quark": [
+              86.42638753184289,
+              68.78897322214829,
+              0.21279628139823134
+            ],
+            "ckm_modulus_us": 0.2238052981138115,
+            "down_mass_ratio": 0.05000210669825527,
+            "charged_ratio": 10.343971096232629,
+            "mixing_angles": [
+              0.3078749005802081,
+              0.48402086688391777,
+              0.022938354304460687
+            ],
+            "heavy_mass_sign_by_branch": -1,
+            "det_full_down_vs_triangular": 3.411061126516797e-13,
+            "det_total_argument_raw_before_branch_sign_deg": 180.0,
+            "det_total_argument_after_branch_sign_deg": -7.951386703658792e-16,
+            "det_total_real_after_branch_sign": 9.739891077176347e-06,
+            "reported_lepton_delta_check": 97.77807182764087
+          }
+        },
+        {
+          "seed": 21402,
+          "half": 0,
+          "root": 1,
+          "unit_coordinates": [
+            0.23369401547619525,
+            0.862344189848795,
+            0.21868885753546274,
+            0.3497066837388691,
+            0.0,
+            0.007757772497284779,
+            0.253250845360135
+          ],
+          "gate": 0.9999999999999732,
+          "rank": 0.9999999999999732,
+          "feasible": true,
+          "delta_deg": 103.88008382119318,
+          "m_bb_meV": 2.9999992905253245,
+          "target_residual_meV": 7.094746754532366e-07,
+          "physical_inputs": [
+            0.23141493828427204,
+            0.18631888138426014,
+            1.9376415050148552,
+            0.8915010170290173,
+            6.079178362946213,
+            0.029013963990495113,
+            1.5912219905976095
+          ],
+          "independent_takagi": {
+            "jq_quartet_12": -2.949597934067197e-05,
+            "jq_quartet_23": -2.949597934064247e-05,
+            "jpmns_quartet": -0.03291234662393498,
+            "jpmns_orientation": -1,
+            "delta_raw_deg": 256.1199161788069,
+            "delta_from_j_and_moduli_deg": 103.8800838211931,
+            "delta_from_quartet_deg": 197.0213330420625,
+            "mee_meV": 2.9999992905253707,
+            "epsilon": 0.11969700559022364,
+            "takagi_offdiag_max": 2.203964127542673e-15,
+            "takagi_diag_imag_max": 5.551115123125783e-17,
+            "unitarity_max": 7.771561172376096e-16,
+            "independent_gate": 0.999999999999984,
+            "shared_gate": 0.999999999999984,
+            "held_out_quark_residuals": [
+              0.32987514300555326,
+              0.0705566604665524,
+              0.7246883796975402
+            ],
+            "held_out_quark": [
+              86.54107605824109,
+              68.56445328373242,
+              0.2115833317474023
+            ],
+            "ckm_modulus_us": 0.2229518394789284,
+            "down_mass_ratio": 0.04930279413706074,
+            "charged_ratio": 10.250000000000005,
+            "mixing_angles": [
+              0.30841097822322594,
+              0.45886533623874215,
+              0.022722378669618966
+            ],
+            "heavy_mass_sign_by_branch": -1,
+            "det_full_down_vs_triangular": 1.7053025658242404e-13,
+            "det_total_argument_raw_before_branch_sign_deg": 180.0,
+            "det_total_argument_after_branch_sign_deg": 0.0,
+            "det_total_real_after_branch_sign": 1.0449545212684337e-05,
+            "reported_lepton_delta_check": 103.8800838211931
+          }
+        }
+      ],
+      "best": {
+        "seed": 21401,
+        "half": 0,
+        "root": 1,
+        "unit_coordinates": [
+          0.40103884584541427,
+          0.9582362794418974,
+          0.42498155184764086,
+          0.28542364637624273,
+          0.1423804488373197,
+          0.15851967342669254,
+          0.2855933310788115
+        ],
+        "gate": 0.916472558883827,
+        "rank": 0.916472558883827,
+        "feasible": true,
+        "delta_deg": 97.7780718276407,
+        "m_bb_meV": 2.999999574679792,
+        "target_residual_meV": 4.253202079418372e-07,
+        "physical_inputs": [
+          0.2127728574491104,
+          0.18888120420587845,
+          1.9198283639813365,
+          0.9550311053586121,
+          6.061383592627323,
+          0.02928533541216805,
+          1.7944358216628635
+        ],
+        "independent_takagi": {
+          "jq_quartet_12": -2.964816910312751e-05,
+          "jq_quartet_23": -2.9648169103168742e-05,
+          "jpmns_quartet": -0.03382334205535366,
+          "jpmns_orientation": -1,
+          "delta_raw_deg": 262.2219281723591,
+          "delta_from_j_and_moduli_deg": 97.77807182764087,
+          "delta_from_quartet_deg": 198.12334097336333,
+          "mee_meV": 2.999999574679781,
+          "epsilon": 0.11426785565143159,
+          "takagi_offdiag_max": 6.7946674919631045e-16,
+          "takagi_diag_imag_max": 2.7755575615628914e-17,
+          "unitarity_max": 4.440892098500626e-16,
+          "independent_gate": 0.916472558883827,
+          "shared_gate": 0.7152391023253675,
+          "held_out_quark_residuals": [
+            0.3143766934922834,
+            0.09862165276853574,
+            0.916472558883827
+          ],
+          "held_out_quark": [
+            86.42638753184289,
+            68.78897322214829,
+            0.21279628139823134
+          ],
+          "ckm_modulus_us": 0.2238052981138115,
+          "down_mass_ratio": 0.05000210669825527,
+          "charged_ratio": 10.343971096232629,
+          "mixing_angles": [
+            0.3078749005802081,
+            0.48402086688391777,
+            0.022938354304460687
+          ],
+          "heavy_mass_sign_by_branch": -1,
+          "det_full_down_vs_triangular": 3.411061126516797e-13,
+          "det_total_argument_raw_before_branch_sign_deg": 180.0,
+          "det_total_argument_after_branch_sign_deg": -7.951386703658792e-16,
+          "det_total_real_after_branch_sign": 9.739891077176347e-06,
+          "reported_lepton_delta_check": 97.77807182764087
+        }
+      }
+    },
+    {
+      "alignment": "102",
+      "operator": [
+        3,
+        4.5,
+        0.16666666666666666
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "mirror": 1,
+      "half": 1,
+      "source_iter209_seed": 20902,
+      "fits": [
+        {
+          "seed": 21401,
+          "half": 1,
+          "root": 1,
+          "unit_coordinates": [
+            1.0,
+            0.5544904171909593,
+            0.5550623891496065,
+            0.3366789963944777,
+            0.02220445137370637,
+            0.0,
+            0.7156516035355176
+          ],
+          "gate": 1.0000000000000098,
+          "rank": 1.0000000000000098,
+          "feasible": false,
+          "delta_deg": 260.1167641138286,
+          "m_bb_meV": 2.9999999051756836,
+          "target_residual_meV": 9.482431639895594e-08,
+          "physical_inputs": [
+            0.22763690895439853,
+            0.1825183544317294,
+            1.9633955480099328,
+            0.9279610992409824,
+            0.20123748959654125,
+            0.029,
+            4.496571640393874
+          ],
+          "independent_takagi": {
+            "jq_quartet_12": -2.899325397232727e-05,
+            "jq_quartet_23": -2.8993253972302365e-05,
+            "jpmns_quartet": 0.0327036853525224,
+            "jpmns_orientation": -1,
+            "delta_raw_deg": 99.88323588617146,
+            "delta_from_j_and_moduli_deg": 260.11676411382854,
+            "delta_from_quartet_deg": 162.29755745175945,
+            "mee_meV": 2.999999905175693,
+            "epsilon": 0.11389252381540887,
+            "takagi_offdiag_max": 4.440892098500626e-16,
+            "takagi_diag_imag_max": 3.3306690738754696e-16,
+            "unitarity_max": 4.440892098500626e-16,
+            "independent_gate": 1.0000000000000098,
+            "shared_gate": 1.0000000000000098,
+            "held_out_quark_residuals": [
+              0.9851532929476983,
+              0.48025761254406696,
+              0.10898083438192467
+            ],
+            "held_out_quark": [
+              91.39013436781296,
+              64.15793909964746,
+              0.20768925531590493
+            ],
+            "ckm_modulus_us": 0.22686000000000003,
+            "down_mass_ratio": 0.05044306833191517,
+            "charged_ratio": 10.264654937906638,
+            "mixing_angles": [
+              0.3042142039103214,
+              0.4838474408911085,
+              0.021785652802696783
+            ],
+            "heavy_mass_sign_by_branch": -1,
+            "det_full_down_vs_triangular": 6.821210263296962e-13,
+            "det_total_argument_raw_before_branch_sign_deg": 180.0,
+            "det_total_argument_after_branch_sign_deg": 0.0,
+            "det_total_real_after_branch_sign": 1.0069278560529914e-05,
+            "reported_lepton_delta_check": 260.11676411382854
+          }
+        },
+        {
+          "seed": 21402,
+          "half": 1,
+          "root": 1,
+          "unit_coordinates": [
+            0.5404970906236637,
+            0.3383635755430414,
+            0.022645179789766857,
+            0.23079521690722032,
+            0.262095584575579,
+            0.25081751206580727,
+            0.7271047436990487
+          ],
+          "gate": 0.9833321638523432,
+          "rank": 0.9833321638523432,
+          "feasible": true,
+          "delta_deg": 260.8387797372419,
+          "m_bb_meV": 3.0000017890200787,
+          "target_residual_meV": 1.7890200787462618e-06,
+          "physical_inputs": [
+            0.19693061290309388,
+            0.18262026975121143,
+            1.9538848162334272,
+            1.0123116113189123,
+            0.21903640617337172,
+            0.029451471521718453,
+            4.568533842390441
+          ],
+          "independent_takagi": {
+            "jq_quartet_12": -2.864322010791981e-05,
+            "jq_quartet_23": -2.8643220107920307e-05,
+            "jpmns_quartet": 0.034071824811273334,
+            "jpmns_orientation": -1,
+            "delta_raw_deg": 99.16122026275781,
+            "delta_from_j_and_moduli_deg": 260.8387797372422,
+            "delta_from_quartet_deg": 162.11296027614054,
+            "mee_meV": 3.000001789020079,
+            "epsilon": 0.11690410399533017,
+            "takagi_offdiag_max": 2.4365301257266767e-16,
+            "takagi_diag_imag_max": 2.636779683484747e-16,
+            "unitarity_max": 1.1102230246251565e-15,
+            "independent_gate": 0.9833321638523432,
+            "shared_gate": 0.9547096404204447,
+            "held_out_quark_residuals": [
+              0.9833321638523432,
+              0.5144405588988752,
+              0.3232728489139202
+            ],
+            "held_out_quark": [
+              91.37665801250733,
+              63.884475528809,
+              0.20495544298348103
+            ],
+            "ckm_modulus_us": 0.2245165351621807,
+            "down_mass_ratio": 0.048638224764657664,
+            "charged_ratio": 10.422983085819883,
+            "mixing_angles": [
+              0.31015204320311823,
+              0.4736801399306505,
+              0.02341298043661119
+            ],
+            "heavy_mass_sign_by_branch": -1,
+            "det_full_down_vs_triangular": 5.706210443083598e-14,
+            "det_total_argument_raw_before_branch_sign_deg": 180.0,
+            "det_total_argument_after_branch_sign_deg": 7.95138670365879e-16,
+            "det_total_real_after_branch_sign": 8.71588203571302e-06,
+            "reported_lepton_delta_check": 260.8387797372422
+          }
+        }
+      ],
+      "best": {
+        "seed": 21402,
+        "half": 1,
+        "root": 1,
+        "unit_coordinates": [
+          0.5404970906236637,
+          0.3383635755430414,
+          0.022645179789766857,
+          0.23079521690722032,
+          0.262095584575579,
+          0.25081751206580727,
+          0.7271047436990487
+        ],
+        "gate": 0.9833321638523432,
+        "rank": 0.9833321638523432,
+        "feasible": true,
+        "delta_deg": 260.8387797372419,
+        "m_bb_meV": 3.0000017890200787,
+        "target_residual_meV": 1.7890200787462618e-06,
+        "physical_inputs": [
+          0.19693061290309388,
+          0.18262026975121143,
+          1.9538848162334272,
+          1.0123116113189123,
+          0.21903640617337172,
+          0.029451471521718453,
+          4.568533842390441
+        ],
+        "independent_takagi": {
+          "jq_quartet_12": -2.864322010791981e-05,
+          "jq_quartet_23": -2.8643220107920307e-05,
+          "jpmns_quartet": 0.034071824811273334,
+          "jpmns_orientation": -1,
+          "delta_raw_deg": 99.16122026275781,
+          "delta_from_j_and_moduli_deg": 260.8387797372422,
+          "delta_from_quartet_deg": 162.11296027614054,
+          "mee_meV": 3.000001789020079,
+          "epsilon": 0.11690410399533017,
+          "takagi_offdiag_max": 2.4365301257266767e-16,
+          "takagi_diag_imag_max": 2.636779683484747e-16,
+          "unitarity_max": 1.1102230246251565e-15,
+          "independent_gate": 0.9833321638523432,
+          "shared_gate": 0.9547096404204447,
+          "held_out_quark_residuals": [
+            0.9833321638523432,
+            0.5144405588988752,
+            0.3232728489139202
+          ],
+          "held_out_quark": [
+            91.37665801250733,
+            63.884475528809,
+            0.20495544298348103
+          ],
+          "ckm_modulus_us": 0.2245165351621807,
+          "down_mass_ratio": 0.048638224764657664,
+          "charged_ratio": 10.422983085819883,
+          "mixing_angles": [
+            0.31015204320311823,
+            0.4736801399306505,
+            0.02341298043661119
+          ],
+          "heavy_mass_sign_by_branch": -1,
+          "det_full_down_vs_triangular": 5.706210443083598e-14,
+          "det_total_argument_raw_before_branch_sign_deg": 180.0,
+          "det_total_argument_after_branch_sign_deg": 7.95138670365879e-16,
+          "det_total_real_after_branch_sign": 8.71588203571302e-06,
+          "reported_lepton_delta_check": 260.8387797372422
+        }
+      }
+    },
+    {
+      "alignment": "120",
+      "operator": [
+        3,
+        4.5,
+        0.16666666666666666
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "mirror": 1,
+      "half": 0,
+      "source_iter209_seed": 20902,
+      "fits": [
+        {
+          "seed": 21401,
+          "half": 0,
+          "root": 1,
+          "unit_coordinates": [
+            0.24452178997610735,
+            0.9119282921838321,
+            0.22619257790970543,
+            0.24208840652960692,
+            0.17884610798422715,
+            0.6252803820858668,
+            0.6553636402323317
+          ],
+          "gate": 0.8238565843676686,
+          "rank": 0.8238565843676686,
+          "feasible": true,
+          "delta_deg": 101.91600247859868,
+          "m_bb_meV": 3.0000006451421077,
+          "target_residual_meV": 6.451421077358077e-07,
+          "physical_inputs": [
+            0.200205637893586,
+            0.18875420382084793,
+            1.9619140446584458,
+            0.992220890883434,
+            6.0394546953164285,
+            0.030125504687754562,
+            4.117771195167515
+          ],
+          "independent_takagi": {
+            "jq_quartet_12": -2.9569026926266895e-05,
+            "jq_quartet_23": -2.956902692628616e-05,
+            "jpmns_quartet": -0.033130534951608615,
+            "jpmns_orientation": -1,
+            "delta_raw_deg": 258.08399752140116,
+            "delta_from_j_and_moduli_deg": 101.91600247859883,
+            "delta_from_quartet_deg": 196.71627032863552,
+            "mee_meV": 3.0000006451421046,
+            "epsilon": 0.10689669508201524,
+            "takagi_offdiag_max": 2.8609792490763985e-16,
+            "takagi_diag_imag_max": 2.0816681711721685e-16,
+            "unitarity_max": 6.661338147750939e-16,
+            "independent_gate": 0.8238565843676686,
+            "shared_gate": 0.6423077840315264,
+            "held_out_quark_residuals": [
+              0.28744612036417694,
+              0.1118083196007138,
+              0.8238565843676686
+            ],
+            "held_out_quark": [
+              86.2271012906949,
+              68.89446655680571,
+              0.212210526543857
+            ],
+            "ckm_modulus_us": 0.2230070611288781,
+            "down_mass_ratio": 0.04932823103355805,
+            "charged_ratio": 10.368038431269596,
+            "mixing_angles": [
+              0.31609927496975676,
+              0.4556656024038658,
+              0.022371878886229307
+            ],
+            "heavy_mass_sign_by_branch": -1,
+            "det_full_down_vs_triangular": 0.0,
+            "det_total_argument_raw_before_branch_sign_deg": 180.0,
+            "det_total_argument_after_branch_sign_deg": 0.0,
+            "det_total_real_after_branch_sign": 9.158451865684072e-06,
+            "reported_lepton_delta_check": 101.91600247859883
+          }
+        },
+        {
+          "seed": 21402,
+          "half": 0,
+          "root": 1,
+          "unit_coordinates": [
+            0.457433245570302,
+            0.9639894825872317,
+            0.08118843679847836,
+            0.15312021112633234,
+            0.38977491212693666,
+            0.7512901466616345,
+            0.6941066538549788
+          ],
+          "gate": 0.927978965174504,
+          "rank": 0.927978965174504,
+          "feasible": true,
+          "delta_deg": 94.47248966522858,
+          "m_bb_meV": 3.0000114241669427,
+          "target_residual_meV": 1.1424166942664016e-05,
+          "physical_inputs": [
+            0.17440486122663637,
+            0.1918482102922831,
+            1.9688817624850132,
+            1.0754287438578491,
+            6.049451953011057,
+            0.030352322263990945,
+            4.36120072911719
+          ],
+          "independent_takagi": {
+            "jq_quartet_12": -2.9660578402927046e-05,
+            "jq_quartet_23": -2.9660578402941757e-05,
+            "jpmns_quartet": -0.03426249816188551,
+            "jpmns_orientation": -1,
+            "delta_raw_deg": 265.5275103347717,
+            "delta_from_j_and_moduli_deg": 94.47248966522828,
+            "delta_from_quartet_deg": 197.96073679802137,
+            "mee_meV": 3.0000114241669573,
+            "epsilon": 0.11295293752509879,
+            "takagi_offdiag_max": 5.248879244523814e-16,
+            "takagi_diag_imag_max": 4.3021142204224816e-16,
+            "unitarity_max": 4.440892098500626e-16,
+            "independent_gate": 0.9279789651745084,
+            "shared_gate": 0.837623126403041,
+            "held_out_quark_residuals": [
+              0.33453162231377614,
+              0.08392340659251829,
+              0.9279789651745084
+            ],
+            "held_out_quark": [
+              86.57553400512194,
+              68.67138725274015,
+              0.21286905430135503
+            ],
+            "ckm_modulus_us": 0.22409290955240874,
+            "down_mass_ratio": 0.04883668082310383,
+            "charged_ratio": 10.507251442003765,
+            "mixing_angles": [
+              0.31629875384121797,
+              0.4840379284996239,
+              0.022906224737364263
+            ],
+            "heavy_mass_sign_by_branch": -1,
+            "det_full_down_vs_triangular": 3.411869260195656e-13,
+            "det_total_argument_raw_before_branch_sign_deg": 180.0,
+            "det_total_argument_after_branch_sign_deg": 1.5902773407317584e-15,
+            "det_total_real_after_branch_sign": 8.10896580954238e-06,
+            "reported_lepton_delta_check": 94.47248966522828
+          }
+        }
+      ],
+      "best": {
+        "seed": 21401,
+        "half": 0,
+        "root": 1,
+        "unit_coordinates": [
+          0.24452178997610735,
+          0.9119282921838321,
+          0.22619257790970543,
+          0.24208840652960692,
+          0.17884610798422715,
+          0.6252803820858668,
+          0.6553636402323317
+        ],
+        "gate": 0.8238565843676686,
+        "rank": 0.8238565843676686,
+        "feasible": true,
+        "delta_deg": 101.91600247859868,
+        "m_bb_meV": 3.0000006451421077,
+        "target_residual_meV": 6.451421077358077e-07,
+        "physical_inputs": [
+          0.200205637893586,
+          0.18875420382084793,
+          1.9619140446584458,
+          0.992220890883434,
+          6.0394546953164285,
+          0.030125504687754562,
+          4.117771195167515
+        ],
+        "independent_takagi": {
+          "jq_quartet_12": -2.9569026926266895e-05,
+          "jq_quartet_23": -2.956902692628616e-05,
+          "jpmns_quartet": -0.033130534951608615,
+          "jpmns_orientation": -1,
+          "delta_raw_deg": 258.08399752140116,
+          "delta_from_j_and_moduli_deg": 101.91600247859883,
+          "delta_from_quartet_deg": 196.71627032863552,
+          "mee_meV": 3.0000006451421046,
+          "epsilon": 0.10689669508201524,
+          "takagi_offdiag_max": 2.8609792490763985e-16,
+          "takagi_diag_imag_max": 2.0816681711721685e-16,
+          "unitarity_max": 6.661338147750939e-16,
+          "independent_gate": 0.8238565843676686,
+          "shared_gate": 0.6423077840315264,
+          "held_out_quark_residuals": [
+            0.28744612036417694,
+            0.1118083196007138,
+            0.8238565843676686
+          ],
+          "held_out_quark": [
+            86.2271012906949,
+            68.89446655680571,
+            0.212210526543857
+          ],
+          "ckm_modulus_us": 0.2230070611288781,
+          "down_mass_ratio": 0.04932823103355805,
+          "charged_ratio": 10.368038431269596,
+          "mixing_angles": [
+            0.31609927496975676,
+            0.4556656024038658,
+            0.022371878886229307
+          ],
+          "heavy_mass_sign_by_branch": -1,
+          "det_full_down_vs_triangular": 0.0,
+          "det_total_argument_raw_before_branch_sign_deg": 180.0,
+          "det_total_argument_after_branch_sign_deg": 0.0,
+          "det_total_real_after_branch_sign": 9.158451865684072e-06,
+          "reported_lepton_delta_check": 101.91600247859883
+        }
+      }
+    },
+    {
+      "alignment": "120",
+      "operator": [
+        3,
+        4.5,
+        0.16666666666666666
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "mirror": 1,
+      "half": 1,
+      "source_iter209_seed": 20902,
+      "fits": [
+        {
+          "seed": 21401,
+          "half": 1,
+          "root": 1,
+          "unit_coordinates": [
+            0.9721895956188358,
+            0.5304117932606709,
+            0.10116319509391221,
+            0.2402777959982859,
+            0.16649807024070776,
+            0.9823082329767624,
+            0.3213002493686824
+          ],
+          "gate": 0.9960022492146806,
+          "rank": 0.9960022492146806,
+          "feasible": true,
+          "delta_deg": 262.356297407383,
+          "m_bb_meV": 3.0000252788074295,
+          "target_residual_meV": 2.5278807429529593e-05,
+          "physical_inputs": [
+            0.19968056083950292,
+            0.1839509313662654,
+            1.986717180946166,
+            1.0010043040464758,
+            0.223179843274202,
+            0.030768154819358174,
+            2.0187890060264424
+          ],
+          "independent_takagi": {
+            "jq_quartet_12": -2.8952459163122946e-05,
+            "jq_quartet_23": -2.895245916311508e-05,
+            "jpmns_quartet": 0.033696799872774366,
+            "jpmns_orientation": -1,
+            "delta_raw_deg": 97.6437025926175,
+            "delta_from_j_and_moduli_deg": 262.3562974073825,
+            "delta_from_quartet_deg": 162.6002290077298,
+            "mee_meV": 3.000025278807462,
+            "epsilon": 0.11129273112274805,
+            "takagi_offdiag_max": 1.3176146108055781e-15,
+            "takagi_diag_imag_max": 4.3021142204224816e-16,
+            "unitarity_max": 8.881784197001252e-16,
+            "independent_gate": 0.9960022492146806,
+            "shared_gate": 0.9443791912375918,
+            "held_out_quark_residuals": [
+              0.9960022492146806,
+              0.49232317385817836,
+              0.060823586521289025
+            ],
+            "held_out_quark": [
+              91.47041664418863,
+              64.06141460913457,
+              0.20738468213773517
+            ],
+            "ckm_modulus_us": 0.22671816693765587,
+            "down_mass_ratio": 0.04890439334888869,
+            "charged_ratio": 10.359888726358902,
+            "mixing_angles": [
+              0.31596214899227304,
+              0.47256604926439844,
+              0.02245485910642815
+            ],
+            "heavy_mass_sign_by_branch": -1,
+            "det_full_down_vs_triangular": 3.410605131648481e-13,
+            "det_total_argument_raw_before_branch_sign_deg": 180.0,
+            "det_total_argument_after_branch_sign_deg": 0.0,
+            "det_total_real_after_branch_sign": 8.901986063900518e-06,
+            "reported_lepton_delta_check": 262.3562974073825
+          }
+        },
+        {
+          "seed": 21402,
+          "half": 1,
+          "root": 1,
+          "unit_coordinates": [
+            0.6771548757145647,
+            0.4172688407789183,
+            0.0350470386631337,
+            0.26192557555927787,
+            0.09132776354060232,
+            1.0,
+            0.29056516019943474
+          ],
+          "gate": 0.969320302807252,
+          "rank": 0.969320302807252,
+          "feasible": true,
+          "delta_deg": 268.63809795649956,
+          "m_bb_meV": 2.999999957821249,
+          "target_residual_meV": 4.217875115841707e-08,
+          "physical_inputs": [
+            0.20595841691219058,
+            0.18185644852832955,
+            1.9934553219745068,
+            0.9811079272734607,
+            0.19993512774387578,
+            0.0308,
+            1.825674745343371
+          ],
+          "independent_takagi": {
+            "jq_quartet_12": -2.87734971730208e-05,
+            "jq_quartet_23": -2.8773497173032267e-05,
+            "jpmns_quartet": 0.033737903885339676,
+            "jpmns_orientation": -1,
+            "delta_raw_deg": 91.36190204350066,
+            "delta_from_j_and_moduli_deg": 268.63809795649934,
+            "delta_from_quartet_deg": 161.99832888107997,
+            "mee_meV": 2.999999957821234,
+            "epsilon": 0.116459503703957,
+            "takagi_offdiag_max": 5.769962325848782e-16,
+            "takagi_diag_imag_max": 3.0531133177191805e-16,
+            "unitarity_max": 1.1102230246251565e-15,
+            "independent_gate": 0.969320302807252,
+            "shared_gate": 0.9299059226737156,
+            "held_out_quark_residuals": [
+              0.969320302807252,
+              0.4908745944229622,
+              0.16546231844216142
+            ],
+            "held_out_quark": [
+              91.27297024077366,
+              64.0730032446163,
+              0.20595352441358136
+            ],
+            "ckm_modulus_us": 0.2252134898661443,
+            "down_mass_ratio": 0.04868026588356992,
+            "charged_ratio": 10.31027632393681,
+            "mixing_angles": [
+              0.3167450433853399,
+              0.4971333441952607,
+              0.022008639877497013
+            ],
+            "heavy_mass_sign_by_branch": -1,
+            "det_full_down_vs_triangular": 3.410605131648481e-13,
+            "det_total_argument_raw_before_branch_sign_deg": 180.0,
+            "det_total_argument_after_branch_sign_deg": 0.0,
+            "det_total_real_after_branch_sign": 9.077314480458279e-06,
+            "reported_lepton_delta_check": 268.63809795649934
+          }
+        }
+      ],
+      "best": {
+        "seed": 21402,
+        "half": 1,
+        "root": 1,
+        "unit_coordinates": [
+          0.6771548757145647,
+          0.4172688407789183,
+          0.0350470386631337,
+          0.26192557555927787,
+          0.09132776354060232,
+          1.0,
+          0.29056516019943474
+        ],
+        "gate": 0.969320302807252,
+        "rank": 0.969320302807252,
+        "feasible": true,
+        "delta_deg": 268.63809795649956,
+        "m_bb_meV": 2.999999957821249,
+        "target_residual_meV": 4.217875115841707e-08,
+        "physical_inputs": [
+          0.20595841691219058,
+          0.18185644852832955,
+          1.9934553219745068,
+          0.9811079272734607,
+          0.19993512774387578,
+          0.0308,
+          1.825674745343371
+        ],
+        "independent_takagi": {
+          "jq_quartet_12": -2.87734971730208e-05,
+          "jq_quartet_23": -2.8773497173032267e-05,
+          "jpmns_quartet": 0.033737903885339676,
+          "jpmns_orientation": -1,
+          "delta_raw_deg": 91.36190204350066,
+          "delta_from_j_and_moduli_deg": 268.63809795649934,
+          "delta_from_quartet_deg": 161.99832888107997,
+          "mee_meV": 2.999999957821234,
+          "epsilon": 0.116459503703957,
+          "takagi_offdiag_max": 5.769962325848782e-16,
+          "takagi_diag_imag_max": 3.0531133177191805e-16,
+          "unitarity_max": 1.1102230246251565e-15,
+          "independent_gate": 0.969320302807252,
+          "shared_gate": 0.9299059226737156,
+          "held_out_quark_residuals": [
+            0.969320302807252,
+            0.4908745944229622,
+            0.16546231844216142
+          ],
+          "held_out_quark": [
+            91.27297024077366,
+            64.0730032446163,
+            0.20595352441358136
+          ],
+          "ckm_modulus_us": 0.2252134898661443,
+          "down_mass_ratio": 0.04868026588356992,
+          "charged_ratio": 10.31027632393681,
+          "mixing_angles": [
+            0.3167450433853399,
+            0.4971333441952607,
+            0.022008639877497013
+          ],
+          "heavy_mass_sign_by_branch": -1,
+          "det_full_down_vs_triangular": 3.410605131648481e-13,
+          "det_total_argument_raw_before_branch_sign_deg": 180.0,
+          "det_total_argument_after_branch_sign_deg": 0.0,
+          "det_total_real_after_branch_sign": 9.077314480458279e-06,
+          "reported_lepton_delta_check": 268.63809795649934
+        }
+      }
+    }
+  ],
+  "all_four_halves_feasible": true,
+  "largest_target_residual_meV": 1.7890200787462618e-06
+}
