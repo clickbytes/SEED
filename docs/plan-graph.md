@@ -4,6 +4,8 @@ Grown from [review 156](review-156.md) at the owner's request ("from this a grap
 
 The whole plan, history included, as one generated tree: [`plan-tree-full.md`](plan-tree-full.md).
 
+Documentation work has its own five-level dependency graph: [SEED documentation plan](plan-seed-documentation.md).
+
 Legend: green done · blue live (a lead or a sealed row waiting) · yellow next step the session can run · orange the owner's decision · grey waiting for a measurement · red closed.
 
 ```mermaid
