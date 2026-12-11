@@ -1,0 +1,126 @@
+[
+  {
+    "phase": 255.0,
+    "targets": {
+      "2.95": {
+        "step_meV": 5e-05,
+        "m1_meV": 4.116137396506318,
+        "cap_deg": 59.32879036745068,
+        "mass_curvature_meV_inverse": 0.16102070787837874,
+        "angle_slope_meV_per_radian": -6.7817673030745595,
+        "residual": [
+          8.881784197001252e-16,
+          8.881784197001252e-12
+        ]
+      },
+      "2.99": {
+        "step_meV": 5e-05,
+        "m1_meV": 4.126093848559511,
+        "cap_deg": 59.073703746167496,
+        "mass_curvature_meV_inverse": 0.16133760993852775,
+        "angle_slope_meV_per_radian": -6.769919883859998,
+        "residual": [
+          3.4638958368304884e-14,
+          8.881784197001252e-12
+        ]
+      },
+      "3.00": {
+        "step_meV": 5e-05,
+        "m1_meV": 4.128672563560701,
+        "cap_deg": 59.01006461972644,
+        "mass_curvature_meV_inverse": 0.16143495429332688,
+        "angle_slope_meV_per_radian": -6.766955945769482,
+        "residual": [
+          0.0,
+          8.881784197001252e-12
+        ]
+      },
+      "3.01": {
+        "step_meV": 5e-05,
+        "m1_meV": 4.131286932611667,
+        "cap_deg": 58.946478119970344,
+        "mass_curvature_meV_inverse": 0.1615362066331727,
+        "angle_slope_meV_per_radian": -6.763991253269097,
+        "residual": [
+          6.838973831690964e-14,
+          0.0
+        ]
+      },
+      "3.05": {
+        "step_meV": 5e-05,
+        "m1_meV": 4.142099080039239,
+        "cap_deg": 58.69265479865121,
+        "mass_curvature_meV_inverse": 0.16201440189433924,
+        "angle_slope_meV_per_radian": -6.752125714877266,
+        "residual": [
+          2.5579538487363607e-13,
+          0.0
+        ]
+      }
+    },
+    "angle_sensitivity_small_deg_per_meV": -6.361281309857603,
+    "angle_sensitivity_large_deg_per_meV": -6.361355687994674
+  },
+  {
+    "phase": 257.5,
+    "targets": {
+      "2.95": {
+        "step_meV": 5e-05,
+        "m1_meV": 4.077629318701023,
+        "cap_deg": 61.78750198760546,
+        "mass_curvature_meV_inverse": 0.1708482244566767,
+        "angle_slope_meV_per_radian": -6.778313291171401,
+        "residual": [
+          1.240785252321075e-12,
+          -8.881784197001252e-12
+        ]
+      },
+      "2.99": {
+        "step_meV": 5e-05,
+        "m1_meV": 4.0886994797774125,
+        "cap_deg": 61.53088945734116,
+        "mass_curvature_meV_inverse": 0.1712130881514895,
+        "angle_slope_meV_per_radian": -6.765952143465981,
+        "residual": [
+          -1.7763568394002505e-15,
+          0.0
+        ]
+      },
+      "3.00": {
+        "step_meV": 5e-05,
+        "m1_meV": 4.091560757495671,
+        "cap_deg": 61.466885295310256,
+        "mass_curvature_meV_inverse": 0.17132322227553232,
+        "angle_slope_meV_per_radian": -6.762862796376723,
+        "residual": [
+          0.0,
+          0.0
+        ]
+      },
+      "3.01": {
+        "step_meV": 5e-05,
+        "m1_meV": 4.094459256701165,
+        "cap_deg": 61.402940198043964,
+        "mass_curvature_meV_inverse": 0.17143975128419697,
+        "angle_slope_meV_per_radian": -6.759773876323649,
+        "residual": [
+          1.7763568394002505e-15,
+          0.0
+        ]
+      },
+      "3.05": {
+        "step_meV": 5e-05,
+        "m1_meV": 4.106422756949913,
+        "cap_deg": 61.14774553992102,
+        "mass_curvature_meV_inverse": 0.1719858033766286,
+        "angle_slope_meV_per_radian": -6.7474229737651825,
+        "residual": [
+          1.7763568394002505e-15,
+          8.881784197001252e-12
+        ]
+      }
+    },
+    "angle_sensitivity_small_deg_per_meV": -6.3974629648598125,
+    "angle_sensitivity_large_deg_per_meV": -6.397564476844408
+  }
+]

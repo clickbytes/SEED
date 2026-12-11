@@ -1,0 +1,3 @@
+# Iteration 393 / Probe 432 — full completion at upper-phase same-sign witnesses
+
+Preregistered test. Use exactly the 391 numerical best full-band same-sign witness and, if it passes both splitting requirements, the 391 numerical best strictly interior phase/reactor witness. For each, fit classes 102 and 120 with explicit intrinsic `(+,+)` relative to the aligned CP convention, keeping all original 289 fit tolerances and quark/heavy gates. Use the complete saved 289 start catalogue, with branch-matched warm starts from 342; no exclusion from optimizer failure. Independently replay verified trials with 310 using their target normalization and check both signed invariants at every shared completion.

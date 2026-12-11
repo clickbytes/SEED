@@ -1,0 +1,32 @@
+{
+  "prior_count": 78596,
+  "projection": [
+    [
+      0.028999999999999998,
+      0.030800000000000004
+    ],
+    [
+      0.5066496812499999,
+      0.51453179375
+    ],
+    [
+      0.021349999999999997,
+      0.022200000000000004
+    ],
+    [
+      257.49999999999994,
+      259.30000000000007
+    ]
+  ],
+  "counts": {
+    "visited": 2993,
+    "monotone_reactor": 2685,
+    "monotone_phase": 2682,
+    "mass_above_allowed": 1189,
+    "tau_newton_empty": 287,
+    "tau_direction": 21
+  },
+  "unresolved": 0,
+  "certified": true,
+  "min_rejected_margin_meV": 1.5529033414729554e-06
+}

@@ -1,0 +1,3 @@
+# Iteration 397 · identical full matrices in the rank-three extension
+
+Probe 436. At the two 365 anchors and m1=0.5, 1, 3 and 5 meV, align the fixed oriented PMNS matrices by row rephasing and column phases. For exact equality of the whole mass matrix, require a common massive-column relative phase and a common lightest-column contribution. Derive the allowed arcs for the common massive phase from the ee circle condition and minimize the largest wrapped displacement from the two archived phases over both arcs. Verify equal physical matrices and fixed spectrum directly. This is a result only for the stipulated free-phase extension and two mixing anchors.

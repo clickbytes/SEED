@@ -1,0 +1,68 @@
+{
+  "fixed_light_eV": 0.05121896283433827,
+  "fixed_heavy_GeV": 40734674648034.88,
+  "target_cutoff_GeV": 8.794054280247388e+18,
+  "steps": 1600,
+  "roots": [
+    {
+      "scalar_GeV": 1200.5311732309087,
+      "portal": 0.057308500888007555,
+      "cutoff_GeV": 8.794054280247388e+18,
+      "heavy_GeV": 40734674648034.88,
+      "natural_residuals": [
+        5.770843741449674e-18,
+        -6.776263578034403e-21
+      ],
+      "forward_replay": [
+        0.0573085008880076,
+        0.2623549041343981,
+        40734674648035.086,
+        2.6049748867171034e-17,
+        -7.860465750519907e-19
+      ],
+      "relative_change_from_800": [
+        -2.634623585962004e-07,
+        -7.99192423350803e-09
+      ],
+      "hybrid_success": false,
+      "hybrid_status": 5,
+      "nfev": 26
+    },
+    {
+      "scalar_GeV": 2998.4364847231577,
+      "portal": 0.05884017987758472,
+      "cutoff_GeV": 8.794054280247388e+18,
+      "heavy_GeV": 40734674648034.88,
+      "natural_residuals": [
+        -6.483441641190631e-19,
+        -1.3552527156068805e-20
+      ],
+      "forward_replay": [
+        0.05884017987758475,
+        0.2623549041343968,
+        40734674648034.695,
+        1.9894903069955868e-17,
+        4.1335207826009857e-19
+      ],
+      "relative_change_from_800": [
+        2.8044714195374354e-07,
+        7.679372027169507e-09
+      ],
+      "hybrid_success": false,
+      "hybrid_status": 5,
+      "nfev": 18
+    }
+  ],
+  "absolute_portal_gap": 0.0015316789895771649,
+  "relative_portal_contrast_pct": 2.672690727978333,
+  "comparison": {
+    "400": {
+      "absolute_portal_gap": 0.0015316635531387457,
+      "relative_portal_contrast_pct": 2.672663429337563
+    },
+    "800": {
+      "absolute_portal_gap": 0.0015316780797163324,
+      "relative_portal_contrast_pct": 2.672689118964189
+    }
+  }
+}

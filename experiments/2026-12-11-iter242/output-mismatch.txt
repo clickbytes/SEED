@@ -1,0 +1,257 @@
+{
+  "best": null,
+  "trials": [
+    {
+      "signs": [
+        -1,
+        1
+      ],
+      "direction": 0,
+      "unit": [
+        0.3563762942881498,
+        0.9917640035729409,
+        0.10749206570004982,
+        0.30899034560915506,
+        0.09556582758762264,
+        1.0,
+        0.6427804507940753
+      ],
+      "physical": [
+        0.21960720022665497,
+        0.1888758308214067,
+        1.9338947892412004,
+        0.9210750822808372,
+        6.0281801985230405,
+        0.0308,
+        4.038708684171605
+      ],
+      "eta_deg": 0.0,
+      "mass_meV": 2.9963658425995496,
+      "mass_residual_meV": -0.0036341574004503663,
+      "scaled_angle_residuals": [
+        -4.121147867408581e-12,
+        4.440892098500626e-12,
+        6.245004513516505e-12,
+        1.4432899320127035e-11
+      ],
+      "gate": 0.9835280071459137,
+      "verified_angles_and_gate": true,
+      "verified_exact_target": false,
+      "optimizer_success": true,
+      "optimizer_message": "Optimization terminated successfully",
+      "iterations": 90,
+      "evaluations": 1084,
+      "anchor": "236-central"
+    },
+    {
+      "signs": [
+        -1,
+        1
+      ],
+      "direction": 1,
+      "unit": [
+        0.355904172359338,
+        0.9915934926583526,
+        0.10689256211447865,
+        0.30926850412660084,
+        0.09501423337531043,
+        1.0,
+        0.6427804508110372
+      ],
+      "physical": [
+        0.21968786619671424,
+        0.18886803715534745,
+        1.9339807042687205,
+        0.9208046631904238,
+        6.028189073858564,
+        0.0308,
+        4.03870868427818
+      ],
+      "eta_deg": 0.0,
+      "mass_meV": 2.996365846433858,
+      "mass_residual_meV": -0.00363415356614194,
+      "scaled_angle_residuals": [
+        -5.444466921744606e-07,
+        -2.444983104865628e-07,
+        6.277833461409975e-06,
+        4.990124979897814e-07
+      ],
+      "gate": 0.9831869853166537,
+      "verified_angles_and_gate": false,
+      "verified_exact_target": false,
+      "optimizer_success": false,
+      "optimizer_message": "Positive directional derivative for linesearch",
+      "iterations": 85,
+      "evaluations": 1276,
+      "anchor": "236-central"
+    },
+    {
+      "signs": [
+        -1,
+        1
+      ],
+      "direction": -1,
+      "unit": [
+        0.0003090341986985794,
+        0.8092102181482834,
+        0.04660573907136128,
+        0.25320492519997334,
+        0.22442888047788048,
+        1.0,
+        0.6427804668215144
+      ],
+      "physical": [
+        0.20342942830799227,
+        0.1880290677334751,
+        1.9280804846084243,
+        0.9768977365802387,
+        6.025948917087948,
+        0.0308,
+        4.0387087848749745
+      ],
+      "eta_deg": -1.0848284861654504e-09,
+      "mass_meV": 2.998919756468464,
+      "mass_residual_meV": -0.0010802435315357961,
+      "scaled_angle_residuals": [
+        -0.39103260885354985,
+        -0.11199537778172619,
+        1.981059749944086,
+        0.752205281844831
+      ],
+      "gate": 0.9993819316026433,
+      "verified_angles_and_gate": false,
+      "verified_exact_target": false,
+      "optimizer_success": false,
+      "optimizer_message": "Positive directional derivative for linesearch",
+      "iterations": 160,
+      "evaluations": 2573,
+      "anchor": "236-central"
+    },
+    {
+      "signs": [
+        1,
+        -1
+      ],
+      "direction": 0,
+      "unit": [
+        0.2665458685316995,
+        0.9769708205518721,
+        0.1643939732133346,
+        0.31609781591931996,
+        0.06654854249975233,
+        1.0,
+        0.35721954920592447
+      ],
+      "physical": [
+        0.22166836661660277,
+        0.18831041581137148,
+        1.946989521567429,
+        0.9181916830497441,
+        0.2527863602138479,
+        0.0308,
+        2.24447662300798
+      ],
+      "eta_deg": 0.0,
+      "mass_meV": 2.996365842599569,
+      "mass_residual_meV": -0.0036341574004308264,
+      "scaled_angle_residuals": [
+        -8.384404281969182e-12,
+        1.6653345369377348e-12,
+        1.3877787807814455e-11,
+        8.326672684688674e-12
+      ],
+      "gate": 0.9539416411037516,
+      "verified_angles_and_gate": true,
+      "verified_exact_target": false,
+      "optimizer_success": false,
+      "optimizer_message": "Positive directional derivative for linesearch",
+      "iterations": 173,
+      "evaluations": 2123,
+      "anchor": "238-best"
+    },
+    {
+      "signs": [
+        1,
+        -1
+      ],
+      "direction": 1,
+      "unit": [
+        0.3194327166720974,
+        0.9995626814626942,
+        0.10060146270664568,
+        0.30624848511788266,
+        0.10243946008804022,
+        0.9999999999999987,
+        0.3573524863384768
+      ],
+      "physical": [
+        0.21881206068418596,
+        0.18901420042795763,
+        1.931946802726887,
+        0.9230710993623391,
+        0.2556212937440672,
+        0.030799999999999998,
+        2.2453118916460113
+      ],
+      "eta_deg": 2.042580493440794e-07,
+      "mass_meV": 2.9989848902902096,
+      "mass_residual_meV": -0.0010151097097903516,
+      "scaled_angle_residuals": [
+        -0.1598508888034189,
+        -0.9221671924836139,
+        0.9656122283811795,
+        0.8679877343981124
+      ],
+      "gate": 0.999125362925309,
+      "verified_angles_and_gate": false,
+      "verified_exact_target": false,
+      "optimizer_success": false,
+      "optimizer_message": "Positive directional derivative for linesearch",
+      "iterations": 141,
+      "evaluations": 2248,
+      "anchor": "238-best"
+    },
+    {
+      "signs": [
+        1,
+        -1
+      ],
+      "direction": -1,
+      "unit": [
+        0.0002307319093330248,
+        0.8365657827356119,
+        0.22160061009331014,
+        0.2488529676360727,
+        0.20463143254227098,
+        0.9999999999999997,
+        0.3573524932348313
+      ],
+      "physical": [
+        0.20216736061446108,
+        0.18802653810297265,
+        1.9508004622317547,
+        0.9879198555591461,
+        0.25392307145556114,
+        0.0308,
+        2.2453119349770847
+      ],
+      "eta_deg": -1.6390297773238722e-11,
+      "mass_meV": 2.999413473754037,
+      "mass_residual_meV": -0.0005865262459630038,
+      "scaled_angle_residuals": [
+        -0.2130203633062422,
+        -0.9710466396622985,
+        1.828484601503269,
+        0.8905971105721555
+      ],
+      "gate": 0.999538536181273,
+      "verified_angles_and_gate": false,
+      "verified_exact_target": false,
+      "optimizer_success": false,
+      "optimizer_message": "Positive directional derivative for linesearch",
+      "iterations": 119,
+      "evaluations": 1733,
+      "anchor": "238-best"
+    }
+  ]
+}

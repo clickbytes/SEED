@@ -1,0 +1,3 @@
+# Iteration 286 · invert the charged Gram matrix before fitting quarks
+
+Probe 325. For the common 277 crossing, prescribe the required charged electron projector from 282 and the singular-value ratio Q/r_d. Given y,z and the Clebsch coefficients, solve the positive congruence Fᵀ (E₀E₀†) F* = Hₑ by its unique positive square-root solution, then normalize the largest F eigenvalue to one. Compare forward projector and singular ratio, reconstruct y,z, heavy ratio, β and phase, and scan the original y,z,Q,r_d ranges. Evaluate the original quark/charged/lepton constraints, retaining the orientation convention. Use a finite search and verify feasible outcomes independently. Exact inversion is a reduction in fitting order, not a proof of absence.

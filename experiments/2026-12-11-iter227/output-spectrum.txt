@@ -1,0 +1,69 @@
+{
+  "m3_meV": 50.1398045468867,
+  "mass_sum_meV_range": [
+    58.678305586296375,
+    58.93930453268135
+  ],
+  "shared_input_control": {
+    "sum_meV": 58.93930453268135,
+    "m_beta_meV": 8.988313864916766
+  },
+  "saved_solutions": [
+    {
+      "iteration": 221,
+      "alignment": "102",
+      "target_passed": true,
+      "sum_meV": 58.726899472237356,
+      "m_beta_meV": 8.925185644177931
+    },
+    {
+      "iteration": 221,
+      "alignment": "120",
+      "target_passed": false,
+      "sum_meV": 58.93930453268135,
+      "m_beta_meV": 8.983112699056855
+    },
+    {
+      "iteration": 222,
+      "alignment": "102",
+      "target_passed": true,
+      "sum_meV": 58.726899472237356,
+      "m_beta_meV": 8.925185644177931
+    },
+    {
+      "iteration": 222,
+      "alignment": "120",
+      "target_passed": false,
+      "sum_meV": 58.93930453268135,
+      "m_beta_meV": 8.983141619888807
+    },
+    {
+      "iteration": 223,
+      "alignment": "120",
+      "target_passed": false,
+      "sum_meV": 58.93428058637681,
+      "m_beta_meV": 8.97700765604815
+    },
+    {
+      "iteration": 223,
+      "alignment": "120",
+      "target_passed": false,
+      "sum_meV": 58.93428058637681,
+      "m_beta_meV": 8.977047957534875
+    },
+    {
+      "iteration": 219,
+      "alignment": "102",
+      "target_passed": true,
+      "sum_meV": 58.746409947824716,
+      "m_beta_meV": 8.824870752407918
+    },
+    {
+      "iteration": 219,
+      "alignment": "120",
+      "target_passed": true,
+      "sum_meV": 58.93930453268135,
+      "m_beta_meV": 9.092384317452865
+    }
+  ]
+}

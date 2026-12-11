@@ -1,0 +1,253 @@
+{
+  "thresholds": [
+    {
+      "operator": [
+        3.0,
+        4.5,
+        0.16666666666666666
+      ],
+      "coarse_z_upper": 0.08229350198131162,
+      "tightened_z_upper": 0.07580020084277124
+    },
+    {
+      "operator": [
+        3.0,
+        6.0,
+        0.16666666666666666
+      ],
+      "coarse_z_upper": 0.12344025297196745,
+      "tightened_z_upper": 0.11370030126415687
+    },
+    {
+      "operator": [
+        4.5,
+        9.0,
+        0.16666666666666666
+      ],
+      "coarse_z_upper": 0.12344025297196745,
+      "tightened_z_upper": 0.11370030126415687
+    }
+  ],
+  "negative_mirror_critical_floor": 0.0510054283848281,
+  "sufficient_common_floor_strictly_greater_than": 0.11370030126415687,
+  "floors": [
+    {
+      "floor": 0.13,
+      "retained": 216
+    },
+    {
+      "floor": 0.12,
+      "retained": 216
+    }
+  ],
+  "per_sign": [
+    {
+      "signs": [
+        1,
+        1
+      ],
+      "vertex_ratio_upper": 0.22740039656841185,
+      "negative_mirror_critical_floor": 0.05100542620236755,
+      "checks": [
+        {
+          "operator": [
+            3.0,
+            4.5,
+            0.16666666666666666
+          ],
+          "smaller_root_upper_z": 0.07580013218947061,
+          "real_controls": 2048,
+          "largest_sampled_smaller_z": 0.04733021985605563
+        },
+        {
+          "operator": [
+            3.0,
+            6.0,
+            0.16666666666666666
+          ],
+          "smaller_root_upper_z": 0.11370019828420593,
+          "real_controls": 2048,
+          "largest_sampled_smaller_z": 0.07558618063026826
+        },
+        {
+          "operator": [
+            4.5,
+            9.0,
+            0.16666666666666666
+          ],
+          "smaller_root_upper_z": 0.11370019828420593,
+          "real_controls": 2048,
+          "largest_sampled_smaller_z": 0.082221615319444
+        },
+        {
+          "z_floor": 0.13,
+          "negative_mirror_mixing_lower": 5.610756884860978,
+          "negative_mirror_sample_min": 38.339677358990244,
+          "valid_controls": 2048
+        },
+        {
+          "z_floor": 0.12,
+          "negative_mirror_mixing_lower": 5.164859281508821,
+          "negative_mirror_sample_min": 38.272792298070684,
+          "valid_controls": 2048
+        }
+      ]
+    },
+    {
+      "signs": [
+        1,
+        -1
+      ],
+      "vertex_ratio_upper": 0.22729985964647823,
+      "negative_mirror_critical_floor": 0.05100479867587323,
+      "checks": [
+        {
+          "operator": [
+            3.0,
+            4.5,
+            0.16666666666666666
+          ],
+          "smaller_root_upper_z": 0.07576661988215941,
+          "real_controls": 2048,
+          "largest_sampled_smaller_z": 0.04722852042265286
+        },
+        {
+          "operator": [
+            3.0,
+            6.0,
+            0.16666666666666666
+          ],
+          "smaller_root_upper_z": 0.11364992982323911,
+          "real_controls": 2048,
+          "largest_sampled_smaller_z": 0.07538289309080069
+        },
+        {
+          "operator": [
+            4.5,
+            9.0,
+            0.16666666666666666
+          ],
+          "smaller_root_upper_z": 0.11364992982323911,
+          "real_controls": 2048,
+          "largest_sampled_smaller_z": 0.08194093430548008
+        },
+        {
+          "z_floor": 0.13,
+          "negative_mirror_mixing_lower": 5.610828108382068,
+          "negative_mirror_sample_min": 38.458187339973755,
+          "valid_controls": 2048
+        },
+        {
+          "z_floor": 0.12,
+          "negative_mirror_mixing_lower": 5.164925208335194,
+          "negative_mirror_sample_min": 38.39864381146572,
+          "valid_controls": 2048
+        }
+      ]
+    },
+    {
+      "signs": [
+        -1,
+        1
+      ],
+      "vertex_ratio_upper": 0.22740060252831373,
+      "negative_mirror_critical_floor": 0.0510054283848281,
+      "checks": [
+        {
+          "operator": [
+            3.0,
+            4.5,
+            0.16666666666666666
+          ],
+          "smaller_root_upper_z": 0.07580020084277124,
+          "real_controls": 2048,
+          "largest_sampled_smaller_z": 0.047214342499694785
+        },
+        {
+          "operator": [
+            3.0,
+            6.0,
+            0.16666666666666666
+          ],
+          "smaller_root_upper_z": 0.11370030126415687,
+          "real_controls": 2048,
+          "largest_sampled_smaller_z": 0.07536860382841455
+        },
+        {
+          "operator": [
+            4.5,
+            9.0,
+            0.16666666666666666
+          ],
+          "smaller_root_upper_z": 0.11370030126415687,
+          "real_controls": 2048,
+          "largest_sampled_smaller_z": 0.0819185899887453
+        },
+        {
+          "z_floor": 0.13,
+          "negative_mirror_mixing_lower": 5.610756637157277,
+          "negative_mirror_sample_min": 38.34915539541021,
+          "valid_controls": 2048
+        },
+        {
+          "z_floor": 0.12,
+          "negative_mirror_mixing_lower": 5.164859052226143,
+          "negative_mirror_sample_min": 38.49646506408216,
+          "valid_controls": 2048
+        }
+      ]
+    },
+    {
+      "signs": [
+        -1,
+        -1
+      ],
+      "vertex_ratio_upper": 0.22730005137571918,
+      "negative_mirror_critical_floor": 0.05100479897933657,
+      "checks": [
+        {
+          "operator": [
+            3.0,
+            4.5,
+            0.16666666666666666
+          ],
+          "smaller_root_upper_z": 0.07576668379190639,
+          "real_controls": 2048,
+          "largest_sampled_smaller_z": 0.04716489402058143
+        },
+        {
+          "operator": [
+            3.0,
+            6.0,
+            0.16666666666666666
+          ],
+          "smaller_root_upper_z": 0.11365002568785959,
+          "real_controls": 2048,
+          "largest_sampled_smaller_z": 0.07530403338241633
+        },
+        {
+          "operator": [
+            4.5,
+            9.0,
+            0.16666666666666666
+          ],
+          "smaller_root_upper_z": 0.11365002568785959,
+          "real_controls": 2048,
+          "largest_sampled_smaller_z": 0.08188041956322335
+        },
+        {
+          "z_floor": 0.13,
+          "negative_mirror_mixing_lower": 5.610828073938919,
+          "negative_mirror_sample_min": 38.09033128428753,
+          "valid_controls": 2048
+        },
+        {
+          "z_floor": 0.12,
+          "negative_mirror_mixing_lower": 5.164925176453486,
+          "negative_mirror_sample_min": 38.08573550288049,
+          "valid_controls": 2048
+        }
+      ]
+    }
+  ]
+}

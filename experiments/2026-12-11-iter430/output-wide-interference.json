@@ -1,0 +1,48 @@
+{
+  "decimal_domains": [
+    [
+      ".029",
+      ".0308"
+    ],
+    [
+      ".438",
+      ".502"
+    ],
+    [
+      ".02134",
+      ".02362"
+    ],
+    [
+      ".2954",
+      ".3222"
+    ],
+    [
+      "254.9",
+      "259.3"
+    ]
+  ],
+  "sample": {
+    "E17_comparisons": 4055,
+    "E17_opposite": 4055,
+    "min_signed": [
+      0.005698723723292543,
+      0.0059398642102831195
+    ],
+    "E17_counterexample": null,
+    "relaxed_counterexample": null
+  },
+  "covers": [
+    {
+      "conditioned": false,
+      "counts": {
+        "visited": 31359,
+        "opposite": 15680
+      },
+      "unresolved": 0,
+      "min_abs_ImE": [
+        0.00024781754923236743,
+        0.004245253367679767
+      ]
+    }
+  ]
+}

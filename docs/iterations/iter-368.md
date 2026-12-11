@@ -1,0 +1,3 @@
+# Iteration 368 · bracket the low-scalar cutoff turning point
+
+Probe 407. Continue the fixed-light/heavy root branch of 346 between (10^3) and (10^4) GeV. Use 800-base-step event-aware actual roots and log derivative stencils of width (10^{-4}), as in 359. Bisect the log-threshold bracket six times, retaining opposite implicit cutoff slope signs. At the final bracket endpoints, independently verify both signs with direct centered F1/F2 refits at 1600 steps; also record κ slopes. Quantify the cutoff at those endpoints relative to the original (10^3) and (10^4) nodes. The bisection estimates a bracket along the sampled branch and assumes numerical continuation. It supplies neither a continuum derivative enclosure nor a uniqueness proof.

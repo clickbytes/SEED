@@ -1,0 +1,1845 @@
+{
+  "all_classes_lower_z": 0.1476633141538224,
+  "principal_lower_z": 0.1733450153933217,
+  "certified_class_count_above_013": 27,
+  "class_bounds": [
+    {
+      "operator": [
+        3,
+        0.16666666666666666,
+        4.5
+      ],
+      "lower_z": 0.22453176967631625
+    },
+    {
+      "operator": [
+        4.5,
+        0.16666666666666666,
+        9
+      ],
+      "lower_z": 0.25388258391537377
+    },
+    {
+      "operator": [
+        6,
+        0.5,
+        6
+      ],
+      "lower_z": 0.21753763839398685
+    },
+    {
+      "operator": [
+        3,
+        0.16666666666666666,
+        6
+      ],
+      "lower_z": 0.19678534670675607
+    },
+    {
+      "operator": [
+        4.5,
+        0.5,
+        3
+      ],
+      "lower_z": 0.22964301282209318
+    },
+    {
+      "operator": [
+        6,
+        0.6666666666666666,
+        4.5
+      ],
+      "lower_z": 0.21519877561064923
+    },
+    {
+      "operator": [
+        3,
+        0.5,
+        1.5
+      ],
+      "lower_z": 0.21356175311040684
+    },
+    {
+      "operator": [
+        4.5,
+        0.5,
+        4.5
+      ],
+      "lower_z": 0.184147506731909
+    },
+    {
+      "operator": [
+        3,
+        0.5,
+        2
+      ],
+      "lower_z": 0.18048567776276905
+    },
+    {
+      "operator": [
+        4.5,
+        0.6666666666666666,
+        3
+      ],
+      "lower_z": 0.19401561846694249
+    },
+    {
+      "operator": [
+        3,
+        0.6666666666666666,
+        1
+      ],
+      "lower_z": 0.22990089257043103
+    },
+    {
+      "operator": [
+        6,
+        1.5,
+        2
+      ],
+      "lower_z": 0.2129568034346686
+    },
+    {
+      "operator": [
+        3,
+        0.6666666666666666,
+        1.5
+      ],
+      "lower_z": 0.17787523454555204
+    },
+    {
+      "operator": [
+        4.5,
+        1,
+        2
+      ],
+      "lower_z": 0.1913471568119894
+    },
+    {
+      "operator": [
+        6,
+        2,
+        1.5
+      ],
+      "lower_z": 0.21303058491840765
+    },
+    {
+      "operator": [
+        3,
+        1,
+        0.6666666666666666
+      ],
+      "lower_z": 0.23311249116064536
+    },
+    {
+      "operator": [
+        6,
+        2,
+        2
+      ],
+      "lower_z": 0.17282834718112253
+    },
+    {
+      "operator": [
+        6,
+        3,
+        1
+      ],
+      "lower_z": 0.21456303348216163
+    },
+    {
+      "operator": [
+        4.5,
+        2,
+        1
+      ],
+      "lower_z": 0.18408995934673417
+    },
+    {
+      "operator": [
+        6,
+        4.5,
+        0.6666666666666666
+      ],
+      "lower_z": 0.22559032898723932
+    },
+    {
+      "operator": [
+        3,
+        1.5,
+        0.6666666666666666
+      ],
+      "lower_z": 0.16320148315610392
+    },
+    {
+      "operator": [
+        4.5,
+        3,
+        0.5
+      ],
+      "lower_z": 0.2679050291093124
+    },
+    {
+      "operator": [
+        3,
+        2,
+        0.5
+      ],
+      "lower_z": 0.1476633141538224
+    },
+    {
+      "operator": [
+        4.5,
+        3,
+        0.6666666666666666
+      ],
+      "lower_z": 0.17161251149995593
+    },
+    {
+      "operator": [
+        3,
+        4.5,
+        0.16666666666666666
+      ],
+      "lower_z": 0.1733450153933217
+    },
+    {
+      "operator": [
+        3,
+        6,
+        0.16666666666666666
+      ],
+      "lower_z": 0.2093070382703454
+    },
+    {
+      "operator": [
+        4.5,
+        9,
+        0.16666666666666666
+      ],
+      "lower_z": 0.16763511986266988
+    }
+  ],
+  "signed_checks": [
+    {
+      "operator": [
+        3,
+        0.16666666666666666,
+        4.5
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "lower_z": 0.22453194855094916,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.22453733391813227,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        0.16666666666666666,
+        9
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "lower_z": 0.25388281678054314,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.253887534644707,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        6,
+        0.5,
+        6
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "lower_z": 0.217537796219503,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.2175452342098175,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        0.16666666666666666,
+        6
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "lower_z": 0.19678551112672227,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.19678972389693108,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        0.5,
+        3
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "lower_z": 0.22964316920194525,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.2296540513247613,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        6,
+        0.6666666666666666,
+        4.5
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "lower_z": 0.21519892373803318,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.21520856123603668,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        0.5,
+        1.5
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "lower_z": 0.21356188872499687,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.21357609692165447,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        0.5,
+        4.5
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "lower_z": 0.18414763682087884,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.18415483278456288,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        0.5,
+        2
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "lower_z": 0.18048579596909056,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.18049621244965,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        0.6666666666666666,
+        3
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "lower_z": 0.194015747036998,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.1940263169038753,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        0.6666666666666666,
+        1
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "lower_z": 0.2299010253932001,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.22992273227909174,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        6,
+        1.5,
+        2
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "lower_z": 0.2129569240116327,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.2129782884537362,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        0.6666666666666666,
+        1.5
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "lower_z": 0.1778753436086611,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.17788900999717538,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        1,
+        2
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "lower_z": 0.19134727228559195,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.19136287461110887,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        6,
+        2,
+        1.5
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "lower_z": 0.21303069126937618,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.2130596205514335,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        1,
+        0.6666666666666666
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "lower_z": 0.23311260372541376,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.23314634147553234,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        6,
+        2,
+        2
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "lower_z": 0.17282843966835468,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.1728485821341141,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        6,
+        3,
+        1
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "lower_z": 0.21456311083761118,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.21460923771640342,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        2,
+        1
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "lower_z": 0.18409004000523832,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.18412127479791895,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        6,
+        4.5,
+        0.6666666666666666
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "lower_z": 0.22559035208690012,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.2256800281364289,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        1.5,
+        0.6666666666666666
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "lower_z": 0.16320155130487907,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.16323115809614172,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        3,
+        0.5
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "lower_z": 0.267905071101572,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.2679997288458745,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        2,
+        0.5
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "lower_z": 0.14766335711952994,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.14770150870271048,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        3,
+        0.6666666666666666
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "lower_z": 0.17161255569958928,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.17166068038953525,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        4.5,
+        0.16666666666666666
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "lower_z": 0.17337875195902336,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.17350372273708617,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        6,
+        0.16666666666666666
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "lower_z": 0.20937612139313436,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.2095978527942013,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        9,
+        0.16666666666666666
+      ],
+      "signs": [
+        1,
+        1
+      ],
+      "lower_z": 0.16773634575870955,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.16803275750930183,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        0.16666666666666666,
+        4.5
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "lower_z": 0.2246229883346252,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.22462877408424112,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        0.16666666666666666,
+        9
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "lower_z": 0.2540013560131965,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.2540065875161448,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        6,
+        0.5,
+        6
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "lower_z": 0.21761810731536665,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.21762590759230024,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        0.16666666666666666,
+        6
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "lower_z": 0.1968691996463343,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.19687377797790745,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        0.5,
+        3
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "lower_z": 0.22972272729512294,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.22973397996240255,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        6,
+        0.6666666666666666,
+        4.5
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "lower_z": 0.21527428662047035,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.21528427292417626,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        0.5,
+        1.5
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "lower_z": 0.21363086009474463,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.2136454047603288,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        0.5,
+        4.5
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "lower_z": 0.1842138284926609,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.18422132661547477,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        0.5,
+        2
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "lower_z": 0.18054592295173963,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.18055662655125054,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        0.6666666666666666,
+        3
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "lower_z": 0.1940811492207074,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.1940920289635484,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        0.6666666666666666,
+        1
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "lower_z": 0.22996854105143713,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.22999060061429324,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        6,
+        1.5,
+        2
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "lower_z": 0.21301820738350882,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.21303989666965667,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        0.6666666666666666,
+        1.5
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "lower_z": 0.17793080097289796,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.1779447447837038,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        1,
+        2
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "lower_z": 0.1914059841019459,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.19142188353646392,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        6,
+        2,
+        1.5
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "lower_z": 0.21308469851375808,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.21311394077560045,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        1,
+        0.6666666666666666
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "lower_z": 0.23316975240246318,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.23320382895166775,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        6,
+        2,
+        2
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "lower_z": 0.17287542932120434,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.17289583116916507,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        6,
+        3,
+        1
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "lower_z": 0.21460228145065466,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.21464868637391135,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        2,
+        1
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "lower_z": 0.18413095828918022,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.1841624516704783,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        6,
+        4.5,
+        0.6666666666666666
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "lower_z": 0.2256017219256903,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.22569151091264578,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        1.5,
+        0.6666666666666666
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "lower_z": 0.16323610898258098,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.16326594086010826,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        3,
+        0.5
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "lower_z": 0.2679260324547583,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.2680208908674568,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        2,
+        0.5
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "lower_z": 0.1476850585180465,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.14772338167101293,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        3,
+        0.6666666666666666
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "lower_z": 0.17163484151598227,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.1716831517365728,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        4.5,
+        0.16666666666666666
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "lower_z": 0.1733450153933217,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.1734695281464451,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        6,
+        0.16666666666666666
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "lower_z": 0.2093070382703454,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.20952786190827905,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        9,
+        0.16666666666666666
+      ],
+      "signs": [
+        1,
+        -1
+      ],
+      "lower_z": 0.16763511986266988,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.16793047969285294,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        0.16666666666666666,
+        4.5
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "lower_z": 0.22453176967631625,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.22453715505336067,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        0.16666666666666666,
+        9
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "lower_z": 0.25388258391537377,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.25388730178648705,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        6,
+        0.5,
+        6
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "lower_z": 0.21753763839398685,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.21754507639976137,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        0.16666666666666666,
+        6
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "lower_z": 0.19678534670675607,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.19678955948416904,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        0.5,
+        3
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "lower_z": 0.22964301282209318,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.2296538949694666,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        6,
+        0.6666666666666666,
+        4.5
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "lower_z": 0.21519877561064923,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.21520841313010633,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        0.5,
+        1.5
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "lower_z": 0.21356175311040684,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.2135759613419643,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        0.5,
+        4.5
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "lower_z": 0.184147506731909,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.18415470271108308,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        0.5,
+        2
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "lower_z": 0.18048567776276905,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.18049609426799587,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        0.6666666666666666,
+        3
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "lower_z": 0.19401561846694249,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.19402618835849497,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        0.6666666666666666,
+        1
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "lower_z": 0.22990089257043103,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.2299225995154627,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        6,
+        1.5,
+        2
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "lower_z": 0.2129568034346686,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.21297816793619717,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        0.6666666666666666,
+        1.5
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "lower_z": 0.17787523454555204,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.17788890096899793,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        1,
+        2
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "lower_z": 0.1913471568119894,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.1913627591780897,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        6,
+        2,
+        1.5
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "lower_z": 0.21303058491840765,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.2130595142912508,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        1,
+        0.6666666666666666
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "lower_z": 0.23311249116064536,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.2331462290198432,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        6,
+        2,
+        2
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "lower_z": 0.17282834718112253,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.17284848970612224,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        6,
+        3,
+        1
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "lower_z": 0.21456303348216163,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.21460916054914486,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        2,
+        1
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "lower_z": 0.18408995934673417,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.18412119424912066,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        6,
+        4.5,
+        0.6666666666666666
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "lower_z": 0.22559032898723932,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.2256800056750517,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        1.5,
+        0.6666666666666666
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "lower_z": 0.16320148315610392,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.16323109005547531,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        3,
+        0.5
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "lower_z": 0.2679050291093124,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.26799968745093483,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        2,
+        0.5
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "lower_z": 0.1476633141538224,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.14770146591647157,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        3,
+        0.6666666666666666
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "lower_z": 0.17161251149995593,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.17166063643299392,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        4.5,
+        0.16666666666666666
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "lower_z": 0.17337881634913077,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.17350378958865517,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        6,
+        0.16666666666666666
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "lower_z": 0.20937625401717727,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.20959798959573459,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        9,
+        0.16666666666666666
+      ],
+      "signs": [
+        -1,
+        1
+      ],
+      "lower_z": 0.16773654068030422,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.16803295728580914,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        0.16666666666666666,
+        4.5
+      ],
+      "signs": [
+        -1,
+        -1
+      ],
+      "lower_z": 0.22462280716581642,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.22462859132533064,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        0.16666666666666666,
+        9
+      ],
+      "signs": [
+        -1,
+        -1
+      ],
+      "lower_z": 0.25400112008021136,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.25400634954878126,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        6,
+        0.5,
+        6
+      ],
+      "signs": [
+        -1,
+        -1
+      ],
+      "lower_z": 0.21761794752713512,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.21762574635880025,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        0.16666666666666666,
+        6
+      ],
+      "signs": [
+        -1,
+        -1
+      ],
+      "lower_z": 0.19686903309556844,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.19687360997708772,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        0.5,
+        3
+      ],
+      "signs": [
+        -1,
+        -1
+      ],
+      "lower_z": 0.22972256903909216,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.22973382021946243,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        6,
+        0.6666666666666666,
+        4.5
+      ],
+      "signs": [
+        -1,
+        -1
+      ],
+      "lower_z": 0.21527413670318793,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.2152841216088728,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        0.5,
+        1.5
+      ],
+      "signs": [
+        -1,
+        -1
+      ],
+      "lower_z": 0.2136307229416015,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.21364526624446115,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        0.5,
+        4.5
+      ],
+      "signs": [
+        -1,
+        -1
+      ],
+      "lower_z": 0.1842136968072511,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.1842211937220833,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        0.5,
+        2
+      ],
+      "signs": [
+        -1,
+        -1
+      ],
+      "lower_z": 0.18054580336814743,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.18055650580989996,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        0.6666666666666666,
+        3
+      ],
+      "signs": [
+        -1,
+        -1
+      ],
+      "lower_z": 0.19408101913853423,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.19409189763379298,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        0.6666666666666666,
+        1
+      ],
+      "signs": [
+        -1,
+        -1
+      ],
+      "lower_z": 0.22996840686323974,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.22999046497524714,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        6,
+        1.5,
+        2
+      ],
+      "signs": [
+        -1,
+        -1
+      ],
+      "lower_z": 0.21301808559689703,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.21303977354176054,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        0.6666666666666666,
+        1.5
+      ],
+      "signs": [
+        -1,
+        -1
+      ],
+      "lower_z": 0.17793069071333706,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.17794463339442698,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        1,
+        2
+      ],
+      "signs": [
+        -1,
+        -1
+      ],
+      "lower_z": 0.19140586738213777,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.19142176560361002,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        6,
+        2,
+        1.5
+      ],
+      "signs": [
+        -1,
+        -1
+      ],
+      "lower_z": 0.2130845912764304,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.213113832212563,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        1,
+        0.6666666666666666
+      ],
+      "signs": [
+        -1,
+        -1
+      ],
+      "lower_z": 0.23316963895506,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.23320371405842516,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        6,
+        2,
+        2
+      ],
+      "signs": [
+        -1,
+        -1
+      ],
+      "lower_z": 0.17287533597354887,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.17289573673876857,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        6,
+        3,
+        1
+      ],
+      "signs": [
+        -1,
+        -1
+      ],
+      "lower_z": 0.2146022038929528,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.21464860753133916,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        2,
+        1
+      ],
+      "signs": [
+        -1,
+        -1
+      ],
+      "lower_z": 0.18413087712338577,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.18416236937479172,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        6,
+        4.5,
+        0.6666666666666666
+      ],
+      "signs": [
+        -1,
+        -1
+      ],
+      "lower_z": 0.22560170005698268,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.22569148796243022,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        1.5,
+        0.6666666666666666
+      ],
+      "signs": [
+        -1,
+        -1
+      ],
+      "lower_z": 0.16323604046197301,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.16326587134342596,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        3,
+        0.5
+      ],
+      "signs": [
+        -1,
+        -1
+      ],
+      "lower_z": 0.26792599154602925,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.2680208485717385,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        2,
+        0.5
+      ],
+      "signs": [
+        -1,
+        -1
+      ],
+      "lower_z": 0.14768501565795622,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.14772333795498285,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        3,
+        0.6666666666666666
+      ],
+      "signs": [
+        -1,
+        -1
+      ],
+      "lower_z": 0.1716347975782256,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.17168310682439933,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        4.5,
+        0.16666666666666666
+      ],
+      "signs": [
+        -1,
+        -1
+      ],
+      "lower_z": 0.17334508441841043,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.17346959652685098,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        3,
+        6,
+        0.16666666666666666
+      ],
+      "signs": [
+        -1,
+        -1
+      ],
+      "lower_z": 0.20930717884787475,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.20952800190573906,
+      "largest_sampled_bound_violation": 0.0
+    },
+    {
+      "operator": [
+        4.5,
+        9,
+        0.16666666666666666
+      ],
+      "signs": [
+        -1,
+        -1
+      ],
+      "lower_z": 0.16763532526516461,
+      "valid_controls": 2064,
+      "minimum_sampled_z": 0.16793068440612152,
+      "largest_sampled_bound_violation": 0.0
+    }
+  ]
+}

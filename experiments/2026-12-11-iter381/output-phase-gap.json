@@ -1,0 +1,31 @@
+{
+  "screen": {
+    "numerical_roots": 550,
+    "both_DMA_hits": 10,
+    "best": {
+      "phase": 256.25,
+      "r": 0.029150000000000002,
+      "reactor": 0.02135,
+      "atm": 0.4787952139670799,
+      "DMA": 0.002455661608714612,
+      "DMS": 7.158253589403095e-05,
+      "dms_margin": -2.2174641059690515e-06,
+      "independent_masses_meV": [
+        3.000000000000001,
+        3.0
+      ],
+      "solar_angle": 0.2986286658589643
+    }
+  },
+  "certificate": {
+    "counts": {
+      "visited": 9345,
+      "solar_splitting": 753,
+      "solar_angle": 12,
+      "mass": 268,
+      "tau_direction": 3640
+    },
+    "unresolved": 0,
+    "certified": true
+  }
+}

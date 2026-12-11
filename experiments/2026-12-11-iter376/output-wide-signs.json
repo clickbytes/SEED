@@ -1,0 +1,41 @@
+{
+  "controls": {
+    "same_sign_root_controls": {
+      "scalar_mass": 18
+    },
+    "direct_order_controls": 762
+  },
+  "tests": [
+    {
+      "pair": [
+        -1,
+        -1
+      ],
+      "counts": {
+        "visited": 4702,
+        "scalar_mass": 785,
+        "solar_angle": 40,
+        "tau_direction": 1530
+      },
+      "certified": true,
+      "unresolved": 0,
+      "certified_ordering_gap_meV": null,
+      "unresolved_examples": []
+    },
+    {
+      "pair": [
+        -1,
+        1
+      ],
+      "counts": {
+        "visited": 8292,
+        "solar_angle": 481,
+        "higher_120": 3669
+      },
+      "certified": true,
+      "unresolved": 0,
+      "certified_ordering_gap_meV": 7.725149160364707e-07,
+      "unresolved_examples": []
+    }
+  ]
+}

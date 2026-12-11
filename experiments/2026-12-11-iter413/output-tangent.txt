@@ -1,0 +1,64 @@
+[
+  {
+    "phase": 255.0,
+    "circle_signs": [
+      -1,
+      -1
+    ],
+    "controls": [
+      {
+        "step_meV": 0.0001,
+        "m1_meV": 4.128672563709357,
+        "cap_deg": 59.01006461972644,
+        "mass_curvature_meV_inverse": 0.16143495429332688,
+        "angle_slope_meV_per_radian": -6.766955941501784,
+        "residual": [
+          -8.881784197001252e-16,
+          -1.7763568394002505e-11
+        ]
+      },
+      {
+        "step_meV": 5e-05,
+        "m1_meV": 4.128672563560701,
+        "cap_deg": 59.01006461972644,
+        "mass_curvature_meV_inverse": 0.16143495429332688,
+        "angle_slope_meV_per_radian": -6.766955945769482,
+        "residual": [
+          0.0,
+          8.881784197001252e-12
+        ]
+      }
+    ]
+  },
+  {
+    "phase": 257.5,
+    "circle_signs": [
+      -1,
+      -1
+    ],
+    "controls": [
+      {
+        "step_meV": 0.0001,
+        "m1_meV": 4.091560757795442,
+        "cap_deg": 61.46688529531024,
+        "mass_curvature_meV_inverse": 0.17132366636474217,
+        "angle_slope_meV_per_radian": -6.762862791651614,
+        "residual": [
+          0.0,
+          -4.440892098500626e-12
+        ]
+      },
+      {
+        "step_meV": 5e-05,
+        "m1_meV": 4.091560757495671,
+        "cap_deg": 61.466885295310256,
+        "mass_curvature_meV_inverse": 0.17132322227553232,
+        "angle_slope_meV_per_radian": -6.762862796376723,
+        "residual": [
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  }
+]

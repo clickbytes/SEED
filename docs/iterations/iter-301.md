@@ -1,0 +1,3 @@
+# Iteration 301 · endpoint-cutoff response across the full span
+
+Probe 340. At scalar threshold (10^6) GeV and input (m_ν=0.05) eV, preselect log-cutoff fractions 0.20, 0.50 and 0.80 between (2.43×10^{18}) and (1.22×10^{19}) GeV. Solve simultaneous F1 and F2 with exact event placement at 400 and 800 base RK steps. Seed from logarithmic interpolation between the endpoint controls of 294. Compare with same-resolution endpoint roots from 294, report normalized response and adjacent log slopes for κ, Yukawa and heavy mass. Require residuals below (10^{-8}) and check event-aware resolution shifts. This is a fixed-input finite experiment. No interpolation error bound or inference from a continuum is claimed.

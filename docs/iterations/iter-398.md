@@ -1,0 +1,3 @@
+# Iteration 398 / Probe 437 — numerical onset of upper same-sign agreement
+
+Preregistered. Minimize phase over `[257.5°,260.2°]` for the same-sign `(+,+)` 391 branch with unchanged angular/reactor and ratio gates, zero lightest mass, common `|Mee|=3 meV`, the atmospheric intersection and JUNO solar interval. Solve the tau direction for its root at each ratio on the identified near-`.478` branch, then optimize bounded `(r,s13²,phase)` using scale and solar margin constraints. Replay independent masses and all scalar gates at the best interior-feasible candidate. Use several fixed seeds and do not infer any interval exclusion from optimizer failure.

@@ -1,0 +1,3 @@
+# Iteration 362 · active gate and projector homotopy
+
+Probe 401. Keep the 360 best unlike-sign same-J pair, common CKM inverse and fixed ratio and intrinsic neutrino phases. Starting from the exact charged projector run a continuation that reduces the smooth signed gate epigraph while admitting separate charged-projector off-diagonal deviations of 0, 0.00001, 0.00005, 0.0001, 0.0005, 0.001, 0.002, 0.004 and 0.008 in each real component. Report independent full-projector errors, original physical gate components and deviations from exact neutrino targets. Record relaxed feasibility separately from exact physical feasibility.

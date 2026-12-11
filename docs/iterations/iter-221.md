@@ -1,0 +1,5 @@
+# Iteration 221 · test one common point on the E17 curve
+
+Probe 260, T13. Use the two recorded witnesses from 219 as the only initial points, keeping their operator, alignment, quark signs, mirror, inverse root, η=0 and original gate ≤1. Set targets δ=105° (±0.1°), mββ=3.000 meV (±0.001), sin²θ23=0.447 (±0.0001) as in 219. Set the additional reactor target to the arithmetic midpoint of the two previously recorded sin²θ13 values with numerical tolerance 0.00001. Use the solar solution of E17 near 0.31 at those four targets, with numerical tolerance 0.0001, as a derived check.
+
+Use one local, deterministic, finite-difference least-squares continuation per initial point with bounded coordinates, up to 100 updates, 8 backtracking trials per update and a 0.08 maximum unit-coordinate step. Record even an unsuccessful approach, all target residuals, the gate, the selected coordinates and the independent SVD/Takagi check. A pair within these tolerances documents overlap at this target resolution. A failed local search stays open. This retrospective numerical target uses the earlier solutions and supplies no independent measurement.

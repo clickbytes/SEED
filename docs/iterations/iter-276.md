@@ -1,0 +1,3 @@
+# Iteration 276 · event-aware curvature on the lower L11 segment
+
+Probe 315. At the same five endpoint scales and (10^6) GeV scalar mass used in 265, rerun the F1/F2 solutions with the event-locating wrapper from 274 at 400 and 800 base RK steps. Seed from the stored 265 roots and preserve the matching, thresholds and Newton solver. Compare adjacent finite log slopes to the archived 1600-step slopes. At the central endpoint node, use centered log perturbations of width (10^{-4}) to compute the implicit coupling response and compare it with direct event-resolved refits. Keep the saved solver outputs, convergence differences and residuals. Do not equate finite-grid curvature to a continuum derivative claim.

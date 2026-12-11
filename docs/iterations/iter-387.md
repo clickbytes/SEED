@@ -1,0 +1,3 @@
+# Iteration 387 · equal-budget interval allocation
+
+Probe 426. Restrict 385 to the nearest unresolved alternative \((9/2,3,2/3)\) and its four alignment/orientation charts. Instrument the 385 fixed depth-14 contractor for its exact number of evaluated boxes. Give each adaptive cover the same per-chart node cap. Select each box's split dimension by the largest relative width \((u-l)/(u+l)\) of \(y,z,t\). If the cap permits only partial expansion, prioritize that same score and retain all unexpanded boxes. Compare terminal survivors and any closed charts, without changing equations, padded input domain, or claims.

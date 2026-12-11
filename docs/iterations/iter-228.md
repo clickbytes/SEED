@@ -1,0 +1,3 @@
+# Iteration 228 · invert the effective Majorana mass at the common target
+
+Probe 267. Use the fixed mass scale, rank-two spectrum, original splitting ratio interval and common 221 mixing point. Find the allowed interval of the phase difference between the two terms in the effective Majorana mass that is necessary to hit 3.000 ± 0.001 meV. Use the exact triangle inequality and invert the cosine law. Evaluate the ratio endpoints and use analytic monotonicity checks to bound the continuous range. Compare the output with the achieved effective phase difference of the saved 221–223 witnesses. No change of the mixing model or evidence score.

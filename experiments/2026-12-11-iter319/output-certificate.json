@@ -1,0 +1,17 @@
+{
+  "mass_band_at_reference_meV": [
+    2.954516316872638,
+    3.0389310687832882
+  ],
+  "checked_archived_314_masses": 28,
+  "visited": 5581,
+  "pruned": {
+    "visited": 5581,
+    "solar": 197,
+    "mass": 2594
+  },
+  "max_depth": 30,
+  "unresolved_boxes": 0,
+  "certified": true,
+  "unresolved_examples": []
+}

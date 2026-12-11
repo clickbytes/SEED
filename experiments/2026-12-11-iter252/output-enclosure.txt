@@ -1,0 +1,93 @@
+{
+  "enclosures": [
+    {
+      "cells": 1024,
+      "equal_sign_meV": [
+        2.9366480705130757,
+        2.9964578744604133
+      ],
+      "opposite_sign_meV": [
+        3.44677354016799,
+        3.514815599194857
+      ]
+    },
+    {
+      "cells": 4096,
+      "equal_sign_meV": [
+        2.9367195669852166,
+        2.9963888491086133
+      ],
+      "opposite_sign_meV": [
+        3.446874166773688,
+        3.5147177583356104
+      ]
+    },
+    {
+      "cells": 16384,
+      "equal_sign_meV": [
+        2.936737442589061,
+        2.9963715941358307
+      ],
+      "opposite_sign_meV": [
+        3.446899326018863,
+        3.514693300548246
+      ]
+    }
+  ],
+  "takagi_controls": [
+    {
+      "r": 0.029,
+      "sign_alpha_relative_to_raw_delta": 1,
+      "takagi_meV": 2.936743401255806,
+      "formula_interval_meV": [
+        2.9367434012557587,
+        2.936743401255848
+      ]
+    },
+    {
+      "r": 0.029,
+      "sign_alpha_relative_to_raw_delta": -1,
+      "takagi_meV": 3.4469077126645726,
+      "formula_interval_meV": [
+        3.4469077126645087,
+        3.4469077126646335
+      ]
+    },
+    {
+      "r": 0.0299,
+      "sign_alpha_relative_to_raw_delta": 1,
+      "takagi_meV": 2.9666599454551417,
+      "formula_interval_meV": [
+        2.9666599454550977,
+        2.9666599454551887
+      ]
+    },
+    {
+      "r": 0.0299,
+      "sign_alpha_relative_to_raw_delta": -1,
+      "takagi_meV": 3.480999287127264,
+      "formula_interval_meV": [
+        3.4809992871272013,
+        3.4809992871273288
+      ]
+    },
+    {
+      "r": 0.0308,
+      "sign_alpha_relative_to_raw_delta": 1,
+      "takagi_meV": 2.996365842599527,
+      "formula_interval_meV": [
+        2.996365842599477,
+        2.996365842599574
+      ]
+    },
+    {
+      "r": 0.0308,
+      "sign_alpha_relative_to_raw_delta": -1,
+      "takagi_meV": 3.5146851481681365,
+      "formula_interval_meV": [
+        3.5146851481680668,
+        3.5146851481682035
+      ]
+    }
+  ]
+}

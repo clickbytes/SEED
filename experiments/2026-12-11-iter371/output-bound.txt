@@ -1,0 +1,182 @@
+[
+  {
+    "phase": 255.0,
+    "m1_cap_meV": 1.0,
+    "max_shift_deg": 5.0,
+    "original_gap_meV": 5.678879640160192,
+    "mass_only_cost_meV": 0.7070482027583456,
+    "phase_cost_meV": 0.5341474603349482,
+    "lower_bound_meV": 4.437683977066898,
+    "observed_min_meV": 4.959993944628521
+  },
+  {
+    "phase": 255.0,
+    "m1_cap_meV": 1.0,
+    "max_shift_deg": 15.0,
+    "original_gap_meV": 5.678879640160192,
+    "mass_only_cost_meV": 0.7070482027583456,
+    "phase_cost_meV": 1.5983771963046407,
+    "lower_bound_meV": 3.3734542410972055,
+    "observed_min_meV": 4.623303603080529
+  },
+  {
+    "phase": 255.0,
+    "m1_cap_meV": 1.0,
+    "max_shift_deg": 30.0,
+    "original_gap_meV": 5.678879640160192,
+    "mass_only_cost_meV": 0.7070482027583456,
+    "phase_cost_meV": 3.169405715626629,
+    "lower_bound_meV": 1.8024257217752173,
+    "observed_min_meV": 3.569076725023134
+  },
+  {
+    "phase": 255.0,
+    "m1_cap_meV": 3.0,
+    "max_shift_deg": 5.0,
+    "original_gap_meV": 5.678879640160192,
+    "mass_only_cost_meV": 2.3675880300242884,
+    "phase_cost_meV": 0.5617346143927398,
+    "lower_bound_meV": 2.7495569957431636,
+    "observed_min_meV": 4.037692793710182
+  },
+  {
+    "phase": 255.0,
+    "m1_cap_meV": 3.0,
+    "max_shift_deg": 15.0,
+    "original_gap_meV": 5.678879640160192,
+    "mass_only_cost_meV": 2.3675880300242884,
+    "phase_cost_meV": 1.6809287035780565,
+    "lower_bound_meV": 1.6303629065578469,
+    "observed_min_meV": 3.4607264537891296
+  },
+  {
+    "phase": 255.0,
+    "m1_cap_meV": 3.0,
+    "max_shift_deg": 30.0,
+    "original_gap_meV": 5.678879640160192,
+    "mass_only_cost_meV": 2.3675880300242884,
+    "phase_cost_meV": 3.33309625099641,
+    "lower_bound_meV": -0.02180464086050682,
+    "observed_min_meV": 2.9727297924625486
+  },
+  {
+    "phase": 255.0,
+    "m1_cap_meV": 5.0,
+    "max_shift_deg": 5.0,
+    "original_gap_meV": 5.678879640160192,
+    "mass_only_cost_meV": 4.317181362444454,
+    "phase_cost_meV": 0.613196797330457,
+    "lower_bound_meV": 0.7485014803852811,
+    "observed_min_meV": 3.1985344936109246
+  },
+  {
+    "phase": 255.0,
+    "m1_cap_meV": 5.0,
+    "max_shift_deg": 15.0,
+    "original_gap_meV": 5.678879640160192,
+    "mass_only_cost_meV": 4.317181362444454,
+    "phase_cost_meV": 1.8349235941053366,
+    "lower_bound_meV": -0.4732253163895985,
+    "observed_min_meV": 3.136250478338855
+  },
+  {
+    "phase": 255.0,
+    "m1_cap_meV": 5.0,
+    "max_shift_deg": 30.0,
+    "original_gap_meV": 5.678879640160192,
+    "mass_only_cost_meV": 4.317181362444454,
+    "phase_cost_meV": 3.638451136778599,
+    "lower_bound_meV": -2.276752859062861,
+    "observed_min_meV": 1.9201738552464551
+  },
+  {
+    "phase": 257.5,
+    "m1_cap_meV": 1.0,
+    "max_shift_deg": 5.0,
+    "original_gap_meV": 5.714381622848811,
+    "mass_only_cost_meV": 0.7058019002384622,
+    "phase_cost_meV": 0.5294731430148508,
+    "lower_bound_meV": 4.479106579595498,
+    "observed_min_meV": 5.041102672521679
+  },
+  {
+    "phase": 257.5,
+    "m1_cap_meV": 1.0,
+    "max_shift_deg": 15.0,
+    "original_gap_meV": 5.714381622848811,
+    "mass_only_cost_meV": 0.7058019002384622,
+    "phase_cost_meV": 1.5843898187215846,
+    "lower_bound_meV": 3.424189903888764,
+    "observed_min_meV": 4.5357575802567975
+  },
+  {
+    "phase": 257.5,
+    "m1_cap_meV": 1.0,
+    "max_shift_deg": 30.0,
+    "original_gap_meV": 5.714381622848811,
+    "mass_only_cost_meV": 0.7058019002384622,
+    "phase_cost_meV": 3.141670288368996,
+    "lower_bound_meV": 1.8669094342413524,
+    "observed_min_meV": 3.5801761836056367
+  },
+  {
+    "phase": 257.5,
+    "m1_cap_meV": 3.0,
+    "max_shift_deg": 5.0,
+    "original_gap_meV": 5.714381622848811,
+    "mass_only_cost_meV": 2.360672953490254,
+    "phase_cost_meV": 0.5566430393866488,
+    "lower_bound_meV": 2.7970656299719083,
+    "observed_min_meV": 4.071278626422128
+  },
+  {
+    "phase": 257.5,
+    "m1_cap_meV": 3.0,
+    "max_shift_deg": 15.0,
+    "original_gap_meV": 5.714381622848811,
+    "mass_only_cost_meV": 2.360672953490254,
+    "phase_cost_meV": 1.6656927285199572,
+    "lower_bound_meV": 1.6880159408386,
+    "observed_min_meV": 3.66028128396224
+  },
+  {
+    "phase": 257.5,
+    "m1_cap_meV": 3.0,
+    "max_shift_deg": 30.0,
+    "original_gap_meV": 5.714381622848811,
+    "mass_only_cost_meV": 2.360672953490254,
+    "phase_cost_meV": 3.302884992637666,
+    "lower_bound_meV": 0.050823676720891164,
+    "observed_min_meV": 2.568338038929882
+  },
+  {
+    "phase": 257.5,
+    "m1_cap_meV": 5.0,
+    "max_shift_deg": 5.0,
+    "original_gap_meV": 5.714381622848811,
+    "mass_only_cost_meV": 4.301172880352591,
+    "phase_cost_meV": 0.6073473483475246,
+    "lower_bound_meV": 0.8058613941486955,
+    "observed_min_meV": 3.2679600318062554
+  },
+  {
+    "phase": 257.5,
+    "m1_cap_meV": 5.0,
+    "max_shift_deg": 15.0,
+    "original_gap_meV": 5.714381622848811,
+    "mass_only_cost_meV": 4.301172880352591,
+    "phase_cost_meV": 1.8174197649952932,
+    "lower_bound_meV": -0.40421102249907315,
+    "observed_min_meV": 3.05255195921631
+  },
+  {
+    "phase": 257.5,
+    "m1_cap_meV": 5.0,
+    "max_shift_deg": 30.0,
+    "original_gap_meV": 5.714381622848811,
+    "mass_only_cost_meV": 4.301172880352591,
+    "phase_cost_meV": 3.603742973927563,
+    "lower_bound_meV": -2.190534231431343,
+    "observed_min_meV": 2.1979051307211357
+  }
+]

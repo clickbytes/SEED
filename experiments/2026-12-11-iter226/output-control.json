@@ -1,0 +1,109 @@
+{
+  "iteration": 226,
+  "f1": {
+    "sealed_Mpl_critical_top_GeV": 170.97,
+    "iter164_exact_Mcrit_GeV": 170.972,
+    "recorded_prediction_sigma_GeV": 0.48,
+    "quadrature_from_reported_components_GeV": 0.4813522618623496,
+    "recorded_components": {
+      "matching_GeV": 0.11,
+      "inputs_GeV": 0.36,
+      "nonperturbative_GeV": 0.3
+    },
+    "tangency_critical_top_GeV_exploratory": 170.776,
+    "Mpl_minus_tangency_GeV": 0.19599999999999795,
+    "difference_in_E1_sigma": 0.4083333333333291,
+    "older_same_run_endpoint_pair_GeV": {
+      "Mpl": 170.81,
+      "reduced": 170.79,
+      "difference": 0.020000000000010232
+    },
+    "reported_spread_over_three_endpoint_scales_GeV": 0.03,
+    "raw_critical_masses_at_all_three_scales_in_local_record": false,
+    "MC_T_recomputed_rounded": 2.129550824447747,
+    "cross_section_T_recomputed_rounded": 1.6848032259139343,
+    "E2_alpha_s_only_sigma": {
+      "Mt_172.4": 4.000000000000007,
+      "Mt_172.57": 4.444444444444448
+    },
+    "invalid_naive_combined_sigma_if_treated_independent": 4.340341220462978
+  },
+  "e14": {
+    "components_GeV": {
+      "lambda": 0.067,
+      "yt": 0.083,
+      "alpha_s": 0.26,
+      "mh": 0.051,
+      "mw": 0.001,
+      "four_loop_truncation": 0.011
+    },
+    "quadrature_GeV": 0.2858338678323477,
+    "recorded_GeV": 0.29,
+    "dependency": "same F1 critical top, alternate mass scheme; do not score with E1"
+  },
+  "f2": {
+    "definition": "beta_lambda at selected endpoint equals zero",
+    "recorded_SM_beta_at_F1": 0.00013,
+    "recorded_resident_beta_at_F1": 7e-05,
+    "different_case_value_ratio_diagnostic_only": 1.8571428571428572,
+    "endpoint_scale_factor_claim": 1.9,
+    "endpoint_beta_raw_values_present_in_local_record": false,
+    "endpoint_scale_factor_independently_reproduced": false,
+    "tangency_is_not_F2_at_Mpl": true,
+    "reported_touching_scale_GeV": 4.8e+17,
+    "recorded_strong_F1_and_F2_point": {
+      "Mt_GeV": 174.25,
+      "Mh_GeV": 131.97,
+      "Mh_gap_GeV": 6.769999999999996,
+      "recorded_significance": 4.4
+    }
+  },
+  "e16": {
+    "central_sin2_theta23": 0.40731676973522485,
+    "propagated_sigma": 0.011642144658622752,
+    "three_marginal_error_rectangle": [
+      0.3654671094215431,
+      0.4512138755722415
+    ],
+    "qualifier": "post-registration new DUNE/Hyper-K beam-only likelihood or sets; both octants/orders; no external reactor; use frozen 99.7%/68% rule"
+  },
+  "e17": {
+    "central_angle_inputs_sin2": [
+      0.3088,
+      0.47,
+      0.02248
+    ],
+    "central_phase_solutions_deg": [
+      101.08620485450884,
+      258.9137951454912
+    ],
+    "T_reconstructed_at_both_solutions": [
+      0.16666666666666666,
+      0.16666666666666666
+    ],
+    "qualifier": "new DUNE/Hyper-K beam exposure; joint coverage of four mixings and both octants/orders or calibrated profile in (T,ordering); project 99.7% to normal ordering"
+  },
+  "e18": {
+    "frozen_alpha_band_deg": [
+      88.4,
+      89.3
+    ],
+    "qualifier": "new Belle-II/LHCb direct isospin exposure; calibrated alpha profile/confidence sets; keep ambiguities; no CKM global-fit angles"
+  },
+  "dependency_audit": {
+    "E1_E2_E14": "one F1/top test; E2 is inverse reading, E14 alternate scheme",
+    "E5": "current outcome depends on E1; not a separate top test",
+    "E16_E17": "possible shared DUNE/Hyper-K exposure and PMNS observables; require a joint likelihood or disjoint exposure",
+    "E18_current_comparisons": "PDG and Belle II current samples overlap; neither is prospective confirmation",
+    "alpha_s_future_covariance": "not recorded/modelled in iter164; cannot combine forecast and future alpha_s as independent",
+    "no_qualifying_exposure": "PENDING; zero evidence bits; do not infer a null result"
+  },
+  "source_controls": {
+    "E16_protocol": "docs/iterations/iter-171.md",
+    "E17_protocol": "docs/iterations/iter-186.md",
+    "E18_protocol": "docs/iterations/iter-192.md",
+    "F1_F2_definitions": "docs/foundation.md and docs/sealed-rows-map.md",
+    "prospective_measurements_only": true,
+    "evidence_bits_booked": false
+  }
+}

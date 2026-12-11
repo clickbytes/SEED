@@ -1,0 +1,416 @@
+{
+  "fixed_light_eV": 0.05121896283433827,
+  "fixed_heavy_GeV": 40734674648034.88,
+  "cases": [
+    {
+      "depth_fraction": 0.125,
+      "cutoff_signed_relative_band": [
+        -5.465694227434944e-06,
+        5.465724101411614e-06
+      ],
+      "cutoff_log_halfwidth": 5.465709164396066e-06,
+      "roots_by_offset": {
+        "-0.2": {
+          "target_cutoff_GeV": 8.793284118547703e+18,
+          "roots": [
+            {
+              "scalar_portal": [
+                1538.314976884116,
+                0.05773936228517861
+              ],
+              "natural_residuals": [
+                -8.961095068226225e-17,
+                -1.1384122811097797e-18
+              ],
+              "active_mask": [
+                0,
+                0
+              ],
+              "nfev": 5
+            },
+            {
+              "scalar_portal": [
+                2315.798091067248,
+                0.05842401453881031
+              ],
+              "natural_residuals": [
+                4.8929890519549125e-17,
+                4.54009659728305e-18
+              ],
+              "active_mask": [
+                0,
+                0
+              ],
+              "nfev": 5
+            }
+          ]
+        },
+        "0.0": {
+          "target_cutoff_GeV": 8.79333218021264e+18,
+          "roots": [
+            {
+              "scalar_portal": [
+                1502.10786956173,
+                0.057698500107730574
+              ],
+              "natural_residuals": [
+                -1.1880110232551943e-16,
+                -2.0396553369883552e-18
+              ],
+              "nfev": 15,
+              "active_mask": [
+                0,
+                0
+              ]
+            },
+            {
+              "scalar_portal": [
+                2373.1600344244252,
+                0.058463959572422244
+              ],
+              "natural_residuals": [
+                1.0934061780741575e-16,
+                -4.675621868843738e-19
+              ],
+              "nfev": 15,
+              "active_mask": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        "0.2": {
+          "target_cutoff_GeV": 8.79338024214027e+18,
+          "roots": [
+            {
+              "scalar_portal": [
+                1470.153473072286,
+                0.057661514592957465
+              ],
+              "natural_residuals": [
+                -1.1504650967280653e-16,
+                5.082197683525802e-19
+              ],
+              "active_mask": [
+                0,
+                0
+              ],
+              "nfev": 5
+            },
+            {
+              "scalar_portal": [
+                2426.317660397959,
+                0.058500027919657915
+              ],
+              "natural_residuals": [
+                -1.754191998873855e-17,
+                -3.252606517456513e-18
+              ],
+              "active_mask": [
+                0,
+                0
+              ],
+              "nfev": 4
+            }
+          ]
+        }
+      },
+      "same_exact_cutoff_contact": {
+        "cutoff_offsets_fraction": [
+          0.0,
+          0.0
+        ],
+        "portal_symmetric_log_halfwidth": 0.006589655095322144,
+        "portal_symmetric_relative_halfwidth": 0.006589559714896898
+      },
+      "sampled_band_contact": {
+        "cutoff_offsets_fraction": [
+          -0.2,
+          -0.2
+        ],
+        "portal_symmetric_log_halfwidth": 0.005893941793659233,
+        "portal_symmetric_relative_halfwidth": 0.005893873545610566
+      },
+      "all_contact_pairs": [
+        {
+          "cutoff_offsets_fraction": [
+            -0.2,
+            -0.2
+          ],
+          "portal_symmetric_log_halfwidth": 0.005893941793659233,
+          "portal_symmetric_relative_halfwidth": 0.005893873545610566
+        },
+        {
+          "cutoff_offsets_fraction": [
+            -0.2,
+            0.0
+          ],
+          "portal_symmetric_log_halfwidth": 0.006235679559846428,
+          "portal_symmetric_relative_halfwidth": 0.006235598739006584
+        },
+        {
+          "cutoff_offsets_fraction": [
+            -0.2,
+            0.2
+          ],
+          "portal_symmetric_log_halfwidth": 0.006544050958191548,
+          "portal_symmetric_relative_halfwidth": 0.0065439575443303815
+        },
+        {
+          "cutoff_offsets_fraction": [
+            0.0,
+            -0.2
+          ],
+          "portal_symmetric_log_halfwidth": 0.006247917329134915,
+          "portal_symmetric_relative_halfwidth": 0.0062478360315231934
+        },
+        {
+          "cutoff_offsets_fraction": [
+            0.0,
+            0.0
+          ],
+          "portal_symmetric_log_halfwidth": 0.006589655095322144,
+          "portal_symmetric_relative_halfwidth": 0.006589559714896898
+        },
+        {
+          "cutoff_offsets_fraction": [
+            0.0,
+            0.2
+          ],
+          "portal_symmetric_log_halfwidth": 0.006898026493667149,
+          "portal_symmetric_relative_halfwidth": 0.006897917086681318
+        },
+        {
+          "cutoff_offsets_fraction": [
+            0.2,
+            -0.2
+          ],
+          "portal_symmetric_log_halfwidth": 0.006568526823996021,
+          "portal_symmetric_relative_halfwidth": 0.00656843235807057
+        },
+        {
+          "cutoff_offsets_fraction": [
+            0.2,
+            0.0
+          ],
+          "portal_symmetric_log_halfwidth": 0.006910264590183203,
+          "portal_symmetric_relative_halfwidth": 0.0069101545998596315
+        },
+        {
+          "cutoff_offsets_fraction": [
+            0.2,
+            0.2
+          ],
+          "portal_symmetric_log_halfwidth": 0.007218635988528306,
+          "portal_symmetric_relative_halfwidth": 0.007218510606549378
+        }
+      ]
+    },
+    {
+      "depth_fraction": 0.75,
+      "cutoff_signed_relative_band": [
+        -3.279371726067446e-05,
+        3.279479272383466e-05
+      ],
+      "cutoff_log_halfwidth": 3.279425498637639e-05,
+      "roots_by_offset": {
+        "-0.2": {
+          "target_cutoff_GeV": 8.794245401759527e+18,
+          "roots": [
+            {
+              "scalar_portal": [
+                1151.0352287698427,
+                0.05723410286616634
+              ],
+              "natural_residuals": [
+                5.257957020081069e-18,
+                1.3349239248727775e-18
+              ],
+              "active_mask": [
+                0,
+                0
+              ],
+              "nfev": 7
+            },
+            {
+              "scalar_portal": [
+                3135.4659149871627,
+                0.05891093126599745
+              ],
+              "natural_residuals": [
+                -3.5921204837731884e-17,
+                -3.726944967918922e-19
+              ],
+              "active_mask": [
+                0,
+                0
+              ],
+              "nfev": 5
+            }
+          ]
+        },
+        "0.0": {
+          "target_cutoff_GeV": 8.794533807214642e+18,
+          "roots": [
+            {
+              "scalar_portal": [
+                1087.0322960005906,
+                0.05713242713845305
+              ],
+              "natural_residuals": [
+                -1.9410792307736758e-17,
+                1.1519648082658485e-19
+              ],
+              "nfev": 15,
+              "active_mask": [
+                0,
+                0
+              ]
+            },
+            {
+              "scalar_portal": [
+                3333.052183914899,
+                0.05900710438261082
+              ],
+              "natural_residuals": [
+                2.191912156235276e-17,
+                -2.2293907171733185e-18
+              ],
+              "nfev": 15,
+              "active_mask": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        "0.2": {
+          "target_cutoff_GeV": 8.794822222127951e+18,
+          "roots": [
+            {
+              "scalar_portal": [
+                1032.4257187890744,
+                0.05704025196672282
+              ],
+              "natural_residuals": [
+                -3.607762336807668e-16,
+                -8.815918915022758e-18
+              ],
+              "active_mask": [
+                0,
+                0
+              ],
+              "nfev": 5
+            },
+            {
+              "scalar_portal": [
+                3523.058125922743,
+                0.05909377703285358
+              ],
+              "natural_residuals": [
+                1.2247248722605439e-16,
+                1.0232158002831948e-18
+              ],
+              "active_mask": [
+                0,
+                0
+              ],
+              "nfev": 5
+            }
+          ]
+        }
+      },
+      "same_exact_cutoff_contact": {
+        "cutoff_offsets_fraction": [
+          0.0,
+          0.0
+        ],
+        "portal_symmetric_log_halfwidth": 0.016142996802673285,
+        "portal_symmetric_relative_halfwidth": 0.01614159468016944
+      },
+      "sampled_band_contact": {
+        "cutoff_offsets_fraction": [
+          -0.2,
+          -0.2
+        ],
+        "portal_symmetric_log_halfwidth": 0.01443836950584175,
+        "portal_symmetric_relative_halfwidth": 0.014437366283977444
+      },
+      "all_contact_pairs": [
+        {
+          "cutoff_offsets_fraction": [
+            -0.2,
+            -0.2
+          ],
+          "portal_symmetric_log_halfwidth": 0.01443836950584175,
+          "portal_symmetric_relative_halfwidth": 0.014437366283977444
+        },
+        {
+          "cutoff_offsets_fraction": [
+            -0.2,
+            0.0
+          ],
+          "portal_symmetric_log_halfwidth": 0.015253962620236056,
+          "portal_symmetric_relative_halfwidth": 0.015252779615837415
+        },
+        {
+          "cutoff_offsets_fraction": [
+            -0.2,
+            0.2
+          ],
+          "portal_symmetric_log_halfwidth": 0.015987849317475693,
+          "portal_symmetric_relative_halfwidth": 0.015986487231621136
+        },
+        {
+          "cutoff_offsets_fraction": [
+            0.0,
+            -0.2
+          ],
+          "portal_symmetric_log_halfwidth": 0.01532740368827906,
+          "portal_symmetric_relative_halfwidth": 0.015326203515635208
+        },
+        {
+          "cutoff_offsets_fraction": [
+            0.0,
+            0.0
+          ],
+          "portal_symmetric_log_halfwidth": 0.016142996802673285,
+          "portal_symmetric_relative_halfwidth": 0.01614159468016944
+        },
+        {
+          "cutoff_offsets_fraction": [
+            0.0,
+            0.2
+          ],
+          "portal_symmetric_log_halfwidth": 0.016876883499912947,
+          "portal_symmetric_relative_halfwidth": 0.01687528133939302
+        },
+        {
+          "cutoff_offsets_fraction": [
+            0.2,
+            -0.2
+          ],
+          "portal_symmetric_log_halfwidth": 0.016134735113614258,
+          "portal_symmetric_relative_halfwidth": 0.016133335142601166
+        },
+        {
+          "cutoff_offsets_fraction": [
+            0.2,
+            0.0
+          ],
+          "portal_symmetric_log_halfwidth": 0.016950328228008568,
+          "portal_symmetric_relative_halfwidth": 0.016948705061123927
+        },
+        {
+          "cutoff_offsets_fraction": [
+            0.2,
+            0.2
+          ],
+          "portal_symmetric_log_halfwidth": 0.017684214925248253,
+          "portal_symmetric_relative_halfwidth": 0.01768237168572057
+        }
+      ]
+    }
+  ]
+}

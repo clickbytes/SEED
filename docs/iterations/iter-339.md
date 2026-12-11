@@ -1,0 +1,3 @@
+# Iteration 339 · heavy-mass sensitivity of the two scalar faces
+
+Probe 378. Retain the central light mass from 312 and verified scalar faces from 336. For each scalar face, perturb the target heavy mass by log offsets ±0.002, infer Yukawa from each input pair and solve F1/F2 directly for log cutoff and log portal at 800 event-aware base steps. Seed from 336, and compare the four attained shifts to the 312/324 linear response at fixed scalar and light masses. Verify with a natural seesaw threshold and separately redo the forward endpoint fit. Preserve the cutoff window and all other fixed scientific inputs. These are finite structural diagnostics, not observational uncertainty or global feasibility claims.

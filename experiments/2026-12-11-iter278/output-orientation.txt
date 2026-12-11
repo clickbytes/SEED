@@ -1,0 +1,26 @@
+[
+  {
+    "alignment": "102",
+    "raw_deg": 255.0000000003502,
+    "Jq": -2.944375514474587e-05,
+    "oriented_deg": 104.99999999964979,
+    "after_full_conjugation_deg": 104.99999999964979,
+    "after_lepton_only_conjugation_deg": 255.0000000003502
+  },
+  {
+    "alignment": "120",
+    "raw_deg": 254.99883048842574,
+    "Jq": -2.9608825641579822e-05,
+    "oriented_deg": 105.00116951157426,
+    "after_full_conjugation_deg": 105.00116951157426,
+    "after_lepton_only_conjugation_deg": 254.99883048842574
+  },
+  {
+    "alignment": "120",
+    "raw_deg": 255.01927674210026,
+    "Jq": -2.955674392417229e-05,
+    "oriented_deg": 104.98072325789974,
+    "after_full_conjugation_deg": 104.98072325789974,
+    "after_lepton_only_conjugation_deg": 255.01927674210026
+  }
+]

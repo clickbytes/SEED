@@ -1,0 +1,8 @@
+{
+  "observation_utc": "2026-12-11 03:41:02 UTC",
+  "scope": "process observation only, not a numerical experiment result",
+  "session": 31061,
+  "state": "running when polled",
+  "expected_numerical_output": "output-restart.txt",
+  "numerical_result_at_review": null
+}

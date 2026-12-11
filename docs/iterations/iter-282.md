@@ -1,0 +1,3 @@
+# Iteration 282 · inverse charged-rotation control at the common crossing
+
+Probe 321. Reconstruct the exact charged electron projector required by the 277 crossing from a PDG unitary and the unchanged tau row of the neutrino Takagi matrix. Check that the inferred charged rotation is confined to the first two families. Then compare its projector to zero-mismatch charged matrices recovered from 4,096 common draws within the original conditioned geometry in the three known viable operator classes, all four signs and both alignments. Keep the 277 common ratio and intrinsic phase on each raw-CP orientation, inferred from quark J. Use gate≤1 and report the closest attained projector per alignment without claiming an exclusion.

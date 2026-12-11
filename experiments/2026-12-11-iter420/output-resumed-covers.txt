@@ -1,0 +1,275 @@
+{
+  "axes": [
+    "y",
+    "z",
+    "t"
+  ],
+  "root": [
+    [
+      0.12999999999899997,
+      0.12999999999899997,
+      0.004451096220317124
+    ],
+    [
+      0.420000000001,
+      0.420000000001,
+      0.0050684257954611775
+    ]
+  ],
+  "schedule": [
+    0,
+    1,
+    0,
+    1,
+    2
+  ],
+  "encoding": "read depth bits highest first, 0 lower and 1 upper",
+  "results": [
+    {
+      "alignment": 102,
+      "orientation": 1,
+      "operator": [
+        4.5,
+        3,
+        0.6666666666666666
+      ],
+      "steps": [
+        {
+          "depth": 17,
+          "tested": 284,
+          "unresolved": 284
+        },
+        {
+          "depth": 18,
+          "tested": 568,
+          "unresolved": 480
+        },
+        {
+          "depth": 19,
+          "tested": 960,
+          "unresolved": 538
+        },
+        {
+          "depth": 20,
+          "tested": 1076,
+          "unresolved": 0
+        },
+        {
+          "depth": 21,
+          "tested": 0,
+          "unresolved": 0
+        }
+      ],
+      "cover": {
+        "depth": 21,
+        "codes": [],
+        "projections": []
+      }
+    },
+    {
+      "alignment": 102,
+      "orientation": -1,
+      "operator": [
+        4.5,
+        3,
+        0.6666666666666666
+      ],
+      "steps": [
+        {
+          "depth": 17,
+          "tested": 300,
+          "unresolved": 300
+        },
+        {
+          "depth": 18,
+          "tested": 600,
+          "unresolved": 512
+        },
+        {
+          "depth": 19,
+          "tested": 1024,
+          "unresolved": 565
+        },
+        {
+          "depth": 20,
+          "tested": 1130,
+          "unresolved": 0
+        },
+        {
+          "depth": 21,
+          "tested": 0,
+          "unresolved": 0
+        }
+      ],
+      "cover": {
+        "depth": 21,
+        "codes": [],
+        "projections": []
+      }
+    },
+    {
+      "alignment": 120,
+      "orientation": 1,
+      "operator": [
+        4.5,
+        3,
+        0.6666666666666666
+      ],
+      "steps": [
+        {
+          "depth": 17,
+          "tested": 96,
+          "unresolved": 96
+        },
+        {
+          "depth": 18,
+          "tested": 192,
+          "unresolved": 140
+        },
+        {
+          "depth": 19,
+          "tested": 280,
+          "unresolved": 37
+        },
+        {
+          "depth": 20,
+          "tested": 74,
+          "unresolved": 0
+        },
+        {
+          "depth": 21,
+          "tested": 0,
+          "unresolved": 0
+        }
+      ],
+      "cover": {
+        "depth": 21,
+        "codes": [],
+        "projections": []
+      }
+    },
+    {
+      "alignment": 120,
+      "orientation": -1,
+      "operator": [
+        4.5,
+        3,
+        0.6666666666666666
+      ],
+      "steps": [
+        {
+          "depth": 17,
+          "tested": 96,
+          "unresolved": 96
+        },
+        {
+          "depth": 18,
+          "tested": 192,
+          "unresolved": 146
+        },
+        {
+          "depth": 19,
+          "tested": 292,
+          "unresolved": 38
+        },
+        {
+          "depth": 20,
+          "tested": 76,
+          "unresolved": 0
+        },
+        {
+          "depth": 21,
+          "tested": 0,
+          "unresolved": 0
+        }
+      ],
+      "cover": {
+        "depth": 21,
+        "codes": [],
+        "projections": []
+      }
+    },
+    {
+      "alignment": 120,
+      "orientation": 1,
+      "operator": [
+        3,
+        0.5,
+        1.5
+      ],
+      "steps": [
+        {
+          "depth": 17,
+          "tested": 22,
+          "unresolved": 22
+        },
+        {
+          "depth": 18,
+          "tested": 44,
+          "unresolved": 2
+        },
+        {
+          "depth": 19,
+          "tested": 4,
+          "unresolved": 0
+        },
+        {
+          "depth": 20,
+          "tested": 0,
+          "unresolved": 0
+        },
+        {
+          "depth": 21,
+          "tested": 0,
+          "unresolved": 0
+        }
+      ],
+      "cover": {
+        "depth": 21,
+        "codes": [],
+        "projections": []
+      }
+    },
+    {
+      "alignment": 120,
+      "orientation": -1,
+      "operator": [
+        3,
+        0.5,
+        1.5
+      ],
+      "steps": [
+        {
+          "depth": 17,
+          "tested": 22,
+          "unresolved": 22
+        },
+        {
+          "depth": 18,
+          "tested": 44,
+          "unresolved": 2
+        },
+        {
+          "depth": 19,
+          "tested": 4,
+          "unresolved": 0
+        },
+        {
+          "depth": 20,
+          "tested": 0,
+          "unresolved": 0
+        },
+        {
+          "depth": 21,
+          "tested": 0,
+          "unresolved": 0
+        }
+      ],
+      "cover": {
+        "depth": 21,
+        "codes": [],
+        "projections": []
+      }
+    }
+  ]
+}

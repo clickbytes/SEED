@@ -1,0 +1,40 @@
+{
+  "input_boxes": 229218,
+  "projected_domain": [
+    [
+      0.028999999999999998,
+      0.02945
+    ],
+    [
+      0.5092097039062496,
+      0.5106775195312502
+    ],
+    [
+      0.021349999999999997,
+      0.021775000000000003
+    ],
+    [
+      254.89999999999998,
+      255.10000000000002
+    ]
+  ],
+  "controls": 7,
+  "reference_mass_allowed": [
+    2.954516316872638,
+    3.0389310687832882
+  ],
+  "visited": 62309,
+  "counts": {
+    "visited": 62309,
+    "monotone_reactor": 37732,
+    "monotone_phase": 37732,
+    "high_mass": 6578,
+    "newton_empty": 5782,
+    "root_contractions": 1466,
+    "direction": 18795
+  },
+  "certified": true,
+  "minimum_pruned_mass_lower": 3.038931169540334,
+  "unresolved": 0,
+  "unresolved_examples": []
+}

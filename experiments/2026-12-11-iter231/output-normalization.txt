@@ -1,0 +1,26 @@
+{
+  "mass_at_midpoint_angles_and_saved_phase_meV": 2.9959737073160704,
+  "alternatives": [
+    {
+      "mass_meV": 2.999,
+      "phase_deg_at_original_scale": 85.90999759234573,
+      "phase_change_deg": -0.16985345100646043,
+      "m3_scale_factor_at_original_phase": 1.001010119907441,
+      "delta_m3_squared_eV2": 5.081448034973186e-06
+    },
+    {
+      "mass_meV": 3.0,
+      "phase_deg_at_original_scale": 85.85382613253053,
+      "phase_change_deg": -0.2260249108216641,
+      "m3_scale_factor_at_original_phase": 1.0013439012078436,
+      "delta_m3_squared_eV2": 6.7616757341651e-06
+    },
+    {
+      "mass_meV": 3.001,
+      "phase_deg_at_original_scale": 85.79763195146643,
+      "phase_change_deg": -0.28221909188576433,
+      "m3_scale_factor_at_original_phase": 1.001677682508246,
+      "delta_m3_squared_eV2": 8.44246360261765e-06
+    }
+  ]
+}

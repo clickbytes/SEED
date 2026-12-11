@@ -1,0 +1,39 @@
+{
+  "fixed_folded_phase_deg": 86.07985104335219,
+  "ratios": {
+    "saved": [
+      {
+        "mass_meV": 2.999,
+        "ratio_needed": 0.030885315658315968,
+        "excess_over_cap": 8.531565831596671e-05
+      },
+      {
+        "mass_meV": 3.0,
+        "ratio_needed": 0.030910043794741073,
+        "excess_over_cap": 0.0001100437947410722
+      },
+      {
+        "mass_meV": 3.001,
+        "ratio_needed": 0.03093478045208683,
+        "excess_over_cap": 0.00013478045208682732
+      }
+    ],
+    "target": [
+      {
+        "mass_meV": 2.999,
+        "ratio_needed": 0.030874804001232947,
+        "excess_over_cap": 7.480400123294553e-05
+      },
+      {
+        "mass_meV": 3.0,
+        "ratio_needed": 0.03089953919420703,
+        "excess_over_cap": 9.953919420702811e-05
+      },
+      {
+        "mass_meV": 3.001,
+        "ratio_needed": 0.0309242829112571,
+        "excess_over_cap": 0.00012428291125709742
+      }
+    ]
+  }
+}

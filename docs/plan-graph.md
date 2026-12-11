@@ -1,5 +1,7 @@
 # Plan graph (2026-12-11, after iteration 203)
 
+The [three-agent decision plan after iteration 223](plan-agents-depth5.md) specifies the active work, the conditions for switching direction and the research responsibilities at depth five.
+
 See the [research map](research-map.md) for lead details and the [handoff](../handoff.md) for execution status.
 
 Grown from [review 156](review-156.md) at the owner's request ("from this a graph plan, a tree, should grow"). It follows the process of [`framework-core.md`](framework-core.md). It replaces `plan.md`, `plan-tree.md`, `roadmap.md` and `next-steps.md`, which are kept as history. After every merge, the node that changed gets its new status here (framework core, step 10).

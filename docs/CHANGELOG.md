@@ -2,6 +2,226 @@
 
 ## Unreleased
 
+- Reflected phase marginal fallback ([262](iterations/iter-262-report.md)), fixed-phase atmospheric crossings ([271](iterations/iter-271-report.md)), and local criticality transition bracket ([298](iterations/iter-298-report.md)).
+
+- Iterations 284–296 document finite-width and exact shared neutrino witnesses, an independent replay, the conditional residual quark and Majorana differences, and the difference between endpoint and interior FOUNDATION criticality. See [the round summary](iterations/round-scale-and-data.md).
+- Charged-projector witnesses for 120 ([284](iterations/iter-284-report.md)).
+- Event-aware inverse mass scaling ([285](iterations/iter-285-report.md)).
+- Positive Gram inverse chart ([286](iterations/iter-286-report.md)).
+- Shared finite-width compatibility ([287](iterations/iter-287-report.md)).
+- Exact crossing epigraph refinement ([288](iterations/iter-288-report.md)).
+- Exact common neutrino witnesses ([289](iterations/iter-289-report.md)).
+- Active original-gate residuals ([290](iterations/iter-290-report.md)).
+- Independent marginal data audit ([291](iterations/iter-291-report.md)).
+- Conditional matched quark fits ([292](iterations/iter-292-report.md)).
+- Independent exact common-spectrum replay ([293](iterations/iter-293-report.md)).
+- Tangency versus endpoint criticality ([294](iterations/iter-294-report.md)).
+- Remaining Majorana matrix moduli ([295](iterations/iter-295-report.md)).
+- Conditional electron–muon rate contrast ([296](iterations/iter-296-report.md)).
+- Conditional CKM rank ([297](iterations/iter-297-report.md)).
+- Local shared-spectrum onset bracket ([299](iterations/iter-299-report.md)).
+- Normalized charged-spectrum rank ([300](iterations/iter-300-report.md)).
+- Continuous cutoff sensitivity in FOUNDATION ([301](iterations/iter-301-report.md)).
+- Fixed-phase original-angle completion ([302](iterations/iter-302-report.md)).
+- Common internal strange normalization ([303](iterations/iter-303-report.md)).
+- Heavy-mass inverse cutoff compensation ([304](iterations/iter-304-report.md)).
+- Fixed-phase reactor-angle continuation ([305](iterations/iter-305-report.md)).
+- Independent replay of exact fixed-phase pair ([306](iterations/iter-306-report.md)).
+- Simultaneous internal scale and heavy-mixing match ([307](iterations/iter-307-report.md)).
+- Portal contrast at matched heavy mass ([308](iterations/iter-308-report.md)).
+- Sampled fixed-phase reactor corridor ([309](iterations/iter-309-report.md)).
+- Signed Majorana invariant ([310](iterations/iter-310-report.md)).
+- Matched-mass cutoff inverse sensitivity ([312](iterations/iter-312-report.md)).
+- Fixed atmospheric mass normalization ([313](iterations/iter-313-report.md)).
+- Independent fixed-normalization replay ([315](iterations/iter-315-report.md)).
+- Joint internal match with positive margin ([311](iterations/iter-311-report.md)), nonlinear cutoff uncertainty ([316](iterations/iter-316-report.md)), and two fixed oscillation splittings ([317](iterations/iter-317-report.md)).
+- All intrinsic crossing signs ([314](iterations/iter-314-report.md)).
+- Internal equality at fixed atmospheric splitting ([318](iterations/iter-318-report.md)).
+- Reactor gate edge for fixed phase and atmospheric splitting ([321](iterations/iter-321-report.md)).
+- Continuous same-sign exclusion ([319](iterations/iter-319-report.md)).
+- Scalar threshold confounding ([320](iterations/iter-320-report.md)).
+- Matched-internal quark residuals ([322](iterations/iter-322-report.md)).
+- Initial fixed-splitting phase rescue scan ([323](iterations/iter-323-report.md)).
+- Extended fixed-splitting phase rescue ([325](iterations/iter-325-report.md)).
+- Independent light mass restores local inversion ([324](iterations/iter-324-report.md)).
+- Continuous opposite-branch exclusion ([326](iterations/iter-326-report.md)).
+- Independent released-phase fixed-splitting replay ([327](iterations/iter-327-report.md)).
+- Signed Majorana invariant at fixed splitting targets ([330](iterations/iter-330-report.md)).
+- Matched internal parameters at released phase ([329](iterations/iter-329-report.md)) and phase at the reactor gate ([332](iterations/iter-332-report.md)).
+- Finite portal and light errors ([328](iterations/iter-328-report.md)) and upper simultaneous phase continuation ([334](iterations/iter-334-report.md)).
+- Upper reactor gate at fixed splittings ([337](iterations/iter-337-report.md)).
+- Finite-phase same-sign alternatives ([331](iterations/iter-331-report.md)).
+- Nonlinear portal contacts at scalar faces ([336](iterations/iter-336-report.md)).
+- Sampled fixed-splitting phase interior ([338](iterations/iter-338-report.md)).
+- Same-sign charged completion screen ([335](iterations/iter-335-report.md)).
+- Heavy-mass perturbation of scalar faces ([339](iterations/iter-339-report.md)).
+- Reduced phase branch representation ([341](iterations/iter-341-report.md)).
+- Local rank of five paired contrasts ([333](iterations/iter-333-report.md)).
+- All-marginal same-sign witness replay ([342](iterations/iter-342-report.md)).
+- Multistart fixed-triple inverse ([343](iterations/iter-343-report.md)).
+- Equal-budget inverse continuation ([345](iterations/iter-345-report.md)).
+- Narrow-band interval continuation ([340](iterations/iter-340-report.md)).
+- All-five contrast minimax ([344](iterations/iter-344-report.md)).
+- Inverse transfer across solar splitting ([347](iterations/iter-347-report.md)).
+- Wide scalar threshold profile ([346](iterations/iter-346-report.md)).
+- Multistart five-contrast screen ([349](iterations/iter-349-report.md)).
+- Solar sensitivity of both reactor edges ([350](iterations/iter-350-report.md)).
+- Dependent splitting interval screen ([348](iterations/iter-348-report.md)).
+- CKM-only equality test ([352](iterations/iter-352-report.md)).
+- Reactor edges under atmospheric scale changes ([353](iterations/iter-353-report.md)).
+- Nonadditivity of phase-edge shifts ([356](iterations/iter-356-report.md)).
+- Direct common CKM inverse ([354](iterations/iter-354-report.md)).
+- Scalar profiles at two light mass anchors ([351](iterations/iter-351-report.md)).
+- Reduced phase certificate for wide same-sign alternative ([355](iterations/iter-355-report.md)).
+- Unlike-sign CKM geometry ([357](iterations/iter-357-report.md)).
+- Unlike-sign direct CKM inverse ([360](iterations/iter-360-report.md)) and Majorana matrix contrasts across fixed splittings ([361](iterations/iter-361-report.md)).
+- Common CKM active gate ([362](iterations/iter-362-report.md)) and one-phase identity for matrix moduli ([363](iterations/iter-363-report.md)).
+- Original gates with exact common CKM ([364](iterations/iter-364-report.md)) and rank lifting with a tunable lightest phase ([365](iterations/iter-365-report.md)).
+- Reduced narrow-band same-sign search ([358](iterations/iter-358-report.md)).
+- Centered scalar profile derivatives ([359](iterations/iter-359-report.md)).
+- Finite operator coverage at exact target ([366](iterations/iter-366-report.md)).
+- Rank-three phase deformation test ([369](iterations/iter-369-report.md)).
+- Analytic eμ protection for small rank-three deformations ([371](iterations/iter-371-report.md)).
+- Interior cutoff turning point ([368](iterations/iter-368-report.md)) and interval phase bounds conditioned on ee ([372](iterations/iter-372-report.md)).
+- Narrow-band identical-direction exclusion ([367](iterations/iter-367-report.md)).
+- Interval filter for operator alternatives ([370](iterations/iter-370-report.md)).
+- Continuous lightest-mass band ([374](iterations/iter-374-report.md)).
+- Charged-ratio trace and determinant filter ([375](iterations/iter-375-report.md)) and composite lightest mass cover from zero ([377](iterations/iter-377-report.md)).
+- Reduced interval dimension ([378](iterations/iter-378-report.md)) and 50-degree rank-three deformation cover ([379](iterations/iter-379-report.md)).
+- Cutoff turning at two light mass anchors ([373](iterations/iter-373-report.md)).
+- Wide-phase alternate sign exclusions ([376](iterations/iter-376-report.md)).
+- Two CKM row constraints in reduced chart ([380](iterations/iter-380-report.md)).
+- Continuous same-sign phase-gap certificate ([381](iterations/iter-381-report.md)).
+- Initial 55-degree deformation cover ([382](iterations/iter-382-report.md)).
+- Negative sign pairs in phase gap ([384](iterations/iter-384-report.md)).
+- Down-ratio contractor and oriented J ([385](iterations/iter-385-report.md)).
+- Closure of 55-degree low-mass gap ([386](iterations/iter-386-report.md)).
+- Two scalar thresholds at the same cutoff ([383](iterations/iter-383-report.md)) and equal-budget interval allocation ([387](iterations/iter-387-report.md)).
+- Robust near-zero ee conditioning at 57 degrees ([389](iterations/iter-389-report.md)) and equal-budget interval lookahead ([390](iterations/iter-390-report.md)).
+- High-phase same-sign counterexample ([391](iterations/iter-391-report.md)) and rank-three local observability after matching two moduli ([395](iterations/iter-395-report.md)).
+- 58-degree bound with selective refinement ([392](iterations/iter-392-report.md)).
+- Full completion at upper-phase witnesses ([393](iterations/iter-393-report.md)).
+- Scalar CKM triangle filter ([394](iterations/iter-394-report.md)).
+- Identical full matrices in rank-three extension ([397](iterations/iter-397-report.md)).
+- Square-root scaling near cutoff minimum ([388](iterations/iter-388-report.md)).
+- Centered down-ratio filter ([396](iterations/iter-396-report.md)).
+- Numerical upper bound on same-sign onset ([398](iterations/iter-398-report.md)).
+- Onset of midpoint phase feasibility ([399](iterations/iter-399-report.md)).
+- Centered interval catalogue extension ([401](iterations/iter-401-report.md)). See [phase and identifiability synthesis](iterations/round-phase-and-identifiability.md).
+- Finite ee window stress at 57 degrees ([402](iterations/iter-402-report.md)).
+- Exact restart of selected centered covers ([403](iterations/iter-403-report.md)), common ee target search ([405](iterations/iter-405-report.md)), and phase-only separation test ([406](iterations/iter-406-report.md)).
+- Upper-phase residual interval cover ([400](iterations/iter-400-report.md)) and constructive eμ equality without ee ([408](iterations/iter-408-report.md)).
+- Fold scaling at displaced light masses ([404](iterations/iter-404-report.md)).
+- Endpoint envelope closes upper-phase remainder ([407](iterations/iter-407-report.md)).
+- Attained phase threshold with continuous mass ([409](iterations/iter-409-report.md)).
+- Fold coefficients from direct derivatives ([411](iterations/iter-411-report.md)).
+- Onset same-sign full-gate test ([412](iterations/iter-412-report.md)).
+- Independent phase-threshold tangency ([413](iterations/iter-413-report.md)).
+- Local two-root phase-threshold scaling ([414](iterations/iter-414-report.md)).
+- Separate inherited-phase derivatives at contact ([417](iterations/iter-417-report.md)).
+- Portal ambiguity with cutoff bands ([416](iterations/iter-416-report.md)).
+- Exact restart of six alternatives ([418](iterations/iter-418-report.md)).
+- Sensitivity of local contact to ee target ([419](iterations/iter-419-report.md)).
+- Full catalogue at the same-sign onset target ([415](iterations/iter-415-report.md)) and equal-shift contact across the oscillation branch ([421](iterations/iter-421-report.md)).
+- 58.5-degree directed interval cover ([410](iterations/iter-410-report.md)) and independent coverage audit ([423](iterations/iter-423-report.md)).
+- Finite-angle rank-two eμ contrast bound ([425](iterations/iter-425-report.md)).
+- Independent onset bracket audit ([422](iterations/iter-422-report.md)) and mean-square contrast refinement ([426](iterations/iter-426-report.md)).
+- Opposite electron interference certificate ([427](iterations/iter-427-report.md)) and unitarity relation between electron mixed channels ([428](iterations/iter-428-report.md)).
+- Final fixed-target operator exclusions ([420](iterations/iter-420-report.md)).
+- Opposite interference on original angular gates ([430](iterations/iter-430-report.md)).
+- Alternate fixed-target operator screen ([432](iterations/iter-432-report.md)).
+- Modulus bounds on wider angular gate ([433](iterations/iter-433-report.md)).
+- Centered exclusions at phase 256.25 degrees ([434](iterations/iter-434-report.md)) and coupled splitting contrast screen ([436](iterations/iter-436-report.md)).
+- Independently reproduced equal-cutoff threshold pair ([435](iterations/iter-435-report.md)).
+- Recorded the unresolved 58.75-degree restart separately from the verified 58.5-degree result ([424](iterations/iter-424-report.md)).
+- Portal midpoint at fixed masses ([429](iterations/iter-429-report.md)).
+- Independent fixed-target operator ledger audit ([431](iterations/iter-431-report.md)).
+
+- Event-aware regeneration of FOUNDATION curvature ([276](iterations/iter-276-report.md)).
+- Reflected-phase common-spectrum crossing ([277](iterations/iter-277-report.md)).
+- Global CP orientation convention control ([278](iterations/iter-278-report.md)).
+- Intermediate event-aware interpolation holdouts ([279](iterations/iter-279-report.md)).
+- Crossing curve in marginal data rectangles ([280](iterations/iter-280-report.md)).
+- Fixed-ratio continuation of archived CP anchors ([281](iterations/iter-281-report.md)).
+- Inverse charged-projector crossing screen ([282](iterations/iter-282-report.md)).
+- Full charged-projector witnesses for 102 ([283](iterations/iter-283-report.md)).
+
+- Common-input separation at full angles and broad splittings ([273](iterations/iter-273-report.md)).
+- Event-aware scalar and heavy-neutrino thresholds ([274](iterations/iter-274-report.md)).
+- Takagi conjugation control for reflected CP ([275](iterations/iter-275-report.md)).
+
+- Shared-spectrum alignment comparison at exact angles ([266](iterations/iter-266-report.md)).
+- Local conditioning of the FOUNDATION equations ([267](iterations/iter-267-report.md)).
+- Necessary solar splitting at central angles ([268](iterations/iter-268-report.md)).
+- Common-spectrum separation across angular windows ([269](iterations/iter-269-report.md)).
+- Resolved threshold response and grid plateau ([270](iterations/iter-270-report.md)).
+- Common-spectrum separation across splitting rectangles ([272](iterations/iter-272-report.md)).
+
+- Coupled physical splitting stress rectangles ([261](iterations/iter-261-report.md)).
+- FOUNDATION integration-step convergence ([263](iterations/iter-263-report.md)).
+- Exact center at a common atmospheric scale ([264](iterations/iter-264-report.md)).
+- Lower-endpoint curvature at additional RG nodes ([265](iterations/iter-265-report.md)).
+
+- Central-angle mass scale bounds ([257](iterations/iter-257-report.md)).
+- NuFIT projection and provenance audit ([258](iterations/iter-258-report.md)).
+- Intermediate FOUNDATION running solutions ([259](iterations/iter-259-report.md)).
+- Shared absolute scale for saved witnesses ([260](iterations/iter-260-report.md)).
+
+- Refined the lower width bound for the alignment-120 window to 87.5% ([256](iterations/iter-256-report.md)).
+
+- Bracketed the angular width needed for alignment 120 to reach the common mass window ([255](iterations/iter-255-report.md)).
+
+- Certified the lower z bound across the retained catalogue under the original forward gate ([254](iterations/iter-254-report.md)).
+
+- Extended the exact-angle mass exclusion to a quarter-width angular neighborhood ([253](iterations/iter-253-report.md)).
+
+- Paired midpoint scan in original and enlarged boxes ([251](iterations/iter-251-report.md)).
+- Exact-angle interval exclusion for both 120 branches ([252](iterations/iter-252-report.md)).
+
+- Fixed-center analytic reduction and matching-phase compensation ([250](iterations/iter-250-report.md)).
+
+- Simultaneous CKM expansion and z-floor stress ([248](iterations/iter-248-report.md)).
+- Finite L11 resolution thresholds ([249](iterations/iter-249-report.md)).
+
+- Local angle-preserving response to eta ([246](iterations/iter-246-report.md)).
+- L11 finite response directions and rounding bounds ([247](iterations/iter-247-report.md)).
+
+- Catalogue mask robustness to a lower z floor ([244](iterations/iter-244-report.md)).
+- Portal and Yukawa respond differently in recorded L11 points ([245](iterations/iter-245-report.md)).
+
+- Bounded matching deformation at the exact center ([242](iterations/iter-242-report.md)).
+- L11 mass and Yukawa dependency ([243](iterations/iter-243-report.md)).
+
+- Verified sign-dependent midpoint compatibility and retained all four sign keys ([241](iterations/iter-241-report.md)).
+
+- Replayed the six L11 roots and quantified endpoint sensitivity ([240](iterations/iter-240-report.md)).
+
+- Verified joint interior margin for alignment 120 ([238](iterations/iter-238-report.md)).
+- Absolute mass-scale sensitivity of the overlap witness ([239](iterations/iter-239-report.md)).
+
+- Verified angular margin with mass and ratio buffer ([235](iterations/iter-235-report.md)).
+- Tolerance-width profile and exact mass counterfactual ([236](iterations/iter-236-report.md)).
+- Alignment 102 interior and angular-corner controls ([237](iterations/iter-237-report.md)).
+
+- Screened the full midpoint window on alternative operators ([233](iterations/iter-233-report.md)).
+
+- Verified midpoint-window witness for alignment 120 ([232](iterations/iter-232-report.md)).
+- Independent physical-coordinate replay of the mass profile ([234](iterations/iter-234-report.md)).
+
+- Constrained E17 mass profile ([224](iterations/iter-224-report.md)).
+- Alignment-120 catalogue replay ([225](iterations/iter-225-report.md)).
+- FOUNDATION arithmetic and dependency audit ([226](iterations/iter-226-report.md)).
+- Absolute masses at shared mixing inputs ([227](iterations/iter-227-report.md)).
+- Folded Majorana phase at the target ([228](iterations/iter-228-report.md)).
+- Phase enclosure across the angular tolerance box ([229](iterations/iter-229-report.md)).
+- Fixed-phase splitting ratio counterfactual ([230](iterations/iter-230-report.md)).
+- Mass normalization and phase sensitivity ([231](iterations/iter-231-report.md)).
+
+- Added the three-agent depth-five decision plan. Tested the midpoint on the E17 curve and followed the 120 solution on its mass-ratio boundary ([221](iterations/iter-221-report.md), [222](iterations/iter-222-report.md)).
+- Replayed the complete masked catalogue screen and forwarded two additional verified sign keys to the neutrino test; the local continuations approached the heavy-mixing cap ([223](iterations/iter-223-report.md)).
+
+- Bounded the minus root in the three remaining operator classes with the CKM corner data and the quadratic vertex. Reviewed the dependence of the remaining angle tests on E17 and the original selection ([220](iterations/iter-220-report.md)).
+
 - Resumed the vectorlike-lepton phase continuation. Zero matching mismatch now has witnesses in both CP halves; independently reconstructed controls confirm the alternate branch ([202](iterations/iter-202-report.md), [204](iterations/iter-204-report.md), [206](iterations/iter-206-report.md)).
 - Profiled the Majorana mass in the matched classes and quantified the measurement requirements ([205](iterations/iter-205-report.md), [207](iterations/iter-207-report.md), [208](iterations/iter-208-report.md)).
 - Found a third viable operator class in the expanded catalogue and bounded the disallowed negative-cosine quark mirror ([209](iterations/iter-209-report.md), [210](iterations/iter-210-report.md)).

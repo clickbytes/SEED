@@ -1,0 +1,239 @@
+{
+  "algebra": {
+    "rnu": 0.0308,
+    "tau3_modsq": 0.5404443717683208,
+    "lambda3_dimensionless": 3.639901940139648,
+    "eps": 0.106466699661083,
+    "cos_alpha": -0.6238664709407306,
+    "candidates": [
+      {
+        "alpha_deg_signed": 128.59903771413298,
+        "raw_delta_deg_signed": 105.0,
+        "folded_relative_deg": 86.05785373857586,
+        "mass_meV": 2.9963658425995265
+      },
+      {
+        "alpha_deg_signed": 128.59903771413298,
+        "raw_delta_deg_signed": -105.0,
+        "folded_relative_deg": 51.76801372710018,
+        "mass_meV": 3.5146851481681365
+      },
+      {
+        "alpha_deg_signed": -128.59903771413298,
+        "raw_delta_deg_signed": 105.0,
+        "folded_relative_deg": 51.76801372710018,
+        "mass_meV": 3.5146851481681365
+      },
+      {
+        "alpha_deg_signed": -128.59903771413298,
+        "raw_delta_deg_signed": -105.0,
+        "folded_relative_deg": 86.05785373857586,
+        "mass_meV": 2.9963658425995265
+      }
+    ]
+  },
+  "continuation": [
+    {
+      "signs": [
+        -1,
+        1
+      ],
+      "neutrino_alpha_deg": 231.40096228586714,
+      "raw_delta_deg": 255.0000000000004,
+      "mass_meV": 2.9963658425995496,
+      "path": [
+        {
+          "eta_deg": -0.1,
+          "gate": 0.9831048367910916,
+          "heavy": 1.932931265086442,
+          "max_scaled_angle_res": 3.8441472227646045e-08,
+          "charged_rotation_res": 8.897327319346005e-13,
+          "mass_change_meV": -1.1602718785752586e-11,
+          "verified": true
+        },
+        {
+          "eta_deg": -0.25,
+          "gate": 0.9824625324468678,
+          "heavy": 1.9316344623613657,
+          "max_scaled_angle_res": 1.5844964229572154e-09,
+          "charged_rotation_res": 3.68594044175552e-14,
+          "mass_change_meV": -4.853895063661184e-13,
+          "verified": true
+        },
+        {
+          "eta_deg": -0.5,
+          "gate": 0.9810800388965782,
+          "heavy": 1.9290009595830266,
+          "max_scaled_angle_res": 2.2726612258772146e-08,
+          "charged_rotation_res": 5.252465129501616e-13,
+          "mass_change_meV": 6.858069667714517e-12,
+          "verified": true
+        },
+        {
+          "eta_deg": -1.0,
+          "gate": 0.9789266671048023,
+          "heavy": 1.924766296944797,
+          "max_scaled_angle_res": 9.502121312010559e-09,
+          "charged_rotation_res": 2.2015722578316854e-13,
+          "mass_change_meV": -2.9247715360725124e-12,
+          "verified": true
+        },
+        {
+          "eta_deg": -2.0,
+          "gate": 0.910800236369935,
+          "heavy": 1.9195556551804367,
+          "max_scaled_angle_res": 1.3134979215401186e-08,
+          "charged_rotation_res": 3.043121310497554e-13,
+          "mass_change_meV": -4.016786903093816e-12,
+          "verified": true
+        },
+        {
+          "eta_deg": 0.1,
+          "gate": 0.983316221509088,
+          "heavy": 1.934669347242125,
+          "max_scaled_angle_res": 0.0007445952958373691,
+          "charged_rotation_res": 1.7223144133104995e-08,
+          "mass_change_meV": 2.2427119850121358e-07,
+          "verified": false
+        },
+        {
+          "eta_deg": 0.25,
+          "gate": 0.9829943180657841,
+          "heavy": 1.9358395770011034,
+          "max_scaled_angle_res": 0.0012070867652647088,
+          "charged_rotation_res": 2.7914008438045812e-08,
+          "mass_change_meV": 3.6106223921805736e-07,
+          "verified": false
+        },
+        {
+          "eta_deg": 0.5,
+          "gate": 0.9824467038532881,
+          "heavy": 1.9378123895559527,
+          "max_scaled_angle_res": 0.0009071467948346122,
+          "charged_rotation_res": 2.0978226267232003e-08,
+          "mass_change_meV": 2.714748092991215e-07,
+          "verified": false
+        },
+        {
+          "eta_deg": 1.0,
+          "gate": 0.9813121679677091,
+          "heavy": 1.9418425613941377,
+          "max_scaled_angle_res": 4.203018835746697e-06,
+          "charged_rotation_res": 9.720035887283984e-11,
+          "mass_change_meV": 1.2593952547490517e-09,
+          "verified": false
+        },
+        {
+          "eta_deg": 2.0,
+          "gate": 0.9788956277537658,
+          "heavy": 1.9502399040755172,
+          "max_scaled_angle_res": 3.1424862712015056e-08,
+          "charged_rotation_res": 7.263079027097774e-13,
+          "mass_change_meV": 9.517275856296692e-12,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "signs": [
+        1,
+        -1
+      ],
+      "neutrino_alpha_deg": 128.5990377141328,
+      "raw_delta_deg": 104.99999999999916,
+      "mass_meV": 2.996365842599569,
+      "path": [
+        {
+          "eta_deg": -0.1,
+          "gate": 0.9537551952990355,
+          "heavy": 1.9477365180097346,
+          "max_scaled_angle_res": 4.819235288611167e-08,
+          "charged_rotation_res": 1.1148859613285822e-12,
+          "mass_change_meV": 1.4460876940347589e-11,
+          "verified": true
+        },
+        {
+          "eta_deg": -0.25,
+          "gate": 0.953471725977469,
+          "heavy": 1.948865349641833,
+          "max_scaled_angle_res": 1.8836009141320884e-07,
+          "charged_rotation_res": 4.353739591067551e-12,
+          "mass_change_meV": 5.5578208701945186e-11,
+          "verified": false
+        },
+        {
+          "eta_deg": -0.5,
+          "gate": 0.9529891389397823,
+          "heavy": 1.9507696997391653,
+          "max_scaled_angle_res": 5.100433964067007e-09,
+          "charged_rotation_res": 1.1757261830780408e-13,
+          "mass_change_meV": 1.5263346142546652e-12,
+          "verified": true
+        },
+        {
+          "eta_deg": -1.0,
+          "gate": 0.9519927472063165,
+          "heavy": 1.9546627129360816,
+          "max_scaled_angle_res": 2.4563990078108052e-05,
+          "charged_rotation_res": 5.679792192125888e-10,
+          "mass_change_meV": 7.323810446990819e-09,
+          "verified": false
+        },
+        {
+          "eta_deg": -2.0,
+          "gate": 0.9498451552828805,
+          "heavy": 1.9627869744084838,
+          "max_scaled_angle_res": 0.00015864607717797075,
+          "charged_rotation_res": 3.667417591834976e-09,
+          "mass_change_meV": 4.6989585111845145e-08,
+          "verified": false
+        },
+        {
+          "eta_deg": 0.1,
+          "gate": 0.9535274360596399,
+          "heavy": 1.9459642585920307,
+          "max_scaled_angle_res": 3.250108515651107e-08,
+          "charged_rotation_res": 7.525091660909311e-13,
+          "mass_change_meV": -9.841460979487238e-12,
+          "verified": true
+        },
+        {
+          "eta_deg": 0.25,
+          "gate": 0.9585960003791477,
+          "heavy": 1.9437302088542783,
+          "max_scaled_angle_res": 2.645817592794586e-07,
+          "charged_rotation_res": 6.122324869295426e-12,
+          "mass_change_meV": -8.036682430656583e-11,
+          "verified": false
+        },
+        {
+          "eta_deg": 0.5,
+          "gate": 0.9520473070328542,
+          "heavy": 1.9423660549602726,
+          "max_scaled_angle_res": 6.50937637125537e-09,
+          "charged_rotation_res": 1.5021317523178368e-13,
+          "mass_change_meV": -1.964206575166827e-12,
+          "verified": true
+        },
+        {
+          "eta_deg": 1.0,
+          "gate": 0.9503436205939851,
+          "heavy": 1.9381145579925028,
+          "max_scaled_angle_res": 5.238864897449957e-11,
+          "charged_rotation_res": 1.354472090042691e-14,
+          "mass_change_meV": 3.8191672047105385e-14,
+          "verified": true
+        },
+        {
+          "eta_deg": 2.0,
+          "gate": 0.9444663561650146,
+          "heavy": 1.9271224391631312,
+          "max_scaled_angle_res": 3.662660452707911e-08,
+          "charged_rotation_res": 8.47433234696382e-13,
+          "mass_change_meV": 1.1071588090771911e-11,
+          "verified": true
+        }
+      ]
+    }
+  ]
+}

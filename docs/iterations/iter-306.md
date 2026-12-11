@@ -1,0 +1,3 @@
+# Iteration 306 · physical replay of the exact 255-degree pair
+
+Probe 345. Use every verified trial from 305 at reactor sine-squared 0.02157. Reconstruct the physical observables with 204's independent SVD/Takagi and quark gate, without using the 289 inverse optimization. Verify fixed phase, angles, Quark Jarlskog orientation, original compatibility gate, z and heavy mixing limits, and the zero-lightest-mass splitting normalization. Independently recheck all five retrospective scalar intervals in the stored official NuFIT 6.1 normal-ordering table, and the scalar atmospheric one-error intervals. Do not infer joint likelihood or new experimental evidence. Require at least one independently passing witness per alignment.

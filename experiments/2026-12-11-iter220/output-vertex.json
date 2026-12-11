@@ -1,0 +1,208 @@
+{
+  "corner_boxes": 4,
+  "h11_max": 0.046585023999999996,
+  "h12_min": 0.1886946230196854,
+  "z_floor": 0.13,
+  "z_ceilings": [
+    {
+      "operator": [
+        3.0,
+        4.5,
+        0.16666666666666666
+      ],
+      "z_max": 0.08229350198131162
+    },
+    {
+      "operator": [
+        3.0,
+        6.0,
+        0.16666666666666666
+      ],
+      "z_max": 0.12344025297196745
+    },
+    {
+      "operator": [
+        4.5,
+        9.0,
+        0.16666666666666666
+      ],
+      "z_max": 0.12344025297196745
+    }
+  ],
+  "controls": [
+    {
+      "signs": [
+        1,
+        1
+      ],
+      "operator": [
+        3.0,
+        4.5,
+        0.16666666666666666
+      ],
+      "real_points": 2064,
+      "largest_minus_z": 0.04747887605682463
+    },
+    {
+      "signs": [
+        1,
+        1
+      ],
+      "operator": [
+        3.0,
+        6.0,
+        0.16666666666666666
+      ],
+      "real_points": 2064,
+      "largest_minus_z": 0.07583774898507481
+    },
+    {
+      "signs": [
+        1,
+        1
+      ],
+      "operator": [
+        4.5,
+        9.0,
+        0.16666666666666666
+      ],
+      "real_points": 2064,
+      "largest_minus_z": 0.08252983390437069
+    },
+    {
+      "signs": [
+        1,
+        -1
+      ],
+      "operator": [
+        3.0,
+        4.5,
+        0.16666666666666666
+      ],
+      "real_points": 2064,
+      "largest_minus_z": 0.047451623510791754
+    },
+    {
+      "signs": [
+        1,
+        -1
+      ],
+      "operator": [
+        3.0,
+        6.0,
+        0.16666666666666666
+      ],
+      "real_points": 2064,
+      "largest_minus_z": 0.07578903566892584
+    },
+    {
+      "signs": [
+        1,
+        -1
+      ],
+      "operator": [
+        4.5,
+        9.0,
+        0.16666666666666666
+      ],
+      "real_points": 2064,
+      "largest_minus_z": 0.0824657040679497
+    },
+    {
+      "signs": [
+        -1,
+        1
+      ],
+      "operator": [
+        3.0,
+        4.5,
+        0.16666666666666666
+      ],
+      "real_points": 2064,
+      "largest_minus_z": 0.047478931366270336
+    },
+    {
+      "signs": [
+        -1,
+        1
+      ],
+      "operator": [
+        3.0,
+        6.0,
+        0.16666666666666666
+      ],
+      "real_points": 2064,
+      "largest_minus_z": 0.07583784786156156
+    },
+    {
+      "signs": [
+        -1,
+        1
+      ],
+      "operator": [
+        4.5,
+        9.0,
+        0.16666666666666666
+      ],
+      "real_points": 2064,
+      "largest_minus_z": 0.08252996411268626
+    },
+    {
+      "signs": [
+        -1,
+        -1
+      ],
+      "operator": [
+        3.0,
+        4.5,
+        0.16666666666666666
+      ],
+      "real_points": 2064,
+      "largest_minus_z": 0.047451676001412826
+    },
+    {
+      "signs": [
+        -1,
+        -1
+      ],
+      "operator": [
+        3.0,
+        6.0,
+        0.16666666666666666
+      ],
+      "real_points": 2064,
+      "largest_minus_z": 0.07578912948331434
+    },
+    {
+      "signs": [
+        -1,
+        -1
+      ],
+      "operator": [
+        4.5,
+        9.0,
+        0.16666666666666666
+      ],
+      "real_points": 2064,
+      "largest_minus_z": 0.08246582753449072
+    }
+  ],
+  "viable_211_witnesses": 4,
+  "passing_records_kept_209_216_including_repeats": 30,
+  "original_discrete_strata": 896,
+  "remaining_at_most": 216,
+  "angle_dependency_check": [
+    {
+      "alignment": "102",
+      "solar": 0.31471026198514507,
+      "reactor": 0.021908243122127254,
+      "tau_probability_from_four_observables": 0.16666666666666563
+    },
+    {
+      "alignment": "120",
+      "solar": 0.3119920838874159,
+      "reactor": 0.023500900572914867,
+      "tau_probability_from_four_observables": 0.16666666666666713
+    }
+  ]
+}

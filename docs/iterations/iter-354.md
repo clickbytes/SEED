@@ -1,0 +1,3 @@
+# Iteration 354 · common CKM inverse
+
+Probe 393. At 317's second exact crossing consider only archived paired starts with identical up signs and mirror. Parameterize both sectors by a single pair \((|V_{us}|, |V_{td}/V_{ts}|)\) and three separate downstream coordinates each. Invert directly to physical parameters using 198, impose each exact charged projector, and minimize maximum original gate and heavy-cap score. Try common CKM initialization at both archived sides and their midpoint. Replay all three CKM contrasts and both neutrino states independently. Treat nonfeasible minimizers as local only and distinguish conditional redundancy from independent measurements.

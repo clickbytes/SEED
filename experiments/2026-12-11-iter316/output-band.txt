@@ -1,0 +1,122 @@
+{
+  "center": {
+    "steps": 800,
+    "log_cutoff_offset": 0.0,
+    "log_mass_offset": 0.0,
+    "endpoint_GeV": 8.835052189296063e+18,
+    "mass_GeV": 40734674648034.89,
+    "portal": 0.06555102639768194,
+    "yukawa": 0.2619583496356491,
+    "light_eV": 0.05106424295301761,
+    "residuals": [
+      -2.2080825445939525e-17,
+      -1.0503208545953324e-18
+    ]
+  },
+  "witnesses": [
+    {
+      "width": 0.001,
+      "side": -1,
+      "linear_log_cutoff_offset": -0.05157821234825018,
+      "nonlinear_minus_linear": 1.1144713216872104e-05,
+      "solver_success": true,
+      "solver_status": 1,
+      "nfev": 4,
+      "verified": true,
+      "cutoff_GeV": 8.391002033465909e+18,
+      "log_cutoff_offset": -0.051567067635033305,
+      "portal": 0.06548547537128425,
+      "yukawa": 0.2598608006721539,
+      "light_eV": 0.05024975525880402,
+      "natural_residuals": [
+        4.797955462518777e-16,
+        1.0164395367051604e-19
+      ],
+      "forward_refit": [
+        0.06548547537128302,
+        0.2598608006721559,
+        40734674648035.516,
+        -1.9534703963497202e-17,
+        -5.827586677109586e-19
+      ]
+    },
+    {
+      "width": 0.001,
+      "side": 1,
+      "linear_log_cutoff_offset": 0.05152665990352077,
+      "nonlinear_minus_linear": 1.1732267320790912e-05,
+      "solver_success": true,
+      "solver_status": 1,
+      "nfev": 5,
+      "verified": true,
+      "cutoff_GeV": 9.302334638314009e+18,
+      "log_cutoff_offset": 0.05153839217084156,
+      "portal": 0.06561657742407961,
+      "yukawa": 0.26400165156335687,
+      "light_eV": 0.051863962421731524,
+      "natural_residuals": [
+        -1.8104664194348177e-16,
+        -7.115076756936123e-19
+      ],
+      "forward_refit": [
+        0.06561657742408006,
+        0.26400165156335553,
+        40734674648034.47,
+        -1.477292296204994e-17,
+        3.3881317890172014e-20
+      ]
+    },
+    {
+      "width": 0.003,
+      "side": -1,
+      "linear_log_cutoff_offset": -0.154889707728663,
+      "nonlinear_minus_linear": 9.321596673264598e-05,
+      "solver_success": true,
+      "solver_status": 1,
+      "nfev": 5,
+      "verified": true,
+      "cutoff_GeV": 7.568012785014267e+18,
+      "log_cutoff_offset": -0.15479649176193036,
+      "portal": 0.0653543733184889,
+      "yukawa": 0.25548994963241733,
+      "light_eV": 0.04857357267105381,
+      "natural_residuals": [
+        -4.45076459837312e-16,
+        -2.6495190590114515e-18
+      ],
+      "forward_refit": [
+        0.06535437331848996,
+        0.2554899496324127,
+        40734674648033.42,
+        -3.1940222777530577e-18,
+        5.692061405548898e-19
+      ]
+    },
+    {
+      "width": 0.003,
+      "side": 1,
+      "linear_log_cutoff_offset": 0.1544257338702962,
+      "nonlinear_minus_linear": 0.00011169627342674793,
+      "solver_success": true,
+      "solver_status": 1,
+      "nfev": 5,
+      "verified": true,
+      "cutoff_GeV": 1.0311548110927557e+19,
+      "log_cutoff_offset": 0.15453743014372295,
+      "portal": 0.06574767947687497,
+      "yukawa": 0.26793692374521566,
+      "light_eV": 0.053421679809726584,
+      "natural_residuals": [
+        -3.510967977632428e-16,
+        1.1858461261560205e-18
+      ],
+      "forward_refit": [
+        0.0657476794768759,
+        0.2679369237452155,
+        40734674648034.84,
+        -1.8490749090896078e-17,
+        1.3552527156068805e-19
+      ]
+    }
+  ]
+}

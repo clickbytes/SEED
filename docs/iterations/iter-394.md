@@ -1,0 +1,3 @@
+# Iteration 394 · scalar full-CKM triangle filter on eliminated chart
+
+Probe 433. At the second exact 317 target and original padded chart, apply the 385 reduced heavy/Q/down/CKM filter to the 15 unresolved operator classes. Add necessary \(\alpha,\gamma\) angle gate compatibility via the unitarity triangle law of cosines, using the reconstructed down Gram and intersecting row bounds with the original \(|V_{us}|\), \(R\) gates before testing angles. Require existence of one discrete up-sign value consistent with all CKM conditions. Keep the 385 depth and original constraints; no point search or heuristic. Verify all six archived controls with independently replayed values and report exact discrete coverage.

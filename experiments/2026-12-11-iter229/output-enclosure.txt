@@ -1,0 +1,50 @@
+{
+  "phase_deg_enclosure": [
+    81.49711777119457,
+    85.96858794565951
+  ],
+  "witnesses": [
+    {
+      "iteration": 221,
+      "alignment": "102",
+      "folded_deg": 82.41886138928442,
+      "passes_phase_interval": true,
+      "passes_angle_box": true
+    },
+    {
+      "iteration": 221,
+      "alignment": "120",
+      "folded_deg": 86.08461738298422,
+      "passes_phase_interval": false,
+      "passes_angle_box": false
+    },
+    {
+      "iteration": 222,
+      "alignment": "102",
+      "folded_deg": 82.41886138928442,
+      "passes_phase_interval": true,
+      "passes_angle_box": true
+    },
+    {
+      "iteration": 222,
+      "alignment": "120",
+      "folded_deg": 86.07985104335219,
+      "passes_phase_interval": false,
+      "passes_angle_box": false
+    },
+    {
+      "iteration": 223,
+      "alignment": "120",
+      "folded_deg": 86.456452172769,
+      "passes_phase_interval": false,
+      "passes_angle_box": false
+    },
+    {
+      "iteration": 223,
+      "alignment": "120",
+      "folded_deg": 86.45588446214991,
+      "passes_phase_interval": false,
+      "passes_angle_box": false
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "input_light_mass_eV": 0.05,
+  "vev_GeV": 246.22,
+  "endpoint_rows": [
+    {
+      "scalar_GeV": 1000000000.0,
+      "endpoint_GeV": 1.22e+19,
+      "y": 0.2729,
+      "listed_mass_GeV": 45160000000000.0,
+      "reconstructed_GeV": 45149581102598.42,
+      "difference_percent": -0.023071074848490802,
+      "rounding_overlap": true,
+      "counterfactual_mass_at_point01eV_GeV": 225747905512992.12
+    },
+    {
+      "scalar_GeV": 1000000000.0,
+      "endpoint_GeV": 8.627e+18,
+      "y": 0.2597,
+      "listed_mass_GeV": 40870000000000.0,
+      "reconstructed_GeV": 40887499630355.555,
+      "difference_percent": 0.04281778897861077,
+      "rounding_overlap": true,
+      "counterfactual_mass_at_point01eV_GeV": 204437498151777.78
+    },
+    {
+      "scalar_GeV": 1000000000.0,
+      "endpoint_GeV": 2.43e+18,
+      "y": 0.1707,
+      "listed_mass_GeV": 17660000000000.0,
+      "reconstructed_GeV": 17665002213005.152,
+      "difference_percent": 0.0283251019544295,
+      "rounding_overlap": true,
+      "counterfactual_mass_at_point01eV_GeV": 88325011065025.78
+    },
+    {
+      "scalar_GeV": 1000.0,
+      "endpoint_GeV": 1.22e+19,
+      "y": 0.2747,
+      "listed_mass_GeV": 45750000000000.0,
+      "reconstructed_GeV": 45747142588499.55,
+      "difference_percent": -0.006245708197716304,
+      "rounding_overlap": true,
+      "counterfactual_mass_at_point01eV_GeV": 228735712942497.75
+    },
+    {
+      "scalar_GeV": 1000.0,
+      "endpoint_GeV": 8.627e+18,
+      "y": 0.2616,
+      "listed_mass_GeV": 41490000000000.0,
+      "reconstructed_GeV": 41487965019671.04,
+      "difference_percent": -0.004904748924949853,
+      "rounding_overlap": true,
+      "counterfactual_mass_at_point01eV_GeV": 207439825098355.22
+    },
+    {
+      "scalar_GeV": 1000.0,
+      "endpoint_GeV": 2.43e+18,
+      "y": 0.1759,
+      "listed_mass_GeV": 18760000000000.0,
+      "reconstructed_GeV": 18757645887696.035,
+      "difference_percent": -0.012548573048853928,
+      "rounding_overlap": true,
+      "counterfactual_mass_at_point01eV_GeV": 93788229438480.17
+    }
+  ],
+  "endpoint_differences": [
+    {
+      "scalar_GeV": 1000.0,
+      "log_mass_change": 0.8914648481434517,
+      "twice_log_yukawa_change": 0.8915278827154313,
+      "log_residual": -6.303457197953666e-05,
+      "rounding_log_residual_interval": [
+        -0.0013714051829639695,
+        0.0012452997914200736
+      ]
+    },
+    {
+      "scalar_GeV": 1000000000.0,
+      "log_mass_change": 0.9389095441056474,
+      "twice_log_yukawa_change": 0.9383955958277956,
+      "log_residual": 0.0005139482778517834,
+      "rounding_log_residual_interval": [
+        -0.0008321708584472232,
+        0.0018600308587741754
+      ]
+    }
+  ]
+}

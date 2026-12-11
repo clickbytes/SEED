@@ -1,0 +1,49 @@
+{
+  "release": "NuFIT 6.1 (2025)",
+  "data_cutoff": "November 2025",
+  "official_release": "https://www.nu-fit.org/node/309",
+  "release_notes": "https://www.nu-fit.org/sites/default/files/v61.release-notes.pdf",
+  "parameter_table": "https://www.nu-fit.org/sites/default/files/v61.tbl-parameters.pdf",
+  "release_methodology": "https://arxiv.org/abs/2410.05380",
+  "data_scope": "official release documentation and rounded parameter table transcribed; raw archives not used in the control",
+  "axes": {
+    "T12": "sin²(theta12)",
+    "T13": "sin²(theta13)",
+    "T23": "sin²(theta23)",
+    "DCP": "deltaCP in degrees, periodic 360",
+    "DMS": "log10(delta m²21 / eV²)",
+    "DMA": "delta m²31 / (0.001 eV²) for NO, signed delta m²32 / (0.001 eV²) for IO"
+  },
+  "section_tags": [
+    "T23/DMA/DCP",
+    "T13/T12", "T13/DMS", "T12/DMS", "T13/T23", "T13/DMA", "T23/DMA", "T13/DCP", "T23/DCP", "DMA/DCP",
+    "T12/T23", "T12/DCP", "T12/DMA", "DMS/T23", "DMS/DCP", "DMS/DMA",
+    "T13", "T12", "T23", "DCP", "DMS", "DMA"
+  ],
+  "archive_count": 4,
+  "ordering_conventions": ["NO", "IO"],
+  "normal_ordering_table": {
+    "IC23 without SK-atm": {
+      "intervals_3sigma": {
+        "T12": [0.2893, 0.3295],
+        "T13": [0.02070, 0.02420],
+        "T23": [0.432, 0.587],
+        "DCP": [114, 405],
+        "DMA": [2.454, 2.592]
+      },
+      "DMA_best_fit": 2.521,
+      "DMA_errors_1sigma_minus_plus": [0.018, 0.026]
+    },
+    "IC24 with SK-atm": {
+      "intervals_3sigma": {
+        "T12": [0.2893, 0.3295],
+        "T13": [0.02064, 0.02418],
+        "T23": [0.435, 0.584],
+        "DCP": [125, 365],
+        "DMA": [2.450, 2.576]
+      },
+      "DMA_best_fit": 2.511,
+      "DMA_errors_1sigma_minus_plus": [0.020, 0.021]
+    }
+  }
+}

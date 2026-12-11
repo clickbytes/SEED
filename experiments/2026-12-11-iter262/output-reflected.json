@@ -1,0 +1,44 @@
+{
+  "original_delta_deg": 105.0,
+  "reflected_delta_deg": 255.0,
+  "shared_target_mass_meV": 3.0,
+  "shared_solar_sin2": 0.31332764764391396,
+  "tau_probability_original_and_reflected": [
+    0.16666666666666663,
+    0.16666666666666663
+  ],
+  "published_scalar_controls": [
+    {
+      "variant": "IC23 without SK-atm",
+      "rounded_phase_3sigma": [
+        114,
+        405
+      ],
+      "original_endpoints_in_phase_interval": [
+        false,
+        false
+      ],
+      "reflected_endpoints_in_phase_interval": [
+        true,
+        true
+      ]
+    },
+    {
+      "variant": "IC24 with SK-atm",
+      "rounded_phase_3sigma": [
+        125,
+        365
+      ],
+      "original_endpoints_in_phase_interval": [
+        false,
+        false
+      ],
+      "reflected_endpoints_in_phase_interval": [
+        true,
+        true
+      ]
+    }
+  ],
+  "raw_triple_scores": null,
+  "reflected_full_fit_run": false
+}

@@ -1,0 +1,122 @@
+{
+  "scale_enclosures": [
+    {
+      "branch": "equal",
+      "baseline_meV": [
+        2.936737442589061,
+        2.9963715941358307
+      ],
+      "scale_for_exact_target_eV2": [
+        0.002520092258592436,
+        0.0026234786968579553
+      ],
+      "scale_for_mass_window_eV2": [
+        0.002518412477096959,
+        0.002625227974153494
+      ],
+      "baseline_scale_disjoint": true
+    },
+    {
+      "branch": "opposite",
+      "baseline_meV": [
+        3.446899326018863,
+        3.514693300548246
+      ],
+      "scale_for_exact_target_eV2": [
+        0.0018316096190868574,
+        0.0019043667256070538
+      ],
+      "scale_for_mass_window_eV2": [
+        0.0018303887495196459,
+        0.0019056365150204278
+      ],
+      "baseline_scale_disjoint": true
+    }
+  ],
+  "saved_point_rescalings": [
+    {
+      "label": "221-102-central-control",
+      "gate": 0.7187499562381593,
+      "original_normalization_mass_meV": 2.9999999671931996,
+      "scale_shift_for_central_target_eV2": 5.4984198184088173e-11,
+      "takagi_controls": [
+        {
+          "scale_eV2": 0.002507,
+          "direct_scaled_mass_meV": 2.9958204448591617,
+          "mass_window_hit": false
+        },
+        {
+          "scale_eV2": 0.002514,
+          "direct_scaled_mass_meV": 2.9999999671932063,
+          "mass_window_hit": true
+        },
+        {
+          "scale_eV2": 0.00252,
+          "direct_scaled_mass_meV": 3.003577785956828,
+          "mass_window_hit": false
+        },
+        {
+          "scale_eV2": 0.0025140000549841984,
+          "direct_scaled_mass_meV": 3.0000000000000484,
+          "mass_window_hit": true
+        }
+      ]
+    },
+    {
+      "label": "242-120-236-central",
+      "gate": 0.9835280071459137,
+      "original_normalization_mass_meV": 2.9963658425995496,
+      "scale_shift_for_central_target_eV2": 6.101933256169069e-06,
+      "takagi_controls": [
+        {
+          "scale_eV2": 0.002507,
+          "direct_scaled_mass_meV": 2.9921913832338403,
+          "mass_window_hit": false
+        },
+        {
+          "scale_eV2": 0.002514,
+          "direct_scaled_mass_meV": 2.9963658425995616,
+          "mass_window_hit": false
+        },
+        {
+          "scale_eV2": 0.00252,
+          "direct_scaled_mass_meV": 2.999939327283377,
+          "mass_window_hit": true
+        },
+        {
+          "scale_eV2": 0.0025201019332561692,
+          "direct_scaled_mass_meV": 2.9999999999999867,
+          "mass_window_hit": true
+        }
+      ]
+    },
+    {
+      "label": "242-120-238-best",
+      "gate": 0.9539416411037516,
+      "original_normalization_mass_meV": 2.996365842599569,
+      "scale_shift_for_central_target_eV2": 6.101933256136543e-06,
+      "takagi_controls": [
+        {
+          "scale_eV2": 0.002507,
+          "direct_scaled_mass_meV": 2.99219138323389,
+          "mass_window_hit": false
+        },
+        {
+          "scale_eV2": 0.002514,
+          "direct_scaled_mass_meV": 2.9963658425995665,
+          "mass_window_hit": false
+        },
+        {
+          "scale_eV2": 0.00252,
+          "direct_scaled_mass_meV": 2.999939327283409,
+          "mass_window_hit": true
+        },
+        {
+          "scale_eV2": 0.0025201019332561367,
+          "direct_scaled_mass_meV": 3.0000000000000044,
+          "mass_window_hit": true
+        }
+      ]
+    }
+  ]
+}

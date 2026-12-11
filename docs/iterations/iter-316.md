@@ -1,0 +1,3 @@
+# Iteration 316 · nonlinear cutoff witnesses at the portal band edges
+
+Probe 355. Preserve the common heavy mass, scalar threshold and center from 312. At 800 event-aware base steps, set the portal to each of κ₀(1±0.001) and κ₀(1±0.003), then solve the two endpoint equations directly for log cutoff and log Yukawa. Seed with the 312 linear inverse and its predicted light-mass change. Restrict reported witnesses to the recorded reduced-to-full cutoff window and the original light-mass interval. Infer the light mass and verify the endpoints after removing the fixed-heavy-threshold override. Also repeat a seeded forward fit with the verified cutoff and inferred light mass. Report asymmetry and departures from linear offsets, not a global uncertainty interval.

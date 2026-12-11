@@ -1,0 +1,5 @@
+# Iteration 370 · operator interval filter
+
+Probe 409. At the second exact 317 target, use the four-coordinate charged inverse with the original \(y,z,Q,r_d\) bounds. For each of the 29 scale classes, both alignments and both conjugate projectors, interval-test the necessary heavy cap and the identity that reconstructed down singular ratio equals the input \(r_d\). Stop subdividing after depth 14, retain inconclusive boxes rather than inferring exclusion. Model numerical inputs as padded intervals; check every saved 317 positive control against both necessary expressions. No quark-sign pruning claim, sampling or evidence increment.
+
+Refinement after the heavy-plus-ratio-only pass eliminated no entire chart: also impose the original \(|V_{us}|\) gate through the first row of the CKM inverse, dropping a box only if it fails for every up-sign choice. Bias subdivision towards the two wider mass-texture coordinates and test the new expression at the exact replayed \(|V_{us}|\) of all six archived controls.

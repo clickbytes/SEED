@@ -1,0 +1,140 @@
+{
+  "rectangles": [
+    {
+      "fit_atmospheric": "IC23 without SK-atm",
+      "width_convention": 1,
+      "ratio_domain": [
+        0.0289752650176678,
+        0.03044346783859373
+      ],
+      "ratio_cells_with_nonempty_scale": 1024,
+      "visited_boxes": 8192,
+      "e17_empty_boxes": 0,
+      "unresolved": 0,
+      "max_adaptive_depth": 0,
+      "higher_102_cos_alpha_upper": -5.669072405404928,
+      "branch_differences_meV": {
+        "1,1": [
+          -0.6490703627914194,
+          -0.5411365755438355
+        ],
+        "1,-1": [
+          -1.1673413671435184,
+          -1.051967646754478
+        ],
+        "-1,1": [
+          0.018333319697475762,
+          0.09890171653560954
+        ],
+        "-1,-1": [
+          -0.4939269448540742,
+          -0.41790140265675607
+        ]
+      },
+      "separated": true,
+      "gap_lower_meV": 0.018333319697475762
+    },
+    {
+      "fit_atmospheric": "IC23 without SK-atm",
+      "width_convention": 3,
+      "ratio_domain": [
+        0.02754629629629626,
+        0.032029339853300774
+      ],
+      "ratio_cells_with_nonempty_scale": 1024,
+      "visited_boxes": 9776,
+      "e17_empty_boxes": 130,
+      "unresolved": 0,
+      "max_adaptive_depth": 3,
+      "higher_102_cos_alpha_upper": -5.529874173214696,
+      "branch_differences_meV": {
+        "1,1": [
+          -0.6831401406903216,
+          -0.5080844997928938
+        ],
+        "1,-1": [
+          -1.1997964811329949,
+          -1.0204031329660777
+        ],
+        "-1,1": [
+          1.7737922763097312e-06,
+          0.1250715907279686
+        ],
+        "-1,-1": [
+          -0.5165859265162717,
+          -0.39323387831441947
+        ]
+      },
+      "separated": true,
+      "gap_lower_meV": 1.7737922763097312e-06
+    },
+    {
+      "fit_atmospheric": "IC24 with SK-atm",
+      "width_convention": 1,
+      "ratio_domain": [
+        0.029146919431279575,
+        0.030590124448012884
+      ],
+      "ratio_cells_with_nonempty_scale": 1024,
+      "visited_boxes": 8192,
+      "e17_empty_boxes": 0,
+      "unresolved": 0,
+      "max_adaptive_depth": 0,
+      "higher_102_cos_alpha_upper": -5.655959798930675,
+      "branch_differences_meV": {
+        "1,1": [
+          -0.6439736008833064,
+          -0.5375421912311136
+        ],
+        "1,-1": [
+          -1.1615360622369473,
+          -1.0477843646879315
+        ],
+        "-1,1": [
+          0.021286274648543206,
+          0.10102423029320376
+        ],
+        "-1,-1": [
+          -0.49027452186675613,
+          -0.4151823331595914
+        ]
+      },
+      "separated": true,
+      "gap_lower_meV": 0.021286274648543206
+    },
+    {
+      "fit_atmospheric": "IC24 with SK-atm",
+      "width_convention": 3,
+      "ratio_domain": [
+        0.027717391304347788,
+        0.032081632653061264
+      ],
+      "ratio_cells_with_nonempty_scale": 1024,
+      "visited_boxes": 8776,
+      "e17_empty_boxes": 0,
+      "unresolved": 0,
+      "max_adaptive_depth": 1,
+      "higher_102_cos_alpha_upper": -5.525615969887492,
+      "branch_differences_meV": {
+        "1,1": [
+          -0.6808491939687644,
+          -0.5070306183104387
+        ],
+        "1,-1": [
+          -1.195906993824349,
+          -1.0191425342820193
+        ],
+        "-1,1": [
+          9.27278828849032e-06,
+          0.12567204296154058
+        ],
+        "-1,-1": [
+          -0.5149124123769239,
+          -0.39242384219194465
+        ]
+      },
+      "separated": true,
+      "gap_lower_meV": 9.27278828849032e-06
+    }
+  ]
+}

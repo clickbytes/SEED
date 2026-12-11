@@ -1,0 +1,3 @@
+# Iteration 270 · scalar-threshold response at fixed endpoints
+
+Probe 309. Use the same two (10^6) GeV scalar roots and fixed endpoints as 267. At 800 and 1600 RK steps, evaluate the centered Jacobian of the two residuals with respect to log κ and log Yukawa at width (10^{-4}). Perturb log scalar threshold at widths (10^{-4}) and 0.05, independently evaluating residual secants and re-solving the corresponding threshold-displaced roots, with all other physical inputs fixed. Compare (-J^{-1} partial F/partial log M_S) with the direct refit secant. Report threshold-grid plateaus or sensitivity to steps. The larger width is a finite perturbation, and no limiting function or observational uncertainties are inferred.

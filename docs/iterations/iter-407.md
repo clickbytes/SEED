@@ -1,0 +1,3 @@
+# Iteration 407 / Probe 446 — endpoint envelope of upper equal-direction remainder
+
+Preregistered. Recompute the exact outward projection from the compressed 400 equal-direction queue and start on its rectangular superset. Contract the tau probability with interval Newton for each ratio interval. Bound normalized mass below using reactor and phase endpoint replacement only when the interval derivative gives strict monotonicity on the full box. Compare with the decimal-directed maximum allowed mass from the intersected atmospheric and solar splitting scales. Subdivide within the original gates, stop at 45,000 visits, and save unresolved boxes. This can only extend 400 if its entire equal-direction residual is removed; no extension beyond 259.3°.

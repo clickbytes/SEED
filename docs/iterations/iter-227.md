@@ -1,0 +1,3 @@
+# Iteration 227 · spectrum comparison at common oscillation inputs
+
+Probe 266. Compare the potential of the sum of neutrino masses and the effective beta-decay mass to distinguish 102 from 120. Keep the rank-two normal-ordering spectrum and the atmospheric scale of the fitting code. First calculate both quantities for the saved physical solutions of 219, 221, 222 and 223. Then evaluate both formulae at common values of the splitting ratio and the mixing angles. The control explicitly separates differences due to differing fitted inputs from differences due to an alignment label. Use the original splitting-ratio interval for the full range of the mass sum. No external measurement or scoring is attached to this calculation.

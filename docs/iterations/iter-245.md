@@ -1,0 +1,3 @@
+# Iteration 245 · L11 portal and Yukawa sensitivities
+
+Probe 284. Use all six recorded simultaneous roots of L11 as preserved in iteration 240. At fixed scalar mass compare portal coupling κ and Yukawa (y_N) under full- and reduced-Planck endpoint changes. At fixed endpoint compare the two recorded scalar masses. Use ratios and nearest-decimal intervals from the table's four decimal places. Compare portal κ intervals across the sampled endpoint families and scalar thresholds. Separate finite-grid distinguishability from identifiability over an untested continuum, and make no new RG or fit claims.

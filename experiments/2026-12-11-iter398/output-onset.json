@@ -1,0 +1,253 @@
+{
+  "best_feasible": {
+    "r": 0.030073348815266958,
+    "reactor": 0.02135,
+    "phase": 259.3468090223,
+    "atm": 0.4784565027395695,
+    "solar_angle": 0.30619871122544695,
+    "DMA": 0.0024540001000000005,
+    "DMS": 7.380000100000001e-05,
+    "normalized_masses_meV": [
+      3.0364532803981032,
+      3.036453280398102
+    ],
+    "scaled_masses_meV": [
+      3.0,
+      2.9999999999999987
+    ],
+    "independent_masses_meV": [
+      2.9999999999999996,
+      2.9999999999999987
+    ]
+  },
+  "trials": [
+    {
+      "seed": [
+        0.66,
+        0,
+        0.98
+      ],
+      "slack": 0,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "min_scaled_scalar_margin": -4.336808689942017e-14,
+      "point": {
+        "r": 0.03007334963325184,
+        "reactor": 0.02135,
+        "phase": 259.34680702805474,
+        "atm": 0.4784565024391526,
+        "solar_angle": 0.3061987065037667,
+        "DMA": 0.0024539999999999996,
+        "DMS": 7.38e-05,
+        "normalized_masses_meV": [
+          3.036453342265529,
+          3.036453342265529
+        ],
+        "scaled_masses_meV": [
+          2.9999999999999996,
+          2.9999999999999996
+        ]
+      }
+    },
+    {
+      "seed": [
+        0.66,
+        0,
+        0.98
+      ],
+      "slack": 1e-05,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "min_scaled_scalar_margin": 1.0000000090146233e-05,
+      "point": {
+        "r": 0.03007334881526696,
+        "reactor": 0.02135,
+        "phase": 259.34680902230014,
+        "atm": 0.4784565027395695,
+        "solar_angle": 0.306198711128443,
+        "DMA": 0.002454000100000001,
+        "DMS": 7.380000100000003e-05,
+        "normalized_masses_meV": [
+          3.036453280398103,
+          3.036453280398101
+        ],
+        "scaled_masses_meV": [
+          3.0,
+          2.9999999999999982
+        ]
+      }
+    },
+    {
+      "seed": [
+        0.6,
+        0.05,
+        0.97
+      ],
+      "slack": 0,
+      "success": false,
+      "message": "Positive directional derivative for linesearch",
+      "min_scaled_scalar_margin": -3.9180356008194916e-10,
+      "point": {
+        "r": 0.030073349633250132,
+        "reactor": 0.02135000000000007,
+        "phase": 259.34680702799466,
+        "atm": 0.4784565024391534,
+        "solar_angle": 0.3061987066006252,
+        "DMA": 0.002453999999998836,
+        "DMS": 7.379999999996082e-05,
+        "normalized_masses_meV": [
+          3.036453342266249,
+          3.036453342266249
+        ],
+        "scaled_masses_meV": [
+          3.0,
+          3.0
+        ]
+      }
+    },
+    {
+      "seed": [
+        0.6,
+        0.05,
+        0.97
+      ],
+      "slack": 1e-05,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "min_scaled_scalar_margin": 1.0000000090146233e-05,
+      "point": {
+        "r": 0.030073348815266958,
+        "reactor": 0.02135,
+        "phase": 259.34680902230014,
+        "atm": 0.4784565027395695,
+        "solar_angle": 0.306198711128443,
+        "DMA": 0.002454000100000001,
+        "DMS": 7.380000100000003e-05,
+        "normalized_masses_meV": [
+          3.036453280398103,
+          3.036453280398101
+        ],
+        "scaled_masses_meV": [
+          3.0,
+          2.9999999999999982
+        ]
+      }
+    },
+    {
+      "seed": [
+        1,
+        0,
+        0.9
+      ],
+      "slack": 0,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "min_scaled_scalar_margin": 3.0704605524789486e-11,
+      "point": {
+        "r": 0.030073349633251305,
+        "reactor": 0.02135,
+        "phase": 259.3468070280672,
+        "atm": 0.47845650243915294,
+        "solar_angle": 0.3061987066008006,
+        "DMA": 0.002454000000000307,
+        "DMS": 7.380000000000793e-05,
+        "normalized_masses_meV": [
+          3.036453342265339,
+          3.036453342265339
+        ],
+        "scaled_masses_meV": [
+          3.0,
+          3.0
+        ]
+      }
+    },
+    {
+      "seed": [
+        1,
+        0,
+        0.9
+      ],
+      "slack": 1e-05,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "min_scaled_scalar_margin": 1.0000000090146233e-05,
+      "point": {
+        "r": 0.03007334881526696,
+        "reactor": 0.02135,
+        "phase": 259.3468090223001,
+        "atm": 0.4784565027395695,
+        "solar_angle": 0.3061987111284429,
+        "DMA": 0.002454000100000001,
+        "DMS": 7.380000100000003e-05,
+        "normalized_masses_meV": [
+          3.036453280398103,
+          3.036453280398102
+        ],
+        "scaled_masses_meV": [
+          3.0,
+          2.999999999999999
+        ]
+      }
+    },
+    {
+      "seed": [
+        0.5,
+        0.2,
+        0.96
+      ],
+      "slack": 0,
+      "success": false,
+      "message": "Positive directional derivative for linesearch",
+      "min_scaled_scalar_margin": -2.7145711893605817e-10,
+      "point": {
+        "r": 0.030073349633253088,
+        "reactor": 0.02135,
+        "phase": 259.34680702801165,
+        "atm": 0.4784565024391524,
+        "solar_angle": 0.30619870660066706,
+        "DMA": 0.002453999999998995,
+        "DMS": 7.379999999997286e-05,
+        "normalized_masses_meV": [
+          3.036453342266151,
+          3.0364533422661513
+        ],
+        "scaled_masses_meV": [
+          3.0,
+          3.0000000000000004
+        ]
+      }
+    },
+    {
+      "seed": [
+        0.5,
+        0.2,
+        0.96
+      ],
+      "slack": 1e-05,
+      "success": true,
+      "message": "Optimization terminated successfully",
+      "min_scaled_scalar_margin": 1.0000000046778146e-05,
+      "point": {
+        "r": 0.030073348815266958,
+        "reactor": 0.02135,
+        "phase": 259.3468090223,
+        "atm": 0.4784565027395695,
+        "solar_angle": 0.30619871122544695,
+        "DMA": 0.0024540001000000005,
+        "DMS": 7.380000100000001e-05,
+        "normalized_masses_meV": [
+          3.0364532803981032,
+          3.036453280398102
+        ],
+        "scaled_masses_meV": [
+          3.0,
+          2.9999999999999987
+        ],
+        "independent_masses_meV": [
+          2.9999999999999996,
+          2.9999999999999987
+        ]
+      }
+    }
+  ]
+}

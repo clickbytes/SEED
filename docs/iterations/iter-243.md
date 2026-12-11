@@ -1,0 +1,3 @@
+# Iteration 243 · L11 endpoint sensitivity and the seesaw conversion
+
+Probe 282. At the six recorded L11 roots, use the fixed light mass 0.05 eV and v=246.22 GeV to reconstruct the heavy mass from squared Yukawa coupling. For both fixed scalar thresholds compare the full and reduced Planck endpoints using the log mass difference, the doubled log Yukawa difference and the residual. Treat the printed root precisions as nearest-decimal rounding and test whether the residual requires an extra independent term. Also test the light-mass scaling at fixed Yukawa as a counterfactual, without re-solving F1 or F2.

@@ -1,0 +1,347 @@
+[
+  {
+    "r": 0.0297,
+    "counts": {
+      "102": 4,
+      "120": 2
+    },
+    "checks": [
+      {
+        "alignment": 120,
+        "gate": 0.9997976898914842,
+        "mass_meV": 2.999999999999904,
+        "marginals": {
+          "IC23 without SK-atm": true,
+          "IC24 with SK-atm": true
+        },
+        "JUNO_one_error": true
+      },
+      {
+        "alignment": 120,
+        "gate": 0.9998294845406539,
+        "mass_meV": 2.999999999999745,
+        "marginals": {
+          "IC23 without SK-atm": true,
+          "IC24 with SK-atm": true
+        },
+        "JUNO_one_error": true
+      },
+      {
+        "alignment": 102,
+        "gate": 0.9777284787509057,
+        "mass_meV": 3.0000000000000946,
+        "marginals": {
+          "IC23 without SK-atm": true,
+          "IC24 with SK-atm": true
+        },
+        "JUNO_one_error": true
+      },
+      {
+        "alignment": 102,
+        "gate": 0.9777318268995828,
+        "mass_meV": 2.999999999999972,
+        "marginals": {
+          "IC23 without SK-atm": true,
+          "IC24 with SK-atm": true
+        },
+        "JUNO_one_error": true
+      },
+      {
+        "alignment": 102,
+        "gate": 0.9793706107290165,
+        "mass_meV": 2.9999999999999867,
+        "marginals": {
+          "IC23 without SK-atm": true,
+          "IC24 with SK-atm": true
+        },
+        "JUNO_one_error": true
+      },
+      {
+        "alignment": 102,
+        "gate": 0.9793738921193814,
+        "mass_meV": 2.9999999999999694,
+        "marginals": {
+          "IC23 without SK-atm": true,
+          "IC24 with SK-atm": true
+        },
+        "JUNO_one_error": true
+      }
+    ]
+  },
+  {
+    "r": 0.0299,
+    "counts": {
+      "102": 4,
+      "120": 2
+    },
+    "checks": [
+      {
+        "alignment": 120,
+        "gate": 0.9992896423069606,
+        "mass_meV": 2.9999999999996527,
+        "marginals": {
+          "IC23 without SK-atm": true,
+          "IC24 with SK-atm": true
+        },
+        "JUNO_one_error": true
+      },
+      {
+        "alignment": 120,
+        "gate": 0.9993210416438925,
+        "mass_meV": 2.9999999999996754,
+        "marginals": {
+          "IC23 without SK-atm": true,
+          "IC24 with SK-atm": true
+        },
+        "JUNO_one_error": true
+      },
+      {
+        "alignment": 102,
+        "gate": 0.9780735960650785,
+        "mass_meV": 3.0000000000000555,
+        "marginals": {
+          "IC23 without SK-atm": true,
+          "IC24 with SK-atm": true
+        },
+        "JUNO_one_error": true
+      },
+      {
+        "alignment": 102,
+        "gate": 0.978076809829812,
+        "mass_meV": 3.0000000000000497,
+        "marginals": {
+          "IC23 without SK-atm": true,
+          "IC24 with SK-atm": true
+        },
+        "JUNO_one_error": true
+      },
+      {
+        "alignment": 102,
+        "gate": 0.9797157372468386,
+        "mass_meV": 3.0000000000000138,
+        "marginals": {
+          "IC23 without SK-atm": true,
+          "IC24 with SK-atm": true
+        },
+        "JUNO_one_error": true
+      },
+      {
+        "alignment": 102,
+        "gate": 0.9797190186626095,
+        "mass_meV": 3.0000000000000684,
+        "marginals": {
+          "IC23 without SK-atm": true,
+          "IC24 with SK-atm": true
+        },
+        "JUNO_one_error": true
+      }
+    ]
+  },
+  {
+    "r": 0.0302,
+    "counts": {
+      "102": 4,
+      "120": 2
+    },
+    "checks": [
+      {
+        "alignment": 120,
+        "gate": 0.9985499829441662,
+        "mass_meV": 2.999999999999801,
+        "marginals": {
+          "IC23 without SK-atm": true,
+          "IC24 with SK-atm": true
+        },
+        "JUNO_one_error": true
+      },
+      {
+        "alignment": 120,
+        "gate": 0.9985807393669724,
+        "mass_meV": 2.9999999999995346,
+        "marginals": {
+          "IC23 without SK-atm": true,
+          "IC24 with SK-atm": true
+        },
+        "JUNO_one_error": true
+      },
+      {
+        "alignment": 102,
+        "gate": 0.9785845953837132,
+        "mass_meV": 3.0000000000000564,
+        "marginals": {
+          "IC23 without SK-atm": true,
+          "IC24 with SK-atm": true
+        },
+        "JUNO_one_error": true
+      },
+      {
+        "alignment": 102,
+        "gate": 0.9785878091459734,
+        "mass_meV": 2.999999999999996,
+        "marginals": {
+          "IC23 without SK-atm": true,
+          "IC24 with SK-atm": true
+        },
+        "JUNO_one_error": true
+      },
+      {
+        "alignment": 102,
+        "gate": 0.9802267357326842,
+        "mass_meV": 2.9999999999999174,
+        "marginals": {
+          "IC23 without SK-atm": true,
+          "IC24 with SK-atm": true
+        },
+        "JUNO_one_error": true
+      },
+      {
+        "alignment": 102,
+        "gate": 0.9802300171294507,
+        "mass_meV": 3.000000000000074,
+        "marginals": {
+          "IC23 without SK-atm": true,
+          "IC24 with SK-atm": true
+        },
+        "JUNO_one_error": true
+      }
+    ]
+  },
+  {
+    "r": 0.0305,
+    "counts": {
+      "102": 4,
+      "120": 2
+    },
+    "checks": [
+      {
+        "alignment": 120,
+        "gate": 0.9978396221411481,
+        "mass_meV": 2.9999999999993574,
+        "marginals": {
+          "IC23 without SK-atm": false,
+          "IC24 with SK-atm": false
+        },
+        "JUNO_one_error": true
+      },
+      {
+        "alignment": 120,
+        "gate": 0.9978696661657039,
+        "mass_meV": 2.999999999999772,
+        "marginals": {
+          "IC23 without SK-atm": false,
+          "IC24 with SK-atm": false
+        },
+        "JUNO_one_error": true
+      },
+      {
+        "alignment": 102,
+        "gate": 0.9790877707863732,
+        "mass_meV": 3.0000000000000693,
+        "marginals": {
+          "IC23 without SK-atm": false,
+          "IC24 with SK-atm": false
+        },
+        "JUNO_one_error": true
+      },
+      {
+        "alignment": 102,
+        "gate": 0.9790909845326629,
+        "mass_meV": 3.000000000000054,
+        "marginals": {
+          "IC23 without SK-atm": false,
+          "IC24 with SK-atm": false
+        },
+        "JUNO_one_error": true
+      },
+      {
+        "alignment": 102,
+        "gate": 0.9807298932282102,
+        "mass_meV": 3.000000000000043,
+        "marginals": {
+          "IC23 without SK-atm": false,
+          "IC24 with SK-atm": false
+        },
+        "JUNO_one_error": true
+      },
+      {
+        "alignment": 102,
+        "gate": 0.980733174521422,
+        "mass_meV": 3.0000000000000924,
+        "marginals": {
+          "IC23 without SK-atm": false,
+          "IC24 with SK-atm": false
+        },
+        "JUNO_one_error": true
+      }
+    ]
+  },
+  {
+    "r": 0.0308,
+    "counts": {
+      "102": 4,
+      "120": 2
+    },
+    "checks": [
+      {
+        "alignment": 120,
+        "gate": 0.9971617376467711,
+        "mass_meV": 2.999999999999475,
+        "marginals": {
+          "IC23 without SK-atm": false,
+          "IC24 with SK-atm": false
+        },
+        "JUNO_one_error": true
+      },
+      {
+        "alignment": 120,
+        "gate": 0.9971909864105096,
+        "mass_meV": 2.999999999999911,
+        "marginals": {
+          "IC23 without SK-atm": false,
+          "IC24 with SK-atm": false
+        },
+        "JUNO_one_error": true
+      },
+      {
+        "alignment": 102,
+        "gate": 0.9795833269950015,
+        "mass_meV": 3.000000000000053,
+        "marginals": {
+          "IC23 without SK-atm": false,
+          "IC24 with SK-atm": false
+        },
+        "JUNO_one_error": true
+      },
+      {
+        "alignment": 102,
+        "gate": 0.9795865406602926,
+        "mass_meV": 3.0000000000000524,
+        "marginals": {
+          "IC23 without SK-atm": false,
+          "IC24 with SK-atm": false
+        },
+        "JUNO_one_error": true
+      },
+      {
+        "alignment": 102,
+        "gate": 0.9812254146271024,
+        "mass_meV": 2.999999999999968,
+        "marginals": {
+          "IC23 without SK-atm": false,
+          "IC24 with SK-atm": false
+        },
+        "JUNO_one_error": true
+      },
+      {
+        "alignment": 102,
+        "gate": 0.9812286959235788,
+        "mass_meV": 3.000000000000031,
+        "marginals": {
+          "IC23 without SK-atm": false,
+          "IC24 with SK-atm": false
+        },
+        "JUNO_one_error": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,3 @@
+# Iteration 342 · complete-marginal same-sign witness replay
+
+Probe 381. Among the 331 (+,+) crossings inside both atmospheric scalar intervals and all angle/phase scalar ranges, select the only saved point with solar splitting inside the separately tabulated normal-ordering scalar interval [7.236,7.823]×10⁻⁵ eV². Keep all common kinematics, including exact mass 3 meV and phase, and run all twelve 335 charged-sector starts. Use the nearest 335 solved case in reactor coordinate as the optional warm start, with unchanged label matching. Require original forward validity and independent gate/observable replay. No nearby refit or joint experimental claim is planned in this round.

@@ -1,0 +1,3 @@
+# Iteration 369 · phase deformation needed to erase eμ
+
+Probe 408. At the two 365 anchors and m1=0.5, 1, 3 and 5 meV, preserve all masses, oscillation angles and oriented phase. Permit first-column Majorana phase and the original relative phase of the massive columns to move separately per alignment. Minimize the maximum absolute inherited-phase displacement, subject to both |M_ee|=3 meV and equal |M_eμ|. Use deterministic starts covering signs of first-column phases and displacements. Verify attained constraints in direct matrices and record misses. This is a low-energy rank-three test outside the model, not a global minimum.

@@ -1,0 +1,625 @@
+{
+  "groups": [
+    {
+      "light_eV": 0.05121896283433827,
+      "heavy_GeV": 40734674648034.88,
+      "scalar_center_GeV": 1884.989518222168,
+      "paired_reference_coeff": [
+        87.48938658617497,
+        2.5211204248532533
+      ],
+      "grids": [
+        {
+          "steps": 400,
+          "roots": [
+            {
+              "log_scalar_offset": 0,
+              "cutoff_portal_log_offsets": [
+                2.0815316841625345e-09,
+                -1.8192365905031305e-09
+              ],
+              "natural_residuals": [
+                -2.85303116538571e-16,
+                -4.160625836913123e-18
+              ],
+              "status": 1,
+              "nfev": 2
+            },
+            {
+              "log_scalar_offset": -0.01,
+              "cutoff_portal_log_offsets": [
+                5.436375838068962e-08,
+                -0.00028837526295443893
+              ],
+              "natural_residuals": [
+                5.777902900797201e-18,
+                2.1074179727686992e-18
+              ],
+              "status": 1,
+              "nfev": 3
+            },
+            {
+              "log_scalar_offset": 0.01,
+              "cutoff_portal_log_offsets": [
+                5.4330635119750194e-08,
+                0.00028795857028640756
+              ],
+              "natural_residuals": [
+                -8.047302689838485e-17,
+                4.4181238528784306e-18
+              ],
+              "status": 1,
+              "nfev": 3
+            },
+            {
+              "log_scalar_offset": -0.02,
+              "cutoff_portal_log_offsets": [
+                2.1137053601659227e-07,
+                -0.0005771625088093505
+              ],
+              "natural_residuals": [
+                7.866736441307549e-17,
+                -1.6127507315721877e-18
+              ],
+              "status": 1,
+              "nfev": 3
+            },
+            {
+              "log_scalar_offset": 0.02,
+              "cutoff_portal_log_offsets": [
+                2.1089792296957878e-07,
+                0.0005755066659599374
+              ],
+              "natural_residuals": [
+                -1.0981149533419523e-16,
+                1.7279472123987725e-18
+              ],
+              "status": 1,
+              "nfev": 3
+            }
+          ],
+          "estimates": [
+            {
+              "log_half_width": 0.01,
+              "cutoff_curvature": 0.0010453133013211475,
+              "portal_slope": 0.028816691662042326,
+              "predicted_scalar_portal_coeff": [
+                87.48261475877453,
+                2.520959535292839
+              ],
+              "relative_to_paired_ratio_pct": [
+                -0.0077401701676915735,
+                -0.006381668992416767
+              ]
+            },
+            {
+              "log_half_width": 0.02,
+              "cutoff_curvature": 0.0010452634890446148,
+              "portal_slope": 0.028816729369232196,
+              "predicted_scalar_portal_coeff": [
+                87.48469923619491,
+                2.5210229018381036
+              ],
+              "relative_to_paired_ratio_pct": [
+                -0.0053576212646566646,
+                -0.00386824104823269
+              ]
+            }
+          ]
+        },
+        {
+          "steps": 800,
+          "roots": [
+            {
+              "log_scalar_offset": 0,
+              "cutoff_portal_log_offsets": [
+                0.0,
+                0.0
+              ],
+              "natural_residuals": [
+                8.353804738176005e-16,
+                1.1045309632196076e-18
+              ],
+              "status": 1,
+              "nfev": 1
+            },
+            {
+              "log_scalar_offset": -0.01,
+              "cutoff_portal_log_offsets": [
+                5.228843623192835e-08,
+                -0.00028837344895736464
+              ],
+              "natural_residuals": [
+                -4.564778277098203e-16,
+                -6.8846837952829524e-18
+              ],
+              "status": 1,
+              "nfev": 3
+            },
+            {
+              "log_scalar_offset": 0.01,
+              "cutoff_portal_log_offsets": [
+                5.223844307991158e-08,
+                0.00028796039774928536
+              ],
+              "natural_residuals": [
+                5.020320867937691e-16,
+                2.0464316005663896e-18
+              ],
+              "status": 1,
+              "nfev": 3
+            },
+            {
+              "log_scalar_offset": -0.02,
+              "cutoff_portal_log_offsets": [
+                2.092991145404459e-07,
+                -0.0005771606978502853
+              ],
+              "natural_residuals": [
+                -9.134406611912825e-17,
+                -2.7240579583698303e-18
+              ],
+              "status": 1,
+              "nfev": 3
+            },
+            {
+              "log_scalar_offset": 0.02,
+              "cutoff_portal_log_offsets": [
+                2.0880847384317397e-07,
+                0.0005755084919061512
+              ],
+              "natural_residuals": [
+                -3.891163480567849e-17,
+                -3.1916201452542033e-18
+              ],
+              "status": 1,
+              "nfev": 3
+            }
+          ],
+          "estimates": [
+            {
+              "log_half_width": 0.01,
+              "cutoff_curvature": 0.0010452687931183993,
+              "portal_slope": 0.028816692335332496,
+              "predicted_scalar_portal_coeff": [
+                87.48447727133214,
+                2.521013265645367
+              ],
+              "relative_to_paired_ratio_pct": [
+                -0.005611326166976571,
+                -0.004250459709498333
+              ]
+            },
+            {
+              "log_half_width": 0.02,
+              "cutoff_curvature": 0.0010452689709590495,
+              "portal_slope": 0.02881672974391091,
+              "predicted_scalar_portal_coeff": [
+                87.48446982908646,
+                2.521016323854113
+              ],
+              "relative_to_paired_ratio_pct": [
+                -0.005619832622405507,
+                -0.0041291561527323495
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "light_eV": 0.04857357267105381,
+      "heavy_GeV": 40734674648034.89,
+      "scalar_center_GeV": 1928.108394940396,
+      "paired_reference_coeff": [
+        88.50889974687746,
+        2.541880286142443
+      ],
+      "grids": [
+        {
+          "steps": 400,
+          "roots": [
+            {
+              "log_scalar_offset": 0,
+              "cutoff_portal_log_offsets": [
+                2.0243113263621237e-09,
+                -1.7995349019796657e-09
+              ],
+              "natural_residuals": [
+                -4.3470697000046155e-16,
+                3.591419696358234e-19
+              ],
+              "status": 1,
+              "nfev": 2
+            },
+            {
+              "log_scalar_offset": -0.01,
+              "cutoff_portal_log_offsets": [
+                5.3114150636481266e-08,
+                -0.0002874008569999228
+              ],
+              "natural_residuals": [
+                -1.7945983821336415e-16,
+                -3.848917712323541e-18
+              ],
+              "status": 1,
+              "nfev": 3
+            },
+            {
+              "log_scalar_offset": 0.01,
+              "cutoff_portal_log_offsets": [
+                5.3071042553512545e-08,
+                0.0002869858360822044
+              ],
+              "natural_residuals": [
+                3.279482078779504e-16,
+                -8.470329472543002e-19
+              ],
+              "status": 1,
+              "nfev": 3
+            },
+            {
+              "log_scalar_offset": -0.02,
+              "cutoff_portal_log_offsets": [
+                2.065299146235364e-07,
+                -0.0005752120798499751
+              ],
+              "natural_residuals": [
+                -2.5105603923386273e-16,
+                -1.2874900798265367e-18
+              ],
+              "status": 1,
+              "nfev": 3
+            },
+            {
+              "log_scalar_offset": 0.02,
+              "cutoff_portal_log_offsets": [
+                2.0606379478503522e-07,
+                0.0005735627926622064
+              ],
+              "natural_residuals": [
+                2.726664966962801e-16,
+                1.1790698625779863e-18
+              ],
+              "status": 1,
+              "nfev": 3
+            }
+          ],
+          "estimates": [
+            {
+              "log_half_width": 0.01,
+              "cutoff_curvature": 0.0010213657053726956,
+              "portal_slope": 0.028719334654106355,
+              "predicted_scalar_portal_coeff": [
+                88.50225934822797,
+                2.5417260038662715
+              ],
+              "relative_to_paired_ratio_pct": [
+                -0.007502520840829696,
+                -0.006069612208436936
+              ]
+            },
+            {
+              "log_half_width": 0.02,
+              "cutoff_curvature": 0.0010213627168896185,
+              "portal_slope": 0.028719371812804536,
+              "predicted_scalar_portal_coeff": [
+                88.50238882588879,
+                2.5417330110120977
+              ],
+              "relative_to_paired_ratio_pct": [
+                -0.007356233110222821,
+                -0.0057939443941612545
+              ]
+            }
+          ]
+        },
+        {
+          "steps": 800,
+          "roots": [
+            {
+              "log_scalar_offset": 0,
+              "cutoff_portal_log_offsets": [
+                0.0,
+                0.0
+              ],
+              "natural_residuals": [
+                3.0108889899963496e-16,
+                3.930232875259953e-19
+              ],
+              "status": 1,
+              "nfev": 1
+            },
+            {
+              "log_scalar_offset": -0.01,
+              "cutoff_portal_log_offsets": [
+                5.108222553288092e-08,
+                -0.0002873990522023009
+              ],
+              "natural_residuals": [
+                -3.1776279550589507e-16,
+                1.7550522667109103e-18
+              ],
+              "status": 1,
+              "nfev": 3
+            },
+            {
+              "log_scalar_offset": 0.01,
+              "cutoff_portal_log_offsets": [
+                5.1051021535369763e-08,
+                0.00028698763237875157
+              ],
+              "natural_residuals": [
+                1.6433057907831616e-16,
+                -9.181837148236616e-18
+              ],
+              "status": 1,
+              "nfev": 3
+            },
+            {
+              "log_scalar_offset": -0.02,
+              "cutoff_portal_log_offsets": [
+                2.0448875690007226e-07,
+                -0.0005752102684031927
+              ],
+              "natural_residuals": [
+                2.083967600926168e-16,
+                7.067642911889882e-18
+              ],
+              "status": 1,
+              "nfev": 3
+            },
+            {
+              "log_scalar_offset": 0.02,
+              "cutoff_portal_log_offsets": [
+                2.0404626316533477e-07,
+                0.0005735645871506872
+              ],
+              "natural_residuals": [
+                1.9999936809776626e-17,
+                -4.7230557138899795e-18
+              ],
+              "status": 1,
+              "nfev": 3
+            }
+          ],
+          "estimates": [
+            {
+              "log_half_width": 0.01,
+              "cutoff_curvature": 0.0010213324706825069,
+              "portal_slope": 0.028719334229052627,
+              "predicted_scalar_portal_coeff": [
+                88.50369929130576,
+                2.5417673204545785
+              ],
+              "relative_to_paired_ratio_pct": [
+                -0.005875630119200892,
+                -0.00444417813381115
+              ]
+            },
+            {
+              "log_half_width": 0.02,
+              "cutoff_curvature": 0.0010213375501635174,
+              "portal_slope": 0.028719371388846997,
+              "predicted_scalar_portal_coeff": [
+                88.50347921057987,
+                2.5417642886537424
+              ],
+              "relative_to_paired_ratio_pct": [
+                -0.006124283900366123,
+                -0.004563452076522534
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "light_eV": 0.053421679809726584,
+      "heavy_GeV": 40734674648034.89,
+      "scalar_center_GeV": 1847.7644011877112,
+      "paired_reference_coeff": [
+        86.60815818194159,
+        2.5031910851887824
+      ],
+      "grids": [
+        {
+          "steps": 400,
+          "roots": [
+            {
+              "log_scalar_offset": 0,
+              "cutoff_portal_log_offsets": [
+                2.1182267078540454e-09,
+                -1.8262198891041531e-09
+              ],
+              "natural_residuals": [
+                1.2412884030207547e-16,
+                4.492662752236809e-18
+              ],
+              "status": 1,
+              "nfev": 2
+            },
+            {
+              "log_scalar_offset": -0.01,
+              "cutoff_portal_log_offsets": [
+                5.5467170741950256e-08,
+                -0.00028923762763801385
+              ],
+              "natural_residuals": [
+                -5.666201489669224e-16,
+                1.5585406229479124e-18
+              ],
+              "status": 1,
+              "nfev": 3
+            },
+            {
+              "log_scalar_offset": 0.01,
+              "cutoff_portal_log_offsets": [
+                5.543507917075114e-08,
+                0.00028881947572094457
+              ],
+              "natural_residuals": [
+                6.819708427294668e-17,
+                6.23416249179165e-18
+              ],
+              "status": 1,
+              "nfev": 3
+            },
+            {
+              "log_scalar_offset": -0.02,
+              "cutoff_portal_log_offsets": [
+                2.1568108596358995e-07,
+                -0.0005788886815118811
+              ],
+              "natural_residuals": [
+                -2.789356522367052e-16,
+                -3.0967524551617217e-18
+              ],
+              "status": 1,
+              "nfev": 3
+            },
+            {
+              "log_scalar_offset": 0.02,
+              "cutoff_portal_log_offsets": [
+                2.1521886153260012e-07,
+                0.000577227028780536
+              ],
+              "natural_residuals": [
+                1.3662980252390766e-16,
+                -1.0909784360635388e-18
+              ],
+              "status": 1,
+              "nfev": 3
+            }
+          ],
+          "estimates": [
+            {
+              "log_half_width": 0.01,
+              "cutoff_curvature": 0.001066657964969933,
+              "portal_slope": 0.02890285516794792,
+              "predicted_scalar_portal_coeff": [
+                86.60289362546895,
+                2.503070891582129
+              ],
+              "relative_to_paired_ratio_pct": [
+                -0.006078591882274775,
+                -0.0048016153207153245
+              ]
+            },
+            {
+              "log_half_width": 0.02,
+              "cutoff_curvature": 0.0010666587352012049,
+              "portal_slope": 0.028902892757310426,
+              "predicted_scalar_portal_coeff": [
+                86.60286235761038,
+                2.503073243198129
+              ],
+              "relative_to_paired_ratio_pct": [
+                -0.0061146945534718,
+                -0.0047076705949833375
+              ]
+            }
+          ]
+        },
+        {
+          "steps": 800,
+          "roots": [
+            {
+              "log_scalar_offset": 0,
+              "cutoff_portal_log_offsets": [
+                0.0,
+                0.0
+              ],
+              "natural_residuals": [
+                7.98272066277508e-16,
+                -1.2332799712022614e-17
+              ],
+              "status": 1,
+              "nfev": 1
+            },
+            {
+              "log_scalar_offset": -0.01,
+              "cutoff_portal_log_offsets": [
+                5.334935595696892e-08,
+                -0.0002892358016177711
+              ],
+              "natural_residuals": [
+                6.216252377168652e-17,
+                3.774378812965162e-18
+              ],
+              "status": 1,
+              "nfev": 3
+            },
+            {
+              "log_scalar_offset": 0.01,
+              "cutoff_portal_log_offsets": [
+                5.331469918645073e-08,
+                0.0002888213036485772
+              ],
+              "natural_residuals": [
+                3.7908364646069664e-16,
+                3.862470239479609e-19
+              ],
+              "status": 1,
+              "nfev": 3
+            },
+            {
+              "log_scalar_offset": -0.02,
+              "cutoff_portal_log_offsets": [
+                2.1356126520492983e-07,
+                -0.0005788868540660037
+              ],
+              "natural_residuals": [
+                -2.371509081437197e-16,
+                3.5914196963582334e-18
+              ],
+              "status": 1,
+              "nfev": 3
+            },
+            {
+              "log_scalar_offset": 0.02,
+              "cutoff_portal_log_offsets": [
+                2.130945239398305e-07,
+                0.0005772288599548706
+              ],
+              "natural_residuals": [
+                -1.0439606959526367e-16,
+                -6.844026213814746e-18
+              ],
+              "status": 1,
+              "nfev": 3
+            }
+          ],
+          "estimates": [
+            {
+              "log_half_width": 0.01,
+              "cutoff_curvature": 0.0010666405514341963,
+              "portal_slope": 0.02890285526331741,
+              "predicted_scalar_portal_coeff": [
+                86.60360054422713,
+                2.503091331811954
+              ],
+              "relative_to_paired_ratio_pct": [
+                -0.005262365359259835,
+                -0.003985048421539794
+              ]
+            },
+            {
+              "log_half_width": 0.02,
+              "cutoff_curvature": 0.0010666394728619008,
+              "portal_slope": 0.028902892850521854,
+              "predicted_scalar_portal_coeff": [
+                86.60364433044684,
+                2.5030958525476095
+              ],
+              "relative_to_paired_ratio_pct": [
+                -0.005211808667338058,
+                -0.0038044495179190285
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Iteration 415 / Probe 454 — operator coverage at same-sign onset
+
+Preregistered. Freeze the 412 synchronized target at the padded 398 onset point. Screen class 120 for all 29 discrete operators and eight sign/orientation combinations per operator. Use the same `366405` pseudorandom unit cloud of 128 points plus the 412 saved class-102 verified seeds, and the 366 rank and feasibility metrics, with the explicit `(+,+)` phase projector. First refine the best screen candidate per operator, then refine the top 12 other branches by the same rank. Refit and independently replay one saved verified class-102 witness as positive control. Preserve the 289 gates, record both tiers and use no universal exclusion from finite samples.

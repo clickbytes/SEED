@@ -1,0 +1,116 @@
+{
+  "source_sha256": "7a89760036c72752972496f00dfd6c67886b3ff4d7d75c715bcbe7743b0c917c",
+  "brackets": [
+    {
+      "scalar_mass_GeV": 1000000000.0,
+      "endpoint_GeV": 1.22e+19,
+      "grid_points": 12,
+      "bracket_yukawa": [
+        0.27,
+        0.28
+      ],
+      "root_yukawa": 0.2729,
+      "root_mass_GeV": 45160000000000.0,
+      "root_kappa": 0.0695,
+      "largest_interior_abs_beta": 1.02e-06,
+      "smallest_endpoint_abs_beta": 8.48e-06,
+      "endpoint_min_to_interior_max_beta_ratio": 8.313725490196079
+    },
+    {
+      "scalar_mass_GeV": 1000000000.0,
+      "endpoint_GeV": 8.627e+18,
+      "grid_points": 12,
+      "bracket_yukawa": [
+        0.25,
+        0.26
+      ],
+      "root_yukawa": 0.2597,
+      "root_mass_GeV": 40870000000000.0,
+      "root_kappa": 0.069,
+      "largest_interior_abs_beta": 1.06e-06,
+      "smallest_endpoint_abs_beta": 3.48e-07,
+      "endpoint_min_to_interior_max_beta_ratio": 0.3283018867924528
+    },
+    {
+      "scalar_mass_GeV": 1000000000.0,
+      "endpoint_GeV": 2.43e+18,
+      "grid_points": 12,
+      "bracket_yukawa": [
+        0.15,
+        0.2
+      ],
+      "root_yukawa": 0.1707,
+      "root_mass_GeV": 17660000000000.0,
+      "root_kappa": 0.0674,
+      "largest_interior_abs_beta": 9.81e-07,
+      "smallest_endpoint_abs_beta": 1.17e-05,
+      "endpoint_min_to_interior_max_beta_ratio": 11.926605504587156
+    },
+    {
+      "scalar_mass_GeV": 1000.0,
+      "endpoint_GeV": 1.22e+19,
+      "grid_points": 12,
+      "bracket_yukawa": [
+        0.27,
+        0.28
+      ],
+      "root_yukawa": 0.2747,
+      "root_mass_GeV": 45750000000000.0,
+      "root_kappa": 0.0574,
+      "largest_interior_abs_beta": 1.04e-06,
+      "smallest_endpoint_abs_beta": 6.38e-06,
+      "endpoint_min_to_interior_max_beta_ratio": 6.134615384615384
+    },
+    {
+      "scalar_mass_GeV": 1000.0,
+      "endpoint_GeV": 8.627e+18,
+      "grid_points": 12,
+      "bracket_yukawa": [
+        0.26,
+        0.27
+      ],
+      "root_yukawa": 0.2616,
+      "root_mass_GeV": 41490000000000.0,
+      "root_kappa": 0.057,
+      "largest_interior_abs_beta": 1.01e-06,
+      "smallest_endpoint_abs_beta": 8.92e-06,
+      "endpoint_min_to_interior_max_beta_ratio": 8.83168316831683
+    },
+    {
+      "scalar_mass_GeV": 1000.0,
+      "endpoint_GeV": 2.43e+18,
+      "grid_points": 12,
+      "bracket_yukawa": [
+        0.15,
+        0.2
+      ],
+      "root_yukawa": 0.1759,
+      "root_mass_GeV": 18760000000000.0,
+      "root_kappa": 0.0556,
+      "largest_interior_abs_beta": 9.17e-07,
+      "smallest_endpoint_abs_beta": 9.93e-06,
+      "endpoint_min_to_interior_max_beta_ratio": 10.828789531079607
+    }
+  ],
+  "endpoint_heavy_mass_ratios": {
+    "1000": 2.4386993603411513,
+    "1e+09": 2.5571913929784826
+  },
+  "scalar_mass_change_percent": {
+    "2.43e+18": 6.228765571913919,
+    "8.627e+18": 1.5170051382431993,
+    "1.22e+19": 1.3064658990256772
+  },
+  "common_interior_touch_scale_spread_percent": {
+    "1000": {
+      "0.0": 0.06321112515803584,
+      "0.1": 0.057903879559928484,
+      "0.15": 0.04859086491739717
+    },
+    "1e+09": {
+      "0.0": 0.0,
+      "0.1": 0.0,
+      "0.15": 0.0
+    }
+  }
+}

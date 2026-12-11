@@ -1,0 +1,77 @@
+{
+  "release": "NuFIT 6.1 (2025)",
+  "projection_counts": {
+    "1": 6,
+    "2": 15,
+    "3": 1
+  },
+  "public_joint_four_angle_phase": false,
+  "target_delta_band_degrees": [
+    104.9,
+    105.1
+  ],
+  "retrospective_scalar_checks": [
+    {
+      "dataset": "IC23 without SK-atm",
+      "delta_gap_degrees_from_target_band_to_marginal_3sigma": 8.900000000000006,
+      "other_central_inputs_within_scalar_3sigma": {
+        "T12": true,
+        "T13": true,
+        "T23": true,
+        "DMA": true
+      },
+      "fixed_mass_normalization_in_scalar_1sigma": true,
+      "conditional_257_overlaps": [
+        {
+          "branch": "equal",
+          "window_intersection_1sigma_eV2": [
+            0.002518412477096959,
+            0.002547
+          ],
+          "window_intersection_3sigma_eV2": [
+            0.002518412477096959,
+            0.002592
+          ]
+        },
+        {
+          "branch": "opposite",
+          "window_intersection_1sigma_eV2": null,
+          "window_intersection_3sigma_eV2": null
+        }
+      ]
+    },
+    {
+      "dataset": "IC24 with SK-atm",
+      "delta_gap_degrees_from_target_band_to_marginal_3sigma": 19.900000000000006,
+      "other_central_inputs_within_scalar_3sigma": {
+        "T12": true,
+        "T13": true,
+        "T23": true,
+        "DMA": true
+      },
+      "fixed_mass_normalization_in_scalar_1sigma": true,
+      "conditional_257_overlaps": [
+        {
+          "branch": "equal",
+          "window_intersection_1sigma_eV2": [
+            0.002518412477096959,
+            0.002532
+          ],
+          "window_intersection_3sigma_eV2": [
+            0.002518412477096959,
+            0.002576
+          ]
+        },
+        {
+          "branch": "opposite",
+          "window_intersection_1sigma_eV2": null,
+          "window_intersection_3sigma_eV2": null
+        }
+      ]
+    }
+  ],
+  "synthetic_projection_ambiguity": {
+    "full_cost_at_query": 12,
+    "max_released_projection_at_query": 0
+  }
+}

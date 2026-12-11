@@ -1,0 +1,3 @@
+# Iteration 222 · continue along the boundary of the 120 solution
+
+Probe 261, T13. The local 120 solution in 221 reached the upper bound of the neutrino splitting ratio and stopped. Keep the 221 target, tolerances, physical scope, solar check, start and acceptance rule. On that exact upper boundary fix coordinate 5 to 1 in normalized coordinates. From the saved final 120 point of 221, solve for steps in the other six coordinates only. Use the same deterministic local budget and reconstruction, with the 102 witness from 221 as a positive control. A verified pair establishes numerical overlap for this pair of alignments at this single target. An unsuccessful boundary run leaves coexistence at this target open.

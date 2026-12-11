@@ -1,0 +1,3 @@
+# Iteration 412 / Probe 451 — full charging close to the same-sign onset
+
+Preregistered. Test the padded earliest case from 398, plus the first feasible candidate from the lexicographically ordered grid `δ∈{259.38,259.42,259.46,259.50}`, `r∈{.03008,.03010,.03012}`, `s13²∈{.02136,.02138,.02140}`. Establish the nearby point by solving the equal tau-direction root and independently replaying both 3 meV masses, with strictly positive solar and atmospheric margins. For each frozen target, replay 393 full charging using all original gates, the explicit same-positive intrinsic sign and all 12 start branches, warmed from 393. Record binding constraints and independent invariant checks for verified trials. No global exclusion from finite failures.

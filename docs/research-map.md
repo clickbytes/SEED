@@ -4,6 +4,8 @@ This is the working index for research leads and recent rounds. [Predictions](pr
 
 ## Permanent round procedure
 
+The [operational graph](plan-agents-depth5.md) routes these leads to the three research tracks and records the decisions taken after the first E17 curve-point test.
+
 1. Select the lead, observable, scales and conventions. Register the allowed operations, input and reserved data, trial budget, uncertainty model, controls and failure condition.
 2. Generate ordered permutations, combinations, compositions and inverse branches as applicable. Preserve matrix order and check domains, dimensions, symmetries and singularities. Deduplicate only justified equivalences. Keep the discarded branch and the reason in the record.
 3. Use exact reductions before learning when possible. Compare RL with uniform sampling at equal query budgets and with exhaustive enumeration when feasible. Report arithmetic cost separately if one query does more work.
@@ -35,7 +37,7 @@ For a finite structural catalogue run `python scripts/generate_research_variants
 | T17 | Modular geometry | Compare one-modulus predictions for lepton observables beyond the inputs used to fit the modulus. [Example](https://arxiv.org/abs/1706.08749). |
 | T18 | Shared quark and lepton operators | Normalize common factors, compare distinct Clebsch classes, then test matching corrections. [Catalogue](iterations/iter-180-report.md). |
 | T19 | Sequential dominance | Rank-two CSD2 gives E17. The smaller-root assumption has a separate reciprocal-branch check under the registered gates. [Predictions](predictions.md). |
-| T20 | Vectorlike partners | Tree-level fits exist in two operator classes. Follow up on radiative strong CP and genuinely unused observables. [Joint results](iterations/iter-199-report.md). |
+| T20 | Vectorlike partners | Tree-level fits exist in three operator classes in the expanded catalogue. Follow up on radiative strong CP and observables reserved before selection. [Expanded search](iterations/iter-209-report.md) · [independent control](iterations/iter-213-report.md). |
 | T21 | Axion or dynamical relaxation | Require a mechanism with an additional detectable mass or coupling. [Framework](seed-framework.md). |
 | T22 | Fixed points and reduction of couplings | Test relations along the flow across scales, including convergence from different initial conditions. |
 | T23 | Renormalization-group invariants | Quantify variation under running, matching and scheme changes. Preserve independent observables. |
@@ -77,3 +79,220 @@ Add a row here when mapping a closed or interrupted round. Older rounds remain i
 | 217 | 256 | T13 | complete | [Equal-depth refinement of remaining classes](iterations/iter-217-report.md) |
 | 218 | 257 | T13 | complete | [Remaining root intervals inconclusive](iterations/iter-218-report.md) |
 | 219 | 258 | T13 | complete | [Common mass, CP phase and atmospheric angle](iterations/iter-219-report.md) |
+| 220 | 259 | T34 | complete | [Review and vertex bound for the three remaining root choices](iterations/iter-220-report.md) |
+| 221 | 260 | T13 | complete | [E17 midpoint at fixed phase, mass and atmospheric angle](iterations/iter-221-report.md) |
+| 222 | 261 | T13 | complete | [120 continuation on the upper splitting-ratio boundary](iterations/iter-222-report.md) |
+| 223 | 262 | T33 | complete | [Independent catalogue replay and transfer of two starts to the neutrino test](iterations/iter-223-report.md) |
+| 224 | 263 | T13 | complete | [Constrained E17 mass profile](iterations/iter-224-report.md) |
+| 225 | 264 | T33 | complete | [Alignment-120 catalogue replay](iterations/iter-225-report.md) |
+| 226 | 265 | T36 | complete | [FOUNDATION arithmetic and dependency audit](iterations/iter-226-report.md) |
+| 227 | 266 | T13 | complete | [Absolute masses at shared mixing inputs](iterations/iter-227-report.md) |
+| 228 | 267 | T13 | complete | [Folded Majorana phase at the target](iterations/iter-228-report.md) |
+| 229 | 268 | T13 | complete | [Phase enclosure across the angular tolerance box](iterations/iter-229-report.md) |
+| 230 | 269 | T13 | complete | [Fixed-phase splitting ratio counterfactual](iterations/iter-230-report.md) |
+| 231 | 270 | T13 | complete | [Mass normalization and phase sensitivity](iterations/iter-231-report.md) |
+| 232 | 271 | T13 | complete | [Verified midpoint-window witness for alignment 120](iterations/iter-232-report.md) |
+| 233 | 272 | T33 | complete | [Full midpoint screen outside the known alignment-120 class](iterations/iter-233-report.md) |
+| 234 | 273 | T36 | complete | [Independent physical-coordinate replay of the mass profile](iterations/iter-234-report.md) |
+| 235 | 274 | T13 | complete | [Verified angular margin with mass and ratio buffer](iterations/iter-235-report.md) |
+| 236 | 275 | T13 | complete | [Tolerance-width profile and exact mass counterfactual](iterations/iter-236-report.md) |
+| 237 | 276 | T13 | complete | [Alignment 102 interior and angular-corner controls](iterations/iter-237-report.md) |
+| 238 | 277 | T13 | complete | [Verified joint interior margin for alignment 120](iterations/iter-238-report.md) |
+| 239 | 278 | T13 | complete | [Absolute mass-scale sensitivity of the overlap witness](iterations/iter-239-report.md) |
+| 240 | 279 | T25 | complete | [L11 endpoint versus interior tangency](iterations/iter-240-report.md) |
+| 241 | 280 | T33 | complete | [Paired quark sign replay on fixed coordinates](iterations/iter-241-report.md) |
+| 242 | 281 | T13 | complete | [Bounded matching deformation at the exact center](iterations/iter-242-report.md) |
+| 243 | 282 | T25 | complete | [L11 mass and Yukawa dependency](iterations/iter-243-report.md) |
+| 244 | 283 | T34 | complete | [Catalogue mask robustness to a lower z floor](iterations/iter-244-report.md) |
+| 245 | 284 | T25 | complete | [Portal and Yukawa respond differently in recorded L11 points](iterations/iter-245-report.md) |
+| 246 | 285 | T13 | complete | [Local angle-preserving response to eta](iterations/iter-246-report.md) |
+| 247 | 286 | T25 | complete | [L11 finite response directions and rounding bounds](iterations/iter-247-report.md) |
+| 248 | 287 | T34 | complete | [Simultaneous CKM expansion and z-floor stress](iterations/iter-248-report.md) |
+| 249 | 288 | T25 | complete | [Finite L11 resolution thresholds](iterations/iter-249-report.md) |
+| 250 | 289 | T13 | complete | [Fixed-center analytic reduction and matching-phase compensation](iterations/iter-250-report.md) |
+| 251 | 290 | T33 | complete | [Paired midpoint scan in original and enlarged boxes](iterations/iter-251-report.md) |
+| 252 | 291 | T34 | complete | [Exact-angle interval exclusion for both 120 branches](iterations/iter-252-report.md) |
+| 253 | 292 | T34 | complete | [Interval exclusion within a quarter-width angular box](iterations/iter-253-report.md) |
+| 254 | 293 | T34 | complete | [Analytic lower z enclosure across the retained catalogue](iterations/iter-254-report.md) |
+| 255 | 294 | T34 | complete | [Adaptive interval bracket on the required angular width](iterations/iter-255-report.md) |
+| 256 | 295 | T34 | complete | [Angular width bracket refined to 87.5 percent](iterations/iter-256-report.md) |
+| 257 | 296 | T13 | complete | [Central-angle mass scale bounds](iterations/iter-257-report.md) |
+| 258 | 297 | T36 | complete | [NuFIT projection and provenance audit](iterations/iter-258-report.md) |
+| 259 | 298 | T25 | complete | [Intermediate FOUNDATION running solutions](iterations/iter-259-report.md) |
+| 260 | 299 | T13 | complete | [Shared absolute scale for saved witnesses](iterations/iter-260-report.md) |
+| 261 | 300 | T13 | complete | [Coupled physical splitting stress rectangles](iterations/iter-261-report.md) |
+| 262 | 301 | T36 | complete | [Reflected-phase marginal fallback](iterations/iter-262-report.md) |
+| 263 | 302 | T25 | complete | [FOUNDATION integration-step convergence](iterations/iter-263-report.md) |
+| 264 | 303 | T13 | complete | [Exact center at a common atmospheric scale](iterations/iter-264-report.md) |
+| 265 | 304 | T25 | complete | [Lower-endpoint curvature at additional RG nodes](iterations/iter-265-report.md) |
+| 266 | 305 | T13 | complete | [Shared-spectrum alignment comparison at exact angles](iterations/iter-266-report.md) |
+| 267 | 306 | T25 | complete | [Local conditioning of the FOUNDATION equations](iterations/iter-267-report.md) |
+| 268 | 307 | T13 | complete | [Necessary solar splitting at central angles](iterations/iter-268-report.md) |
+| 269 | 308 | T34 | complete | [Common-spectrum separation across angular windows](iterations/iter-269-report.md) |
+| 270 | 309 | T25 | complete | [Resolved threshold response and grid plateau](iterations/iter-270-report.md) |
+| 271 | 310 | T13 | complete | [Common kinematics at fixed 255 degrees](iterations/iter-271-report.md) |
+| 272 | 311 | T34 | complete | [Common-spectrum separation across splitting rectangles](iterations/iter-272-report.md) |
+| 273 | 312 | T34 | complete | [Common-input separation at full angles and broad splittings](iterations/iter-273-report.md) |
+| 274 | 313 | T25 | complete | [Event-aware scalar and heavy-neutrino thresholds](iterations/iter-274-report.md) |
+| 275 | 314 | T13 | complete | [Takagi conjugation control for reflected CP](iterations/iter-275-report.md) |
+| 276 | 315 | T25 | complete | [Event-aware regeneration of FOUNDATION curvature](iterations/iter-276-report.md) |
+| 277 | 316 | T13 | complete | [Reflected-phase common-spectrum crossing](iterations/iter-277-report.md) |
+| 278 | 317 | T13 | complete | [Global CP orientation convention control](iterations/iter-278-report.md) |
+| 279 | 318 | T25 | complete | [Intermediate event-aware interpolation holdouts](iterations/iter-279-report.md) |
+| 280 | 319 | T36 | complete | [Crossing curve in marginal data rectangles](iterations/iter-280-report.md) |
+| 281 | 320 | T13 | complete | [Fixed-ratio continuation of archived CP anchors](iterations/iter-281-report.md) |
+| 282 | 321 | T13 | complete | [Inverse charged-projector crossing screen](iterations/iter-282-report.md) |
+| 283 | 322 | T13 | complete | [Full charged-projector witnesses for 102](iterations/iter-283-report.md) |
+| 284 | 323 | T13 | complete | [Charged-projector witnesses for 120](iterations/iter-284-report.md) |
+| 285 | 324 | T25 | complete | [Event-aware inverse mass scaling](iterations/iter-285-report.md) |
+| 286 | 325 | T13 | complete | [Positive Gram inverse chart](iterations/iter-286-report.md) |
+| 287 | 326 | T13 | complete | [Shared finite-width compatibility](iterations/iter-287-report.md) |
+| 288 | 327 | T13 | complete | [Exact crossing epigraph refinement](iterations/iter-288-report.md) |
+| 289 | 328 | T13 | complete | [Exact common neutrino witnesses](iterations/iter-289-report.md) |
+| 290 | 329 | T13 | complete | [Active original-gate residuals](iterations/iter-290-report.md) |
+| 291 | 330 | T36 | complete | [Independent marginal data audit](iterations/iter-291-report.md) |
+| 292 | 331 | T13 | complete | [Conditional matched quark fits](iterations/iter-292-report.md) |
+| 293 | 332 | T13 | complete | [Independent exact common-spectrum replay](iterations/iter-293-report.md) |
+| 294 | 333 | T25 | complete | [Tangency versus endpoint criticality](iterations/iter-294-report.md) |
+| 295 | 334 | T13 | complete | [Remaining Majorana matrix moduli](iterations/iter-295-report.md) |
+| 296 | 335 | T13 | complete | [Conditional electron–muon rate contrast](iterations/iter-296-report.md) |
+| 297 | 336 | T13 | complete | [Conditional CKM rank](iterations/iter-297-report.md) |
+| 298 | 337 | T25 | complete | [Local criticality transition bracket](iterations/iter-298-report.md) |
+| 299 | 338 | T13 | complete | [Local shared-spectrum onset bracket](iterations/iter-299-report.md) |
+| 300 | 339 | T13 | complete | [Normalized charged-spectrum rank](iterations/iter-300-report.md) |
+| 301 | 340 | T25 | complete | [Continuous cutoff F1/F2 sensitivity](iterations/iter-301-report.md) |
+| 302 | 341 | T13 | complete | [Fixed-phase original-angle completion](iterations/iter-302-report.md) |
+| 303 | 342 | T13 | complete | [Common internal strange normalization](iterations/iter-303-report.md) |
+| 304 | 343 | T25 | complete | [Heavy-mass inverse cutoff compensation](iterations/iter-304-report.md) |
+| 305 | 344 | T13 | complete | [Fixed-phase reactor-angle continuation](iterations/iter-305-report.md) |
+| 306 | 345 | T13 | complete | [Independent replay of exact fixed-phase pair](iterations/iter-306-report.md) |
+| 307 | 346 | T13 | complete | [Simultaneous internal scale and heavy-mixing match](iterations/iter-307-report.md) |
+| 308 | 347 | T25 | complete | [Portal contrast at matched heavy mass](iterations/iter-308-report.md) |
+| 309 | 348 | T13 | complete | [Sampled fixed-phase reactor corridor](iterations/iter-309-report.md) |
+| 310 | 349 | T13 | complete | [Signed Majorana invariant](iterations/iter-310-report.md) |
+| 311 | 350 | T13 | complete | [Interior margin for joint internal match](iterations/iter-311-report.md) |
+| 312 | 351 | T25 | complete | [Matched-mass cutoff inverse sensitivity](iterations/iter-312-report.md) |
+| 313 | 352 | T13 | complete | [Fixed atmospheric mass normalization](iterations/iter-313-report.md) |
+| 314 | 353 | T13 | complete | [All intrinsic crossing signs](iterations/iter-314-report.md) |
+| 315 | 354 | T13 | complete | [Independent fixed-normalization replay](iterations/iter-315-report.md) |
+| 316 | 355 | T25 | complete | [Nonlinear portal uncertainty in cutoff](iterations/iter-316-report.md) |
+| 317 | 356 | T13 | complete | [Both oscillation splittings fixed](iterations/iter-317-report.md) |
+| 318 | 357 | T13 | complete | [Internal equality at fixed atmospheric splitting](iterations/iter-318-report.md) |
+| 319 | 358 | T34 | complete | [Continuous same-sign exclusion](iterations/iter-319-report.md) |
+| 320 | 359 | T25 | complete | [Scalar threshold confounding](iterations/iter-320-report.md) |
+| 321 | 360 | T13 | complete | [Reactor gate edge for fixed phase and atmospheric splitting](iterations/iter-321-report.md) |
+| 322 | 361 | T13 | complete | [Matched-internal quark residuals](iterations/iter-322-report.md) |
+| 323 | 362 | T13 | complete | [Initial fixed-splitting phase rescue scan](iterations/iter-323-report.md) |
+| 324 | 363 | T25 | complete | [Independent light mass restores local inversion](iterations/iter-324-report.md) |
+| 325 | 364 | T13 | complete | [Extended fixed-splitting phase rescue](iterations/iter-325-report.md) |
+| 326 | 365 | T34 | complete | [Continuous opposite-branch exclusion](iterations/iter-326-report.md) |
+| 327 | 366 | T13 | complete | [Independent released-phase fixed-splitting replay](iterations/iter-327-report.md) |
+| 328 | 367 | T25 | complete | [Finite joint portal and light errors](iterations/iter-328-report.md) |
+| 329 | 368 | T13 | complete | [Matched internal parameters at released phase](iterations/iter-329-report.md) |
+| 330 | 369 | T13 | complete | [Signed Majorana invariant at fixed splitting targets](iterations/iter-330-report.md) |
+| 331 | 370 | T34 | complete | [Finite-phase same-sign alternatives](iterations/iter-331-report.md) |
+| 332 | 371 | T13 | complete | [Phase at the reactor gate](iterations/iter-332-report.md) |
+| 333 | 372 | T13 | complete | [Local rank of five paired contrasts](iterations/iter-333-report.md) |
+| 334 | 373 | T13 | complete | [Upper simultaneous continuation](iterations/iter-334-report.md) |
+| 335 | 374 | T13 | complete | [Same-sign charged completion screen](iterations/iter-335-report.md) |
+| 336 | 375 | T25 | complete | [Nonlinear portal contacts at scalar faces](iterations/iter-336-report.md) |
+| 337 | 376 | T13 | complete | [Upper reactor gate at fixed splittings](iterations/iter-337-report.md) |
+| 338 | 377 | T13 | complete | [Sampled fixed-splitting phase interior](iterations/iter-338-report.md) |
+| 339 | 378 | T25 | complete | [Heavy-mass perturbation of scalar faces](iterations/iter-339-report.md) |
+| 340 | 379 | T34 | complete | [Narrow-band interval continuation](iterations/iter-340-report.md) |
+| 341 | 380 | T13 | complete | [Reduced phase branch representation](iterations/iter-341-report.md) |
+| 342 | 381 | T13 | complete | [All-marginal same-sign witness replay](iterations/iter-342-report.md) |
+| 343 | 382 | T25 | complete | [Multistart fixed-triple inverse](iterations/iter-343-report.md) |
+| 344 | 383 | T13 | complete | [All-five contrast minimax](iterations/iter-344-report.md) |
+| 345 | 384 | T13 | complete | [Equal-budget inverse continuation](iterations/iter-345-report.md) |
+| 346 | 385 | T25 | complete | [Wide scalar threshold profile](iterations/iter-346-report.md) |
+| 347 | 386 | T13 | complete | [Inverse transfer across solar splitting](iterations/iter-347-report.md) |
+| 348 | 387 | T34 | complete | [Dependent splitting interval screen](iterations/iter-348-report.md) |
+| 349 | 388 | T13 | complete | [Multistart five-contrast screen](iterations/iter-349-report.md) |
+| 350 | 389 | T13 | complete | [Solar sensitivity of both reactor edges](iterations/iter-350-report.md) |
+| 351 | 390 | T25 | complete | [Scalar profiles at two light mass anchors](iterations/iter-351-report.md) |
+| 352 | 391 | T13 | complete | [CKM-only equality test](iterations/iter-352-report.md) |
+| 353 | 392 | T13 | complete | [Reactor edges under atmospheric scale changes](iterations/iter-353-report.md) |
+| 354 | 393 | T13 | complete | [Direct common CKM inverse](iterations/iter-354-report.md) |
+| 355 | 394 | T34 | complete | [Reduced phase certificate for wide same-sign alternative](iterations/iter-355-report.md) |
+| 356 | 395 | T13 | complete | [Nonadditivity of phase-edge shifts](iterations/iter-356-report.md) |
+| 357 | 396 | T13 | complete | [Unlike-sign CKM geometry](iterations/iter-357-report.md) |
+| 358 | 397 | T34 | complete | [Reduced narrow-band same-sign search](iterations/iter-358-report.md) |
+| 359 | 398 | T25 | complete | [Centered scalar profile derivatives](iterations/iter-359-report.md) |
+| 360 | 399 | T13 | complete | [Unlike-sign direct CKM inverse](iterations/iter-360-report.md) |
+| 361 | 400 | T13 | complete | [Majorana matrix contrasts across fixed splittings](iterations/iter-361-report.md) |
+| 362 | 401 | T13 | complete | [Common CKM active gate and homotopy](iterations/iter-362-report.md) |
+| 363 | 402 | T13 | complete | [One-phase identity for matrix moduli](iterations/iter-363-report.md) |
+| 364 | 403 | T13 | complete | [Original gates with exact common CKM](iterations/iter-364-report.md) |
+| 365 | 404 | T13 | complete | [Rank lifting with a tunable lightest phase](iterations/iter-365-report.md) |
+| 366 | 405 | T13 | complete | [Finite operator coverage at exact target](iterations/iter-366-report.md) |
+| 367 | 406 | T34 | complete | [Narrow-band identical-direction exclusion](iterations/iter-367-report.md) |
+| 368 | 407 | T25 | complete | [Interior cutoff turning point](iterations/iter-368-report.md) |
+| 369 | 408 | T13 | complete | [Rank-three phase deformation test](iterations/iter-369-report.md) |
+| 370 | 409 | T34 | complete | [Interval filter for operator alternatives](iterations/iter-370-report.md) |
+| 371 | 410 | T34 | complete | [Analytic eμ protection for small rank-three deformations](iterations/iter-371-report.md) |
+| 372 | 411 | T34 | complete | [Interval phase bounds conditioned on ee](iterations/iter-372-report.md) |
+| 373 | 412 | T25 | complete | [Cutoff turning at two light mass anchors](iterations/iter-373-report.md) |
+| 374 | 413 | T34 | complete | [Continuous lightest-mass band](iterations/iter-374-report.md) |
+| 375 | 414 | T34 | complete | [Charged-ratio trace and determinant filter](iterations/iter-375-report.md) |
+| 376 | 415 | T34 | complete | [Wide-phase alternate sign exclusions](iterations/iter-376-report.md) |
+| 377 | 416 | T34 | complete | [Composite lightest mass cover from zero](iterations/iter-377-report.md) |
+| 378 | 417 | T34 | complete | [Elimination of a redundant interval coordinate](iterations/iter-378-report.md) |
+| 379 | 418 | T34 | complete | [50-degree rank-three deformation cover](iterations/iter-379-report.md) |
+| 380 | 419 | T34 | complete | [Two CKM row constraints in reduced chart](iterations/iter-380-report.md) |
+| 381 | 420 | T34 | complete | [Continuous same-sign phase-gap certificate](iterations/iter-381-report.md) |
+| 382 | 421 | T34 | complete | [Initial 55-degree deformation cover](iterations/iter-382-report.md) |
+| 383 | 422 | T25 | complete | [Two scalar thresholds at the same cutoff](iterations/iter-383-report.md) |
+| 384 | 423 | T34 | complete | [Negative sign pairs in phase gap](iterations/iter-384-report.md) |
+| 385 | 424 | T34 | complete | [Down-ratio contractor and oriented J](iterations/iter-385-report.md) |
+| 386 | 425 | T34 | complete | [Closure of 55-degree low-mass gap](iterations/iter-386-report.md) |
+| 387 | 426 | T34 | complete | [Equal-budget interval allocation](iterations/iter-387-report.md) |
+| 388 | 427 | T25 | complete | [Square-root scaling near cutoff minimum](iterations/iter-388-report.md) |
+| 389 | 428 | T34 | complete | [Robust near-zero ee conditioning at 57 degrees](iterations/iter-389-report.md) |
+| 390 | 429 | T34 | complete | [Equal-budget interval lookahead](iterations/iter-390-report.md) |
+| 391 | 430 | T34 | complete | [High-phase same-sign counterexample](iterations/iter-391-report.md) |
+| 392 | 431 | T34 | complete | [58-degree bound with selective refinement](iterations/iter-392-report.md) |
+| 393 | 432 | T13 | complete | [Full completion at upper-phase witnesses](iterations/iter-393-report.md) |
+| 394 | 433 | T34 | complete | [Scalar CKM triangle filter](iterations/iter-394-report.md) |
+| 395 | 434 | T13 | complete | [Rank-three local observability after matching two moduli](iterations/iter-395-report.md) |
+| 396 | 435 | T34 | complete | [Centered down-ratio filter](iterations/iter-396-report.md) |
+| 397 | 436 | T13 | complete | [Identical full matrices in rank-three extension](iterations/iter-397-report.md) |
+| 398 | 437 | T34 | complete | [Numerical upper bound on same-sign onset](iterations/iter-398-report.md) |
+| 399 | 438 | T13 | complete | [Onset of midpoint phase feasibility](iterations/iter-399-report.md) |
+| 400 | 439 | T34 | complete | [Upper-phase residual interval cover](iterations/iter-400-report.md) |
+| 401 | 440 | T34 | complete | [Centered interval catalogue extension](iterations/iter-401-report.md) |
+| 402 | 441 | T34 | complete | [Finite ee window stress at 57 degrees](iterations/iter-402-report.md) |
+| 403 | 442 | T34 | complete | [Exact restart of selected centered covers](iterations/iter-403-report.md) |
+| 404 | 443 | T25 | complete | [Fold scaling at displaced light masses](iterations/iter-404-report.md) |
+| 405 | 444 | T13 | complete | [Nearest common ee target that erases eμ](iterations/iter-405-report.md) |
+| 406 | 445 | T34 | complete | [Phase-only separation without ee](iterations/iter-406-report.md) |
+| 407 | 446 | T34 | complete | [Endpoint envelope closes upper-phase remainder](iterations/iter-407-report.md) |
+| 408 | 447 | T13 | complete | [Constructive eμ equality without ee](iterations/iter-408-report.md) |
+| 409 | 448 | T13 | complete | [Attained phase threshold with continuous mass](iterations/iter-409-report.md) |
+| 410 | 449 | T34 | complete | [58.5-degree directed interval cover](iterations/iter-410-report.md) |
+| 411 | 450 | T25 | complete | [Fold coefficients from direct derivatives](iterations/iter-411-report.md) |
+| 412 | 451 | T13 | complete | [Onset same-sign full-gate test](iterations/iter-412-report.md) |
+| 413 | 452 | T13 | complete | [Independent phase-threshold tangency](iterations/iter-413-report.md) |
+| 414 | 453 | T13 | complete | [Local two-root phase-threshold scaling](iterations/iter-414-report.md) |
+| 415 | 454 | T13 | complete | [Full catalogue at the same-sign onset target](iterations/iter-415-report.md) |
+| 416 | 455 | T25 | complete | [Portal ambiguity with cutoff bands](iterations/iter-416-report.md) |
+| 417 | 456 | T13 | complete | [Separate inherited-phase derivatives at contact](iterations/iter-417-report.md) |
+| 418 | 457 | T34 | complete | [Exact restart of six alternatives](iterations/iter-418-report.md) |
+| 419 | 458 | T13 | complete | [Sensitivity of local contact to ee target](iterations/iter-419-report.md) |
+| 420 | 459 | T34 | complete | [Final fixed-target operator exclusions](iterations/iter-420-report.md) |
+| 421 | 460 | T13 | complete | [Equal-shift contact across the oscillation branch](iterations/iter-421-report.md) |
+| 422 | 461 | T34 | complete | [Independent onset bracket audit](iterations/iter-422-report.md) |
+| 423 | 462 | T34 | complete | [Independent audit of 58.5-degree certificate](iterations/iter-423-report.md) |
+| 424 | 463 | T34 | paused | [58.75-degree restart from the audited partition](iterations/iter-424-report.md) |
+| 425 | 464 | T34 | complete | [Finite-angle rank-two eμ contrast bound](iterations/iter-425-report.md) |
+| 426 | 465 | T34 | complete | [Mean-square refinement of rank-two contrast](iterations/iter-426-report.md) |
+| 427 | 466 | T34 | complete | [Opposite electron interference on surviving branch](iterations/iter-427-report.md) |
+| 428 | 467 | T34 | complete | [Unitarity relation between electron mixed channels](iterations/iter-428-report.md) |
+| 429 | 468 | T25 | complete | [Portal midpoint at fixed masses](iterations/iter-429-report.md) |
+| 430 | 469 | T34 | complete | [Opposite interference on original angular gates](iterations/iter-430-report.md) |
+| 431 | 470 | T34 | complete | [Independent fixed-target operator ledger audit](iterations/iter-431-report.md) |
+| 432 | 471 | T13 | complete | [Alternate fixed-target operator screen](iterations/iter-432-report.md) |
+| 433 | 472 | T34 | complete | [Modulus bounds on wider angular gate](iterations/iter-433-report.md) |
+| 434 | 473 | T34 | complete | [Centered exclusions at phase 256.25 degrees](iterations/iter-434-report.md) |
+| 435 | 474 | T25 | complete | [Independent equal-cutoff threshold pair](iterations/iter-435-report.md) |
+| 436 | 475 | T34 | complete | [Coupled splitting contrast screen](iterations/iter-436-report.md) |

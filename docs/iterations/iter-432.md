@@ -1,0 +1,3 @@
+# Iteration 432 · alternate fixed-target operator screen
+
+Probe 471. Repeat the deterministic finite 366 operator screen for the verified 325 pair at phase 256.25°, using its original fixed solar and atmospheric splittings, exact mixing angles and mass target. Enumerate 29 scale classes in both alignments, all four up-sign pairs and two orientations. Reuse 128 deterministic common chart points plus all newly selected target-specific verified anchors, refine one chart per operator and alignment, and independently replay all refinements. Record attained coverage, not an interval proof or a uniqueness claim.

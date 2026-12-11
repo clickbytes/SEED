@@ -1,0 +1,22 @@
+[
+  {
+    "phase": 255.0,
+    "tile_count": 367,
+    "direct_controls": 360,
+    "weakest_mass_tile": [
+      3.3125,
+      3.34375
+    ],
+    "verified_lower_gap": 0.004802461723448558
+  },
+  {
+    "phase": 257.5,
+    "tile_count": 367,
+    "direct_controls": 360,
+    "weakest_mass_tile": [
+      3.3125,
+      3.34375
+    ],
+    "verified_lower_gap": 0.26895713448175224
+  }
+]

@@ -1,0 +1,13 @@
+# Iteration 258 · NuFIT projection and atmospheric-scale provenance audit
+
+Status: complete
+
+The official NuFIT 6.1 release describes four compressed data tables, one for each combination of IC23 without SK-atm and IC24 with SK-atm, and normal or inverted ordering. Each contains six one-dimensional, all fifteen two-dimensional, and one three-dimensional profiled Δχ² sections. The triple is (\sin^2\theta_{23},\Delta m^2_{3\ell},\delta_{CP}), with (ell=1) for normal ordering and (ell=2) for inverted ordering (signed). There is no published section in that layout for the joint three angles plus phase, with or without the atmospheric scale. [Official release](https://www.nu-fit.org/node/309) · [Layout and axes](https://www.nu-fit.org/sites/default/files/v61.release-notes.pdf)
+
+For normal ordering the rounded phase projections cover 114°–405° and 125°–365° respectively, interpreted modulo 360°. Thus the full numerical midpoint benchmark band 104.9°–105.1° lies outside both three-sigma scalar intervals, by at least 8.9° and 19.9°. Each other central benchmark input lies inside its scalar three-sigma interval. This is a retrospective compatibility check of that benchmark with the quoted phase convention, and makes no inference about the rest of the model's parameter space. [Official parameter table](https://www.nu-fit.org/sites/default/files/v61.tbl-parameters.pdf)
+
+For NO with zero lightest mass, the model's m3² equals the tabulated Δm²₃₁. The official IC23 and IC24 scalar one-sigma intervals are [0.002503, 0.002547] and [0.002491, 0.002532] eV². Both include the fixed scale 0.002514 eV². The conditional equal-sign mass-window enclosure of 257 intersects both intervals above 0.002518412 eV², whereas the opposite-sign enclosure misses even their scalar three-sigma intervals. Scale overlap alone does not establish joint compatibility with the midpoint phase or any proposed likelihood threshold.
+
+At a common normalization a profiled projection supplies a lower bound on the full cost at a point. Multiple overlapping projections cannot be summed as independent data. In the control, a Boolean parity relation involving only the solar angle, reactor angle and phase gives zero cost in every released projection at the test point, with full cost 12. This demonstrates that even all 15 pair sections plus the released triple leave some joint dependence unidentified. The provenance records the official documentation and rounded figures. The raw archives were not used for this control.
+
+Reproduce with `python experiments/2026-12-11-iter258/check_provenance.py`. [Full output](../../experiments/2026-12-11-iter258/output-provenance.json).

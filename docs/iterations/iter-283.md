@@ -1,0 +1,3 @@
+# Iteration 283 · direct charged-projector refinement
+
+Probe 322. Start from all saved 282 group-best admissible points. Hold their orientation sign, rν and required intrinsic phase fixed. Minimize the squared Frobenius distance to the inverse charged projector over the five original conditioned quark coordinates using SLSQP, 200 iterations per start. Enforce the unmodified joint gate, original z bounds and the quark-sign orientation. Independently reconstruct the physical mass, angles and CP at every best point. Count a full crossing witness only if its projector distance is below 10⁻⁷ and its reconstructed outputs meet all the original 221 numerical tolerances about the shifted 277 target.

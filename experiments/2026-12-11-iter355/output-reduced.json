@@ -1,0 +1,36 @@
+{
+  "input_queue_count": 144654,
+  "outward_atmospheric_projection": [
+    0.4790000000000001,
+    0.4870000000000001
+  ],
+  "continuous": {
+    "tau_probability_domain": [
+      0.5016113999999996,
+      0.5098766500000002
+    ],
+    "counts": {
+      "visited": 35309,
+      "tau_direction": 17655
+    },
+    "certified": true,
+    "remaining_by_criterion": {},
+    "remaining_examples": []
+  },
+  "screen": {
+    "roots_inside_both_DMA_intervals": 110,
+    "best_sampled": {
+      "DMS_eV2": 7.242520944325271e-05,
+      "DMA_eV2": 0.0024592600829627404,
+      "r": 0.02945,
+      "atmospheric_sin2": 0.47868525330594636,
+      "solar_sin2": 0.3016428113221987,
+      "reactor_sin2": 0.02135,
+      "delta_deg": 257.5
+    },
+    "independently_replayed_masses_meV": [
+      3.0,
+      3.000000000000005
+    ]
+  }
+}

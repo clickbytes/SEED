@@ -1,0 +1,3 @@
+# Iteration 230 · fixed-phase counterfactual for the stalled 120 point
+
+Probe 269. Keep the two 221 target angles and fixed atmospheric mass normalization. Hold the folded relative phase to the value reconstructed from the saved 222 alignment-120 continuation. Invert the effective-mass law for the neutrino splitting ratio at 2.999, 3.000 and 3.001 meV. Repeat using the saved point's own angles and verify all solutions forward. This is a fixed-phase diagnostic, with the original ratio cap 0.0308 as the comparison. It does not relax the constraint or describe the phase response to actually moving the ratio.

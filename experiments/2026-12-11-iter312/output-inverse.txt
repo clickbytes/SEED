@@ -1,0 +1,161 @@
+{
+  "center": {
+    "steps": 800,
+    "log_cutoff_offset": 0.0,
+    "log_mass_offset": 0.0,
+    "endpoint_GeV": 8.835052189296063e+18,
+    "mass_GeV": 40734674648034.89,
+    "portal": 0.06555102639768194,
+    "yukawa": 0.2619583496356491,
+    "light_eV": 0.05106424295301761,
+    "residuals": [
+      -2.2080825445939525e-17,
+      -1.0503208545953324e-18
+    ]
+  },
+  "columns": [
+    "log_cutoff",
+    "log_heavy_mass"
+  ],
+  "response_rows": [
+    "log_portal",
+    "log_light_mass"
+  ],
+  "response": [
+    [
+      0.019397731872294877,
+      -0.0024199746570086056
+    ],
+    [
+      0.3065671035861306,
+      -0.9891735114084144
+    ]
+  ],
+  "inverse_observables_portal_heavy": [
+    [
+      51.55241894173546,
+      0.12475554734649022
+    ],
+    [
+      0.0,
+      1.0
+    ]
+  ],
+  "cutoff_pairs": {
+    "400": [
+      {
+        "steps": 400,
+        "log_cutoff_offset": -0.02,
+        "log_mass_offset": 0.0,
+        "endpoint_GeV": 8.660106434543945e+18,
+        "mass_GeV": 40734674648034.89,
+        "portal": 0.06552559819117795,
+        "yukawa": 0.261151291897048,
+        "light_eV": 0.050750083785662745,
+        "residuals": [
+          -4.830284791056453e-18,
+          9.486769009248164e-20
+        ]
+      },
+      {
+        "steps": 400,
+        "log_cutoff_offset": 0.02,
+        "log_mass_offset": 0.0,
+        "endpoint_GeV": 9.013532082726167e+18,
+        "mass_GeV": 40734674648034.89,
+        "portal": 0.0655764598396602,
+        "yukawa": 0.2627574186262314,
+        "light_eV": 0.051376247410845954,
+        "residuals": [
+          7.207641576203257e-18,
+          1.8295911660692887e-19
+        ]
+      }
+    ],
+    "800": [
+      {
+        "steps": 800,
+        "log_cutoff_offset": -0.02,
+        "log_mass_offset": 0.0,
+        "endpoint_GeV": 8.660106434543945e+18,
+        "mass_GeV": 40734674648034.89,
+        "portal": 0.06552559831603279,
+        "yukawa": 0.26115129197895265,
+        "light_eV": 0.05075008381749615,
+        "residuals": [
+          -5.62080475886113e-18,
+          -4.404571325722362e-19
+        ]
+      },
+      {
+        "steps": 800,
+        "log_cutoff_offset": 0.02,
+        "log_mass_offset": 0.0,
+        "endpoint_GeV": 9.013532082726167e+18,
+        "mass_GeV": 40734674648034.89,
+        "portal": 0.06557645996496991,
+        "yukawa": 0.26275741870710034,
+        "light_eV": 0.05137624744247011,
+        "residuals": [
+          -1.1880748815984834e-17,
+          -1.8295911660692887e-19
+        ]
+      }
+    ]
+  },
+  "mass_pair": [
+    {
+      "steps": 800,
+      "log_cutoff_offset": 0.0,
+      "log_mass_offset": -0.02,
+      "endpoint_GeV": 8.835052189296063e+18,
+      "mass_GeV": 39928074047586.12,
+      "portal": 0.06555419833975279,
+      "yukawa": 0.2619299824177569,
+      "light_eV": 0.05208452688883759,
+      "residuals": [
+        -4.931446332993728e-17,
+        -5.522654816098038e-18
+      ]
+    },
+    {
+      "steps": 800,
+      "log_cutoff_offset": 0.0,
+      "log_mass_offset": 0.02,
+      "endpoint_GeV": 8.835052189296063e+18,
+      "mass_GeV": 41557569661479.11,
+      "portal": 0.06554785306692001,
+      "yukawa": 0.26198670419784115,
+      "light_eV": 0.05006393935093746,
+      "residuals": [
+        1.666944958328702e-17,
+        1.6398557858843255e-18
+      ]
+    }
+  ],
+  "cutoff_column_step_shift": [
+    1.36457511956678e-10,
+    -2.929434472775938e-10
+  ],
+  "heldout": {
+    "steps": 800,
+    "log_cutoff_offset": 0.01,
+    "log_mass_offset": 0.0,
+    "endpoint_GeV": 8.923845939995832e+18,
+    "mass_GeV": 40734674648034.89,
+    "portal": 0.06556374250550025,
+    "yukawa": 0.2623588723467074,
+    "light_eV": 0.051220512256534824,
+    "residuals": [
+      -1.9728985528328757e-17,
+      -1.7618285302889447e-18
+    ]
+  },
+  "heldout_inferred_cutoff_log_offset": 0.009999577089554278,
+  "heldout_inferred_light_log_offset": 0.0030655413854308844,
+  "heldout_actual_light_log_offset": 0.0030555760686263866,
+  "illustrative_exact_heavy_log_cutoff_half_widths": {
+    "0.001": 0.05152665990352644,
+    "0.003": 0.15442573387030176
+  }
+}

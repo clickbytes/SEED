@@ -1,0 +1,60 @@
+{
+  "enclosures": [
+    {
+      "fraction": 0.03125,
+      "angular_subboxes": 8,
+      "ratio_cells_per_subbox": 1024,
+      "equal_sign_meV": [
+        2.93639570367399,
+        2.996709026693617
+      ],
+      "opposite_sign_meV": [
+        3.446487090612187,
+        3.51510112695753
+      ],
+      "both_separated": true
+    },
+    {
+      "fraction": 0.0625,
+      "angular_subboxes": 8,
+      "ratio_cells_per_subbox": 1024,
+      "equal_sign_meV": [
+        2.9361433673270056,
+        2.9969602149789014
+      ],
+      "opposite_sign_meV": [
+        3.4462007281300386,
+        3.5153867521114686
+      ],
+      "both_separated": true
+    },
+    {
+      "fraction": 0.125,
+      "angular_subboxes": 8,
+      "ratio_cells_per_subbox": 1024,
+      "equal_sign_meV": [
+        2.9356387861160154,
+        2.9974626997203737
+      ],
+      "opposite_sign_meV": [
+        3.4456282642200327,
+        3.515958294801881
+      ],
+      "both_separated": true
+    },
+    {
+      "fraction": 0.25,
+      "angular_subboxes": 8,
+      "ratio_cells_per_subbox": 1024,
+      "equal_sign_meV": [
+        2.934629989675682,
+        2.998468101994828
+      ],
+      "opposite_sign_meV": [
+        3.44448437945249,
+        3.5171025512327154
+      ],
+      "both_separated": true
+    }
+  ]
+}

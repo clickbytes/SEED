@@ -1,0 +1,3 @@
+# Iteration 263 · RK step and minimizer checks at two intermediate roots
+
+Probe 302. Retain the tracked L11 solver and the endpoint matching, changing only the RK steps to 800, 1600 and 3200. Use the fixed (10^6) GeV scalar threshold at the lower endpoint midpoint and the original intermediate endpoint (M_{Pl}/√2). Use each saved 259 root as the start and reproduce the saved 800-step roots before comparison. At each new root rerun the recorded minimum-location routine. Record the minimum value and position, endpoint residuals and numerical spread. Compare the observed spread with each corresponding interpolation residual of 259, without treating step doubling as rigorous error certification. Keep this to six solves and minimum evaluations.

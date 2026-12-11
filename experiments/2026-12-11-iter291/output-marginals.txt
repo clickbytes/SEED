@@ -1,0 +1,236 @@
+[
+  {
+    "alignment": 102,
+    "gate": 0.930503099064197,
+    "operator": [
+      3,
+      4.5,
+      0.16666666666666666
+    ],
+    "signs": [
+      1,
+      -1
+    ],
+    "mee_meV": 3.000000019897652,
+    "observables": {
+      "T12": 0.31532484846698955,
+      "T23": 0.44699999988269307,
+      "T13": 0.022704572054833238,
+      "DMA": 2.5140000000000002,
+      "DCP": 255.76433156344484
+    },
+    "NuFIT_marginals": {
+      "IC23 without SK-atm": {
+        "T12": true,
+        "T23": true,
+        "T13": true,
+        "DMA": true,
+        "DCP": true
+      },
+      "IC24 with SK-atm": {
+        "T12": true,
+        "T23": true,
+        "T13": true,
+        "DMA": true,
+        "DCP": true
+      }
+    },
+    "solar_eV2": 7.436180733484641e-05,
+    "JUNO_one_quoted_error": true
+  },
+  {
+    "alignment": 102,
+    "gate": 0.9305543543536167,
+    "operator": [
+      3,
+      4.5,
+      0.16666666666666666
+    ],
+    "signs": [
+      -1,
+      -1
+    ],
+    "mee_meV": 3.0000000193716687,
+    "observables": {
+      "T12": 0.31532484853159803,
+      "T23": 0.4469999998440679,
+      "T13": 0.022704572123093972,
+      "DMA": 2.5140000000000002,
+      "DCP": 255.7643316219244
+    },
+    "NuFIT_marginals": {
+      "IC23 without SK-atm": {
+        "T12": true,
+        "T23": true,
+        "T13": true,
+        "DMA": true,
+        "DCP": true
+      },
+      "IC24 with SK-atm": {
+        "T12": true,
+        "T23": true,
+        "T13": true,
+        "DMA": true,
+        "DCP": true
+      }
+    },
+    "solar_eV2": 7.436180733484641e-05,
+    "JUNO_one_quoted_error": true
+  },
+  {
+    "alignment": 102,
+    "gate": 0.9996500088592308,
+    "operator": [
+      3,
+      4.5,
+      0.16666666666666666
+    ],
+    "signs": [
+      -1,
+      1
+    ],
+    "mee_meV": 3.000000023812122,
+    "observables": {
+      "T12": 0.3153248480542602,
+      "T23": 0.4470000003081226,
+      "T13": 0.022704571302988644,
+      "DMA": 2.5140000000000002,
+      "DCP": 255.764331033304
+    },
+    "NuFIT_marginals": {
+      "IC23 without SK-atm": {
+        "T12": true,
+        "T23": true,
+        "T13": true,
+        "DMA": true,
+        "DCP": true
+      },
+      "IC24 with SK-atm": {
+        "T12": true,
+        "T23": true,
+        "T13": true,
+        "DMA": true,
+        "DCP": true
+      }
+    },
+    "solar_eV2": 7.436180733484641e-05,
+    "JUNO_one_quoted_error": true
+  },
+  {
+    "alignment": 102,
+    "gate": 0.9996459594889481,
+    "operator": [
+      3,
+      4.5,
+      0.16666666666666666
+    ],
+    "signs": [
+      1,
+      1
+    ],
+    "mee_meV": 3.000000023834185,
+    "observables": {
+      "T12": 0.3153248480532331,
+      "T23": 0.4470000003131519,
+      "T13": 0.022704571294100313,
+      "DMA": 2.5140000000000002,
+      "DCP": 255.7643310285053
+    },
+    "NuFIT_marginals": {
+      "IC23 without SK-atm": {
+        "T12": true,
+        "T23": true,
+        "T13": true,
+        "DMA": true,
+        "DCP": true
+      },
+      "IC24 with SK-atm": {
+        "T12": true,
+        "T23": true,
+        "T13": true,
+        "DMA": true,
+        "DCP": true
+      }
+    },
+    "solar_eV2": 7.436180733484641e-05,
+    "JUNO_one_quoted_error": true
+  },
+  {
+    "alignment": 120,
+    "gate": 0.9999999989999964,
+    "operator": [
+      3,
+      4.5,
+      0.16666666666666666
+    ],
+    "signs": [
+      1,
+      -1
+    ],
+    "mee_meV": 2.999434071602104,
+    "observables": {
+      "T12": 0.3153130336470293,
+      "T23": 0.44700393240565905,
+      "T13": 0.022697622210267658,
+      "DMA": 2.5140000000000002,
+      "DCP": 255.7563790875734
+    },
+    "NuFIT_marginals": {
+      "IC23 without SK-atm": {
+        "T12": true,
+        "T23": true,
+        "T13": true,
+        "DMA": true,
+        "DCP": true
+      },
+      "IC24 with SK-atm": {
+        "T12": true,
+        "T23": true,
+        "T13": true,
+        "DMA": true,
+        "DCP": true
+      }
+    },
+    "solar_eV2": 7.436180733484641e-05,
+    "JUNO_one_quoted_error": true
+  },
+  {
+    "alignment": 120,
+    "gate": 0.9999999990000001,
+    "operator": [
+      3,
+      4.5,
+      0.16666666666666666
+    ],
+    "signs": [
+      -1,
+      -1
+    ],
+    "mee_meV": 2.999269978630305,
+    "observables": {
+      "T12": 0.3153096138128929,
+      "T23": 0.4470050745793332,
+      "T13": 0.02269560365820459,
+      "DMA": 2.5140000000000002,
+      "DCP": 255.75407317805275
+    },
+    "NuFIT_marginals": {
+      "IC23 without SK-atm": {
+        "T12": true,
+        "T23": true,
+        "T13": true,
+        "DMA": true,
+        "DCP": true
+      },
+      "IC24 with SK-atm": {
+        "T12": true,
+        "T23": true,
+        "T13": true,
+        "DMA": true,
+        "DCP": true
+      }
+    },
+    "solar_eV2": 7.436180733484641e-05,
+    "JUNO_one_quoted_error": true
+  }
+]

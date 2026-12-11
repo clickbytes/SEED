@@ -1,0 +1,119 @@
+{
+  "half_rounding_unit": 5e-05,
+  "full_to_reduced_endpoint": {
+    "1000": {
+      "root_kappa": {
+        "relative_change_percent": -3.135888501742168,
+        "relative_change_interval_percent": [
+          -3.30722367275893,
+          -2.964254577157799
+        ]
+      },
+      "root_yukawa": {
+        "relative_change_percent": -35.96650891882053,
+        "relative_change_interval_percent": [
+          -35.99636032757052,
+          -35.93664664117968
+        ]
+      }
+    },
+    "1e+09": {
+      "root_kappa": {
+        "relative_change_percent": -3.0215827338129553,
+        "relative_change_interval_percent": [
+          -3.163191948238664,
+          -2.87976961843055
+        ]
+      },
+      "root_yukawa": {
+        "relative_change_percent": -37.449615243679006,
+        "relative_change_interval_percent": [
+          -37.47939183000549,
+          -37.41982774418179
+        ]
+      }
+    }
+  },
+  "scalar_1e9_to_1e3": {
+    "2.43e+18": {
+      "root_kappa": {
+        "relative_change_percent": -17.507418397626118,
+        "relative_change_interval_percent": [
+          -17.642698295033366,
+          -17.371937639198233
+        ]
+      },
+      "root_yukawa": {
+        "relative_change_percent": 3.0462800234329235,
+        "relative_change_interval_percent": [
+          2.986822840409964,
+          3.1057720480515583
+        ]
+      }
+    },
+    "8.627e+18": {
+      "root_kappa": {
+        "relative_change_percent": -17.391304347826086,
+        "relative_change_interval_percent": [
+          -17.52353367125271,
+          -17.25888324873097
+        ]
+      },
+      "root_yukawa": {
+        "relative_change_percent": 0.7316134000770136,
+        "relative_change_interval_percent": [
+          0.692974013474501,
+          0.7702676680146459
+        ]
+      }
+    },
+    "1.22e+19": {
+      "root_kappa": {
+        "relative_change_percent": -17.41007194244605,
+        "relative_change_interval_percent": [
+          -17.5413371675054,
+          -17.278617710583166
+        ]
+      },
+      "root_yukawa": {
+        "relative_change_percent": 0.6595822645657945,
+        "relative_change_interval_percent": [
+          0.6228246931672565,
+          0.6963533076782102
+        ]
+      }
+    }
+  },
+  "bands": {
+    "root_kappa": {
+      "scalar_family_bounding_intervals": {
+        "1000": [
+          0.055549999999999995,
+          0.05745
+        ],
+        "1e+09": [
+          0.06735000000000001,
+          0.06955
+        ]
+      },
+      "gap_high_minus_low": 0.009900000000000006,
+      "hulls_overlap": false,
+      "minimum_fixed_endpoint_interval_gap": 0.011700000000000006
+    },
+    "root_yukawa": {
+      "scalar_family_bounding_intervals": {
+        "1000": [
+          0.17585,
+          0.27475
+        ],
+        "1e+09": [
+          0.17065,
+          0.27294999999999997
+        ]
+      },
+      "gap_high_minus_low": -0.1041,
+      "hulls_overlap": true,
+      "minimum_fixed_endpoint_interval_gap": 0.0017000000000000238
+    }
+  }
+}

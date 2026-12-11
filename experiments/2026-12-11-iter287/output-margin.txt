@@ -1,0 +1,117 @@
+{
+  "best": null,
+  "trials": [
+    {
+      "signs": [
+        1,
+        -1
+      ],
+      "optimizer_success": false,
+      "iterations": 22,
+      "optimizer_message": "Positive directional derivative for linesearch",
+      "verified": false,
+      "common_slack": 6.742602695541944e-05,
+      "fractional_slacks": {
+        "dirac_phase": 0.8532107695098148,
+        "mass": 6.742607772025622e-05,
+        "solar": 0.7451743068399566,
+        "atmospheric": 0.943419662080113,
+        "reactor": 6.742602695541944e-05,
+        "joint_gate": 6.742612708687812e-05,
+        "heavy_ratio": 6.742612717103302e-05,
+        "splitting_ratio": 0.6434223171777638
+      },
+      "tight_groups": [
+        "mass",
+        "reactor",
+        "joint_gate",
+        "heavy_ratio"
+      ],
+      "subcomponent_slacks": {
+        "Vus": 6.742612736232445e-05,
+        "down_ratio": 6.742612708277029e-05,
+        "double_ratio": 0.8028230694329918,
+        "solar_gate": 0.5149724536689024,
+        "atmospheric_gate": 0.2814268135560146,
+        "reactor_gate": 0.8117784896654943,
+        "unitarity_alpha": 6.742612716836849e-05,
+        "unitarity_gamma": 0.5062291998126724,
+        "unitarity_ratio": 0.9207232959324958
+      },
+      "joint_gate": 0.9999325738729131,
+      "inverse_replay_max": 1.9984014443252818e-14,
+      "physical": [
+        0.17768410972897442,
+        0.18656812697934272,
+        1.999865147745658,
+        1.0736823573038057,
+        6.019831487665514,
+        0.029579080085459987,
+        4.036525207196829
+      ],
+      "observables": [
+        255.74965376662755,
+        2.9990000674260777,
+        0.3152993691208372,
+        0.447005658033792,
+        0.02269457252178133
+      ]
+    },
+    {
+      "signs": [
+        -1,
+        -1
+      ],
+      "optimizer_success": true,
+      "iterations": 3,
+      "optimizer_message": "Optimization terminated successfully",
+      "verified": false,
+      "common_slack": 3.54142668816948e-05,
+      "fractional_slacks": {
+        "dirac_phase": 0.8532060689140621,
+        "mass": 3.541521931182956e-05,
+        "solar": 0.7451661491354447,
+        "atmospheric": 0.9434178508034288,
+        "reactor": 3.541541126950154e-05,
+        "joint_gate": 3.54142668816948e-05,
+        "heavy_ratio": 3.541426759812172e-05,
+        "splitting_ratio": 0.6434223171777638
+      },
+      "tight_groups": [
+        "mass",
+        "reactor",
+        "joint_gate",
+        "heavy_ratio"
+      ],
+      "subcomponent_slacks": {
+        "Vus": 3.5414267630762275e-05,
+        "down_ratio": 3.54142668816948e-05,
+        "double_ratio": 0.8031911830308207,
+        "solar_gate": 0.5149725145472861,
+        "atmospheric_gate": 0.28142681921625945,
+        "reactor_gate": 0.8117787704603656,
+        "unitarity_alpha": 3.541426743858267e-05,
+        "unitarity_gamma": 0.5062011834899494,
+        "unitarity_ratio": 0.9207723542967506
+      },
+      "joint_gate": 0.9999645857331183,
+      "inverse_replay_max": 6.217248937900877e-15,
+      "physical": [
+        0.17766120455486512,
+        0.18656974315339797,
+        1.9999291714648038,
+        1.0737648033235003,
+        6.019825952650055,
+        0.029579080085459987,
+        4.036525207196829
+      ],
+      "observables": [
+        255.74965329656797,
+        2.9990000354152193,
+        0.3152993683050668,
+        0.44700565821491967,
+        0.022694572201675173
+      ]
+    }
+  ]
+}

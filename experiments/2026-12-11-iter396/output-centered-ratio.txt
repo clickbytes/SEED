@@ -1,0 +1,130 @@
+{
+  "controls": [
+    [
+      120,
+      1,
+      -0.010827403703836945,
+      -1.3686163313764156e-11,
+      1.3686607402974006e-11
+    ],
+    [
+      120,
+      1,
+      -0.010777248541654625,
+      -1.3685497179949381e-11,
+      1.3685941269159231e-11
+    ],
+    [
+      102,
+      1,
+      -0.03800085478774506,
+      -1.3988588065672049e-11,
+      1.3988588065672049e-11
+    ],
+    [
+      102,
+      1,
+      -0.037995197027550935,
+      -1.3988810110276974e-11,
+      1.3989254199486824e-11
+    ],
+    [
+      102,
+      -1,
+      -0.035027011873521856,
+      -1.4001466652757701e-11,
+      1.4002132786572476e-11
+    ],
+    [
+      102,
+      -1,
+      -0.03502106249600433,
+      -1.4002354831177401e-11,
+      1.4002576875782326e-11
+    ]
+  ],
+  "results": [
+    {
+      "alignment": 102,
+      "operator": [
+        4.5,
+        3,
+        0.6666666666666666
+      ],
+      "orientation": 1,
+      "baseline": {
+        "nodes": 5495,
+        "mean_value": {},
+        "unresolved": 1475,
+        "exclusion_counts": {
+          "contract": 186,
+          "J_orientation": 378,
+          "td_row": 72,
+          "heavy": 1,
+          "down_ratio": 184,
+          "Vus": 636
+        },
+        "last_depth": 14
+      },
+      "centered": {
+        "nodes": 3871,
+        "mean_value": {
+          "covered": 3871,
+          "strictly_tightened": 3746,
+          "max_contraction": 6.400926949266335
+        },
+        "unresolved": 630,
+        "exclusion_counts": {
+          "contract": 612,
+          "J_orientation": 184,
+          "td_row": 42,
+          "heavy": 1,
+          "down_ratio": 0,
+          "Vus": 508
+        },
+        "last_depth": 14
+      }
+    },
+    {
+      "alignment": 102,
+      "operator": [
+        3,
+        4.5,
+        0.16666666666666666
+      ],
+      "orientation": 1,
+      "baseline": {
+        "nodes": 3451,
+        "mean_value": {},
+        "unresolved": 700,
+        "exclusion_counts": {
+          "contract": 0,
+          "J_orientation": 273,
+          "td_row": 57,
+          "heavy": 594,
+          "down_ratio": 0,
+          "Vus": 102
+        },
+        "last_depth": 14
+      },
+      "centered": {
+        "nodes": 3249,
+        "mean_value": {
+          "covered": 3249,
+          "strictly_tightened": 3135,
+          "max_contraction": 13.793862619908989
+        },
+        "unresolved": 531,
+        "exclusion_counts": {
+          "contract": 205,
+          "J_orientation": 242,
+          "td_row": 58,
+          "heavy": 540,
+          "down_ratio": 0,
+          "Vus": 110
+        },
+        "last_depth": 14
+      }
+    }
+  ]
+}

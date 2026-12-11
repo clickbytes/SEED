@@ -1,0 +1,95 @@
+{
+  "fixed_light_eV": 0.05121896283433827,
+  "fixed_heavy_GeV": 40734674648034.88,
+  "target_cutoff_GeV": 8.794054280247388e+18,
+  "grids": [
+    {
+      "steps": 400,
+      "roots": [
+        {
+          "scalar_GeV": 1200.5365482166226,
+          "portal": 0.057308508670632474,
+          "fixed_cutoff_GeV": 8.794054280247388e+18,
+          "heavy_GeV": 40734674648034.87,
+          "residuals": [
+            -1.6908656981547555e-17,
+            -7.04731412115578e-19
+          ],
+          "active_mask": [
+            0,
+            0
+          ],
+          "direct_nfev": 16,
+          "replayed_cutoff_portal": [
+            8.794054280246846e+18,
+            0.05730850867063146
+          ]
+        },
+        {
+          "scalar_GeV": 2998.4222424469444,
+          "portal": 0.05884017222377122,
+          "fixed_cutoff_GeV": 8.794054280247388e+18,
+          "heavy_GeV": 40734674648034.87,
+          "residuals": [
+            -4.579970673275046e-17,
+            8.131516293641284e-20
+          ],
+          "active_mask": [
+            0,
+            0
+          ],
+          "direct_nfev": 24,
+          "replayed_cutoff_portal": [
+            8.794054280247819e+18,
+            0.05884017222377144
+          ]
+        }
+      ],
+      "portal_relative_contrast_pct": 2.672663429337563
+    },
+    {
+      "steps": 800,
+      "roots": [
+        {
+          "scalar_GeV": 1200.5314895257666,
+          "portal": 0.05730850134601276,
+          "fixed_cutoff_GeV": 8.794054280247388e+18,
+          "heavy_GeV": 40734674648034.87,
+          "residuals": [
+            3.109682942497151e-17,
+            4.7433845046240825e-20
+          ],
+          "active_mask": [
+            0,
+            0
+          ],
+          "direct_nfev": 20,
+          "replayed_cutoff_portal": [
+            8.794054280247599e+18,
+            0.05730850134601342
+          ]
+        },
+        {
+          "scalar_GeV": 2998.435643820451,
+          "portal": 0.05884017942572909,
+          "fixed_cutoff_GeV": 8.794054280247388e+18,
+          "heavy_GeV": 40734674648034.87,
+          "residuals": [
+            -2.3094935642039736e-17,
+            -2.303929616531697e-19
+          ],
+          "active_mask": [
+            0,
+            0
+          ],
+          "direct_nfev": 24,
+          "replayed_cutoff_portal": [
+            8.794054280247632e+18,
+            0.058840179425729285
+          ]
+        }
+      ],
+      "portal_relative_contrast_pct": 2.672689118964189
+    }
+  ]
+}

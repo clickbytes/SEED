@@ -1,0 +1,15 @@
+{
+  "mass_before_meV": 2.9993178092374784,
+  "mass_after_meV": 3.0,
+  "scale_factor": 1.0002274486419613,
+  "original": {
+    "m3_squared_eV2": 0.002514,
+    "sum_meV": 58.939304532681355,
+    "beta_meV": 8.990119618732889
+  },
+  "rescaled": {
+    "m3_squared_eV2": 0.002515143741828254,
+    "sum_meV": 58.95271019745546,
+    "beta_meV": 8.99216440923124
+  }
+}

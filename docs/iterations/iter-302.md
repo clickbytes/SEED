@@ -1,0 +1,5 @@
+# Iteration 302 · charged completion at fixed 255-degree kinematic crossings
+
+Probe 341. Replay the two prerecords from 271 that lie in every reported scalar NuFIT interval, at splitting ratios 0.0290 and 0.0297. Preserve their listed solar, atmospheric and reactor angles, phase exactly 255°, common atmospheric normalization, and 3 meV target. Apply the unchanged inverse-Gram solver from 289 to both alignments, with its stored 286 starts and the corresponding 289 solutions at 0.0297 as optional warm starts. Reconstruct the full charged and quark gate independently and require the 289 mass and angle residuals, orientation, inverse replay and physical margins. This is a fixed-point attainment test. A near miss establishes no exclusion, and scalar screening contributes no joint likelihood.
+
+Predeclared follow-up after the two replay outcomes, before evaluating the additional point. At r=0.0294 find the fixed-255° crossing using the same 271 bracketing and solve the charged part with the same starts and criteria. Record it separately as a third sampled ratio.

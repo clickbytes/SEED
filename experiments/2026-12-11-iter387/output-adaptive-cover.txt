@@ -1,0 +1,129 @@
+{
+  "operator": [
+    4.5,
+    3,
+    0.6666666666666666
+  ],
+  "comparisons": [
+    {
+      "alignment": 102,
+      "orientation": 1,
+      "baseline": {
+        "nodes": 5495,
+        "unresolved": 1475,
+        "exclusion_counts": {
+          "contract": 186,
+          "J_orientation": 378,
+          "td_row": 72,
+          "heavy": 1,
+          "down_ratio": 184,
+          "Vus": 636
+        },
+        "last_depth": 14
+      },
+      "adaptive": {
+        "unresolved": 1606,
+        "budget": 5495,
+        "nodes": 5495,
+        "last_depth": 15,
+        "parked": 1209,
+        "exclusion_counts": {
+          "heavy": 1,
+          "down_ratio": 270,
+          "contract": 1,
+          "CKM": 870
+        }
+      }
+    },
+    {
+      "alignment": 102,
+      "orientation": -1,
+      "baseline": {
+        "nodes": 5487,
+        "unresolved": 1488,
+        "exclusion_counts": {
+          "contract": 180,
+          "J_orientation": 389,
+          "td_row": 78,
+          "heavy": 1,
+          "down_ratio": 178,
+          "Vus": 608
+        },
+        "last_depth": 14
+      },
+      "adaptive": {
+        "unresolved": 1607,
+        "budget": 5487,
+        "nodes": 5487,
+        "last_depth": 15,
+        "parked": 1217,
+        "exclusion_counts": {
+          "heavy": 1,
+          "down_ratio": 284,
+          "contract": 1,
+          "CKM": 851
+        }
+      }
+    },
+    {
+      "alignment": 120,
+      "orientation": 1,
+      "baseline": {
+        "nodes": 5447,
+        "unresolved": 1412,
+        "exclusion_counts": {
+          "contract": 212,
+          "J_orientation": 415,
+          "td_row": 179,
+          "heavy": 1,
+          "down_ratio": 210,
+          "Vus": 505
+        },
+        "last_depth": 14
+      },
+      "adaptive": {
+        "unresolved": 1524,
+        "budget": 5447,
+        "nodes": 5447,
+        "last_depth": 15,
+        "parked": 1154,
+        "exclusion_counts": {
+          "heavy": 1,
+          "down_ratio": 299,
+          "contract": 2,
+          "CKM": 898
+        }
+      }
+    },
+    {
+      "alignment": 120,
+      "orientation": -1,
+      "baseline": {
+        "nodes": 5423,
+        "unresolved": 1399,
+        "exclusion_counts": {
+          "contract": 208,
+          "J_orientation": 425,
+          "td_row": 194,
+          "heavy": 1,
+          "down_ratio": 206,
+          "Vus": 485
+        },
+        "last_depth": 14
+      },
+      "adaptive": {
+        "unresolved": 1509,
+        "budget": 5423,
+        "nodes": 5423,
+        "last_depth": 15,
+        "parked": 1141,
+        "exclusion_counts": {
+          "heavy": 1,
+          "down_ratio": 296,
+          "contract": 2,
+          "CKM": 904
+        }
+      }
+    }
+  ]
+}

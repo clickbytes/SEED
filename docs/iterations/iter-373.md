@@ -1,0 +1,3 @@
+# Iteration 373 · turning-point robustness at two fixed light masses
+
+Probe 412. Replace the light input of 368 with exactly the two previously recorded edge values of 351, while leaving its heavy mass and other physical inputs unchanged. Reproduce the signs at the (10^3) and (10^4) GeV decade nodes, use six log bisections of the event-aware implicit slope at 800 base RK steps if signs bracket zero, and then direct centered refits with width (10^{-4}) at both final sides at 1600 base steps. Save failed starts and signs, compare the resulting bracket to 368 and track the log portal slope. The test only addresses the sampled branch and does not guarantee a unique turning point.

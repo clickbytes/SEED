@@ -1,0 +1,3 @@
+# Iteration 385 · down-ratio contractor and oriented J
+
+Probe 424. Apply to all 15 scale classes unresolved by 380 at the second exact 317 target. In each reduced box reconstruct the down trace and determinant, solve their scalar ratio relation on the physical smaller-singular-value branch and intersect its outward enclosure with the \(Q\)-induced interval for \(r_d\). Additionally impose the strict J orientation for the same up-sign choice as the two CKM row tests, using the sign of a third-column quartet evaluated through the down Gram off-diagonal. Compare against paired 380 at the same depth 14, subdivision order and input scope. Verify all six archived controls. No feasibility inference for retained boxes.

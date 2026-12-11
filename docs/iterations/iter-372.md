@@ -1,0 +1,3 @@
+# Iteration 372 · interval phase bounds conditioned on ee
+
+Probe 411. At both archived 365 mixing anchors, separately freeze m1 at 3 and 5 meV. Cover inherited phase movements up to 15°, 30° and 45°, using outward rational half-angle intervals. Solve the ee circle relation by retaining both enclosing signs of its sine and bound the attainable eμ moduli separately for each alignment. Enclose computed mixing coefficients with a ±10⁻¹¹ padding and state that certificate as conditional on those coefficient boxes. A positive gap between the enclosures proves separation for these fixed mass slices, not for untested masses or different oscillation inputs.

@@ -1,0 +1,131 @@
+{
+  "solver": "THEORY-OF-OBJECTIVITY/analysis/l11-tangency/run.py",
+  "groups": [
+    {
+      "scalar_GeV": 1000000.0,
+      "endpoint_GeV": 4.5785246133505044e+18,
+      "results": [
+        {
+          "steps": 800,
+          "kappa": 0.0647665518030789,
+          "yukawa": 0.22952107950718245,
+          "heavy_mass_GeV": 31936830229645.832,
+          "lambda_end": 3.097639192778379e-18,
+          "beta_end": -5.251604272976662e-20,
+          "lambda_minimum": 3.097639192778379e-18,
+          "minimum_scale_GeV": 4.578524613351977e+18,
+          "minimum_location": "end",
+          "beta_near_minimum": -5.251604272976662e-20,
+          "minimum_scale_over_end": 1.0000000000003215,
+          "seconds": 0.622038499917835
+        },
+        {
+          "steps": 1600,
+          "kappa": 0.06474973452633002,
+          "yukawa": 0.22950408837174022,
+          "heavy_mass_GeV": 31932101923874.28,
+          "lambda_end": 9.247227430020158e-18,
+          "beta_end": -2.307317748320714e-18,
+          "lambda_minimum": 9.247227430020158e-18,
+          "minimum_scale_GeV": 4.578524613356336e+18,
+          "minimum_location": "end",
+          "beta_near_minimum": -2.307317748320714e-18,
+          "minimum_scale_over_end": 1.0000000000012736,
+          "seconds": 2.8865284002386034
+        },
+        {
+          "steps": 3200,
+          "kappa": 0.0647499467904846,
+          "yukawa": 0.22949938925280197,
+          "heavy_mass_GeV": 31930794311362.625,
+          "lambda_end": 4.9278308506133505e-17,
+          "beta_end": 5.878408653944844e-19,
+          "lambda_minimum": 4.9278308506133505e-17,
+          "minimum_scale_GeV": 4.5785246133585807e+18,
+          "minimum_location": "end",
+          "beta_near_minimum": 5.878408653944844e-19,
+          "minimum_scale_over_end": 1.000000000001764,
+          "seconds": 6.161891900002956
+        }
+      ],
+      "step_relative_spread_percent": {
+        "kappa": 0.025972734671264597,
+        "yukawa": 0.009451116384706637,
+        "heavy_mass_GeV": 0.018903126005409554
+      },
+      "interpolation_residual_percent": {
+        "kappa": 4.528836666703717,
+        "yukawa": 7.999144524816981,
+        "heavy_mass_GeV": 16.653804754940115
+      },
+      "absolute_interpolation_residual_over_observed_spread": {
+        "kappa": 174.36888044424052,
+        "yukawa": 846.3703333249424,
+        "heavy_mass_GeV": 881.0079745632682
+      }
+    },
+    {
+      "scalar_GeV": 1000000.0,
+      "endpoint_GeV": 8.626702730475879e+18,
+      "results": [
+        {
+          "steps": 800,
+          "kappa": 0.06554364708032834,
+          "yukawa": 0.2610338586899548,
+          "heavy_mass_GeV": 41308587075867.41,
+          "lambda_end": -9.007103515640914e-18,
+          "beta_end": 1.0842021724855044e-19,
+          "lambda_minimum": -9.007103515640914e-18,
+          "minimum_scale_GeV": 8.626702730473898e+18,
+          "minimum_location": "end",
+          "beta_near_minimum": 1.0842021724855044e-19,
+          "minimum_scale_over_end": 0.9999999999997703,
+          "seconds": 1.0354345999658108
+        },
+        {
+          "steps": 1600,
+          "kappa": 0.06552733247120247,
+          "yukawa": 0.2610109782622279,
+          "heavy_mass_GeV": 41301345741560.73,
+          "lambda_end": 3.3731297105556946e-17,
+          "beta_end": 2.392021043046144e-18,
+          "lambda_minimum": 3.3731297105556946e-17,
+          "minimum_scale_GeV": 8.626702730478985e+18,
+          "minimum_location": "end",
+          "beta_near_minimum": 2.392021043046144e-18,
+          "minimum_scale_over_end": 1.00000000000036,
+          "seconds": 4.4780194000341
+        },
+        {
+          "steps": 3200,
+          "kappa": 0.06552602895303442,
+          "yukawa": 0.2610230340829014,
+          "heavy_mass_GeV": 41305161160516.55,
+          "lambda_end": 2.782912189825223e-17,
+          "beta_end": -2.0125502826762176e-18,
+          "lambda_minimum": 2.782912189825223e-17,
+          "minimum_scale_GeV": 8.626702730464703e+18,
+          "minimum_location": "end",
+          "beta_near_minimum": -2.0125502826762176e-18,
+          "minimum_scale_over_end": 0.9999999999987045,
+          "seconds": 9.051185099873692
+        }
+      ],
+      "step_relative_spread_percent": {
+        "kappa": 0.02688721959109852,
+        "yukawa": 0.008766078683453138,
+        "heavy_mass_GeV": 0.017532925808261268
+      },
+      "interpolation_residual_percent": {
+        "kappa": 4.512594756457067,
+        "yukawa": 0.14793497242908682,
+        "heavy_mass_GeV": 0.315098585888296
+      },
+      "absolute_interpolation_residual_over_observed_spread": {
+        "kappa": 167.8341913029579,
+        "yukawa": 16.875843552297685,
+        "heavy_mass_GeV": 17.971819953736755
+      }
+    }
+  ]
+}

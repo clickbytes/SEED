@@ -1,0 +1,95 @@
+[
+  {
+    "phase": 256.3,
+    "circle_signs": [
+      -1,
+      -1
+    ],
+    "controls": [
+      {
+        "step_meV": 0.0001,
+        "m1_meV": 4.147591726279232,
+        "cap_deg": 60.2558007598504,
+        "mass_curvature_meV_inverse": 0.16215961906596021,
+        "angle_slope_meV_per_radian": -6.742514708042435,
+        "residual": [
+          -8.881784197001252e-16,
+          -4.440892098500626e-12
+        ]
+      },
+      {
+        "step_meV": 5e-05,
+        "m1_meV": 4.147591725912885,
+        "cap_deg": 60.25580075985039,
+        "mass_curvature_meV_inverse": 0.16216148424064158,
+        "angle_slope_meV_per_radian": -6.7425147121902285,
+        "residual": [
+          -8.881784197001252e-16,
+          0.0
+        ]
+      }
+    ]
+  },
+  {
+    "phase": 257.55,
+    "circle_signs": [
+      -1,
+      -1
+    ],
+    "controls": [
+      {
+        "step_meV": 0.0001,
+        "m1_meV": 4.089646774689335,
+        "cap_deg": 61.516643052487495,
+        "mass_curvature_meV_inverse": 0.1716772501936248,
+        "angle_slope_meV_per_radian": -6.763287120050698,
+        "residual": [
+          -4.556355293061642e-13,
+          0.0
+        ]
+      },
+      {
+        "step_meV": 5e-05,
+        "m1_meV": 4.089646774372047,
+        "cap_deg": 61.516643052483644,
+        "mass_curvature_meV_inverse": 0.1716777831006766,
+        "angle_slope_meV_per_radian": -6.763287124771367,
+        "residual": [
+          -8.881784197001252e-16,
+          0.0
+        ]
+      }
+    ]
+  },
+  {
+    "phase": 258.8,
+    "circle_signs": [
+      -1,
+      -1
+    ],
+    "controls": [
+      {
+        "step_meV": 0.0001,
+        "m1_meV": 4.049843769636538,
+        "cap_deg": 62.747031289971,
+        "mass_curvature_meV_inverse": 0.17999806090074344,
+        "angle_slope_meV_per_radian": -6.767068496280615,
+        "residual": [
+          4.707345624410664e-14,
+          0.0
+        ]
+      },
+      {
+        "step_meV": 5e-05,
+        "m1_meV": 4.049843769233136,
+        "cap_deg": 62.74703128997139,
+        "mass_curvature_meV_inverse": 0.1799978832650595,
+        "angle_slope_meV_per_radian": -6.767068501458695,
+        "residual": [
+          0.0,
+          -8.881784197001252e-12
+        ]
+      }
+    ]
+  }
+]

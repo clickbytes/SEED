@@ -1,0 +1,1198 @@
+[
+  {
+    "target": {
+      "r": 0.02965916625074547,
+      "delta_deg": 255.0,
+      "solar_sin2": 0.31746681117009934,
+      "atmospheric_eV2": 0.002514,
+      "solar_eV2": 7.456314395437412e-05
+    },
+    "samples": [
+      {
+        "alignment": 120,
+        "signs": [
+          1,
+          -1
+        ],
+        "operator": [
+          3,
+          4.5,
+          0.16666666666666666
+        ],
+        "orientation": 1,
+        "gate": 0.9933179008439623,
+        "mass_meV": 3.000000000000101,
+        "physical_z": 0.1854497177577479,
+        "heavy_mixing": 1.9866358016865957,
+        "solar_eV2": 7.456314395437426e-05,
+        "atmospheric_eV2": 0.002514,
+        "coords": {
+          "T12": 0.31746681117009773,
+          "T13": 0.021349999999997277,
+          "T23": 0.4443789863329824,
+          "DCP": 255.0000000000041,
+          "DMA": 2.5140000000000002
+        },
+        "retrospective_checks": {
+          "IC23 without SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          },
+          "IC24 with SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          }
+        }
+      },
+      {
+        "alignment": 120,
+        "signs": [
+          -1,
+          -1
+        ],
+        "operator": [
+          3,
+          4.5,
+          0.16666666666666666
+        ],
+        "orientation": 1,
+        "gate": 0.993341788239077,
+        "mass_meV": 2.999999999999703,
+        "physical_z": 0.18545248988411786,
+        "heavy_mixing": 1.9866835764769395,
+        "solar_eV2": 7.456314395437426e-05,
+        "atmospheric_eV2": 0.002514,
+        "coords": {
+          "T12": 0.31746681117007997,
+          "T13": 0.021349999999997073,
+          "T23": 0.44437898633298256,
+          "DCP": 254.9999999999967,
+          "DMA": 2.5140000000000002
+        },
+        "retrospective_checks": {
+          "IC23 without SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          },
+          "IC24 with SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          }
+        }
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          1,
+          -1
+        ],
+        "operator": [
+          3,
+          4.5,
+          0.16666666666666666
+        ],
+        "orientation": 1,
+        "gate": 0.99122807017461,
+        "mass_meV": 3.0000000000000036,
+        "physical_z": 0.1853167337710876,
+        "heavy_mixing": 1.9598062702173071,
+        "solar_eV2": 7.456314395437426e-05,
+        "atmospheric_eV2": 0.002514,
+        "coords": {
+          "T12": 0.3174668111700687,
+          "T13": 0.021350000000000945,
+          "T23": 0.4443789863329806,
+          "DCP": 254.99999999999503,
+          "DMA": 2.5140000000000002
+        },
+        "retrospective_checks": {
+          "IC23 without SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          },
+          "IC24 with SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          }
+        }
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          -1,
+          -1
+        ],
+        "operator": [
+          3,
+          4.5,
+          0.16666666666666666
+        ],
+        "orientation": 1,
+        "gate": 0.9912280701735722,
+        "mass_meV": 2.9999999999999183,
+        "physical_z": 0.1853157673477343,
+        "heavy_mixing": 1.9598136354703164,
+        "solar_eV2": 7.456314395437426e-05,
+        "atmospheric_eV2": 0.002514,
+        "coords": {
+          "T12": 0.3174668111700824,
+          "T13": 0.021350000000002128,
+          "T23": 0.44437898633297973,
+          "DCP": 255.00000000000088,
+          "DMA": 2.5140000000000002
+        },
+        "retrospective_checks": {
+          "IC23 without SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          },
+          "IC24 with SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          }
+        }
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          1,
+          1
+        ],
+        "operator": [
+          3,
+          4.5,
+          0.16666666666666666
+        ],
+        "orientation": -1,
+        "gate": 0.9912280701739983,
+        "mass_meV": 2.9999999999999534,
+        "physical_z": 0.18494480791635193,
+        "heavy_mixing": 1.963088050293895,
+        "solar_eV2": 7.456314395437428e-05,
+        "atmospheric_eV2": 0.002514,
+        "coords": {
+          "T12": 0.31746681117007636,
+          "T13": 0.021350000000001642,
+          "T23": 0.44437898633298034,
+          "DCP": 254.99999999999824,
+          "DMA": 2.5140000000000002
+        },
+        "retrospective_checks": {
+          "IC23 without SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          },
+          "IC24 with SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          }
+        }
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          -1,
+          1
+        ],
+        "operator": [
+          3,
+          4.5,
+          0.16666666666666666
+        ],
+        "orientation": -1,
+        "gate": 0.9912280701744548,
+        "mass_meV": 2.9999999999998885,
+        "physical_z": 0.18494438211111897,
+        "heavy_mixing": 1.9630910989706083,
+        "solar_eV2": 7.456314395437428e-05,
+        "atmospheric_eV2": 0.002514,
+        "coords": {
+          "T12": 0.31746681117008807,
+          "T13": 0.02135000000000112,
+          "T23": 0.44437898633298084,
+          "DCP": 255.00000000000256,
+          "DMA": 2.5140000000000002
+        },
+        "retrospective_checks": {
+          "IC23 without SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          },
+          "IC24 with SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          }
+        }
+      }
+    ]
+  },
+  {
+    "target": {
+      "r": 0.029631857187585403,
+      "delta_deg": 255.0,
+      "solar_sin2": 0.31707981308571914,
+      "atmospheric_eV2": 0.002514,
+      "solar_eV2": 7.449448896958971e-05
+    },
+    "samples": [
+      {
+        "alignment": 120,
+        "signs": [
+          1,
+          -1
+        ],
+        "operator": [
+          3,
+          4.5,
+          0.16666666666666666
+        ],
+        "orientation": 1,
+        "gate": 0.9945866266328915,
+        "mass_meV": 2.999999999999975,
+        "physical_z": 0.1857270832588596,
+        "heavy_mixing": 1.9891732532645963,
+        "solar_eV2": 7.449448896958952e-05,
+        "atmospheric_eV2": 0.002514,
+        "coords": {
+          "T12": 0.3170798130857165,
+          "T13": 0.021569999999996002,
+          "T23": 0.4443781379393896,
+          "DCP": 255.00000000000148,
+          "DMA": 2.5140000000000002
+        },
+        "retrospective_checks": {
+          "IC23 without SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          },
+          "IC24 with SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          }
+        }
+      },
+      {
+        "alignment": 120,
+        "signs": [
+          -1,
+          -1
+        ],
+        "operator": [
+          3,
+          4.5,
+          0.16666666666666666
+        ],
+        "orientation": 1,
+        "gate": 0.9946131736441658,
+        "mass_meV": 3.0000000000000555,
+        "physical_z": 0.18572947958017202,
+        "heavy_mixing": 1.989226347288166,
+        "solar_eV2": 7.449448896958952e-05,
+        "atmospheric_eV2": 0.002514,
+        "coords": {
+          "T12": 0.31707981308571315,
+          "T13": 0.02156999999999937,
+          "T23": 0.444378137939388,
+          "DCP": 255.00000000000253,
+          "DMA": 2.5140000000000002
+        },
+        "retrospective_checks": {
+          "IC23 without SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          },
+          "IC24 with SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          }
+        }
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          1,
+          -1
+        ],
+        "operator": [
+          3,
+          4.5,
+          0.16666666666666666
+        ],
+        "orientation": 1,
+        "gate": 0.9794954373297282,
+        "mass_meV": 2.9999999999998557,
+        "physical_z": 0.18531553609195534,
+        "heavy_mixing": 1.9589908746595892,
+        "solar_eV2": 7.449448896958946e-05,
+        "atmospheric_eV2": 0.002514,
+        "coords": {
+          "T12": 0.31707981308572464,
+          "T13": 0.021569999999995742,
+          "T23": 0.4443781379393905,
+          "DCP": 255.000000000005,
+          "DMA": 2.5140000000000002
+        },
+        "retrospective_checks": {
+          "IC23 without SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          },
+          "IC24 with SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          }
+        }
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          -1,
+          -1
+        ],
+        "operator": [
+          3,
+          4.5,
+          0.16666666666666666
+        ],
+        "orientation": 1,
+        "gate": 0.9794986424783053,
+        "mass_meV": 2.9999999999999187,
+        "physical_z": 0.18531481293287133,
+        "heavy_mixing": 1.9589972846778503,
+        "solar_eV2": 7.449448896958946e-05,
+        "atmospheric_eV2": 0.002514,
+        "coords": {
+          "T12": 0.31707981308571187,
+          "T13": 0.021569999999999027,
+          "T23": 0.4443781379393885,
+          "DCP": 255.00000000000193,
+          "DMA": 2.5140000000000002
+        },
+        "retrospective_checks": {
+          "IC23 without SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          },
+          "IC24 with SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          }
+        }
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          1,
+          1
+        ],
+        "operator": [
+          3,
+          4.5,
+          0.16666666666666666
+        ],
+        "orientation": -1,
+        "gate": 0.981133098705917,
+        "mass_meV": 2.999999999999944,
+        "physical_z": 0.18494426238321754,
+        "heavy_mixing": 1.962266197411829,
+        "solar_eV2": 7.449448896958976e-05,
+        "atmospheric_eV2": 0.002514,
+        "coords": {
+          "T12": 0.3170798130857026,
+          "T13": 0.021570000000001505,
+          "T23": 0.4443781379393876,
+          "DCP": 254.99999999999974,
+          "DMA": 2.5140000000000002
+        },
+        "retrospective_checks": {
+          "IC23 without SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          },
+          "IC24 with SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          }
+        }
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          -1,
+          1
+        ],
+        "operator": [
+          3,
+          4.5,
+          0.16666666666666666
+        ],
+        "orientation": -1,
+        "gate": 0.9811363712203368,
+        "mass_meV": 2.9999999999999702,
+        "physical_z": 0.18494352211237802,
+        "heavy_mixing": 1.9622727422696062,
+        "solar_eV2": 7.449448896958976e-05,
+        "atmospheric_eV2": 0.002514,
+        "coords": {
+          "T12": 0.31707981308569844,
+          "T13": 0.02157000000000219,
+          "T23": 0.44437813793938735,
+          "DCP": 254.9999999999984,
+          "DMA": 2.5140000000000002
+        },
+        "retrospective_checks": {
+          "IC23 without SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          },
+          "IC24 with SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          }
+        }
+      }
+    ]
+  },
+  {
+    "target": {
+      "r": 0.029602047694904567,
+      "delta_deg": 255.0,
+      "solar_sin2": 0.3166760278304896,
+      "atmospheric_eV2": 0.002514,
+      "solar_eV2": 7.441954790499009e-05
+    },
+    "samples": [
+      {
+        "alignment": 120,
+        "signs": [
+          1,
+          -1
+        ],
+        "operator": [
+          3,
+          4.5,
+          0.16666666666666666
+        ],
+        "orientation": 1,
+        "gate": 0.9961058843354208,
+        "mass_meV": 3.000000000000051,
+        "physical_z": 0.18598558878999233,
+        "heavy_mixing": 1.9922117686702774,
+        "solar_eV2": 7.441954790499e-05,
+        "atmospheric_eV2": 0.002514,
+        "coords": {
+          "T12": 0.31667602783049076,
+          "T13": 0.021799999999995427,
+          "T23": 0.4443775939048774,
+          "DCP": 255.00000000000375,
+          "DMA": 2.5140000000000002
+        },
+        "retrospective_checks": {
+          "IC23 without SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          },
+          "IC24 with SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          }
+        }
+      },
+      {
+        "alignment": 120,
+        "signs": [
+          -1,
+          -1
+        ],
+        "operator": [
+          3,
+          4.5,
+          0.16666666666666666
+        ],
+        "orientation": 1,
+        "gate": 0.9961344736546225,
+        "mass_meV": 3.000000000000262,
+        "physical_z": 0.18598769469605045,
+        "heavy_mixing": 1.992268947308104,
+        "solar_eV2": 7.441954790499e-05,
+        "atmospheric_eV2": 0.002514,
+        "coords": {
+          "T12": 0.3166760278304931,
+          "T13": 0.021799999999998994,
+          "T23": 0.4443775939048755,
+          "DCP": 255.00000000000657,
+          "DMA": 2.5140000000000002
+        },
+        "retrospective_checks": {
+          "IC23 without SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          },
+          "IC24 with SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          }
+        }
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          1,
+          -1
+        ],
+        "operator": [
+          3,
+          4.5,
+          0.16666666666666666
+        ],
+        "orientation": 1,
+        "gate": 0.9788770050502464,
+        "mass_meV": 2.9999999999999787,
+        "physical_z": 0.18530212734286733,
+        "heavy_mixing": 1.9577540101016389,
+        "solar_eV2": 7.441954790498952e-05,
+        "atmospheric_eV2": 0.002514,
+        "coords": {
+          "T12": 0.3166760278304747,
+          "T13": 0.021800000000000517,
+          "T23": 0.44437759390487436,
+          "DCP": 254.99999999999858,
+          "DMA": 2.5140000000000002
+        },
+        "retrospective_checks": {
+          "IC23 without SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          },
+          "IC24 with SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          }
+        }
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          -1,
+          -1
+        ],
+        "operator": [
+          3,
+          4.5,
+          0.16666666666666666
+        ],
+        "orientation": 1,
+        "gate": 0.9788802112008631,
+        "mass_meV": 3.000000000000019,
+        "physical_z": 0.1853013235096984,
+        "heavy_mixing": 1.9577604224019483,
+        "solar_eV2": 7.441954790498952e-05,
+        "atmospheric_eV2": 0.002514,
+        "coords": {
+          "T12": 0.3166760278304685,
+          "T13": 0.021799999999998928,
+          "T23": 0.444377593904875,
+          "DCP": 254.99999999999548,
+          "DMA": 2.5140000000000002
+        },
+        "retrospective_checks": {
+          "IC23 without SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          },
+          "IC24 with SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          }
+        }
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          1,
+          1
+        ],
+        "operator": [
+          3,
+          4.5,
+          0.16666666666666666
+        ],
+        "orientation": -1,
+        "gate": 0.9805152458670361,
+        "mass_meV": 2.9999999999999987,
+        "physical_z": 0.1849302975244455,
+        "heavy_mixing": 1.9610304916479195,
+        "solar_eV2": 7.441954790498952e-05,
+        "atmospheric_eV2": 0.002514,
+        "coords": {
+          "T12": 0.31667602783047116,
+          "T13": 0.02180000000000077,
+          "T23": 0.4443775939048741,
+          "DCP": 254.99999999999739,
+          "DMA": 2.5140000000000002
+        },
+        "retrospective_checks": {
+          "IC23 without SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          },
+          "IC24 with SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          }
+        }
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          -1,
+          1
+        ],
+        "operator": [
+          3,
+          4.5,
+          0.16666666666666666
+        ],
+        "orientation": -1,
+        "gate": 0.9805185194916144,
+        "mass_meV": 3.0000000000000226,
+        "physical_z": 0.1849295586211654,
+        "heavy_mixing": 1.9610370388303027,
+        "solar_eV2": 7.441954790498952e-05,
+        "atmospheric_eV2": 0.002514,
+        "coords": {
+          "T12": 0.3166760278304679,
+          "T13": 0.021799999999998942,
+          "T23": 0.4443775939048752,
+          "DCP": 254.99999999999542,
+          "DMA": 2.5140000000000002
+        },
+        "retrospective_checks": {
+          "IC23 without SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          },
+          "IC24 with SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          }
+        }
+      }
+    ]
+  },
+  {
+    "target": {
+      "r": 0.029575077013028344,
+      "delta_deg": 255.0,
+      "solar_sin2": 0.3163255605184301,
+      "atmospheric_eV2": 0.002514,
+      "solar_eV2": 7.435174361075326e-05
+    },
+    "samples": [
+      {
+        "alignment": 120,
+        "signs": [
+          1,
+          -1
+        ],
+        "operator": [
+          3,
+          4.5,
+          0.16666666666666666
+        ],
+        "orientation": 1,
+        "gate": 0.9975447646239007,
+        "mass_meV": 3.000000000000169,
+        "physical_z": 0.18619040343635637,
+        "heavy_mixing": 1.9950895292466557,
+        "solar_eV2": 7.43517436107531e-05,
+        "atmospheric_eV2": 0.002514,
+        "coords": {
+          "T12": 0.316325560518428,
+          "T13": 0.02199999999999998,
+          "T23": 0.44437741246445156,
+          "DCP": 255.00000000000486,
+          "DMA": 2.5140000000000002
+        },
+        "retrospective_checks": {
+          "IC23 without SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          },
+          "IC24 with SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          }
+        }
+      },
+      {
+        "alignment": 120,
+        "signs": [
+          -1,
+          -1
+        ],
+        "operator": [
+          3,
+          4.5,
+          0.16666666666666666
+        ],
+        "orientation": 1,
+        "gate": 0.9975747385445902,
+        "mass_meV": 2.999999999999746,
+        "physical_z": 0.1861923112745597,
+        "heavy_mixing": 1.9951494770892364,
+        "solar_eV2": 7.43517436107531e-05,
+        "atmospheric_eV2": 0.002514,
+        "coords": {
+          "T12": 0.31632556051840927,
+          "T13": 0.021999999999999627,
+          "T23": 0.4443774124644518,
+          "DCP": 254.99999999999767,
+          "DMA": 2.5140000000000002
+        },
+        "retrospective_checks": {
+          "IC23 without SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          },
+          "IC24 with SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          }
+        }
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          1,
+          -1
+        ],
+        "operator": [
+          3,
+          4.5,
+          0.16666666666666666
+        ],
+        "orientation": 1,
+        "gate": 0.9783432665590857,
+        "mass_meV": 2.999999999999959,
+        "physical_z": 0.18529056372958408,
+        "heavy_mixing": 1.9566865279576242,
+        "solar_eV2": 7.435174361075292e-05,
+        "atmospheric_eV2": 0.002514,
+        "coords": {
+          "T12": 0.31632556051840993,
+          "T13": 0.02200000000000139,
+          "T23": 0.44437741246445006,
+          "DCP": 254.9999999999984,
+          "DMA": 2.5140000000000002
+        },
+        "retrospective_checks": {
+          "IC23 without SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          },
+          "IC24 with SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          }
+        }
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          -1,
+          -1
+        ],
+        "operator": [
+          3,
+          4.5,
+          0.16666666666666666
+        ],
+        "orientation": 1,
+        "gate": 0.9783464711607951,
+        "mass_meV": 2.9999999999999027,
+        "physical_z": 0.18528982631315533,
+        "heavy_mixing": 1.9566929422960828,
+        "solar_eV2": 7.435174361075292e-05,
+        "atmospheric_eV2": 0.002514,
+        "coords": {
+          "T12": 0.31632556051841987,
+          "T13": 0.021999999999999867,
+          "T23": 0.44437741246445106,
+          "DCP": 255.0000000000013,
+          "DMA": 2.5140000000000002
+        },
+        "retrospective_checks": {
+          "IC23 without SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          },
+          "IC24 with SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          }
+        }
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          1,
+          1
+        ],
+        "operator": [
+          3,
+          4.5,
+          0.16666666666666666
+        ],
+        "orientation": -1,
+        "gate": 0.9799819909124351,
+        "mass_meV": 2.9999999999999023,
+        "physical_z": 0.18491835041929516,
+        "heavy_mixing": 1.959963981825223,
+        "solar_eV2": 7.435174361075337e-05,
+        "atmospheric_eV2": 0.002514,
+        "coords": {
+          "T12": 0.3163255605184138,
+          "T13": 0.022000000000000186,
+          "T23": 0.44437741246445117,
+          "DCP": 255.00000000000023,
+          "DMA": 2.5140000000000002
+        },
+        "retrospective_checks": {
+          "IC23 without SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          },
+          "IC24 with SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          }
+        }
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          -1,
+          1
+        ],
+        "operator": [
+          3,
+          4.5,
+          0.16666666666666666
+        ],
+        "orientation": -1,
+        "gate": 0.9799852654799477,
+        "mass_meV": 2.9999999999998286,
+        "physical_z": 0.1849176198309888,
+        "heavy_mixing": 1.9599705309591045,
+        "solar_eV2": 7.435174361075337e-05,
+        "atmospheric_eV2": 0.002514,
+        "coords": {
+          "T12": 0.3163255605184274,
+          "T13": 0.021999999999997133,
+          "T23": 0.4443774124644528,
+          "DCP": 255.0000000000036,
+          "DMA": 2.5140000000000002
+        },
+        "retrospective_checks": {
+          "IC23 without SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          },
+          "IC24 with SK-atm": {
+            "all_scalar_3sigma": {
+              "T12": true,
+              "T13": true,
+              "T23": true,
+              "DCP": true,
+              "DMA": true
+            },
+            "DMA_scalar_one_error": true
+          }
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,1252 @@
+[
+  {
+    "iteration": 313,
+    "target": {
+      "r": 0.02965916625074547,
+      "delta_deg": 255.0,
+      "solar_sin2": 0.31746681117009934,
+      "atmospheric_eV2": 0.002514,
+      "solar_eV2": 7.456314395437412e-05
+    },
+    "reactor_sin2": 0.02135,
+    "summary": {
+      "102": {
+        "aligned_signed_invariant": [
+          0.006589716202570048,
+          0.0065897162025708635
+        ],
+        "emu_meV": [
+          1.9950601146987268,
+          1.9950601146990548
+        ]
+      },
+      "120": {
+        "aligned_signed_invariant": [
+          -0.006589716202569589,
+          -0.006589716202569359
+        ],
+        "emu_meV": [
+          7.677655009134924,
+          7.6776550091350115
+        ]
+      }
+    },
+    "samples": [
+      {
+        "alignment": 120,
+        "signs": [
+          1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": -0.006589716202569589,
+        "aligned_signed_invariant": -0.006589716202569589,
+        "common_real_component": 0.0007583452072107253,
+        "emu_meV": 7.677655009134924,
+        "aligned_phase_degrees": -83.43527408555246,
+        "reconstructed_signed_invariant": -0.006589716202569592,
+        "redundancy_absolute_error": 2.6020852139652106e-18
+      },
+      {
+        "alignment": 120,
+        "signs": [
+          -1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": -0.006589716202569359,
+        "aligned_signed_invariant": -0.006589716202569359,
+        "common_real_component": 0.0007583452072089229,
+        "emu_meV": 7.6776550091350115,
+        "aligned_phase_degrees": -83.43527408556771,
+        "reconstructed_signed_invariant": -0.006589716202569361,
+        "redundancy_absolute_error": 2.6020852139652106e-18
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": 0.006589716202570048,
+        "aligned_signed_invariant": 0.006589716202570048,
+        "common_real_component": 0.0007583452072111741,
+        "emu_meV": 1.9950601146987268,
+        "aligned_phase_degrees": 83.43527408554907,
+        "reconstructed_signed_invariant": 0.006589716202570044,
+        "redundancy_absolute_error": 4.336808689942018e-18
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          -1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": 0.0065897162025708635,
+        "aligned_signed_invariant": 0.0065897162025708635,
+        "common_real_component": 0.0007583452072097408,
+        "emu_meV": 1.9950601146990548,
+        "aligned_phase_degrees": 83.43527408556218,
+        "reconstructed_signed_invariant": 0.006589716202570862,
+        "redundancy_absolute_error": 1.734723475976807e-18
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          1,
+          1
+        ],
+        "quark_orientation": -1,
+        "raw_signed_invariant": -0.006589716202570513,
+        "aligned_signed_invariant": 0.006589716202570513,
+        "common_real_component": 0.0007583452072103558,
+        "emu_meV": 1.9950601146989155,
+        "aligned_phase_degrees": 83.43527408555656,
+        "reconstructed_signed_invariant": 0.006589716202570515,
+        "redundancy_absolute_error": 1.734723475976807e-18
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          -1,
+          1
+        ],
+        "quark_orientation": -1,
+        "raw_signed_invariant": -0.006589716202570717,
+        "aligned_signed_invariant": 0.006589716202570717,
+        "common_real_component": 0.0007583452072093548,
+        "emu_meV": 1.9950601146989935,
+        "aligned_phase_degrees": 83.43527408556534,
+        "reconstructed_signed_invariant": 0.006589716202570717,
+        "redundancy_absolute_error": 0.0
+      }
+    ]
+  },
+  {
+    "iteration": 313,
+    "target": {
+      "r": 0.029631857187585403,
+      "delta_deg": 255.0,
+      "solar_sin2": 0.31707981308571914,
+      "atmospheric_eV2": 0.002514,
+      "solar_eV2": 7.449448896958971e-05
+    },
+    "reactor_sin2": 0.02157,
+    "summary": {
+      "102": {
+        "aligned_signed_invariant": [
+          0.006648257242612447,
+          0.006648257242613691
+        ],
+        "emu_meV": [
+          2.0209150318942215,
+          2.0209150318947553
+        ]
+      },
+      "120": {
+        "aligned_signed_invariant": [
+          -0.00664825724261313,
+          -0.006648257242612214
+        ],
+        "emu_meV": [
+          7.699276893406243,
+          7.699276893406565
+        ]
+      }
+    },
+    "samples": [
+      {
+        "alignment": 120,
+        "signs": [
+          1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": -0.006648257242612214,
+        "aligned_signed_invariant": -0.006648257242612214,
+        "common_real_component": 0.0007628936069914603,
+        "emu_meV": 7.699276893406243,
+        "aligned_phase_degrees": -83.4538891946481,
+        "reconstructed_signed_invariant": -0.006648257242612215,
+        "redundancy_absolute_error": 1.734723475976807e-18
+      },
+      {
+        "alignment": 120,
+        "signs": [
+          -1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": -0.00664825724261313,
+        "aligned_signed_invariant": -0.00664825724261313,
+        "common_real_component": 0.0007628936069918263,
+        "emu_meV": 7.699276893406565,
+        "aligned_phase_degrees": -83.45388919464588,
+        "reconstructed_signed_invariant": -0.006648257242613136,
+        "redundancy_absolute_error": 5.204170427930421e-18
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": 0.006648257242612447,
+        "aligned_signed_invariant": 0.006648257242612447,
+        "common_real_component": 0.0007628936069902378,
+        "emu_meV": 2.0209150318942215,
+        "aligned_phase_degrees": 83.45388919465871,
+        "reconstructed_signed_invariant": 0.006648257242612448,
+        "redundancy_absolute_error": 8.673617379884035e-19
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          -1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": 0.006648257242613097,
+        "aligned_signed_invariant": 0.006648257242613097,
+        "common_real_component": 0.0007628936069909776,
+        "emu_meV": 2.0209150318944915,
+        "aligned_phase_degrees": 83.45388919465306,
+        "reconstructed_signed_invariant": 0.006648257242613097,
+        "redundancy_absolute_error": 0.0
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          1,
+          1
+        ],
+        "quark_orientation": -1,
+        "raw_signed_invariant": -0.00664825724261361,
+        "aligned_signed_invariant": 0.00664825724261361,
+        "common_real_component": 0.0007628936069913744,
+        "emu_meV": 2.020915031894722,
+        "aligned_phase_degrees": 83.4538891946502,
+        "reconstructed_signed_invariant": 0.006648257242613611,
+        "redundancy_absolute_error": 8.673617379884035e-19
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          -1,
+          1
+        ],
+        "quark_orientation": -1,
+        "raw_signed_invariant": -0.006648257242613691,
+        "aligned_signed_invariant": 0.006648257242613691,
+        "common_real_component": 0.000762893606991701,
+        "emu_meV": 2.0209150318947553,
+        "aligned_phase_degrees": 83.45388919464749,
+        "reconstructed_signed_invariant": 0.006648257242613697,
+        "redundancy_absolute_error": 6.071532165918825e-18
+      }
+    ]
+  },
+  {
+    "iteration": 313,
+    "target": {
+      "r": 0.029602047694904567,
+      "delta_deg": 255.0,
+      "solar_sin2": 0.3166760278304896,
+      "atmospheric_eV2": 0.002514,
+      "solar_eV2": 7.441954790499009e-05
+    },
+    "reactor_sin2": 0.0218,
+    "summary": {
+      "102": {
+        "aligned_signed_invariant": [
+          0.006709274749256056,
+          0.006709274749256773
+        ],
+        "emu_meV": [
+          2.0479006233305435,
+          2.0479006233308277
+        ]
+      },
+      "120": {
+        "aligned_signed_invariant": [
+          -0.0067092747492565686,
+          -0.00670927474925554
+        ],
+        "emu_meV": [
+          7.721684712675963,
+          7.721684712676269
+        ]
+      }
+    },
+    "samples": [
+      {
+        "alignment": 120,
+        "signs": [
+          1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": -0.00670927474925554,
+        "aligned_signed_invariant": -0.00670927474925554,
+        "common_real_component": 0.0007675842065039866,
+        "emu_meV": 7.721684712675963,
+        "aligned_phase_degrees": -83.47337072240131,
+        "reconstructed_signed_invariant": -0.006709274749255537,
+        "redundancy_absolute_error": 2.6020852139652106e-18
+      },
+      {
+        "alignment": 120,
+        "signs": [
+          -1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": -0.0067092747492565686,
+        "aligned_signed_invariant": -0.0067092747492565686,
+        "common_real_component": 0.0007675842065049364,
+        "emu_meV": 7.721684712676269,
+        "aligned_phase_degrees": -83.4733707223943,
+        "reconstructed_signed_invariant": -0.006709274749256568,
+        "redundancy_absolute_error": 8.673617379884035e-19
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": 0.006709274749256773,
+        "aligned_signed_invariant": 0.006709274749256773,
+        "common_real_component": 0.0007675842065037659,
+        "emu_meV": 2.0479006233308277,
+        "aligned_phase_degrees": 83.47337072240435,
+        "reconstructed_signed_invariant": 0.006709274749256772,
+        "redundancy_absolute_error": 8.673617379884035e-19
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          -1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": 0.006709274749256066,
+        "aligned_signed_invariant": 0.006709274749256066,
+        "common_real_component": 0.0007675842065045352,
+        "emu_meV": 2.0479006233305497,
+        "aligned_phase_degrees": 83.47337072239719,
+        "reconstructed_signed_invariant": 0.006709274749256066,
+        "redundancy_absolute_error": 0.0
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          1,
+          1
+        ],
+        "quark_orientation": -1,
+        "raw_signed_invariant": -0.00670927474925674,
+        "aligned_signed_invariant": 0.00670927474925674,
+        "common_real_component": 0.000767584206504056,
+        "emu_meV": 2.047900623330818,
+        "aligned_phase_degrees": 83.47337072240188,
+        "reconstructed_signed_invariant": 0.00670927474925674,
+        "redundancy_absolute_error": 0.0
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          -1,
+          1
+        ],
+        "quark_orientation": -1,
+        "raw_signed_invariant": -0.006709274749256056,
+        "aligned_signed_invariant": 0.006709274749256056,
+        "common_real_component": 0.000767584206504589,
+        "emu_meV": 2.0479006233305435,
+        "aligned_phase_degrees": 83.47337072239672,
+        "reconstructed_signed_invariant": 0.006709274749256052,
+        "redundancy_absolute_error": 4.336808689942018e-18
+      }
+    ]
+  },
+  {
+    "iteration": 313,
+    "target": {
+      "r": 0.029575077013028344,
+      "delta_deg": 255.0,
+      "solar_sin2": 0.3163255605184301,
+      "atmospheric_eV2": 0.002514,
+      "solar_eV2": 7.435174361075326e-05
+    },
+    "reactor_sin2": 0.022,
+    "summary": {
+      "102": {
+        "aligned_signed_invariant": [
+          0.006762180282577004,
+          0.0067621802825777715
+        ],
+        "emu_meV": [
+          2.0713301749079296,
+          2.0713301749082236
+        ]
+      },
+      "120": {
+        "aligned_signed_invariant": [
+          -0.006762180282577652,
+          -0.006762180282577362
+        ],
+        "emu_meV": [
+          7.741007699312049,
+          7.741007699312124
+        ]
+      }
+    },
+    "samples": [
+      {
+        "alignment": 120,
+        "signs": [
+          1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": -0.006762180282577652,
+        "aligned_signed_invariant": -0.006762180282577652,
+        "common_real_component": 0.0007716092899183223,
+        "emu_meV": 7.741007699312049,
+        "aligned_phase_degrees": -83.49032955901777,
+        "reconstructed_signed_invariant": -0.006762180282577652,
+        "redundancy_absolute_error": 0.0
+      },
+      {
+        "alignment": 120,
+        "signs": [
+          -1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": -0.006762180282577362,
+        "aligned_signed_invariant": -0.006762180282577362,
+        "common_real_component": 0.000771609289916392,
+        "emu_meV": 7.741007699312124,
+        "aligned_phase_degrees": -83.49032955903363,
+        "reconstructed_signed_invariant": -0.006762180282577362,
+        "redundancy_absolute_error": 0.0
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": 0.0067621802825777715,
+        "aligned_signed_invariant": 0.0067621802825777715,
+        "common_real_component": 0.0007716092899176397,
+        "emu_meV": 2.0713301749082236,
+        "aligned_phase_degrees": 83.49032955902359,
+        "reconstructed_signed_invariant": 0.006762180282577773,
+        "redundancy_absolute_error": 1.734723475976807e-18
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          -1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": 0.006762180282577604,
+        "aligned_signed_invariant": 0.006762180282577604,
+        "common_real_component": 0.0007716092899169072,
+        "emu_meV": 2.071330174908149,
+        "aligned_phase_degrees": 83.49032955902956,
+        "reconstructed_signed_invariant": 0.0067621802825776015,
+        "redundancy_absolute_error": 2.6020852139652106e-18
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          1,
+          1
+        ],
+        "quark_orientation": -1,
+        "raw_signed_invariant": -0.0067621802825775365,
+        "aligned_signed_invariant": 0.0067621802825775365,
+        "common_real_component": 0.0007716092899171878,
+        "emu_meV": 2.0713301749081556,
+        "aligned_phase_degrees": 83.49032955902715,
+        "reconstructed_signed_invariant": 0.0067621802825775365,
+        "redundancy_absolute_error": 0.0
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          -1,
+          1
+        ],
+        "quark_orientation": -1,
+        "raw_signed_invariant": -0.006762180282577004,
+        "aligned_signed_invariant": 0.006762180282577004,
+        "common_real_component": 0.0007716092899163005,
+        "emu_meV": 2.0713301749079296,
+        "aligned_phase_degrees": 83.49032955903407,
+        "reconstructed_signed_invariant": 0.006762180282577005,
+        "redundancy_absolute_error": 8.673617379884035e-19
+      }
+    ]
+  },
+  {
+    "iteration": 317,
+    "target": {
+      "r": 0.029594272076372316,
+      "delta_deg": 255.0,
+      "solar_sin2": 0.31657361358002883,
+      "atmospheric_eV2": 0.002514,
+      "solar_eV2": 7.44e-05
+    },
+    "reactor_sin2": 0.021858409127373246,
+    "summary": {
+      "102": {
+        "aligned_signed_invariant": [
+          0.006724740303554988,
+          0.006724740303556783
+        ],
+        "emu_meV": [
+          2.0547465644632785,
+          2.0547465644639837
+        ]
+      },
+      "120": {
+        "aligned_signed_invariant": [
+          -0.00672474030355664,
+          -0.0067247403035561185
+        ],
+        "emu_meV": [
+          7.727343428935263,
+          7.727343428935586
+        ]
+      }
+    },
+    "samples": [
+      {
+        "alignment": 120,
+        "signs": [
+          1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": -0.0067247403035561185,
+        "aligned_signed_invariant": -0.0067247403035561185,
+        "common_real_component": 0.0007687648814474484,
+        "emu_meV": 7.727343428935263,
+        "aligned_phase_degrees": -83.47832164464154,
+        "reconstructed_signed_invariant": -0.006724740303556119,
+        "redundancy_absolute_error": 8.673617379884035e-19
+      },
+      {
+        "alignment": 120,
+        "signs": [
+          -1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": -0.00672474030355664,
+        "aligned_signed_invariant": -0.00672474030355664,
+        "common_real_component": 0.0007687648814462249,
+        "emu_meV": 7.727343428935586,
+        "aligned_phase_degrees": -83.47832164465233,
+        "reconstructed_signed_invariant": -0.006724740303556641,
+        "redundancy_absolute_error": 8.673617379884035e-19
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": 0.006724740303556783,
+        "aligned_signed_invariant": 0.006724740303556783,
+        "common_real_component": 0.0007687648814436242,
+        "emu_meV": 2.0547465644639837,
+        "aligned_phase_degrees": 83.47832164467435,
+        "reconstructed_signed_invariant": 0.0067247403035567855,
+        "redundancy_absolute_error": 2.6020852139652106e-18
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          -1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": 0.006724740303554988,
+        "aligned_signed_invariant": 0.006724740303554988,
+        "common_real_component": 0.0007687648814476973,
+        "emu_meV": 2.054746564463292,
+        "aligned_phase_degrees": 83.47832164463836,
+        "reconstructed_signed_invariant": 0.006724740303554988,
+        "redundancy_absolute_error": 0.0
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          1,
+          1
+        ],
+        "quark_orientation": -1,
+        "raw_signed_invariant": -0.006724740303555712,
+        "aligned_signed_invariant": 0.006724740303555712,
+        "common_real_component": 0.0007687648814482372,
+        "emu_meV": 2.05474656446358,
+        "aligned_phase_degrees": 83.47832164463452,
+        "reconstructed_signed_invariant": 0.006724740303555714,
+        "redundancy_absolute_error": 2.6020852139652106e-18
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          -1,
+          1
+        ],
+        "quark_orientation": -1,
+        "raw_signed_invariant": -0.006724740303555005,
+        "aligned_signed_invariant": 0.006724740303555005,
+        "common_real_component": 0.000768764881446074,
+        "emu_meV": 2.0547465644632785,
+        "aligned_phase_degrees": 83.47832164465204,
+        "reconstructed_signed_invariant": 0.006724740303555004,
+        "redundancy_absolute_error": 8.673617379884035e-19
+      }
+    ]
+  },
+  {
+    "iteration": 317,
+    "target": {
+      "r": 0.029634049323786788,
+      "delta_deg": 255.0,
+      "solar_sin2": 0.31711024606211097,
+      "atmospheric_eV2": 0.002514,
+      "solar_eV2": 7.45e-05
+    },
+    "reactor_sin2": 0.021552683866167995,
+    "summary": {
+      "102": {
+        "aligned_signed_invariant": [
+          0.006643655753066049,
+          0.0066436557530669136
+        ],
+        "emu_meV": [
+          2.018881522557398,
+          2.0188815225577583
+        ]
+      },
+      "120": {
+        "aligned_signed_invariant": [
+          -0.006643655753066915,
+          -0.0066436557530668815
+        ],
+        "emu_meV": [
+          7.6975817414751475,
+          7.697581741475192
+        ]
+      }
+    },
+    "samples": [
+      {
+        "alignment": 120,
+        "signs": [
+          1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": -0.0066436557530668815,
+        "aligned_signed_invariant": -0.0066436557530668815,
+        "common_real_component": 0.0007625377915675157,
+        "emu_meV": 7.697581741475192,
+        "aligned_phase_degrees": -83.45242334131734,
+        "reconstructed_signed_invariant": -0.00664365575306688,
+        "redundancy_absolute_error": 1.734723475976807e-18
+      },
+      {
+        "alignment": 120,
+        "signs": [
+          -1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": -0.006643655753066915,
+        "aligned_signed_invariant": -0.006643655753066915,
+        "common_real_component": 0.0007625377915681094,
+        "emu_meV": 7.6975817414751475,
+        "aligned_phase_degrees": -83.45242334131234,
+        "reconstructed_signed_invariant": -0.0066436557530669136,
+        "redundancy_absolute_error": 1.734723475976807e-18
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": 0.0066436557530669136,
+        "aligned_signed_invariant": 0.0066436557530669136,
+        "common_real_component": 0.0007625377915648048,
+        "emu_meV": 2.0188815225577583,
+        "aligned_phase_degrees": 83.45242334134045,
+        "reconstructed_signed_invariant": 0.006643655753066913,
+        "redundancy_absolute_error": 8.673617379884035e-19
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          -1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": 0.006643655753066049,
+        "aligned_signed_invariant": 0.006643655753066049,
+        "common_real_component": 0.0007625377915663912,
+        "emu_meV": 2.018881522557409,
+        "aligned_phase_degrees": 83.45242334132611,
+        "reconstructed_signed_invariant": 0.006643655753066048,
+        "redundancy_absolute_error": 8.673617379884035e-19
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          1,
+          1
+        ],
+        "quark_orientation": -1,
+        "raw_signed_invariant": -0.00664365575306618,
+        "aligned_signed_invariant": 0.00664365575306618,
+        "common_real_component": 0.0007625377915669628,
+        "emu_meV": 2.018881522557437,
+        "aligned_phase_degrees": 83.45242334132136,
+        "reconstructed_signed_invariant": 0.006643655753066179,
+        "redundancy_absolute_error": 8.673617379884035e-19
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          -1,
+          1
+        ],
+        "quark_orientation": -1,
+        "raw_signed_invariant": -0.006643655753066104,
+        "aligned_signed_invariant": 0.006643655753066104,
+        "common_real_component": 0.0007625377915663201,
+        "emu_meV": 2.018881522557398,
+        "aligned_phase_degrees": 83.45242334132676,
+        "reconstructed_signed_invariant": 0.006643655753066105,
+        "redundancy_absolute_error": 8.673617379884035e-19
+      }
+    ]
+  },
+  {
+    "iteration": 325,
+    "target": {
+      "r": 0.029832935560859183,
+      "delta_deg": 256.25,
+      "solar_sin2": 0.317608128723783,
+      "atmospheric_eV2": 0.002514,
+      "solar_eV2": 7.5e-05
+    },
+    "reactor_sin2": 0.021415415992043548,
+    "summary": {
+      "102": {
+        "aligned_signed_invariant": [
+          0.006619856435021299,
+          0.006619856435021844
+        ],
+        "emu_meV": [
+          2.0132388942872845,
+          2.0132388942874964
+        ]
+      },
+      "120": {
+        "aligned_signed_invariant": [
+          -0.0066198564350211115,
+          -0.006619856435020896
+        ],
+        "emu_meV": [
+          7.726003401788158,
+          7.726003401788377
+        ]
+      }
+    },
+    "samples": [
+      {
+        "alignment": 120,
+        "signs": [
+          1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": -0.006619856435020896,
+        "aligned_signed_invariant": -0.006619856435020896,
+        "common_real_component": 0.0006931707472856291,
+        "emu_meV": 7.726003401788158,
+        "aligned_phase_degrees": -84.02229435851783,
+        "reconstructed_signed_invariant": -0.006619856435020902,
+        "redundancy_absolute_error": 5.204170427930421e-18
+      },
+      {
+        "alignment": 120,
+        "signs": [
+          -1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": -0.0066198564350211115,
+        "aligned_signed_invariant": -0.0066198564350211115,
+        "common_real_component": 0.0006931707472842496,
+        "emu_meV": 7.726003401788377,
+        "aligned_phase_degrees": -84.02229435852982,
+        "reconstructed_signed_invariant": -0.006619856435021115,
+        "redundancy_absolute_error": 3.469446951953614e-18
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": 0.00661985643502163,
+        "aligned_signed_invariant": 0.00661985643502163,
+        "common_real_component": 0.0006931707472837166,
+        "emu_meV": 2.0132388942874124,
+        "aligned_phase_degrees": 84.02229435853485,
+        "reconstructed_signed_invariant": 0.006619856435021631,
+        "redundancy_absolute_error": 8.673617379884035e-19
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          -1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": 0.006619856435021299,
+        "aligned_signed_invariant": 0.006619856435021299,
+        "common_real_component": 0.000693170747284142,
+        "emu_meV": 2.0132388942872845,
+        "aligned_phase_degrees": 84.02229435853091,
+        "reconstructed_signed_invariant": 0.0066198564350213015,
+        "redundancy_absolute_error": 2.6020852139652106e-18
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          1,
+          1
+        ],
+        "quark_orientation": -1,
+        "raw_signed_invariant": -0.006619856435021436,
+        "aligned_signed_invariant": 0.006619856435021436,
+        "common_real_component": 0.0006931707472831151,
+        "emu_meV": 2.013238894287331,
+        "aligned_phase_degrees": 84.02229435853982,
+        "reconstructed_signed_invariant": 0.0066198564350214385,
+        "redundancy_absolute_error": 2.6020852139652106e-18
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          -1,
+          1
+        ],
+        "quark_orientation": -1,
+        "raw_signed_invariant": -0.006619856435021844,
+        "aligned_signed_invariant": 0.006619856435021844,
+        "common_real_component": 0.0006931707472831138,
+        "emu_meV": 2.0132388942874964,
+        "aligned_phase_degrees": 84.02229435854021,
+        "reconstructed_signed_invariant": 0.006619856435021844,
+        "redundancy_absolute_error": 0.0
+      }
+    ]
+  },
+  {
+    "iteration": 325,
+    "target": {
+      "r": 0.029832935560859183,
+      "delta_deg": 256.5,
+      "solar_sin2": 0.31721145737556355,
+      "atmospheric_eV2": 0.002514,
+      "solar_eV2": 7.5e-05
+    },
+    "reactor_sin2": 0.02167947042797193,
+    "summary": {
+      "102": {
+        "aligned_signed_invariant": [
+          0.006692868883969948,
+          0.006692868883971374
+        ],
+        "emu_meV": [
+          2.046875550765098,
+          2.0468755507656584
+        ]
+      },
+      "120": {
+        "aligned_signed_invariant": [
+          -0.006692868883971058,
+          -0.006692868883970589
+        ],
+        "emu_meV": [
+          7.760044881005053,
+          7.760044881005117
+        ]
+      }
+    },
+    "samples": [
+      {
+        "alignment": 120,
+        "signs": [
+          1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": -0.006692868883970589,
+        "aligned_signed_invariant": -0.006692868883970589,
+        "common_real_component": 0.0006855452695995758,
+        "emu_meV": 7.760044881005053,
+        "aligned_phase_degrees": -84.15163486204604,
+        "reconstructed_signed_invariant": -0.00669286888397059,
+        "redundancy_absolute_error": 8.673617379884035e-19
+      },
+      {
+        "alignment": 120,
+        "signs": [
+          -1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": -0.006692868883971058,
+        "aligned_signed_invariant": -0.006692868883971058,
+        "common_real_component": 0.0006855452696007728,
+        "emu_meV": 7.760044881005117,
+        "aligned_phase_degrees": -84.1516348620363,
+        "reconstructed_signed_invariant": -0.006692868883971057,
+        "redundancy_absolute_error": 8.673617379884035e-19
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": 0.006692868883971063,
+        "aligned_signed_invariant": 0.006692868883971063,
+        "common_real_component": 0.0006855452695998065,
+        "emu_meV": 2.0468755507655194,
+        "aligned_phase_degrees": 84.15163486204447,
+        "reconstructed_signed_invariant": 0.006692868883971064,
+        "redundancy_absolute_error": 8.673617379884035e-19
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          -1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": 0.006692868883971374,
+        "aligned_signed_invariant": 0.006692868883971374,
+        "common_real_component": 0.0006855452696005143,
+        "emu_meV": 2.0468755507656584,
+        "aligned_phase_degrees": 84.15163486203876,
+        "reconstructed_signed_invariant": 0.0066928688839713755,
+        "redundancy_absolute_error": 1.734723475976807e-18
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          1,
+          1
+        ],
+        "quark_orientation": -1,
+        "raw_signed_invariant": -0.006692868883969948,
+        "aligned_signed_invariant": 0.006692868883969948,
+        "common_real_component": 0.0006855452696026875,
+        "emu_meV": 2.046875550765098,
+        "aligned_phase_degrees": 84.15163486201911,
+        "reconstructed_signed_invariant": 0.006692868883969949,
+        "redundancy_absolute_error": 8.673617379884035e-19
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          -1,
+          1
+        ],
+        "quark_orientation": -1,
+        "raw_signed_invariant": -0.006692868883970966,
+        "aligned_signed_invariant": 0.006692868883970966,
+        "common_real_component": 0.0006855452696009263,
+        "emu_meV": 2.0468755507654937,
+        "aligned_phase_degrees": 84.15163486203491,
+        "reconstructed_signed_invariant": 0.006692868883970969,
+        "redundancy_absolute_error": 2.6020852139652106e-18
+      }
+    ]
+  },
+  {
+    "iteration": 325,
+    "target": {
+      "r": 0.029832935560859183,
+      "delta_deg": 257.0,
+      "solar_sin2": 0.3165289902354826,
+      "atmospheric_eV2": 0.002514,
+      "solar_eV2": 7.5e-05
+    },
+    "reactor_sin2": 0.022151402786327865,
+    "summary": {
+      "102": {
+        "aligned_signed_invariant": [
+          0.006823488736304154,
+          0.006823488736304722
+        ],
+        "emu_meV": [
+          2.107835320000893,
+          2.1078353200010986
+        ]
+      },
+      "120": {
+        "aligned_signed_invariant": [
+          -0.006823488736304673,
+          -0.006823488736304016
+        ],
+        "emu_meV": [
+          7.821707239831745,
+          7.821707239831989
+        ]
+      }
+    },
+    "samples": [
+      {
+        "alignment": 120,
+        "signs": [
+          1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": -0.006823488736304016,
+        "aligned_signed_invariant": -0.006823488736304016,
+        "common_real_component": 0.0006694029199208673,
+        "emu_meV": 7.821707239831745,
+        "aligned_phase_degrees": -84.39705583958022,
+        "reconstructed_signed_invariant": -0.006823488736304015,
+        "redundancy_absolute_error": 8.673617379884035e-19
+      },
+      {
+        "alignment": 120,
+        "signs": [
+          -1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": -0.006823488736304673,
+        "aligned_signed_invariant": -0.006823488736304673,
+        "common_real_component": 0.0006694029199209718,
+        "emu_meV": 7.821707239831989,
+        "aligned_phase_degrees": -84.39705583957989,
+        "reconstructed_signed_invariant": -0.006823488736304676,
+        "redundancy_absolute_error": 2.6020852139652106e-18
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": 0.006823488736304722,
+        "aligned_signed_invariant": 0.006823488736304722,
+        "common_real_component": 0.0006694029199183905,
+        "emu_meV": 2.10783532000109,
+        "aligned_phase_degrees": 84.39705583960139,
+        "reconstructed_signed_invariant": 0.006823488736304723,
+        "redundancy_absolute_error": 8.673617379884035e-19
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          -1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": 0.006823488736304154,
+        "aligned_signed_invariant": 0.006823488736304154,
+        "common_real_component": 0.0006694029199206678,
+        "emu_meV": 2.107835320000893,
+        "aligned_phase_degrees": 84.39705583958198,
+        "reconstructed_signed_invariant": 0.006823488736304153,
+        "redundancy_absolute_error": 8.673617379884035e-19
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          1,
+          1
+        ],
+        "quark_orientation": -1,
+        "raw_signed_invariant": -0.0068234887363043065,
+        "aligned_signed_invariant": 0.0068234887363043065,
+        "common_real_component": 0.000669402919920039,
+        "emu_meV": 2.1078353200009468,
+        "aligned_phase_degrees": 84.39705583958734,
+        "reconstructed_signed_invariant": 0.006823488736304309,
+        "redundancy_absolute_error": 2.6020852139652106e-18
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          -1,
+          1
+        ],
+        "quark_orientation": -1,
+        "raw_signed_invariant": -0.006823488736304591,
+        "aligned_signed_invariant": 0.006823488736304591,
+        "common_real_component": 0.0006694029199223153,
+        "emu_meV": 2.1078353200010986,
+        "aligned_phase_degrees": 84.39705583956864,
+        "reconstructed_signed_invariant": 0.006823488736304589,
+        "redundancy_absolute_error": 1.734723475976807e-18
+      }
+    ]
+  },
+  {
+    "iteration": 325,
+    "target": {
+      "r": 0.029832935560859183,
+      "delta_deg": 257.5,
+      "solar_sin2": 0.3159649376640588,
+      "atmospheric_eV2": 0.002514,
+      "solar_eV2": 7.5e-05
+    },
+    "reactor_sin2": 0.022562622809136477,
+    "summary": {
+      "102": {
+        "aligned_signed_invariant": [
+          0.006937525032127873,
+          0.006937525032128938
+        ],
+        "emu_meV": [
+          2.1620725266566,
+          2.1620725266570617
+        ]
+      },
+      "120": {
+        "aligned_signed_invariant": [
+          -0.006937525032128559,
+          -0.006937525032128206
+        ],
+        "emu_meV": [
+          7.876454149505218,
+          7.87645414950541
+        ]
+      }
+    },
+    "samples": [
+      {
+        "alignment": 120,
+        "signs": [
+          1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": -0.006937525032128559,
+        "aligned_signed_invariant": -0.006937525032128559,
+        "common_real_component": 0.0006525675823039617,
+        "emu_meV": 7.87645414950541,
+        "aligned_phase_degrees": -84.6263722302966,
+        "reconstructed_signed_invariant": -0.006937525032128556,
+        "redundancy_absolute_error": 3.469446951953614e-18
+      },
+      {
+        "alignment": 120,
+        "signs": [
+          -1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": -0.006937525032128206,
+        "aligned_signed_invariant": -0.006937525032128206,
+        "common_real_component": 0.0006525675823045719,
+        "emu_meV": 7.876454149505218,
+        "aligned_phase_degrees": -84.62637223029132,
+        "reconstructed_signed_invariant": -0.006937525032128214,
+        "redundancy_absolute_error": 7.806255641895632e-18
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": 0.006937525032127873,
+        "aligned_signed_invariant": 0.006937525032127873,
+        "common_real_component": 0.0006525675823044474,
+        "emu_meV": 2.1620725266566,
+        "aligned_phase_degrees": 84.62637223029209,
+        "reconstructed_signed_invariant": 0.0069375250321278715,
+        "redundancy_absolute_error": 1.734723475976807e-18
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          -1,
+          -1
+        ],
+        "quark_orientation": 1,
+        "raw_signed_invariant": 0.006937525032128478,
+        "aligned_signed_invariant": 0.006937525032128478,
+        "common_real_component": 0.000652567582303649,
+        "emu_meV": 2.1620725266568304,
+        "aligned_phase_degrees": 84.62637223029908,
+        "reconstructed_signed_invariant": 0.006937525032128474,
+        "redundancy_absolute_error": 3.469446951953614e-18
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          1,
+          1
+        ],
+        "quark_orientation": -1,
+        "raw_signed_invariant": -0.006937525032128938,
+        "aligned_signed_invariant": 0.006937525032128938,
+        "common_real_component": 0.0006525675823051574,
+        "emu_meV": 2.1620725266570617,
+        "aligned_phase_degrees": 84.62637223028709,
+        "reconstructed_signed_invariant": 0.006937525032128938,
+        "redundancy_absolute_error": 0.0
+      },
+      {
+        "alignment": 102,
+        "signs": [
+          -1,
+          1
+        ],
+        "quark_orientation": -1,
+        "raw_signed_invariant": -0.006937525032128714,
+        "aligned_signed_invariant": 0.006937525032128714,
+        "common_real_component": 0.0006525675823044986,
+        "emu_meV": 2.1620725266569614,
+        "aligned_phase_degrees": 84.6263722302923,
+        "reconstructed_signed_invariant": 0.006937525032128714,
+        "redundancy_absolute_error": 0.0
+      }
+    ]
+  }
+]

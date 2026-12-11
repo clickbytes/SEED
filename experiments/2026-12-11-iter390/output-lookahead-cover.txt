@@ -1,0 +1,121 @@
+{
+  "operator": [
+    4.5,
+    3,
+    0.6666666666666666
+  ],
+  "comparisons": [
+    {
+      "alignment": 102,
+      "orientation": 1,
+      "fixed": {
+        "nodes": 5495,
+        "unresolved": 1475,
+        "exclusion_counts": {
+          "contract": 186,
+          "J_orientation": 378,
+          "td_row": 72,
+          "heavy": 1,
+          "down_ratio": 184,
+          "Vus": 636
+        },
+        "last_depth": 14,
+        "remaining_cover_fraction": 0.09002685546875
+      },
+      "lookahead": {
+        "unresolved": 605,
+        "budget": 5495,
+        "nodes": 5495,
+        "parked": 571,
+        "speculative": 3662,
+        "selected_splits": 916,
+        "last_depth": 13,
+        "remaining_cover_fraction": 0.14355468749999994
+      }
+    },
+    {
+      "alignment": 102,
+      "orientation": -1,
+      "fixed": {
+        "nodes": 5487,
+        "unresolved": 1488,
+        "exclusion_counts": {
+          "contract": 180,
+          "J_orientation": 389,
+          "td_row": 78,
+          "heavy": 1,
+          "down_ratio": 178,
+          "Vus": 608
+        },
+        "last_depth": 14,
+        "remaining_cover_fraction": 0.0908203125
+      },
+      "lookahead": {
+        "unresolved": 613,
+        "budget": 5487,
+        "nodes": 5487,
+        "parked": 567,
+        "speculative": 3656,
+        "selected_splits": 915,
+        "last_depth": 13,
+        "remaining_cover_fraction": 0.14404296874999994
+      }
+    },
+    {
+      "alignment": 120,
+      "orientation": 1,
+      "fixed": {
+        "nodes": 5447,
+        "unresolved": 1412,
+        "exclusion_counts": {
+          "contract": 212,
+          "J_orientation": 415,
+          "td_row": 179,
+          "heavy": 1,
+          "down_ratio": 210,
+          "Vus": 505
+        },
+        "last_depth": 14,
+        "remaining_cover_fraction": 0.086181640625
+      },
+      "lookahead": {
+        "unresolved": 602,
+        "budget": 5447,
+        "nodes": 5447,
+        "parked": 570,
+        "speculative": 3630,
+        "selected_splits": 908,
+        "last_depth": 13,
+        "remaining_cover_fraction": 0.14306640624999997
+      }
+    },
+    {
+      "alignment": 120,
+      "orientation": -1,
+      "fixed": {
+        "nodes": 5423,
+        "unresolved": 1399,
+        "exclusion_counts": {
+          "contract": 208,
+          "J_orientation": 425,
+          "td_row": 194,
+          "heavy": 1,
+          "down_ratio": 206,
+          "Vus": 485
+        },
+        "last_depth": 14,
+        "remaining_cover_fraction": 0.08538818359375
+      },
+      "lookahead": {
+        "unresolved": 597,
+        "budget": 5423,
+        "nodes": 5423,
+        "parked": 569,
+        "speculative": 3614,
+        "selected_splits": 904,
+        "last_depth": 13,
+        "remaining_cover_fraction": 0.14233398437499997
+      }
+    }
+  ]
+}

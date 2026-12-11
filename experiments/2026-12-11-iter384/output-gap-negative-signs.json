@@ -1,0 +1,39 @@
+{
+  "phase_interval_decimal_degrees": [
+    "255.1",
+    "256.25"
+  ],
+  "tests": [
+    {
+      "pair": [
+        -1,
+        -1
+      ],
+      "counts": {
+        "visited": 2832,
+        "solar_angle": 14,
+        "scalar_mass": 550,
+        "tau_direction": 856
+      },
+      "certified": true,
+      "unresolved": 0,
+      "certified_ordering_gap_meV": null,
+      "unresolved_examples": []
+    },
+    {
+      "pair": [
+        -1,
+        1
+      ],
+      "counts": {
+        "visited": 4088,
+        "solar_angle": 132,
+        "higher_120": 1916
+      },
+      "certified": true,
+      "unresolved": 0,
+      "certified_ordering_gap_meV": 0.00042113871157756216,
+      "unresolved_examples": []
+    }
+  ]
+}

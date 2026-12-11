@@ -1,0 +1,13 @@
+# Iteration 355 · reduced phase criterion for the remaining (+,+) branch
+
+Status: complete
+
+The continuous (+,+) branch of 348 is now excluded for common mass 3 meV over phase [256.25°,257.5°], the original ratio and angle gates, and reactor [0.02135,0.0222], **when both NuFIT scalar atmospheric windows and the proposed JUNO solar interval must pass**. Iteration 348 already pruned the domain outside its saved atmospheric projection [0.4790000000000001,0.4870000000000001]. This round conservatively covers that entire projection and removes the remaining boxes.
+
+At common positive electron term magnitudes and identical absolute scales, equal masses require equal cosines of their relative phases. The normalized complex phase factors must then be identical or conjugates. For identical factors, their common shared electron rotation cancels, leaving the product of one tau spectral direction and the conjugate of the other positive real. The tau directions depend only on the ratio and the tau third-column probability. For conjugate factors, the common rotation is restored and the electron phase product must be positive real. A same nonzero imaginary sign also rules this option out. The interval tests retain either alternative unless the corresponding real/imaginary conditions are impossible.
+
+The projected tau probability is [0.5016113999999996,0.5098766500000002]. The two-dimensional cover visited 35,309 boxes, with 17,655 fully pruned leaves and no unresolved boxes. The conjugate alternative was removed by the electron direction test before the remaining identical direction leaves were removed by the tau product test. The proof uses the prior scalar and mass pruning outside the 348 remainder. It says nothing about removing either scalar requirement, other phase bands, charged-sector fitting or a joint likelihood.
+
+In the separate dense numerical screen, 110 same-sign roots lay inside both atmospheric scalar windows. The attained maximum solar splitting in this sample was 0.0000724252094433 eV² at phase 257.5°, ratio 0.02945, reactor sine-squared 0.02135 and atmospheric sine-squared 0.47868525331. The independent Takagi replay returned both effective masses 3 meV at common atmospheric splitting 0.00245926008296 eV². This sampled maximum is below the proposed JUNO lower edge 0.0000738 eV², and is not an upper bound on the continuous solar splitting over kinematic crossings lacking that constraint.
+
+Reproduce with `python experiments/2026-12-11-iter355/reduced_phase.py` using Python with SciPy. [Full output](../../experiments/2026-12-11-iter355/output-reduced.json).

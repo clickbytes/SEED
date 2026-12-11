@@ -1,0 +1,54 @@
+[
+  {
+    "phase": 255.0,
+    "mass_curvature": 0.16143495429332688,
+    "details": [
+      {
+        "alignment": 102,
+        "ee_light_derivative": 11.682948562005972,
+        "light_phase_response": 1.4973707683324038,
+        "analytic_gap_derivative": -3.7413802584813776,
+        "centered_gap_derivatives": [
+          -3.7413802533725615,
+          -3.741380257213933
+        ]
+      },
+      {
+        "alignment": 120,
+        "ee_light_derivative": 16.533905585561776,
+        "light_phase_response": 0.6534178685226534,
+        "analytic_gap_derivative": -3.0255756887556444,
+        "centered_gap_derivatives": [
+          -3.025575688049287,
+          -3.025575688582194
+        ]
+      }
+    ]
+  },
+  {
+    "phase": 257.5,
+    "mass_curvature": 0.17132322227553232,
+    "details": [
+      {
+        "alignment": 102,
+        "ee_light_derivative": 11.179087622346477,
+        "light_phase_response": 1.5599679853483344,
+        "analytic_gap_derivative": -3.7463715158099706,
+        "centered_gap_derivatives": [
+          -3.7463715099894657,
+          -3.7463715143637444
+        ]
+      },
+      {
+        "alignment": 120,
+        "ee_light_derivative": 16.41150080745497,
+        "light_phase_response": 0.6421400904883525,
+        "analytic_gap_derivative": -3.0164912821860113,
+        "centered_gap_derivatives": [
+          -3.0164912814711897,
+          -3.0164912820040968
+        ]
+      }
+    ]
+  }
+]

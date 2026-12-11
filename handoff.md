@@ -1,6 +1,14 @@
 # Handoff
 
+## Current phase and identifiability round
+
+Use the [current synthesis](docs/iterations/round-phase-and-identifiability.md) and [research map](docs/research-map.md) for active decisions before reading the historical notes below. The fixed-splitting, common-state pair is numerically established. The same-sign kinematic alternative is excluded up to 259.3° under its joint set of scalar conditions, and first exhibited at 259.34681° without a full pair. The free-phase extension protects the eμ distinction through 58.5° at two fixed mixing anchors, with explicit checks of the mass partition. In FOUNDATION distinguish the cutoff fold from the portal, which separates the paired cutoff solutions. The map and probe register are authoritative for completed numbers. [Phase proof](docs/iterations/iter-407-report.md) · [Matrix bound](docs/iterations/iter-410-report.md) · [Coverage audit](docs/iterations/iter-423-report.md) · [FOUNDATION](docs/iterations/iter-388-report.md)
+
 ## v0.27 research consolidation
+
+The [next research round](docs/iterations/round-scale-and-data.md) tracks scale normalization, public joint-data availability and intermediate FOUNDATION runs.
+
+The [three-agent depth-five plan](docs/plan-agents-depth5.md) and [round synthesis](docs/iterations/round-224-255.md) record the current decisions. Both alignments attain the original midpoint window, including an independently verified interior 120 witness ([238](docs/iterations/iter-238-report.md)). At the fixed baseline the 120 mass window is excluded at exact central angles and throughout 85% of the original angular half-widths. A point passes at a common width of at most 89.2345322% ([255](docs/iterations/iter-255-report.md)). The catalogue domain stress is resolved by a lower z enclosure ([254](docs/iterations/iter-254-report.md)). The L11 audit ([240](docs/iterations/iter-240-report.md)) documents sensitivity to the endpoint convention. The next unassigned round is 256, probe 295.
 
 Start with the [research map](docs/research-map.md) and [research block graph](docs/iterations/phase-research-block.md). Iteration 202 was initially paused in the v0.27 snapshot and has since been resumed. Both lepton CP halves have zero-mismatch witnesses, independently checked in [204](docs/iterations/iter-204-report.md) and recovered by a separate conditioned search in [206](docs/iterations/iter-206-report.md). The expanded catalogue adds a third viable class in [209](docs/iterations/iter-209-report.md). Iteration 203 separately records the reciprocal CSD2 branch check. E16–E18 retain their prospective decision rules. No result in this block is an external confirmation or a sealed forecast.
 
@@ -8,7 +16,7 @@ Start with the [research map](docs/research-map.md) and [research block graph](d
 
 Do not use the Majorana ranges of 207 or the precision threshold of 208 as catalogue-wide discrimination. The class added in 209 has exact-zero points inside the old gap and overlaps the reached extrema by alignment in [211](docs/iterations/iter-211-report.md).
 
-Both alignments reproduce a fixed common Majorana mass in [214](docs/iterations/iter-214-report.md), the joint mass/CP target in [215](docs/iterations/iter-215-report.md), and the mass/CP/atmospheric-angle triplet in [219](docs/iterations/iter-219-report.md). Next unclaimed iteration 220, probe 259. Compare other independent observables, such as the two remaining mixing angles together, with all feasible strata included. The restricted-domain mirror and root rules in [210](docs/iterations/iter-210-report.md) and [212](docs/iterations/iter-212-report.md) can prune future searches without pruning either lepton CP half.
+Both alignments reproduce a fixed common Majorana mass in [214](docs/iterations/iter-214-report.md), the joint mass/CP target in [215](docs/iterations/iter-215-report.md), and the mass/CP/atmospheric-angle triplet in [219](docs/iterations/iter-219-report.md). The solar and reactor angles also entered the original gate. At fixed atmospheric angle and phase E17 links them. A retrospective profile should follow their joint curve across all surviving strata. The [vertex bound and review](docs/iterations/iter-220-report.md) reduces the maximum number of catalogue strata to 216 together with 210 and 212.
 
 [Iteration 201](docs/iterations/iter-201-report.md) first recovered the other lepton CP branch with matching phase shifts of 1.93°–2.19° after refitting. [Iteration 202](docs/iterations/iter-202-report.md) subsequently continued that branch to exact zero mismatch. The PMNS phase alone does not distinguish the resulting branches in the tested model.
 

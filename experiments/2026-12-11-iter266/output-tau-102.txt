@@ -1,0 +1,172 @@
+{
+  "enclosures": {
+    "epsilon_lower_root": [
+      0.12269431529288913,
+      0.12639047971347508
+    ],
+    "epsilon_higher_root": [
+      3.164772752701678,
+      3.2601594437758634
+    ],
+    "cos_alpha_higher_root": [
+      -5.809758371578011,
+      -5.642513401356728
+    ],
+    "mass102_equal": [
+      2.3319795847900413,
+      2.4231859255105594
+    ],
+    "mass102_opposite": [
+      2.9829620956166916,
+      3.0733188169770975
+    ]
+  },
+  "common_ratio_mass_102_minus_120_meV": {
+    "1,1": [
+      -0.6048023109148716,
+      -0.5731424576575289
+    ],
+    "1,-1": [
+      -1.1149784232799915,
+      -1.0914502622867286
+    ],
+    "-1,1": [
+      0.04618019991177879,
+      0.07699043380900907
+    ],
+    "-1,-1": [
+      -0.4639959124533411,
+      -0.4413173708201907
+    ]
+  },
+  "takagi_common_ratio_controls": [
+    {
+      "ratio": 0.029,
+      "alpha_sign_for_raw_positive_delta": 1,
+      "alignment102": {
+        "tau_eigenvalue": 4.322921538253232,
+        "epsilon": 0.12269450184083197,
+        "alpha_deg": 85.79705300570639,
+        "mass_meV": 2.3325266961443503
+      },
+      "alignment120": {
+        "tau_eigenvalue": 3.6433977014985945,
+        "epsilon": 0.10340804523924625,
+        "alpha_deg": 128.7917674748919,
+        "mass_meV": 2.936743401255806
+      }
+    },
+    {
+      "ratio": 0.029,
+      "alpha_sign_for_raw_positive_delta": -1,
+      "alignment102": {
+        "tau_eigenvalue": 4.322921538253232,
+        "epsilon": 0.12269450184083197,
+        "alpha_deg": -85.79705300570639,
+        "mass_meV": 2.983266402731471
+      },
+      "alignment120": {
+        "tau_eigenvalue": 3.6433977014985945,
+        "epsilon": 0.10340804523924625,
+        "alpha_deg": -128.7917674748919,
+        "mass_meV": 3.4469077126645726
+      }
+    },
+    {
+      "ratio": 0.0299,
+      "alpha_sign_for_raw_positive_delta": 1,
+      "alignment102": {
+        "tau_eigenvalue": 4.321988191459164,
+        "epsilon": 0.12455693696064624,
+        "alpha_deg": 86.35466203123823,
+        "mass_meV": 2.3779682112604696
+      },
+      "alignment120": {
+        "tau_eigenvalue": 3.641648981889784,
+        "epsilon": 0.10494999582979149,
+        "alpha_deg": 128.68903053722377,
+        "mass_meV": 2.9666599454551417
+      }
+    },
+    {
+      "ratio": 0.0299,
+      "alpha_sign_for_raw_positive_delta": -1,
+      "alignment102": {
+        "tau_eigenvalue": 4.321988191459164,
+        "epsilon": 0.12455693696064624,
+        "alpha_deg": -86.35466203123823,
+        "mass_meV": 3.028517564316238
+      },
+      "alignment120": {
+        "tau_eigenvalue": 3.641648981889784,
+        "epsilon": 0.10494999582979149,
+        "alpha_deg": -128.68903053722377,
+        "mass_meV": 3.480999287127264
+      }
+    },
+    {
+      "ratio": 0.0308,
+      "alpha_sign_for_raw_positive_delta": 1,
+      "alignment102": {
+        "tau_eigenvalue": 4.3210529953817485,
+        "epsilon": 0.12639028716836298,
+        "alpha_deg": 86.89440930025627,
+        "mass_meV": 2.4226635587380905
+      },
+      "alignment120": {
+        "tau_eigenvalue": 3.639901940139648,
+        "epsilon": 0.106466699661083,
+        "alpha_deg": 128.59903771413298,
+        "mass_meV": 2.996365842599527
+      }
+    },
+    {
+      "ratio": 0.0308,
+      "alpha_sign_for_raw_positive_delta": -1,
+      "alignment102": {
+        "tau_eigenvalue": 4.3210529953817485,
+        "epsilon": 0.12639028716836298,
+        "alpha_deg": -86.89440930025627,
+        "mass_meV": 3.0730163833957613
+      },
+      "alignment120": {
+        "tau_eigenvalue": 3.639901940139648,
+        "epsilon": 0.106466699661083,
+        "alpha_deg": -128.59903771413298,
+        "mass_meV": 3.5146851481681365
+      }
+    },
+    {
+      "ratio": 0.029331025957431554,
+      "alpha_sign_for_raw_positive_delta": 1,
+      "alignment102": {
+        "tau_eigenvalue": 4.322578461875317,
+        "epsilon": 0.12338298187716785,
+        "alpha_deg": 86.00430455679134,
+        "mass_meV": 2.3493295113280044
+      },
+      "alignment120": {
+        "tau_eigenvalue": 3.642754315626219,
+        "epsilon": 0.1039781911819578,
+        "alpha_deg": 128.7524240224469,
+        "mass_meV": 2.9477714925951934
+      }
+    },
+    {
+      "ratio": 0.029331025957431554,
+      "alpha_sign_for_raw_positive_delta": -1,
+      "alignment102": {
+        "tau_eigenvalue": 4.322578461875317,
+        "epsilon": 0.12338298187716785,
+        "alpha_deg": -86.00430455679134,
+        "mass_meV": 2.9999999631554677
+      },
+      "alignment120": {
+        "tau_eigenvalue": 3.642754315626219,
+        "epsilon": 0.1039781911819578,
+        "alpha_deg": -128.7524240224469,
+        "mass_meV": 3.4594950055862155
+      }
+    }
+  ]
+}

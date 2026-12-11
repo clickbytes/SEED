@@ -1,0 +1,5 @@
+# Iteration 358 · phase-reduced continuation of the narrow (+,+) branch
+
+Probe 397. Resume the entire unresolved work list from 340 at phase [254.9°,255.1°]. Use its stored ratio, atmospheric, reactor and phase boxes unchanged, except for conservative projection into ratio and tau third-column probability. Retain the source angle and phase intervals when reconstructing the electron direction and absolute mass. Test the identical and conjugate normalized-phase alternatives separately with the 355 proof. The only external requirement remains the original union of scalar atmospheric splittings [0.002450,0.002592] eV² at common mass 3 meV. Do not impose a solar-splitting window. Apply the phase and mass tests to the residual boxes first and then bisect unresolved ratio/tau probability boxes. Use a fixed budget of 280,000 visited boxes and record any unresolved states, actual witness controls and proof composition.
+
+The reactor and phase intervals may also be subdivided where they dominate the outward error. Any such subdivision must preserve the corresponding source angular bounds.

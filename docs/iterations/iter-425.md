@@ -1,0 +1,3 @@
+# Iteration 425 · finite-angle rank-two eμ contrast bound
+
+Probe 464. For opposite signs of the electron Majorana interference, derive a lower bound on the eμ modulus gap over a continuous joint input rectangle: solar [0.309,0.324], atmospheric [0.438,0.455], reactor [0.02134,0.02362], phase [254.9°,259.3°], ratio [0.029,0.0308], Δ31 [0.002503,0.002530] eV² and ee [2.99,3.01] meV. Require a common ee and zero lightest mass. Bound using interference arithmetic, not an interpolation of saved contrasts. This is conditional on opposite interference signs, not a proof of branch existence or original texture feasibility.

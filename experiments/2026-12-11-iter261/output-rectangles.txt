@@ -1,0 +1,256 @@
+{
+  "rectangles": [
+    {
+      "fit_atmospheric": "IC23 without SK-atm",
+      "width_convention": 1,
+      "solar_eV2": [
+        7.379999999999996e-05,
+        7.620000000000002e-05
+      ],
+      "atmospheric_eV2": [
+        0.002502999999999998,
+        0.002547000000000002
+      ],
+      "ratio_full": [
+        0.0289752650176678,
+        0.03044346783859373
+      ],
+      "ratio_retained": [
+        0.028999999999999998,
+        0.03044346783859373
+      ],
+      "expansion_below_original_ratio": 2.4734982332200173e-05,
+      "expansion_above_original_ratio": 0.0,
+      "full_equal_sign_meV": [
+        2.9294687062104865,
+        3.004167001451191
+      ],
+      "full_opposite_sign_meV": [
+        3.438390397144661,
+        3.5243205885412148
+      ],
+      "retained_equal_sign_meV": [
+        2.9302924300076496,
+        3.004166681070039
+      ],
+      "retained_opposite_sign_meV": [
+        3.439331635578646,
+        3.52432013502571
+      ],
+      "coupled_full_equal_sign_meV": [
+        2.946380385428679,
+        2.9866823848087383
+      ],
+      "coupled_full_opposite_sign_meV": [
+        3.4576860742879556,
+        3.504475658197481
+      ],
+      "coupled_retained_equal_sign_meV": [
+        2.946381811965416,
+        2.9866810521938665
+      ],
+      "coupled_retained_opposite_sign_meV": [
+        3.457687882801432,
+        3.5044739647700256
+      ],
+      "scaled_physical_witnesses_in_rectangle": []
+    },
+    {
+      "fit_atmospheric": "IC23 without SK-atm",
+      "width_convention": 3,
+      "solar_eV2": [
+        7.139999999999996e-05,
+        7.860000000000003e-05
+      ],
+      "atmospheric_eV2": [
+        0.0024539999999999987,
+        0.0025920000000000014
+      ],
+      "ratio_full": [
+        0.02754629629629626,
+        0.032029339853300774
+      ],
+      "ratio_retained": [
+        0.028999999999999998,
+        0.030800000000000004
+      ],
+      "expansion_below_original_ratio": 0.0014537037037037417,
+      "expansion_above_original_ratio": 0.0012293398533007732,
+      "full_equal_sign_meV": [
+        2.853241725468958,
+        3.083409240954167
+      ],
+      "full_opposite_sign_meV": [
+        3.3501490885319756,
+        3.61495683165379
+      ],
+      "retained_equal_sign_meV": [
+        2.9014635523371135,
+        3.0425171443429004
+      ],
+      "retained_opposite_sign_meV": [
+        3.405493625206114,
+        3.5688255349247293
+      ],
+      "coupled_full_equal_sign_meV": [
+        2.9045399659357307,
+        3.0266644799205107
+      ],
+      "coupled_full_opposite_sign_meV": [
+        3.408998632164913,
+        3.5508789798742826
+      ],
+      "coupled_retained_equal_sign_meV": [
+        2.9045908413850556,
+        3.02660806996105
+      ],
+      "coupled_retained_opposite_sign_meV": [
+        3.409065490572047,
+        3.5508052259940035
+      ],
+      "scaled_physical_witnesses_in_rectangle": [
+        "236-central",
+        "238-best"
+      ]
+    },
+    {
+      "fit_atmospheric": "IC24 with SK-atm",
+      "width_convention": 1,
+      "solar_eV2": [
+        7.379999999999996e-05,
+        7.620000000000002e-05
+      ],
+      "atmospheric_eV2": [
+        0.0024909999999999984,
+        0.002532000000000002
+      ],
+      "ratio_full": [
+        0.029146919431279575,
+        0.030590124448012884
+      ],
+      "ratio_retained": [
+        0.029146919431279575,
+        0.030590124448012884
+      ],
+      "expansion_below_original_ratio": 0.0,
+      "expansion_above_original_ratio": 0.0,
+      "full_equal_sign_meV": [
+        2.9281354626505203,
+        3.0001589322173383
+      ],
+      "full_opposite_sign_meV": [
+        3.436645273233212,
+        3.5194235611962714
+      ],
+      "retained_equal_sign_meV": [
+        2.9281354626505203,
+        3.0001589322173383
+      ],
+      "retained_opposite_sign_meV": [
+        3.436645273233212,
+        3.5194235611962714
+      ],
+      "coupled_full_equal_sign_meV": [
+        2.944008725028472,
+        2.9837600764734806
+      ],
+      "coupled_full_opposite_sign_meV": [
+        3.454740314050194,
+        3.500827093388466
+      ],
+      "coupled_retained_equal_sign_meV": [
+        2.944008725028472,
+        2.9837600764734806
+      ],
+      "coupled_retained_opposite_sign_meV": [
+        3.454740314050194,
+        3.500827093388466
+      ],
+      "scaled_physical_witnesses_in_rectangle": []
+    },
+    {
+      "fit_atmospheric": "IC24 with SK-atm",
+      "width_convention": 3,
+      "solar_eV2": [
+        7.139999999999996e-05,
+        7.860000000000003e-05
+      ],
+      "atmospheric_eV2": [
+        0.0024499999999999986,
+        0.0025760000000000015
+      ],
+      "ratio_full": [
+        0.027717391304347788,
+        0.032081632653061264
+      ],
+      "ratio_retained": [
+        0.028999999999999998,
+        0.030800000000000004
+      ],
+      "expansion_below_original_ratio": 0.001282608695652214,
+      "expansion_above_original_ratio": 0.0012816326530612626,
+      "full_equal_sign_meV": [
+        2.8566122621390173,
+        3.0756002294057763
+      ],
+      "full_opposite_sign_meV": [
+        3.3539814267545447,
+        3.605718506129754
+      ],
+      "retained_equal_sign_meV": [
+        2.8990979069765523,
+        3.0331121229401536
+      ],
+      "retained_opposite_sign_meV": [
+        3.4027170298604994,
+        3.5577935903386337
+      ],
+      "coupled_full_equal_sign_meV": [
+        2.9037364718872265,
+        3.0235874734494543
+      ],
+      "coupled_full_opposite_sign_meV": [
+        3.4080053951569527,
+        3.5470197261554954
+      ],
+      "coupled_retained_equal_sign_meV": [
+        2.903785880375206,
+        3.0235388790544366
+      ],
+      "coupled_retained_opposite_sign_meV": [
+        3.408070766777385,
+        3.5469548819695635
+      ],
+      "scaled_physical_witnesses_in_rectangle": [
+        "236-central",
+        "238-best"
+      ]
+    }
+  ],
+  "physical_takagi_controls": [
+    {
+      "source": "236-central",
+      "signs": [
+        -1,
+        1
+      ],
+      "solar_eV2": 7.761913954429001e-05,
+      "atmospheric_eV2": 0.0025201019332561692,
+      "dimensionless_ratio": 0.0308,
+      "dimensionless_gate": 0.9835280071459137,
+      "scaled_takagi_meV": 2.9999999999999867
+    },
+    {
+      "source": "238-best",
+      "signs": [
+        1,
+        -1
+      ],
+      "solar_eV2": 7.761913954428901e-05,
+      "atmospheric_eV2": 0.0025201019332561367,
+      "dimensionless_ratio": 0.0308,
+      "dimensionless_gate": 0.9539416411037516,
+      "scaled_takagi_meV": 3.0000000000000044
+    }
+  ]
+}

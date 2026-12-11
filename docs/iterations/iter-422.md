@@ -1,0 +1,3 @@
+# Iteration 422 / Probe 461 — onset bracket replay and tight extension
+
+Preregistered. Replay both branch covers from the full original angular rectangle across `[257.5°,259.3°]` independently of the 400 queue, and separately test `[259.3°,259.34°]`. Use the 367 directed derivative machinery with exact decimal scalar conventions and retain both sign-direction possibilities. For the conjugate branch use the general 355 directional cover; for the equal branch use tau interval Newton and endpoint mass envelope. Limit each branch/segment to 30,000 visits and save the exact remaining cover. Recertify the mass-splitting scale and mass replay for the 398 padded point separately. A failure to close a branch is unresolved, not evidence of a true crossing.

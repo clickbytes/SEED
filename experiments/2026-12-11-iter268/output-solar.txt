@@ -1,0 +1,17 @@
+{
+  "cells_per_case": 16384,
+  "results": [
+    {
+      "case": "IC23",
+      "retained_ratio_cells": 4658,
+      "necessary_solar_floor_eV2": 7.714410564831702e-05,
+      "floor_in_solar_quoted_error_units": 1.7867547069308416
+    },
+    {
+      "case": "IC24",
+      "retained_ratio_cells": 2226,
+      "necessary_solar_floor_eV2": 7.736622890276034e-05,
+      "floor_in_solar_quoted_error_units": 1.9718574189669464
+    }
+  ]
+}

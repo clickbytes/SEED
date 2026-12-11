@@ -1,0 +1,117 @@
+{
+  "grids": [
+    [
+      {
+        "steps": 400,
+        "log_scalar_offset": -0.05,
+        "scalar_GeV": 951229.424500714,
+        "cutoff_GeV": 9.11789482021408e+18,
+        "log_cutoff_offset": 0.03151193346189988,
+        "portal": 0.06555102639768194,
+        "yukawa": 0.26322165332529235,
+        "light_eV": 0.051557948892776595,
+        "heavy_mass_GeV": 40734674648034.89,
+        "natural_residuals": [
+          1.9123619021859989e-16,
+          -1.3552527156068805e-20
+        ],
+        "status": 1,
+        "nfev": 7
+      },
+      {
+        "steps": 400,
+        "log_scalar_offset": 0.0,
+        "scalar_GeV": 1000000.0,
+        "cutoff_GeV": 8.835053058379672e+18,
+        "log_cutoff_offset": 9.836767766865582e-08,
+        "portal": 0.06555102639768194,
+        "yukawa": 0.2619583535039066,
+        "light_eV": 0.051064244461117216,
+        "heavy_mass_GeV": 40734674648034.89,
+        "natural_residuals": [
+          4.130108298614735e-16,
+          1.0028870095490916e-18
+        ],
+        "status": 1,
+        "nfev": 3
+      },
+      {
+        "steps": 400,
+        "log_scalar_offset": 0.05,
+        "scalar_GeV": 1051271.0963760242,
+        "cutoff_GeV": 8.562961455372055e+18,
+        "log_cutoff_offset": -0.03128091812747416,
+        "portal": 0.06555102639768194,
+        "yukawa": 0.26068442471559833,
+        "light_eV": 0.050568791404478806,
+        "heavy_mass_GeV": 40734674648034.89,
+        "natural_residuals": [
+          1.3149313003396157e-17,
+          -1.4230153513872246e-18
+        ],
+        "status": 1,
+        "nfev": 6
+      }
+    ],
+    [
+      {
+        "steps": 800,
+        "log_scalar_offset": -0.05,
+        "scalar_GeV": 951229.424500714,
+        "cutoff_GeV": 9.117893921517429e+18,
+        "log_cutoff_offset": 0.031511834897844024,
+        "portal": 0.06555102639768194,
+        "yukawa": 0.2632216495094914,
+        "light_eV": 0.05155794739795376,
+        "heavy_mass_GeV": 40734674648034.89,
+        "natural_residuals": [
+          -4.1383536349606635e-16,
+          -7.115076756936123e-19
+        ],
+        "status": 1,
+        "nfev": 8
+      },
+      {
+        "steps": 800,
+        "log_scalar_offset": 0.0,
+        "scalar_GeV": 1000000.0,
+        "cutoff_GeV": 8.835052189296063e+18,
+        "log_cutoff_offset": 0.0,
+        "portal": 0.06555102639768194,
+        "yukawa": 0.2619583496356491,
+        "light_eV": 0.05106424295301761,
+        "heavy_mass_GeV": 40734674648034.88,
+        "natural_residuals": [
+          -2.2080825445939525e-17,
+          -1.0503208545953324e-18
+        ],
+        "status": 1,
+        "nfev": 1
+      },
+      {
+        "steps": 800,
+        "log_scalar_offset": 0.05,
+        "scalar_GeV": 1051271.0963760242,
+        "cutoff_GeV": 8.562960615434823e+18,
+        "log_cutoff_offset": -0.03128101621705188,
+        "portal": 0.06555102639768194,
+        "yukawa": 0.26068442079665477,
+        "light_eV": 0.05056878988404859,
+        "heavy_mass_GeV": 40734674648034.88,
+        "natural_residuals": [
+          -4.3025792282756344e-16,
+          -2.5614276324970042e-18
+        ],
+        "status": 1,
+        "nfev": 6
+      }
+    ]
+  ],
+  "cutoff_changes_from_center_pct": [
+    3.2013589298774736,
+    0.0,
+    -3.0796827005831195
+  ],
+  "maximum_step_cutoff_relative_drift": 9.856406069097545e-08,
+  "matched_observable_log_secant": -0.6279285111489591
+}

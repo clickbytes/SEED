@@ -1,0 +1,3 @@
+# Iteration 427 / Probe 466 — opposite interference sign certificate
+
+Preregistered. For intrinsic `(+,-)` in the aligned phase convention, certify signs of `Im[(Ue2 Ue3*)²]` in the exact 425 angular, phase and ratio rectangle. First try the stronger rectangle without extra pruning. If necessary use the E17 tau-row solar-angle relation as a directed conservative constraint. Scale and common ee are not needed to bound a dimensionless sign. Normalize the directed spectral products and compare to independent Takagi controls. Stop at 50,000 boxes and save remaining regions; no claim of target existence or full charged/quark completion.

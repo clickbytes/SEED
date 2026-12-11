@@ -1,0 +1,38 @@
+{
+  "phase": [
+    257.5,
+    259.3
+  ],
+  "counts": {
+    "visited": 100000,
+    "equal_direction_solar_splitting": 6037,
+    "conjugate_direction_solar_splitting": 2,
+    "conjugate_direction_electron_direction": 24,
+    "equal_direction_solar_angle": 12,
+    "equal_direction_mass": 20,
+    "contract_newton_empty": 4608
+  },
+  "unresolved": 78596,
+  "certified": false,
+  "unresolved_by_direction": {
+    "equal_direction": 78596
+  },
+  "unresolved_projection": [
+    [
+      0.028999999999999998,
+      0.030800000000000004
+    ],
+    [
+      0.5066496812499999,
+      0.51453179375
+    ],
+    [
+      0.021349999999999997,
+      0.022200000000000004
+    ],
+    [
+      257.49999999999994,
+      259.30000000000007
+    ]
+  ]
+}

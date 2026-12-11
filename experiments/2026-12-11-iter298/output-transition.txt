@@ -1,0 +1,193 @@
+{
+  "scalar_GeV": 1000000.0,
+  "groups": [
+    {
+      "endpoint_GeV": 2.43e+18,
+      "simultaneous_yukawa": 0.1744019933585866,
+      "bracket_by_steps": {
+        "400": [
+          0.1739019933585866,
+          0.1749019933585866
+        ],
+        "800": [
+          0.1739019933585866,
+          0.1749019933585866
+        ]
+      },
+      "roots": [
+        {
+          "steps": 800,
+          "offset": -0.002,
+          "y_N": 0.1724019933585866,
+          "kappa": 0.06394433871338252,
+          "lambda_min": -2.509063700235073e-12,
+          "minimum_scale_GeV": 2.3939546728867666e+18,
+          "fraction_of_endpoint": 0.9851665320521673,
+          "beta_at_min": 0.0,
+          "location": "interior",
+          "raw_location": "interior",
+          "heavy_mass_GeV": 18019022179185.984
+        },
+        {
+          "steps": 800,
+          "offset": -0.0005,
+          "y_N": 0.1739019933585866,
+          "kappa": 0.0639580625994011,
+          "lambda_min": -2.422417196957154e-12,
+          "minimum_scale_GeV": 2.420836273294969e+18,
+          "fraction_of_endpoint": 0.9962289190514275,
+          "beta_at_min": 0.0,
+          "location": "interior",
+          "raw_location": "interior",
+          "heavy_mass_GeV": 18333938670658.16
+        },
+        {
+          "steps": 800,
+          "offset": 0.0005,
+          "y_N": 0.1749019933585866,
+          "kappa": 0.0639673866049461,
+          "lambda_min": -2.4441690294263973e-12,
+          "minimum_scale_GeV": 2.429999999999997e+18,
+          "fraction_of_endpoint": 0.9999999999999988,
+          "beta_at_min": -1.7031640383010942e-07,
+          "location": "boundary",
+          "raw_location": "end",
+          "heavy_mass_GeV": 18545398605516.277
+        },
+        {
+          "steps": 800,
+          "offset": 0.002,
+          "y_N": 0.1764019933585866,
+          "kappa": 0.06398162768168704,
+          "lambda_min": -2.573694410940637e-12,
+          "minimum_scale_GeV": 2.429999999999997e+18,
+          "fraction_of_endpoint": 0.9999999999999988,
+          "beta_at_min": -6.886781927244558e-07,
+          "location": "boundary",
+          "raw_location": "end",
+          "heavy_mass_GeV": 18864861918618.453
+        },
+        {
+          "steps": 400,
+          "offset": -0.0005,
+          "y_N": 0.1739019933585866,
+          "kappa": 0.06395806248967745,
+          "lambda_min": -2.4226021033892718e-12,
+          "minimum_scale_GeV": 2.420836249514722e+18,
+          "fraction_of_endpoint": 0.9962289092653176,
+          "beta_at_min": 0.0,
+          "location": "interior",
+          "raw_location": "interior",
+          "heavy_mass_GeV": 18333938670658.16
+        },
+        {
+          "steps": 400,
+          "offset": 0.0005,
+          "y_N": 0.1749019933585866,
+          "kappa": 0.06396738649523707,
+          "lambda_min": -2.4442517298786317e-12,
+          "minimum_scale_GeV": 2.429999999999997e+18,
+          "fraction_of_endpoint": 0.9999999999999988,
+          "beta_at_min": -1.7031647732890314e-07,
+          "location": "boundary",
+          "raw_location": "end",
+          "heavy_mass_GeV": 18545398605516.277
+        }
+      ]
+    },
+    {
+      "endpoint_GeV": 1.22e+19,
+      "simultaneous_yukawa": 0.2741315774172772,
+      "bracket_by_steps": {
+        "400": [
+          0.27363157741727717,
+          0.2746315774172772
+        ],
+        "800": [
+          0.27363157741727717,
+          0.2746315774172772
+        ]
+      },
+      "roots": [
+        {
+          "steps": 800,
+          "offset": -0.002,
+          "y_N": 0.27213157741727717,
+          "kappa": 0.06587211616473147,
+          "lambda_min": -2.680008238918081e-12,
+          "minimum_scale_GeV": 1.1529676752363772e+19,
+          "fraction_of_endpoint": 0.9450554715052272,
+          "beta_at_min": 0.0,
+          "location": "interior",
+          "raw_location": "interior",
+          "heavy_mass_GeV": 44895677748374.836
+        },
+        {
+          "steps": 800,
+          "offset": -0.0005,
+          "y_N": 0.27363157741727717,
+          "kappa": 0.06592354918125824,
+          "lambda_min": -2.5413926917528973e-12,
+          "minimum_scale_GeV": 1.2027291166890486e+19,
+          "fraction_of_endpoint": 0.9858435382697119,
+          "beta_at_min": 0.0,
+          "location": "interior",
+          "raw_location": "interior",
+          "heavy_mass_GeV": 45391975291826.6
+        },
+        {
+          "steps": 800,
+          "offset": 0.0005,
+          "y_N": 0.2746315774172772,
+          "kappa": 0.06595834344009951,
+          "lambda_min": -2.588716306584978e-12,
+          "minimum_scale_GeV": 1.2199999999999982e+19,
+          "fraction_of_endpoint": 0.9999999999999984,
+          "beta_at_min": -5.85197938866695e-07,
+          "location": "boundary",
+          "raw_location": "end",
+          "heavy_mass_GeV": 45724355928004.44
+        },
+        {
+          "steps": 800,
+          "offset": 0.002,
+          "y_N": 0.2761315774172772,
+          "kappa": 0.06601116781337608,
+          "lambda_min": 2.5408074377856807e-12,
+          "minimum_scale_GeV": 1.2199999999999982e+19,
+          "fraction_of_endpoint": 0.9999999999999984,
+          "beta_at_min": -2.359554795211178e-06,
+          "location": "boundary",
+          "raw_location": "end",
+          "heavy_mass_GeV": 46225200293086.195
+        },
+        {
+          "steps": 400,
+          "offset": -0.0005,
+          "y_N": 0.27363157741727717,
+          "kappa": 0.06592354905544227,
+          "lambda_min": -2.5413014520174145e-12,
+          "minimum_scale_GeV": 1.2027290793615729e+19,
+          "fraction_of_endpoint": 0.9858435076734203,
+          "beta_at_min": 0.0,
+          "location": "interior",
+          "raw_location": "interior",
+          "heavy_mass_GeV": 45391975291826.6
+        },
+        {
+          "steps": 400,
+          "offset": 0.0005,
+          "y_N": 0.2746315774172772,
+          "kappa": 0.06595834331432358,
+          "lambda_min": -2.5890053769864284e-12,
+          "minimum_scale_GeV": 1.2199999999999982e+19,
+          "fraction_of_endpoint": 0.9999999999999984,
+          "beta_at_min": -5.851980257729394e-07,
+          "location": "boundary",
+          "raw_location": "end",
+          "heavy_mass_GeV": 45724355928004.44
+        }
+      ]
+    }
+  ]
+}

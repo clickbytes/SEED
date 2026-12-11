@@ -1,0 +1,3 @@
+# Iteration 390 · equal-budget interval lookahead
+
+Probe 429. Use the same strongest alternate \((9/2,3,2/3)\), four fixed 317 charts, interval tests and per-chart box-evaluation caps as 387. Resolve up to three candidate midpoint partitions of a parent by evaluating both children for each dimension and prioritizing the partition with most certified rejected children. Break ties by the 385 depth-dependent dimension order, retain all unexpanded boxes, and count every speculative child test, even if its partition is not selected. Compare unresolved terminal workload with the unchanged fixed comparator at equal total count.

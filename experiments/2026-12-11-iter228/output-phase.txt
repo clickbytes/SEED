@@ -1,0 +1,54 @@
+{
+  "term_amplitudes_meV_at_ratio_bounds": [
+    [
+      2.6146058040947975,
+      1.1384027947554523
+    ],
+    [
+      2.6945272513056264,
+      1.1384027947554523
+    ]
+  ],
+  "target_phase_deg_folded": [
+    81.55863208768855,
+    85.90999759234573
+  ],
+  "saved_witnesses": [
+    {
+      "iteration": 221,
+      "alignment": "102",
+      "target_passed": true,
+      "phase_deg_folded": 82.41886138928442
+    },
+    {
+      "iteration": 221,
+      "alignment": "120",
+      "target_passed": false,
+      "phase_deg_folded": 86.08461738298422
+    },
+    {
+      "iteration": 222,
+      "alignment": "102",
+      "target_passed": true,
+      "phase_deg_folded": 82.41886138928442
+    },
+    {
+      "iteration": 222,
+      "alignment": "120",
+      "target_passed": false,
+      "phase_deg_folded": 86.07985104335219
+    },
+    {
+      "iteration": 223,
+      "alignment": "120",
+      "target_passed": false,
+      "phase_deg_folded": 86.456452172769
+    },
+    {
+      "iteration": 223,
+      "alignment": "120",
+      "target_passed": false,
+      "phase_deg_folded": 86.45588446214991
+    }
+  ]
+}

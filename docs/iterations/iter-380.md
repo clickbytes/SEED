@@ -1,0 +1,3 @@
+# Iteration 380 · two CKM row constraints in the reduced chart
+
+Probe 419. Extend the reduced 378 chart at the second 317 target to all 22 unresolved scale classes. Add the third CKM row identity for \(|V_{td}|^2\), using the original \(R=|V_{td}/V_{ts}|\) gate and original projected row normalization. Drop a box only when every up sign fails at least one of the first/third row constraints or another prior necessary condition. Compare with the same reduced chart without the third row, unchanged maximum depth 14, and check both row equations at exact independent CKM values for all six archived controls. No conclusion of existence from a surviving box.

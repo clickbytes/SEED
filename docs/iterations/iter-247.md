@@ -1,0 +1,3 @@
+# Iteration 247 · finite secant determinant for the L11 portal and Yukawa
+
+Probe 286. Use the same six rounded roots as 245 and the printed rounding half-unit 0.00005. Form a two-by-two matrix with outputs log κ and log (y_N) and inputs log endpoint scale and log scalar mass. On each adjacent endpoint rectangle, use both choices of one-sided secants along opposite edges. Bound the determinant using interval operations on independent rounded entry bounds, which conservatively drop correlations from shared corner values. Report each determinant interval and its sign. This is a finite-grid sensitivity test with no continuum derivative or new RG claim.

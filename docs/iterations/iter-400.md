@@ -1,0 +1,3 @@
+# Iteration 400 / Probe 439 — upper pre-onset interval
+
+Preregistered. Test only `(+,+)` on `[257.5°,259.3°]` with original 314 physical gates, zero lightest mass and common `|Mee|=3 meV`. Require the JUNO solar interval and both atmospheric intervals. Use the complete equal/conjugate phase-direction alternatives, preserving both until independently excluded. Apply the 367 conditional interval Newton contraction to the equal direction, then the 355 dependent splitting enclosures with reactor and phase subdivision. Stop at 100,000 boxes and preserve any unresolved remainder. No conclusion above 259.3° from this test.

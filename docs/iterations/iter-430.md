@@ -1,0 +1,3 @@
+# Iteration 430 / Probe 469 — original angular rectangle sign stress
+
+Preregistered. Widen from the 425 overlap to the exact original 314 gate limits `s12²∈[.2954,.3222]`, `s23²∈[.438,.502]`, `s13²∈[.02134,.02362]`, keeping phase `[254.9°,259.3°]`, ratio `[.029,.0308]`, rank two and `(+,-)`. The narrower 314 numerical reactor sampling limits are not the angular gate. Use 427 directed bounds first in the relaxed rectangle, then with the E17 relation on `|Uτ1|²` if needed. Screen for and verify any strict contrary sign. Stop at 50,000 visits per mode; preserve remainders. Do not equate any counterexample without common ee to a counterexample for matched pairs or alter the original 425 statement.

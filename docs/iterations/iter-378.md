@@ -1,0 +1,3 @@
+# Iteration 378 · eliminate a redundant interval coordinate
+
+Probe 417. At the second exact 317 target replace the original independently subdivided \(Q,r_d\) by a single coordinate \(t=r_d/Q\), on which the charged inverse actually depends. In each \((y,z,t)\) box intersect the possible down ratio with the original \(r_d\) interval and \([Q_{min}t_{min},Q_{max}t_{max}]\). Apply the same outward heavy, down-ratio and all-sign \(|V_{us}|\) necessary conditions at unchanged maximum depth 14, using the narrowed range. Test the closest alternate \((9/2,3,2/3)\) and the original viable operator in both alignments and orientations. All six archived positive controls must pass. No existence inference from a surviving box.

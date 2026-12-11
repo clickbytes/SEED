@@ -1,0 +1,74 @@
+[
+  {
+    "phase": 255.0,
+    "m1_meV": 0.5,
+    "inherited_offset_deg": -166.88801291389257,
+    "common_shift_deg": -21.79500627559238,
+    "limit_deg": 145.09300663830018,
+    "e_mu_meV": 1.8016398919618986,
+    "max_error_meV": 5.170924492195649e-13
+  },
+  {
+    "phase": 255.0,
+    "m1_meV": 1.0,
+    "inherited_offset_deg": -166.88801291389257,
+    "common_shift_deg": -52.928287406125015,
+    "limit_deg": 113.95972550776756,
+    "e_mu_meV": 3.254728239616515,
+    "max_error_meV": 5.00078367144514e-13
+  },
+  {
+    "phase": 255.0,
+    "m1_meV": 3.0,
+    "inherited_offset_deg": -166.88801291389257,
+    "common_shift_deg": -83.44400645694628,
+    "limit_deg": 83.44400645694628,
+    "e_mu_meV": 5.824596999259894,
+    "max_error_meV": 4.930088320148866e-13
+  },
+  {
+    "phase": 255.0,
+    "m1_meV": 5.0,
+    "inherited_offset_deg": -166.88801291389257,
+    "common_shift_deg": -83.44400645694628,
+    "limit_deg": 83.44400645694628,
+    "e_mu_meV": 6.601023895735359,
+    "max_error_meV": 5.48190311424252e-13
+  },
+  {
+    "phase": 257.5,
+    "m1_meV": 0.5,
+    "inherited_offset_deg": -169.25274446058867,
+    "common_shift_deg": -148.59512416787388,
+    "limit_deg": 148.59512416787388,
+    "e_mu_meV": 7.640285220513894,
+    "max_error_meV": 3.2446673897556053e-13
+  },
+  {
+    "phase": 257.5,
+    "m1_meV": 1.0,
+    "inherited_offset_deg": -169.25274446058867,
+    "common_shift_deg": -120.62288372608687,
+    "limit_deg": 120.62288372608687,
+    "e_mu_meV": 6.88873698144195,
+    "max_error_meV": 3.4749831694834537e-13
+  },
+  {
+    "phase": 257.5,
+    "m1_meV": 3.0,
+    "inherited_offset_deg": -169.25274446058867,
+    "common_shift_deg": -84.62637223029434,
+    "limit_deg": 84.62637223029434,
+    "e_mu_meV": 6.061109423458177,
+    "max_error_meV": 3.8014451397544425e-13
+  },
+  {
+    "phase": 257.5,
+    "m1_meV": 5.0,
+    "inherited_offset_deg": -169.25274446058867,
+    "common_shift_deg": -84.62637223029434,
+    "limit_deg": 84.62637223029434,
+    "e_mu_meV": 6.838092456006618,
+    "max_error_meV": 4.2314594742646936e-13
+  }
+]

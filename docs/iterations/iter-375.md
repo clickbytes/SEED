@@ -1,0 +1,3 @@
+# Iteration 375 · charged-ratio trace/determinant interval filter
+
+Probe 414. Extend the 370 outward interval filter on the 22 unresolved scale classes only. Use \(\operatorname{tr}H_0/\sqrt{\det H_0}=K_0+1/K_0\) for the bare charged Gram, and the original heavy cap to force \((Q/r_d)/\sqrt5\le K_0\le (Q/r_d)\sqrt5\). Intersect these intervals per box before running the original heavy, down singular ratio and CKM conditions. Keep the 370 depth, subdivision order, chart bounds, target projectors and padding. Compare paired outcomes against 370 and replay all six controls. This is a conservative necessary test, with no evidence increment.

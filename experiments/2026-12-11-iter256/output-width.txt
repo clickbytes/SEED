@@ -1,0 +1,78 @@
+{
+  "enclosures": [
+    {
+      "fraction": 0.5,
+      "certified": true,
+      "boxes_evaluated": 1001,
+      "safe_leaf_boxes": 104,
+      "empty_leaf_boxes": 22,
+      "max_used_depth": 15,
+      "unfinished_boxes": 0,
+      "covered_lower_meV": [
+        2.9078980720371304,
+        2.9989940654516434
+      ],
+      "covered_upper_meV": [
+        3.4067171299154166,
+        3.523337346249705
+      ],
+      "wall_seconds": 0.6613873997703195
+    },
+    {
+      "fraction": 0.75,
+      "certified": true,
+      "boxes_evaluated": 4401,
+      "safe_leaf_boxes": 414,
+      "empty_leaf_boxes": 137,
+      "max_used_depth": 22,
+      "unfinished_boxes": 0,
+      "covered_lower_meV": [
+        2.9054168882377027,
+        2.99899892387011
+      ],
+      "covered_upper_meV": [
+        3.40335249167228,
+        3.521399986270086
+      ],
+      "wall_seconds": 3.307344099972397
+    },
+    {
+      "fraction": 0.85,
+      "certified": true,
+      "boxes_evaluated": 13729,
+      "safe_leaf_boxes": 1291,
+      "empty_leaf_boxes": 426,
+      "max_used_depth": 29,
+      "unfinished_boxes": 0,
+      "covered_lower_meV": [
+        2.9044260948758542,
+        2.9989998197184113
+      ],
+      "covered_upper_meV": [
+        3.402010798213373,
+        3.5216692969816767
+      ],
+      "wall_seconds": 12.943029699847102
+    }
+  ],
+  "attained_angular_width_upper_bound": 0.8923453211205633,
+  "upper_bound_witness_mass_meV": 2.999000009997584
+}
+{
+  "fraction": 0.875,
+  "certified": true,
+  "boxes_evaluated": 22801,
+  "safe_leaf_boxes": 2155,
+  "empty_leaf_boxes": 696,
+  "max_used_depth": 36,
+  "unfinished_boxes": 0,
+  "covered_lower_meV": [
+    2.9041785466862637,
+    2.998999997521939
+  ],
+  "covered_upper_meV": [
+    3.4016757453233826,
+    3.5218447123869194
+  ],
+  "wall_seconds": 21.80990340001881
+}

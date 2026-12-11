@@ -1,0 +1,3 @@
+# Iteration 232 · local refinement of alignment 120
+
+Probe 271. Start from all feasible alignment-120 points saved in 224. Keep the operator, signs, mirror, root, zero mismatch, unit box, angle and phase tolerances, gate and both mass-ratio caps. Use constrained SLSQP with at most 180 iterations per start, then retain only witnesses verified independently from physical inputs. Compare the attained maximum with 2.998247593 meV and the lower target endpoint 2.999 meV. Numerical failure or failure to reach the endpoint leaves global reachability open. Record optimization status and all candidate residuals.

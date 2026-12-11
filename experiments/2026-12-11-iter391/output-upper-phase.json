@@ -1,0 +1,43 @@
+{
+  "phase": [
+    257.5,
+    260.2
+  ],
+  "screen": {
+    "numerical_roots": 975,
+    "both_DMA_hits": 435,
+    "best": {
+      "phase": 260.2,
+      "r": 0.0302,
+      "reactor": 0.02135,
+      "atm": 0.47840998069893054,
+      "DMA": 0.002463665892951991,
+      "DMS": 7.440270996715013e-05,
+      "dms_margin": 6.027099671501252e-07,
+      "independent_masses_meV": [
+        2.999999999999999,
+        2.9999999999999964
+      ],
+      "solar_angle": 0.30829144918736207
+    }
+  },
+  "certificates": [],
+  "interior_confirmation": {
+    "numerical_roots": 260,
+    "both_DMA_hits": 170,
+    "best": {
+      "phase": 260.15,
+      "r": 0.0302,
+      "reactor": 0.0214,
+      "atm": 0.47838333089209917,
+      "DMA": 0.002461592769669632,
+      "DMS": 7.434010164402289e-05,
+      "dms_margin": 5.401016440228883e-07,
+      "independent_masses_meV": [
+        3.0000000000000004,
+        3.0000000000000004
+      ],
+      "solar_angle": 0.3081204876371688
+    }
+  }
+}

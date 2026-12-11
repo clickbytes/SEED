@@ -1,0 +1,45 @@
+{
+  "controls": {
+    "point_controls": 60,
+    "analytical_exact_mass_endpoint_inequalities": true,
+    "float_enclosures_outerness_rechecked_by_rational_squaring": true,
+    "finite_trig_intervals": [
+      [
+        -0.2605049045583034,
+        -0.2571327914427894
+      ],
+      [
+        -0.9663775509687983,
+        -0.9654726304201737
+      ]
+    ]
+  },
+  "attempts": [
+    {
+      "phase_spread_degrees": "0",
+      "used_scalar_scale_filter": false,
+      "counts": {
+        "visited": 723,
+        "solar": 30,
+        "dominance_120": 332
+      },
+      "maximum_depth": 9,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "conservative_direct_gap_meV": 0.06781490669937539
+    },
+    {
+      "phase_spread_degrees": "0.1",
+      "used_scalar_scale_filter": false,
+      "counts": {
+        "visited": 723,
+        "solar": 26,
+        "dominance_120": 336
+      },
+      "maximum_depth": 9,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "conservative_direct_gap_meV": 0.05505900716415945
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Iteration 365 · rank lifting with a tunable lightest phase
+
+Probe 404. Use the best positive-J matching-sign witnesses at 305 and the 257.5° point of 325. Add m1=0.1, 0.5, 1, 3 and 5 meV along the massless eigenvector, holding oscillation angles, oriented Dirac phase and squared mass splittings fixed by shifting m2,m3 in quadrature. Leave the existing massive-column phase difference fixed and choose the new phase to keep |M_ee|=3 meV by exact circle intersection. Test all phase branches and report the minimum attained eμ gap. This is a rank-three low-energy extension outside the original SEED texture, not an original-gate or UV result.

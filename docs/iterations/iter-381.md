@@ -1,0 +1,3 @@
+# Iteration 381 / Probe 420 — phase gap with both scalar requirements
+
+Preregistered test. For `(+,+)` only, cover the full phase interval `[255.1°,256.25°]` with the original 314 angular, ratio and reactor gates, zero lightest mass and common `|Mee|=3 meV`. Require the intersection of both atmospheric scalar intervals (`[.002454,.002576] eV²`) and the JUNO solar interval `[.0000738,.0000762] eV²`. Do not sum likelihoods. Start with a numerical root screen, independently replay any interior counterexample, and otherwise apply the reduced tau-direction enclosure from 355 with an explicit 130,000-box limit and saved remainder if not resolved.

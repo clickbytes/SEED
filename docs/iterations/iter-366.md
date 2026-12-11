@@ -1,0 +1,3 @@
+# Iteration 366 · finite operator coverage at exact 317
+
+Probe 405. Enumerate the finite scale-equivalence representatives of 185 for both alignments, all four up-sign pairs and both strict orientations, holding the exact second 317 target. In each four-coordinate charged inverse chart evaluate a seeded common cloud of 128 points plus all six archived starts, then locally refine the best ranked sign/orientation per operator and alignment. Ranking includes penalties for chart-box and orientation violations. Independently audit all refinements. Attempt cross-operator common-CKM inverse only for verified alternative exact-neutrino anchors. The finite operator enumeration is exhaustive only in the listed catalogue, not in continuous coordinates or feasible basins.

@@ -1,0 +1,3 @@
+# Iteration 349 · archived multistart contrast minimization
+
+Probe 388. Use the second successful 317 row, with both splittings fixed and phase 255°, including its exact reactor coordinate (0.021552683866168, near 0.02157). Enumerate the Cartesian product of independently verified original 102 and 120 starts, requiring at least eight distinct pairs. For each minimize the same maximum absolute scaled five contrasts as 344, using full unit-chart bounds, original gates with 10⁻⁸ inward margin and at most 180 SLSQP iterations. Independently reconstruct every start and terminal point, retain all residuals and statuses, and count equality only at verified maximum residual below 10⁻⁸. No global exclusion or independent evidence increment.

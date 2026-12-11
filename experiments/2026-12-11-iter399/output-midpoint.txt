@@ -1,0 +1,22 @@
+[
+  {
+    "dirac_phase": 255.0,
+    "midpoint_displacement_deg": 83.44400645694628,
+    "first_contact_meV": 1.1723496135024047,
+    "slope_abs_A_upper": 0.15767259204833753,
+    "first_column_weight": 0.6681503702207282,
+    "below_meV": 6.258868986064314e-05,
+    "above_meV": -6.258833579675382e-05,
+    "matrix_difference_meV": 4.712479177794664e-13
+  },
+  {
+    "dirac_phase": 257.5,
+    "midpoint_displacement_deg": 84.62637223029434,
+    "first_contact_meV": 1.2471147327917316,
+    "slope_abs_A_upper": 0.15665683667818095,
+    "first_column_weight": 0.6686014372362372,
+    "below_meV": 6.240225136000532e-05,
+    "above_meV": -6.240190106288068e-05,
+    "matrix_difference_meV": 3.5333429901479606e-13
+  }
+]

@@ -1,0 +1,113 @@
+{
+  "inputs": {
+    "saved_400_rows": 78596,
+    "saved_407_projection_exact_match": true,
+    "witness_masses_meV": [
+      2.9999999999999996,
+      2.9999999999999987
+    ],
+    "witness_phase_deg": 259.3468090223,
+    "reactor_stored_offset_from_decimal_floor": 9.2148511043888e-19
+  },
+  "covers": [
+    {
+      "phase": [
+        "257.5",
+        "259.3"
+      ],
+      "branch": "conjugate_direction",
+      "counts": {
+        "visited": 51,
+        "solar_splitting": 2,
+        "electron_direction": 24
+      },
+      "unresolved": 0,
+      "min_bound_gap_meV": null
+    },
+    {
+      "phase": [
+        "257.5",
+        "259.3"
+      ],
+      "branch": "equal_direction",
+      "counts": {
+        "visited": 30000,
+        "monotone_reactor": 21655,
+        "bound": 6849,
+        "monotone_phase": 20795,
+        "newton_empty": 5204,
+        "direction": 1024
+      },
+      "unresolved": 3847,
+      "min_bound_gap_meV": 1.164580705204088e-06,
+      "remaining_projection": [
+        [
+          0.028999999999999998,
+          0.030518750000000004
+        ],
+        [
+          0.5094273180583283,
+          0.5112018946695189
+        ],
+        [
+          0.021349999999999997,
+          0.022200000000000004
+        ],
+        [
+          257.49999999999994,
+          259.30000000000007
+        ]
+      ],
+      "covered_by_407": true
+    },
+    {
+      "phase": [
+        "259.3",
+        "259.34"
+      ],
+      "branch": "conjugate_direction",
+      "counts": {
+        "visited": 47,
+        "solar_splitting": 2,
+        "electron_direction": 22
+      },
+      "unresolved": 0,
+      "min_bound_gap_meV": null
+    },
+    {
+      "phase": [
+        "259.3",
+        "259.34"
+      ],
+      "branch": "equal_direction",
+      "counts": {
+        "visited": 30000,
+        "monotone_reactor": 21317,
+        "bound": 4538,
+        "monotone_phase": 20549,
+        "newton_empty": 5484,
+        "direction": 1024
+      },
+      "unresolved": 7909,
+      "min_bound_gap_meV": 5.781200576038259e-07,
+      "remaining_projection": [
+        [
+          0.028999999999999998,
+          0.030546875000000005
+        ],
+        [
+          0.5092188038307037,
+          0.5112135057484872
+        ],
+        [
+          0.021349999999999997,
+          0.022200000000000004
+        ],
+        [
+          259.29999999999995,
+          259.34000000000003
+        ]
+      ]
+    }
+  ]
+}
