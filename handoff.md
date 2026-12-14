@@ -1,5 +1,10 @@
 # Handoff
 
+## 2026-12-14 — universal scope
+
+Read [universal research](docs/universal-research.md) and [UV session handoff](docs/uv-session-handoff.md). Import and reproduce before promoting results. Preserve sealed rows; prioritize consistency and modular flavour, with UV mechanisms as competitors. The isolated exploration workspace is not a runtime dependency.
+
+
 ## State on 2026-12-09
 
 No iteration ran in this repository since iteration 165; the numbers to take next (section 6 below) are unchanged. What changed around it, from the lab's log (`LOG.md` of clickbytes/clickbytes, entries of 2026-12-08 and 2026-12-09):

@@ -1,5 +1,8 @@
 # The seed as an inverse problem: a base of seed functions built on λ
 
+> Scope update: this one-parameter formulation is a special case (SEED-I), not a requirement on the universal generator. See [universal research](universal-research.md).
+
+
 ![SEED as an inverse problem: the question as equations, the dimensionless outputs, what the repository has measured, the tree-level dependency graph, the mass hyperbola, running couplings, the Higgs quartic and its critical point, the one-loop criticality relation, the families of seed functions and the interactions as one kernel](figures/seed-function.svg)
 
 **Status.** This page sets out the owner's working framing of the SEED question (2026-12-07), translated and checked. It is a programme, not a result. The figure is drawn by [`scripts/make_seed_function_figure.py`](../scripts/make_seed_function_figure.py); every curve in it is computed, from CODATA/PDG masses written in the script and from the iteration-134 renormalisation-group profile ([`experiments/2026-12-07-iter134/figdata134.json`](../experiments/2026-12-07-iter134/figdata134.json)).

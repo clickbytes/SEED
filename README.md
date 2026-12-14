@@ -1,6 +1,9 @@
 <p align="center"><img src="docs/figures/header.svg" width="100%" alt="SEED and FOUNDATION: the Standard Model Lagrangian; the seed as the set S of 28 inputs, with observables O_k = F_k(S); the Higgs quartic lambda and the FOUNDATION, the condition lambda = beta_lambda = 0 at the Planck scale, which would remove one input; measured lambda(M_Pl) = -0.0103, critical top pole mass 170.97 GeV (171.15 with four-loop QCD), m_t(m_t) = 161.44 GeV."></p>
 
-# SEED and FOUNDATION
+# SEED
+
+> **Programme update (2026-12-14):** SEED now investigates minimal generative structures for laws, parameters and admissible histories. The original numerical inverse problem remains SEED-I. FOUNDATION is optional, not a universal premise. See [universal scope and priorities](docs/universal-research.md) and [UV session handoff (pending reproduction)](docs/uv-session-handoff.md).
+
 
 **Status: a computational research notebook, not a theory.** Evidence through iteration 165 (2026-12-07). Unpublished and not peer reviewed. Nothing new has been found in the structure of known laws. One candidate relation, the FOUNDATION, carries sealed numerical predictions that no measurement has yet decided. This repository says of every statement whether it was measured, computed, imported or is open.
 

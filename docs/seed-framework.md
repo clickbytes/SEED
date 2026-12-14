@@ -1,5 +1,8 @@
 # The seed framework: what we look for, how it is scored, in what order
 
+> The historical numerical scoring framework remains intact. For broader candidates, apply the full input/decoder accounting and distinct completion levels in [universal research](universal-research.md); do not silently change frozen gates.
+
+
 Written 2026-12-07 at the owner's question "what framework should we set for searching for what we want?". It does not replace [`methodology.md`](methodology.md) (the hard rules, levels I to III, explore and confirm); it narrows them to the one question of the programme: **is there a short rule from which the free numbers of physics follow?** Everything here is drawn from what iterations 1 to 148 taught; nothing is new physics.
 
 ## 1. What counts as found

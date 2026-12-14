@@ -1,5 +1,8 @@
 # Plan graph (2026-12-07, after iteration 165): the only live plan
 
+> Current strategic extension: [universal research graph and priorities](universal-research.md). Existing node IDs, watches and sealed predictions remain valid within their own scopes. [UV handoff](uv-session-handoff.md) awaits repository reproduction.
+
+
 Grown from [review 156](review-156.md) at the owner's request ("from this a graph plan, a tree, should grow"). It follows the process of [`framework-core.md`](framework-core.md). It replaces `plan.md`, `plan-tree.md`, `roadmap.md` and `next-steps.md`, which are kept as history. After every merge, the node that changed gets its new status here (framework core, step 10).
 
 The whole plan, history included, as one generated tree: [`plan-tree-full.md`](plan-tree-full.md).

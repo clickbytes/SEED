@@ -1,5 +1,8 @@
 # FOUNDATION
 
+> Programme scope: FOUNDATION is an optional boundary hypothesis in SEED; neither a universal axiom nor a generic consequence of an interacting UV fixed point. Its historical definition and sealed tests below are unchanged. See [UV handoff](uv-session-handoff.md).
+
+
 The one page that says what FOUNDATION is, what follows from it, what does not, and what decides it. Other projects of the lab link here; their terms are in the [glossary](https://github.com/clickbytes/clickbytes/blob/main/GLOSSARY.md). Not a new result: every number is cited from the record that carries it.
 
 ## Definition
