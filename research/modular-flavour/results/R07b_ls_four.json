@@ -1,0 +1,199 @@
+{
+ "frozen_spec": "R07b \u2014 Litim-Sannino 4-coupling system (g, y, h, v), betas SOURCE-VERIFIED (sources/litim_sannino_betas.md, eqs 23,32,33).\n\nFROZEN SPEC (before running)\nHypothesis: the UV fixed point FP1 (alpha_h>0) of the 4-coupling NLO/one-loop-quartic system has exactly ONE negative\n  (UV-relevant) stability eigenvalue and three positive ones; the 4-d coupling space reduces to a 1-d UV critical surface.\nQuantitative targets from the paper (text-extracted, not tuned): alpha_h* = (sqrt23-1)/19*eps at LO (=0.1998 eps);\n  alpha_v1* = -0.1373 eps, alpha_v2* = -0.8723 eps (LO, 'up to quadratic corrections'); theta_1 ~ -0.608 eps^2, theta_2 ~ 2.737 eps,\n  theta_3 ~ 16*sqrt23/19 eps = 4.04 eps (LO).\nInputs: SU(Nc), Nf (-> eps = Nf/Nc - 11/2 per eq 19), scalar sector content. eps stays an INPUT. alpha_v (double-trace) included.\nAssumptions: perturbative truncation as in the paper (NLO gauge, 1-loop Yukawa/quartics); the paper notes NNLO shifts the values\n  (we do not include eq 34 here) -> comparison to LO targets only valid at small eps.\nControls: analytic vs finite-difference Jacobian; all 4 sign combinations of FP found (h1,h2) x (v1,v2) but only FP with\n  alpha_h>0 and alpha_v>0-stability is claimed (stability of potential needs alpha_h>0 and alpha_v+alpha_h>0).\nPass: eigenvalue sign pattern (1 negative, 3 positive) at eps=0.01 for the stable FP; |value - target|/target < 3% at eps=0.001\n  for alpha_h, alpha_v1,2 and for LO eigenvalues. Fail: otherwise. Budget: closed-form solve, eps in {0.001,0.01,0.05,0.1}.\n",
+ "rows": [
+  {
+   "eps": 0.001,
+   "sign_h": 1,
+   "sign_v": 1,
+   "fp": [
+    0.0004565790577067891,
+    0.00021069638103682003,
+    0.00019996395690809814,
+    -0.0001373804813319335
+   ],
+   "beta_residual": 1.49736121908231e-22,
+   "eigs": [
+    -6.07481037003889e-07,
+    0.0027452952451178796,
+    0.0029431649840212445,
+    0.004042208834676845
+   ],
+   "n_neg": 1,
+   "h/eps": 0.19996395690809812,
+   "v/eps": -0.1373804813319335,
+   "stable_potential": true
+  },
+  {
+   "eps": 0.001,
+   "sign_h": 1,
+   "sign_v": -1,
+   "fp": [
+    0.0004565790577067891,
+    0.00021069638103682003,
+    0.00019996395690809814,
+    -0.0008731717273372791
+   ],
+   "beta_residual": 1.0587973597208335e-22,
+   "eigs": [
+    -0.0029431649840196564,
+    -6.07481037003889e-07,
+    0.0027452952451178796,
+    0.004042208834676845
+   ],
+   "n_neg": 2,
+   "h/eps": 0.19996395690809812,
+   "v/eps": -0.8731717273372791,
+   "stable_potential": false
+  },
+  {
+   "eps": 0.01,
+   "sign_h": 1,
+   "sign_v": 1,
+   "fp": [
+    0.004605654130231769,
+    0.0021224212581713218,
+    0.0020163001952627556,
+    -0.001385642836901233
+   ],
+   "beta_residual": 1.0007035769137985e-20,
+   "eigs": [
+    -6.0120204472071206e-05,
+    0.02822618461292398,
+    0.029665345461725154,
+    0.04075048815681509
+   ],
+   "n_neg": 1,
+   "h/eps": 0.20163001952627554,
+   "v/eps": -0.1385642836901233,
+   "stable_potential": true
+  },
+  {
+   "eps": 0.01,
+   "sign_h": 1,
+   "sign_v": -1,
+   "fp": [
+    0.004605654130231769,
+    0.0021224212581713218,
+    0.0020163001952627556,
+    -0.008801979202321111
+   ],
+   "beta_residual": 1.0007035769137985e-20,
+   "eigs": [
+    -0.029665345461521865,
+    -6.0120204472071206e-05,
+    0.02822618461292398,
+    0.04075048815681509
+   ],
+   "n_neg": 2,
+   "h/eps": 0.20163001952627554,
+   "v/eps": -0.8801979202321111,
+   "stable_potential": false
+  },
+  {
+   "eps": 0.05,
+   "sign_h": 1,
+   "sign_v": 1,
+   "fp": [
+    0.0239575713240673,
+    0.01097293343087052,
+    0.01046992821374429,
+    -0.007204138968086787
+   ],
+   "beta_residual": 0.0,
+   "eigs": [
+    -0.0014368873056793997,
+    0.15377747339829356,
+    0.15978016410777915,
+    0.21141058514158492
+   ],
+   "n_neg": 1,
+   "h/eps": 0.2093985642748858,
+   "v/eps": -0.14408277936173572,
+   "stable_potential": true
+  },
+  {
+   "eps": 0.05,
+   "sign_h": 1,
+   "sign_v": -1,
+   "fp": [
+    0.0239575713240673,
+    0.01097293343087052,
+    0.01046992821374429,
+    -0.04564850731776089
+   ],
+   "beta_residual": 0.0,
+   "eigs": [
+    -0.15377747340263037,
+    -0.0014368873056793997,
+    0.15978016410777915,
+    0.21141058514158492
+   ],
+   "n_neg": 2,
+   "h/eps": 0.2093985642748858,
+   "v/eps": -0.9129701463552178,
+   "stable_potential": false
+  },
+  {
+   "eps": 0.1,
+   "sign_h": 1,
+   "sign_v": 1,
+   "fp": [
+    0.05045871559633028,
+    0.022935779816513766,
+    0.022003180326715197,
+    -0.015163301156953322
+   ],
+   "beta_residual": 2.151809062330757e-18,
+   "eigs": [
+    -0.005445345057749282,
+    0.32248759523900716,
+    0.3740562925109962,
+    0.4437940044925079
+   ],
+   "n_neg": 1,
+   "h/eps": 0.22003180326715197,
+   "v/eps": -0.1516330115695332,
+   "stable_potential": true
+  },
+  {
+   "eps": 0.1,
+   "sign_h": 1,
+   "sign_v": -1,
+   "fp": [
+    0.05045871559633028,
+    0.022935779816513766,
+    0.022003180326715197,
+    -0.09578519996642124
+   ],
+   "beta_residual": 1.5405625878717098e-18,
+   "eigs": [
+    -0.3224875952476808,
+    -0.005445345057749282,
+    0.3740562925109962,
+    0.4437940044925079
+   ],
+   "n_neg": 2,
+   "h/eps": 0.22003180326715197,
+   "v/eps": -0.9578519996642123,
+   "stable_potential": false
+  }
+ ],
+ "checks": {
+  "h_rel_err": 0.0009177588414421445,
+  "v1_rel_err": 0.0005861713906300205,
+  "v2_rel_err": 0.0009993435025554716,
+  "theta2_rel_err_eps0.001": 0.0030307800942196814,
+  "eig_over_eps_all": [
+   -0.000607481037003889,
+   2.7452952451178794,
+   2.9431649840212444,
+   4.042208834676845
+  ],
+  "theta3_rel_err_eps0.001": 0.0008948329075309983,
+  "n_neg_for_h>0_fps_eps0.01": [
+   1,
+   2
+  ],
+  "jac_fd_vs_series_theta1_eps0.001": -0.607481037003889
+ }
+}

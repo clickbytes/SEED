@@ -1,0 +1,57 @@
+{
+ "A_tb5": {
+  "R_b": {
+   "value": 0.7463263727764888,
+   "sigma_exp": 0.009418072295409677,
+   "pull_exp": -26.934771709827547,
+   "pull_with_20pct": -1.6961090028129484,
+   "target": 1.0,
+   "within20pct_of_a_simple_number": false
+  },
+  "R_s": {
+   "value": 0.23100578204986558,
+   "sigma_exp": 0.013170393367726105,
+   "pull_exp": -7.769513667998726,
+   "pull_with_20pct": -2.129973027801884,
+   "target": 0.3333333333333333,
+   "within20pct_of_a_simple_number": false
+  },
+  "R_d": {
+   "value": 2.4611375513751503,
+   "sigma_exp": 0.33379738066623854,
+   "pull_exp": -1.6143399554224007,
+   "pull_with_20pct": -0.9060561289855151,
+   "target": 3.0,
+   "within20pct_of_a_simple_number": true
+  }
+ },
+ "B_tb10": {
+  "R_b": {
+   "value": 0.7434310548704639,
+   "sigma_exp": 0.009109988493911885,
+   "pull_exp": -28.163476309657096,
+   "pull_with_20pct": -1.7223434184128965,
+   "target": 1.0,
+   "within20pct_of_a_simple_number": false
+  },
+  "R_s": {
+   "value": 0.23153364985303282,
+   "sigma_exp": 0.01319962378213675,
+   "pull_exp": -7.712317044828773,
+   "pull_with_20pct": -2.114164720469042,
+   "target": 0.3333333333333333,
+   "within20pct_of_a_simple_number": false
+  },
+  "R_d": {
+   "value": 2.4694478766148986,
+   "sigma_exp": 0.334398373809564,
+   "pull_exp": -1.5865870319310962,
+   "pull_with_20pct": -0.8895207841994557,
+   "target": 3.0,
+   "within20pct_of_a_simple_number": true
+  }
+ },
+ "observed_hits_simple": 2,
+ "null_expected_hits": 2.958,
+ "note": "6 ratios (2 data sets x 3) are NOT independent: same GUT-scale inputs; null is per-ratio hit probability"
+}

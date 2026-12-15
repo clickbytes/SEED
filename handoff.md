@@ -1,5 +1,12 @@
 # Handoff
 
+## 2026-12-15 — modular flavour phase 3 imported
+
+An external autonomous run (three hours, own working tree, own history) tested branch C of [universal research](docs/universal-research.md). Its scripts, outputs and notebooks are in [`research/modular-flavour/`](research/modular-flavour/README.md); the write-up is [`docs/modular-flavour-phase3.md`](docs/modular-flavour-phase3.md); two findings, [F009](findings/F009-modular-flavour-grammars-fit-anything.md) and [F010](findings/F010-quark-tau-link-fails.md), were opened on the rule that nothing is promoted before reproduction here, so both say so.
+- State in three lines: minimal A4/S4 modular grammars are too rigid at P = 2 (chi2 274) and too flexible at P = 3 or 4 (fit NuFIT and 7 to 10 of 10 random targets); the quark link at zero extra parameters fails (chi2 5224); asymptotic-safety Higgs criticality is falsified at M_Pl and not excluded for a free scale of about 4e17 GeV. Classification unchanged: no seed candidate.
+- First step for the next session: run `python research/modular-flavour/experiments/V01_benchmark_W2.py` (control, minutes) and then `census_modular.py` and `census_seesaw.py`; do not rely on single chi2 of non-passing combinations (they are upper bounds).
+- Waits for the owner: the branch-ranking bandit (`research.py`) weights recently falsified branches high; fix needs a decision. Next informative options: A5 with P below the observable count, a model that predicts the GUT common factor, a new measurement of δ, Σm_ν or m_bb. Sealed rows are untouched.
+
 ## 2026-12-14 — universal scope
 
 Read [universal research](docs/universal-research.md) and [UV session handoff](docs/uv-session-handoff.md). Import and reproduce before promoting results. Preserve sealed rows; prioritize consistency and modular flavour, with UV mechanisms as competitors. The isolated exploration workspace is not a runtime dependency.

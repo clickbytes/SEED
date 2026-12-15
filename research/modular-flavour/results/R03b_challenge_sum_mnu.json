@@ -1,0 +1,26 @@
+{
+ "frozen_spec": "R03b-challenge: is the large Sum m_nu of the A4 see-saw (Example 3) structural?\nFROZEN SPEC (written before running; it only ASKS about neutrino-mass spectrum, which depends only on (tau, g2/g1), not on the charged-lepton sector)\nQuestion: over the full parameter space (tau in fundamental domain, g2/g1 complex with |g2/g1| log-uniform in [1e-3,1e3], random phase), among points with NORMAL\nordering and r = |dm21^2|/|m3^2-(m1^2+m2^2)/2| within 3 sigma (0.0298\u00b13*2.7%) [model's own definition of r, see agent notes], what is the minimum of\nSum m_nu after scaling to the atmospheric splitting m3^2-(m1^2+m2^2)/2 = 2.4755e-3 eV^2 (=2.513e-3 - 7.49e-5/2)?\nPrediction (hypothesis H): min Sum m_nu >= 0.12 eV for ALL such points (structural tension with Planck). Falsified (H false) if any sampled point gives Sum < 0.12 eV.\nSamples: 4e6 (budget), seed fixed. Also record: smallest m_lightest. Stop after sampling. Limitations: random sampling cannot prove nonexistence.\n",
+ "N_samples": 4000000,
+ "n_points_normal_and_r_within_3sigma": 78056,
+ "min_sum_mnu_eV": 0.05833531222917035,
+ "percentiles_sum_1_5_50": [
+  0.058476824047116197,
+  0.0589501465909064,
+  0.11491276595198777
+ ],
+ "min_m_lightest_eV": 2.3570753608689642e-08,
+ "argmin": {
+  "sum": 0.05833531222917035,
+  "m_lightest": 7.460414594043201e-08,
+  "tau": [
+   0.009183345778650764,
+   1.2341574453051638
+  ],
+  "g2": [
+   180.84125080078854,
+   -529.6015578172743
+  ]
+ },
+ "fraction_below_0.12": 0.9408373475453521,
+ "hypothesis_H_holds": false
+}

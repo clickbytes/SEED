@@ -1,0 +1,21 @@
+{
+ "frozen_spec": "R02d \u2014 dimension of the space of anomaly-free extra/gauged U(1) charge assignments, vs Yukawa texture.\n\nFROZEN SPEC (before running)\nHypothesis: with generic (all-entries-nonzero) Yukawas the anomaly-free abelian charge space (incl. hypercharge) is 2-dimensional {Y, B-L} (needs nuc); with diagonal (flavour-conserving) Yukawas it\n  grows to 4 ({Y, B-L, L_e-L_mu, L_mu-L_tau} type) \u2014 i.e. flavour structure of the Yukawas is what restricts abelian symmetries, anomaly cancellation alone does not.\nInputs: SM gauge group, 3 generations of Q,uc,dc,L,ec and 3 nuc (fixed), Higgs doublet H (charge qH). Charges are real numbers of an abelian U(1)' commuting with the SM.\nEquations: linear: SU3^2 U1', SU2^2 U1', grav^2 U1' ; mixed with hypercharge Y: U1_Y^2 U1' (linear in q', quadratic in Y fixed) and U1_Y U1'^2 (quadratic in q'); cubic U1'^3.\n  Yukawa invariance: for each ALLOWED entry (i,j): q_Qi + q_uj - qH' ... pattern generic = all (i,j) allowed; diagonal = only i=j allowed (up, down, charged lepton, Dirac neutrino).\n  Majorana mass for nuc NOT assumed (B-L unbroken at this level), so no constraint from M_R (declared; adding generic M_R would break B-L and remove it).\nComputation: 1) solve LINEAR constraints (3 SM-anomaly + U1_Y^2 U1' + Yukawa) -> nullspace dimension d_lin (exact, sympy rational). 2) on that nullspace test whether the quadratic (Y U1'^2) and cubic (U1'^3) polynomials vanish identically;\n  if not, report the dimension of the largest subspace found by solving them (via sympy solve on the parametrised space, dimension of solution set).\nBaseline: SM hypercharge must be in the solution set (instrument check); a random vector must violate.\nPass: dimensions as hypothesised (2 generic, 4 diagonal). Fail: otherwise (report whatever is found). Budget: exact algebra only.\n",
+ "runs": [
+  {
+   "texture": "generic",
+   "d_linear": 2,
+   "quad_identically_zero": true,
+   "cubic_identically_zero": true,
+   "quad": "0",
+   "cubic": "0"
+  },
+  {
+   "texture": "diagonal",
+   "d_linear": 6,
+   "quad_identically_zero": true,
+   "cubic_identically_zero": true,
+   "quad": "0",
+   "cubic": "0"
+  }
+ ]
+}

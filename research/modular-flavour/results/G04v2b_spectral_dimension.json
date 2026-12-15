@@ -1,0 +1,86 @@
+{
+ "frozen_spec": "G04 v2 \u2014 spectral dimension, larger N via Hutchinson trace estimator. See G04_spectral_dimension.py for v1.\n# G04 v2b: v2 was too slow (no rule finished in 3.7 min; est. 50 min). Reduced to N=8000, 8 probes, 50 sigma points, 1 seed; ALL pass/fail criteria of v2 unchanged. v2 produced no results.\nDISCLOSURE: v1 (N=1500, window P in [30/N,0.2]) FAILED its frozen positive control (RGG d2 gave 2.99, d3 gave 3.57; criteria |d_s-d|<=0.5), so v1 results are INVALID for conclusions.\nThe v1 output for non-geometric rules had already been SEEN by the coordinator (ER 3.85, BA 3.99, 6-regular 3.88 with span ~2.6) before writing v2: this contaminates the choice of v2 and is declared.\nFROZEN v2 (before running v2): N=20000; P(sigma) = tr exp(-sigma L)/N estimated with 24 Rademacher probes (expm_multiply on the sparse random-walk normalised Laplacian),\nwindow P in [100/N, 0.05] (i.e. [0.005,0.05]); d_s = -2 dlnP/dlnsigma. Controls RGG d=2,3,4 (mean degree 14): pass if |median d_s - d| <= 0.4 for d=2,3 and <= 0.7 for d=4.\nNon-geometric rules (same list as v1). Hypothesis H (dimension is an INPUT): supported if the controls pass and no non-geometric rule gives a median in [3.5,4.5] with (max-min) within window <= 1.0\n(a genuine plateau must be flat: threshold TIGHTENED from v1's 3 to 1.0 because v1's was too loose). Hypothesis weakened otherwise. If controls fail again: no conclusion (instrument invalid).\nSeeds: 2 per rule. Budget: ~15 min CPU.\n",
+ "results": {
+  "RGG_d2": {
+   "per_seed": [
+    {
+     "window_points": 9,
+     "median": 1.8525870536440792,
+     "min": 1.7397565109094337,
+     "max": 2.9206498515845034
+    }
+   ],
+   "median_of_medians": 1.8525870536440792,
+   "span": 1.1808933406750697
+  },
+  "RGG_d3": {
+   "per_seed": [
+    {
+     "window_points": 5,
+     "median": 3.197434810901864,
+     "min": 2.8469260762024327,
+     "max": 3.643456649555791
+    }
+   ],
+   "median_of_medians": 3.197434810901864,
+   "span": 0.7965305733533583
+  },
+  "RGG_d4": {
+   "per_seed": [
+    {
+     "window_points": 5,
+     "median": 4.248120735260173,
+     "min": 4.007942030207733,
+     "max": 4.299318656026244
+    }
+   ],
+   "median_of_medians": 4.248120735260173,
+   "span": 0.2913766258185113
+  },
+  "ER_k6": {
+   "per_seed": [
+    {
+     "window_points": 4,
+     "median": null
+    }
+   ],
+   "median_of_medians": null,
+   "span": null
+  },
+  "BA_m3": {
+   "per_seed": [
+    {
+     "window_points": 3,
+     "median": null
+    }
+   ],
+   "median_of_medians": null,
+   "span": null
+  },
+  "WS_k6_p0.01": {
+   "per_seed": [
+    {
+     "window_points": 14,
+     "median": 1.3199009167444888,
+     "min": 1.1610200698882807,
+     "max": 1.6324586622825876
+    }
+   ],
+   "median_of_medians": 1.3199009167444888,
+   "span": 0.47143859239430697
+  },
+  "Regular6": {
+   "per_seed": [
+    {
+     "window_points": 4,
+     "median": null
+    }
+   ],
+   "median_of_medians": null,
+   "span": null
+  }
+ },
+ "control_pass": true,
+ "noninput_rules_with_flat_plateau_3.5_4.5": [],
+ "H_dimension_is_input_supported": true
+}

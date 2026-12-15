@@ -1,0 +1,48 @@
+{
+ "frozen_spec": "R05b \u2014 Retrospective alpha3 'prediction' from 1-loop MSSM-like running (positive-control extension of R05a).\n\nFROZEN SPEC (before running)\nHypothesis: with MSSM-like content (b=(33/5,1,-3)) above M_S=1 TeV, requiring alpha1=alpha2 at M_G determines alpha_G and M_G; the implied alpha3(M_S) then agrees with the SM-3-loop-evolved measured value within 3 input-sigma\n  (alpha3(MZ)=0.1184\u00b10.0007 -> ~0.6% in alpha3, propagated). This is ONE retrospective prediction (3 couplings - 2 free parameters M_G, alpha_G), NOT blind (alpha3 known).\nInputs: SM 3-loop running M_t->M_S from R05a machinery (declared: mixed-order matching: SM 3-loop below, MSSM 1-loop above; no threshold corrections at M_S or M_G; yb,ytau tree estimates).\nNew inputs introduced vs SM-only: field content (MSSM spectrum), M_S (scanned 0.5..10 TeV for sensitivity; 1 TeV is the frozen value). Count them in accounting.\nPass: |alpha3_pred(M_S)/alpha3_meas(M_S) - 1| < 3 sigma_input (=1.8%) at M_S=1 TeV. Fail: otherwise. Also report the same at 2-loop-like theory error scale: typical threshold corrections are O(1-3%) in alpha3 (NOT modelled -> declared limitation).\nBudget: analytic. Control: with SM slopes (b=(41/10,-19/6,-7)) the same procedure must fail (large discrepancy), reproducing R05a's failure.\n",
+ "MSSM": [
+  {
+   "M_S": 500.0,
+   "M_G_GeV": 1.3520386335227162e+16,
+   "alpha_G_inv": 25.538633072545387,
+   "alpha3_inv_pred": 10.77142563090985,
+   "alpha3_inv_meas": 10.448496626445618,
+   "rel_diff_alpha3": -0.029980154487401323
+  },
+  {
+   "M_S": 1000.0,
+   "M_G_GeV": 1.104281568313231e+16,
+   "alpha_G_inv": 26.019105606522785,
+   "alpha3_inv_pred": 11.679499324162848,
+   "alpha3_inv_meas": 11.241260367125673,
+   "rel_diff_alpha3": -0.037522067074445165
+  },
+  {
+   "M_S": 3000.0,
+   "M_G_GeV": 8008144255646886.0,
+   "alpha_G_inv": 26.782109325969053,
+   "alpha3_inv_pred": 13.12047124709938,
+   "alpha3_inv_meas": 12.494816729210518,
+   "rel_diff_alpha3": -0.047685369382382436
+  },
+  {
+   "M_S": 10000.0,
+   "M_G_GeV": 5627930959141641.0,
+   "alpha_G_inv": 27.619995133112617,
+   "alpha3_inv_pred": 14.701621773755807,
+   "alpha3_inv_meas": 13.865170380906873,
+   "rel_diff_alpha3": -0.05689517834978597
+  }
+ ],
+ "SM_control": {
+  "M_S": 1000.0,
+  "M_G_GeV": 11260242765229.076,
+  "alpha_G_inv": 42.46360822390804,
+  "alpha3_inv_pred": 16.678628119847968,
+  "alpha3_inv_meas": 11.241260367125673,
+  "rel_diff_alpha3": -0.32600809333063174
+ },
+ "sigma_input_rel": 0.005912162162162162,
+ "pass": false,
+ "control_fails": true
+}

@@ -1,0 +1,11 @@
+{
+ "eta_NPA1": 0.7071068518971515,
+ "chsh_NPA1": 2.828427407588606,
+ "target_1_over_sqrt2": 0.7071067811865475,
+ "abs_err": 7.07106040387373e-08,
+ "eta_local_LP": 0.5,
+ "eta_NS": null,
+ "random_quantum_max_CHSH": 2.3303069720593266,
+ "random_quantum_within_Tsirelson": "1000/1000",
+ "PASS": true
+}

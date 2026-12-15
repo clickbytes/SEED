@@ -1,0 +1,204 @@
+{
+ "frozen_spec": "G04 \u2014 spectral dimension of graph-generating rules. Does any simple rule that does NOT build the dimension in produce a finite d_s ~ 4?\n\nFROZEN SPEC (before running)\nHypothesis H: dimension is an INPUT of graph-based generators, not an output. Test: positive control = random geometric graphs (RGG) on a periodic unit d-torus, d=2,3,4 (dimension\n  put in by hand); expected plateau d_s ~ d. Rules without built-in dimension: Erdos-Renyi (mean degree 6), Barabasi-Albert (m=3), Watts-Strogatz (k=6, p=0.01 and p=0.1), random 6-regular.\nObservable: d_s(sigma) = -2 dlnP/dlnsigma, P(sigma)= (1/N) sum_i exp(-sigma * mu_i), mu_i eigenvalues of the normalised graph Laplacian (random-walk), N=1500 nodes, 3 seeds.\nPlateau definition (frozen): window sigma where P in [30/N, 0.2] (avoids t->0 lattice and finite-size saturation); report median and min/max of d_s over window.\nPass (positive control): |median d_s - d| <= 0.5 for d=2,3 and <= 0.9 for d=4 (finite-size bias grows with d). Hypothesis H supported if for every non-geometric rule median d_s is\n  either > 8 (effectively infinite) or window empty/ unstable (max-min > 3) \u2014 i.e. no rule yields a stable plateau within 0.5 of 4 without tuning; Hypothesis H weakened if some rule gives a stable\n  plateau in [3.5,4.5] with zero tuned parameters (WS small-world rings have d_s=1 at small sigma; checked).\nLimitations: finite N; the only statement is about THIS rule list (no search over rules). Budget: 7 rule-instances x 3 seeds, dense eigh N=1500.\n",
+ "results": {
+  "RGG_d2": {
+   "per_seed": [
+    {
+     "window_points": 62,
+     "median": 3.011225327024597,
+     "min": 1.9198667615341947,
+     "max": 3.4418954497379843
+    },
+    {
+     "window_points": 63,
+     "median": 2.983972811382287,
+     "min": 1.868810242649829,
+     "max": 3.4312994407450503
+    },
+    {
+     "window_points": 63,
+     "median": 2.9854984152566146,
+     "min": 1.8519763723375888,
+     "max": 3.4344727679683302
+    }
+   ],
+   "median_of_medians": 2.9854984152566146,
+   "span_max_min": 1.5899190774003955
+  },
+  "RGG_d3": {
+   "per_seed": [
+    {
+     "window_points": 51,
+     "median": 3.5384151654471623,
+     "min": 2.8936966975349634,
+     "max": 3.8211585099799805
+    },
+    {
+     "window_points": 50,
+     "median": 3.5689932742789594,
+     "min": 2.901514861423543,
+     "max": 3.842963835930206
+    },
+    {
+     "window_points": 50,
+     "median": 3.5821276811504745,
+     "min": 2.904969354975904,
+     "max": 3.857685536585578
+    }
+   ],
+   "median_of_medians": 3.5689932742789594,
+   "span_max_min": 0.9639888390506144
+  },
+  "RGG_d4": {
+   "per_seed": [
+    {
+     "window_points": 45,
+     "median": 4.102061467928024,
+     "min": 2.953052899448849,
+     "max": 4.345822622365006
+    },
+    {
+     "window_points": 45,
+     "median": 4.111352230239277,
+     "min": 2.957514206651169,
+     "max": 4.350486562651483
+    },
+    {
+     "window_points": 45,
+     "median": 4.1068038822489115,
+     "min": 2.95650568093955,
+     "max": 4.343680846159941
+    }
+   ],
+   "median_of_medians": 4.1068038822489115,
+   "span_max_min": 1.3974336632026336
+  },
+  "ER_k6": {
+   "per_seed": [
+    {
+     "window_points": 45,
+     "median": 3.853808601217551,
+     "min": 2.732208095987154,
+     "max": 5.236702236777347
+    },
+    {
+     "window_points": 45,
+     "median": 3.9122302866302476,
+     "min": 2.7597554999636387,
+     "max": 5.328827980849923
+    },
+    {
+     "window_points": 46,
+     "median": 3.8296750827175217,
+     "min": 2.7100645997679322,
+     "max": 5.210471164041081
+    }
+   ],
+   "median_of_medians": 3.853808601217551,
+   "span_max_min": 2.6187633810819904
+  },
+  "BA_m3": {
+   "per_seed": [
+    {
+     "window_points": 44,
+     "median": 3.9987547615067243,
+     "min": 2.795382392692325,
+     "max": 5.4284849326300275
+    },
+    {
+     "window_points": 44,
+     "median": 3.987366545337487,
+     "min": 2.7883913909030866,
+     "max": 5.423507422273417
+    },
+    {
+     "window_points": 44,
+     "median": 3.9929452253307076,
+     "min": 2.7908780320319266,
+     "max": 5.432992900332778
+    }
+   ],
+   "median_of_medians": 3.9929452253307076,
+   "span_max_min": 2.644601509429691
+  },
+  "WS_k6_p0.01": {
+   "per_seed": [
+    {
+     "window_points": 129,
+     "median": 1.2096991115480478,
+     "min": 1.121979310415071,
+     "max": 2.187502767305972
+    },
+    {
+     "window_points": 119,
+     "median": 1.3576837319658068,
+     "min": 1.2092705206358687,
+     "max": 2.2069248218792055
+    },
+    {
+     "window_points": 126,
+     "median": 1.2578781623338173,
+     "min": 1.1464552007149393,
+     "max": 2.1918421879052303
+    }
+   ],
+   "median_of_medians": 1.2578781623338173,
+   "span_max_min": 1.0849455114641344
+  },
+  "WS_k6_p0.1": {
+   "per_seed": [
+    {
+     "window_points": 78,
+     "median": 2.264957519117445,
+     "min": 2.0282347527231224,
+     "max": 2.5919592129920375
+    },
+    {
+     "window_points": 77,
+     "median": 2.3246377008086796,
+     "min": 2.0882007734323196,
+     "max": 2.710210207489041
+    },
+    {
+     "window_points": 80,
+     "median": 2.215293152799518,
+     "min": 1.9653827979031888,
+     "max": 2.564840470799851
+    }
+   ],
+   "median_of_medians": 2.264957519117445,
+   "span_max_min": 0.7448274095858523
+  },
+  "Regular6": {
+   "per_seed": [
+    {
+     "window_points": 45,
+     "median": 3.878804727947056,
+     "min": 2.742724544039916,
+     "max": 5.283880926334035
+    },
+    {
+     "window_points": 45,
+     "median": 3.8810120875383944,
+     "min": 2.743414393501503,
+     "max": 5.289732476406954
+    },
+    {
+     "window_points": 45,
+     "median": 3.8807522633516527,
+     "min": 2.743307493662904,
+     "max": 5.288942175189362
+    }
+   ],
+   "median_of_medians": 3.8807522633516527,
+   "span_max_min": 2.5470079323670376
+  }
+ },
+ "control_pass": false,
+ "noninput_rules_with_plateau_3.5_4.5": [
+  "ER_k6",
+  "BA_m3",
+  "Regular6"
+ ],
+ "H_dimension_is_input_supported": false
+}

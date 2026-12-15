@@ -1,0 +1,117 @@
+{
+ "frozen_spec": "R08F2 \u2014 FOUNDATION test redone with 3-loop RGEs (+4-loop QCD) and yb, ytau. Same hypothesis and pass criteria as R08F (frozen, UNCHANGED):\nStep 0 instrument tolerances: couplings 1.5% relative, lambda 0.003 absolute vs paper eqs 61a-e; Step 1: solve lambda(M_Pl)=0 & beta_lambda(M_Pl)=0 for (Mt,Mh);\npass iff both within 3 sigma of (173.34\u00b10.82, 125.15\u00b10.24). NEW declared inputs: yb(Mt), ytau(Mt) NOT in source: estimated tree-level yb=sqrt2*2.7/246.22=0.0155,\nytau=sqrt2*1.777/246.22=0.0102 (running mass effects ignored); robustness: vary both by \u00b150%. Equations parsed from sources/sm_rge_3loop.md (no hand typing).\nAdditional pre-declared robustness (learned from R08F): sensitivity of (Mt*,Mh*) to a shift of beta_lambda by \u00b15e-5 (residual 4-loop+ uncertainty proxy).\n",
+ "central_by_loop": {
+  "1-loop": {
+   "g1": 0.6131242906658291,
+   "g2": 0.5039071786779777,
+   "g3": 0.4895541744628774,
+   "yt": 0.40494961140083097,
+   "lambda": -0.03371712629581786,
+   "beta_lambda": 0.00021533308044700188
+  },
+  "2-loop": {
+   "g1": 0.6152261510106175,
+   "g2": 0.5054370665870879,
+   "g3": 0.4873950542256621,
+   "yt": 0.383257737792746,
+   "lambda": -0.015087832906293204,
+   "beta_lambda": 0.00018831277399374762
+  },
+  "3-loop": {
+   "g1": 0.6152662902606256,
+   "g2": 0.505501049461063,
+   "g3": 0.4874042836476694,
+   "yt": 0.38254692090209697,
+   "lambda": -0.014358357738694897,
+   "beta_lambda": 0.00018649388338845942
+  }
+ },
+ "step0": {
+  "g1": {
+   "paper": 0.6154,
+   "this": 0.6152662902606256,
+   "err": 0.0002172728946609058
+  },
+  "g2": {
+   "paper": 0.5055,
+   "this": 0.505501049461063,
+   "err": 2.0760851890243626e-06
+  },
+  "g3": {
+   "paper": 0.4873,
+   "this": 0.4874042836476694,
+   "err": 0.00021400297079704678
+  },
+  "yt": {
+   "paper": 0.3825,
+   "this": 0.38254692090209697,
+   "err": 0.00012266902509008767
+  },
+  "lambda": {
+   "paper": -0.0143,
+   "this": -0.014358357738694897,
+   "err": 5.835773869489712e-05
+  }
+ },
+ "step0_pass": true,
+ "lambda_MPl_vs_ybf": {
+  "0.5": -0.014354143458174025,
+  "1.0": -0.014358357738694897,
+  "1.5": -0.014365428289932867
+ },
+ "beta_MPl_vs_ybf": {
+  "0.5": 0.00018669462759003173,
+  "1.0": 0.00018649388338845942,
+  "1.5": 0.00018615925580541518
+ },
+ "solutions": {
+  "3loop_central": {
+   "Mt_star": 174.41412420966256,
+   "Mh_star": 132.13440037991973,
+   "converged": true,
+   "dMt_sigma": 1.3146082131263261,
+   "dMh_sigma": 29.1016682496655
+  },
+  "dbeta=-5e-05": {
+   "Mt_star": 175.47823703361695,
+   "Mh_star": 134.44694331431003,
+   "converged": true,
+   "dMt_sigma": 2.6169636069247386,
+   "dMh_sigma": 38.73726380962512
+  },
+  "dbeta=+5e-05": {
+   "Mt_star": 173.27477379961738,
+   "Mh_star": 129.6935313442377,
+   "converged": true,
+   "dMt_sigma": -0.079829593228292,
+   "dMh_sigma": 18.931380600990387
+  },
+  "yb_ytau_x0.5": {
+   "Mt_star": 174.41851621314038,
+   "Mh_star": 132.14408508833438,
+   "converged": true,
+   "dMt_sigma": 1.3199835354513234,
+   "dMh_sigma": 29.14202120139322
+  },
+  "yb_ytau_x1.5": {
+   "Mt_star": 174.40679593816986,
+   "Mh_star": 132.11825873733102,
+   "converged": true,
+   "dMt_sigma": 1.3056392262943988,
+   "dMh_sigma": 29.03441140554589
+  },
+  "reduced_MPl": {
+   "Mt_star": 172.83746054839688,
+   "Mh_star": 128.78312023623687,
+   "converged": true,
+   "dMt_sigma": -0.6150522300442476,
+   "dMh_sigma": 15.138000984320263
+  }
+ },
+ "foundation_pass": false,
+ "lambda_only_Mt_star": {
+  "Mt": 171.10678630489699,
+  "sigma": -2.733204445853538,
+  "beta_there": 0.0001360459305600022
+ }
+}

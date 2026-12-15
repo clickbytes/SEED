@@ -34,3 +34,6 @@ About ten lines, four of which matter. Professional budgets of the same kind hav
 ## The catch: shapes cannot be listed
 
 The list of possible shapes (a sinusoid, a hyperbola, an exponential, a sum of these) has no end. If the shape is chosen after the data are seen, some shape always fits. This is why every test in this repository fixes the family of functions before looking at the numbers, and why its nulls are built in the same way as the target: the null answers "how often would a shape from this family fit random numbers as well?".
+
+## Addendum, 2026-12-15 (imported run)
+Two more worked examples of the checklist: (a) kind 1 and 2 together, the asymptotic-safety verdict for a free transition scale moves from chi2 7.3 to 11.95 to 8.8 by changing the top-mass input (direct 173.34 against 172.57 with and without an alpha_s nuisance), see [modular-flavour-phase3.md](modular-flavour-phase3.md); (b) kind 4, the null window of a post hoc hint: the one-factor GUT relation has p between 0.15% and 10% depending on the width of the null window (factor 1.5 to 30), so the window must be fixed before the data.
