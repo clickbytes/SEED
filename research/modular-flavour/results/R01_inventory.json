@@ -1,0 +1,188 @@
+{
+ "frozen_spec": "R01 \u2014 Independent parameter inventory with ACTUAL RANK of dependencies.\n\nFROZEN SPEC (written before running)\nHypothesis: naive symbol counts overstate (or mis-state) independent physical parameters;\n  the true count = dimension of physical parameter space = (#Lagrangian params) - (#broken\n  unitary-symmetry generators acting on them). Expected textbook numbers:\n  quark Yukawa sector 10 (6 m + 3 angles + 1 CP); lepton sector with Majorana nu: 12\n  (3+3 masses, 3 angles, 1 Dirac + 2 Majorana phases).\nInputs: field content (3 gens of Q,u,d,L,e; no nuc, nu mass via Weinberg operator kappa);\n  group SU(3)xSU(2)xU(1); renormalisable Lagrangian + dim-5 Weinberg operator.\nAssumptions: generic (random) Yukawa matrices; rank computed numerically at a random point\n  (generic rank = max rank); tolerance via singular-value gap.\nBaseline: textbook counts above (19 SM, 28 with Majorana neutrino masses).\nControls: (i) rank must be stable across several random points and seeds; (ii) singular-value\n  gap must be clear (>1e-6 relative); (iii) a deliberately non-generic point (Y=identity)\n  must give a SMALLER rank (instrument sensitivity).\nPass: computed physical-parameter counts equal the textbook baseline. Fail: any mismatch.\nSearch budget: none (linear algebra). Stop: after quark, lepton, and electroweak tree-level checks.\n\nAlso: tree-level electroweak relations \u2014 rank of the Jacobian of (e, G_F-like v, m_W, m_Z, sin2thW,\nalpha) w.r.t. (g, g', v): expected 3 independent among 6 observables.\n",
+ "quark_generic": [
+  {
+   "n_params": 36,
+   "n_generators": 27,
+   "orbit_rank": 26,
+   "unbroken_generators": 1,
+   "physical_params": 10,
+   "gap": 287541373630832.3
+  },
+  {
+   "n_params": 36,
+   "n_generators": 27,
+   "orbit_rank": 26,
+   "unbroken_generators": 1,
+   "physical_params": 10,
+   "gap": 961532870580933.6
+  },
+  {
+   "n_params": 36,
+   "n_generators": 27,
+   "orbit_rank": 26,
+   "unbroken_generators": 1,
+   "physical_params": 10,
+   "gap": 612473464237390.5
+  },
+  {
+   "n_params": 36,
+   "n_generators": 27,
+   "orbit_rank": 26,
+   "unbroken_generators": 1,
+   "physical_params": 10,
+   "gap": 677186105708933.5
+  },
+  {
+   "n_params": 36,
+   "n_generators": 27,
+   "orbit_rank": 26,
+   "unbroken_generators": 1,
+   "physical_params": 10,
+   "gap": 1953611700376036.0
+  }
+ ],
+ "quark_degenerate_control": {
+  "n_params": 36,
+  "n_generators": 27,
+  "orbit_rank": 18,
+  "unbroken_generators": 9,
+  "physical_params": 18,
+  "gap": 2252826284691084.5
+ },
+ "lepton_majorana_generic": [
+  {
+   "n_params": 30,
+   "n_generators": 18,
+   "orbit_rank": 18,
+   "unbroken_generators": 0,
+   "physical_params": 12,
+   "gap": null
+  },
+  {
+   "n_params": 30,
+   "n_generators": 18,
+   "orbit_rank": 18,
+   "unbroken_generators": 0,
+   "physical_params": 12,
+   "gap": null
+  },
+  {
+   "n_params": 30,
+   "n_generators": 18,
+   "orbit_rank": 18,
+   "unbroken_generators": 0,
+   "physical_params": 12,
+   "gap": null
+  },
+  {
+   "n_params": 30,
+   "n_generators": 18,
+   "orbit_rank": 18,
+   "unbroken_generators": 0,
+   "physical_params": 12,
+   "gap": null
+  },
+  {
+   "n_params": 30,
+   "n_generators": 18,
+   "orbit_rank": 18,
+   "unbroken_generators": 0,
+   "physical_params": 12,
+   "gap": null
+  }
+ ],
+ "lepton_dirac_nuless_generic": [
+  {
+   "n_params": 18,
+   "n_generators": 18,
+   "orbit_rank": 15,
+   "unbroken_generators": 3,
+   "physical_params": 3,
+   "gap": 2584712695522764.0
+  },
+  {
+   "n_params": 18,
+   "n_generators": 18,
+   "orbit_rank": 15,
+   "unbroken_generators": 3,
+   "physical_params": 3,
+   "gap": 750246296695411.6
+  },
+  {
+   "n_params": 18,
+   "n_generators": 18,
+   "orbit_rank": 15,
+   "unbroken_generators": 3,
+   "physical_params": 3,
+   "gap": 1344821583960723.5
+  },
+  {
+   "n_params": 18,
+   "n_generators": 18,
+   "orbit_rank": 15,
+   "unbroken_generators": 3,
+   "physical_params": 3,
+   "gap": 1677031155328985.0
+  },
+  {
+   "n_params": 18,
+   "n_generators": 18,
+   "orbit_rank": 15,
+   "unbroken_generators": 3,
+   "physical_params": 3,
+   "gap": 2820303825422772.0
+  }
+ ],
+ "lepton_degenerate_control": {
+  "n_params": 30,
+  "n_generators": 18,
+  "orbit_rank": 15,
+  "unbroken_generators": 3,
+  "physical_params": 15,
+  "gap": 5040976240878282.0
+ },
+ "electroweak_tree": {
+  "observables": [
+   "e",
+   "alpha",
+   "sin2thW",
+   "mW",
+   "mZ",
+   "GF"
+  ],
+  "n_obs": 6,
+  "n_lagr_params": 3,
+  "log_jacobian_rank": 3,
+  "note": "6 observables determined by 3 Lagrangian params: 3 tree-level relations. Loop corrections + conventions change the practical count; not modelled here."
+ },
+ "verdict": {
+  "quark_physical_params": [
+   10
+  ],
+  "quark_expected": 10,
+  "lepton_majorana_physical_params": [
+   12
+  ],
+  "lepton_expected": 12,
+  "lepton_no_nu_mass_physical_params": [
+   3
+  ],
+  "lepton_no_nu_expected": 3,
+  "controls_smaller_rank": true
+ },
+ "bookkeeping_count": {
+  "gauge couplings g1,g2,g3": 3,
+  "quark + charged-lepton masses (from Yukawa sector minus CKM)": 9,
+  "CKM angles+phase": 4,
+  "Higgs vev + quartic (v, lambda / m_H)": 2,
+  "theta_QCD": 1,
+  "SM total": 19,
+  "neutrino masses": 3,
+  "PMNS angles": 3,
+  "Dirac phase": 1,
+  "Majorana phases": 2,
+  "SM + Majorana neutrinos": 28,
+  "cosmological extras (model-dependent; prompt says 33 total => 5)": 5
+ }
+}

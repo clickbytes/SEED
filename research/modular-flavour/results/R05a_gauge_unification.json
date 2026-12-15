@@ -1,0 +1,45 @@
+{
+ "frozen_spec": "R05a \u2014 Do the three SM gauge couplings meet at one scale (needed by GUT / spectral-action boundary condition g3^2=g2^2=(5/3)gY^2 = g1^2 in GUT norm.)?\n\nFROZEN SPEC (before running)\nHypothesis (to be TESTED, not assumed): with SM-only field content and measured inputs, g1=g2=g3 at some scale mu* below 1e19 GeV within input uncertainty.\nInputs: SM RGE up to 3 loops (parsed, verified in R08F2), matching at Mt eqs 55,57-60 (sources/sm_rge.md), alpha3(MZ)=0.1184\u00b10.0007, Mt=173.34\u00b10.82, MW=80.384\u00b10.014.\nMetric: U(mu) = (max(g_i)-min(g_i))/mean(g_i) with g1 GUT-normalised. mu* = argmin U. Also pairwise crossing scales.\nControls: (i) one-loop-only crossing pattern must reproduce the inherited statement 'one-loop SM couplings do not meet at one point' (qualitative: U_min(1-loop) > 5%);\n(ii) positive control: MSSM-like one-loop betas b=(33/5,1,-3) from the same code path must give U_min < 2% near 1e16 GeV (standard textbook result; threshold at 1 TeV).\nPass for 'SM-only unification': U_min < 1% (stat. input uncertainty on U is ~0.3% via Monte Carlo, computed). Fail: U_min >= 1% by more than 5x the MC sigma.\nBudget: MC of 400 draws of (alpha3, Mt, MW) Gaussian. Stop after MC.\n",
+ "SM_3loop": {
+  "U_min": 0.03741583986693613,
+  "mu_star": 183383130375903.16,
+  "crossings": {
+   "g1=g2": [
+    11829823413019.072
+   ],
+   "g2=g3": [
+    2.9841032368598132e+16
+   ],
+   "g1=g3": [
+    183263489845981.3
+   ]
+  }
+ },
+ "SM_1loop": {
+  "U_min": 0.042535994709895365,
+  "mu_star": 255300688834796.44,
+  "crossings": {
+   "g1=g2": [
+    11164399095543.703
+   ],
+   "g2=g3": [
+    9.60949587472168e+16
+   ],
+   "g1=g3": [
+    254912148584285.34
+   ]
+  }
+ },
+ "MSSM_positive_control_1loop": {
+  "U_min": 0.0049499168338497995,
+  "mu_star": 1.4718325150120424e+16
+ },
+ "MC_SM_3loop": {
+  "U_min_mean": 0.037402810506009465,
+  "U_min_std": 0.0005384208046998782,
+  "mu_star_median": 183589219952926.75
+ },
+ "pass_SM_unification": false,
+ "control1_ok_1loop_not_meeting": false,
+ "control2_ok_MSSM_meeting": true
+}

@@ -52,6 +52,14 @@ this repository currently supports a level II or III claim.
     before it enters `findings/`: a null built before the run, data the
     project did not write, or a held-out source. Rereading the run's own
     output is necessary and not sufficient (`lessons.md`, iterations 109-111).
+17. A multi-start search needs a positive control: a mock target generated from the model's own random point must be recovered before a non-pass
+    is reported as a closure. A non-pass without it is an upper bound on the minimum (imported run of 2026-12-15: the control failed for 2 of 4
+    combinations and a rescan with more starts moved 3 of 15 into the pass set).
+18. A fit of a model family is evidence only if random targets drawn in a plausible range are not fitted by the same family and search
+    (negative control). Report the rate of random targets fitted next to the fit.
+19. After the numbers are frozen, a review by a separate reader (a different model or person, given the code and the results, not the conclusion)
+    is run, and its answers are written next to the results in the same document. A result stated as a function of an input (top mass, alpha_s,
+    null window) is reported as that function.
 
 ## Data hygiene
 

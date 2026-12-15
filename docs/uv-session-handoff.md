@@ -27,3 +27,6 @@ Sources to recover and verify: Litim–Sannino arXiv:1406.2337; higher-order stu
 2. Run reference and independent implementations; verify exact inputs, normalization, thresholds, residuals, tolerances and convergence.
 3. Preserve failures and all scanned cases. Mark retrospective comparisons as such.
 4. Only then add records to the existing findings and experiment indexes. Until then this note is a handoff, not a finding.
+
+## Cross-reference, 2026-12-15 (imported run)
+The imported run's `K22_as_higgs.py` and `K22b_as_higgs_nuisance.py` (3-loop running with the linearised matching of R08F, see [modular-flavour-phase3.md](modular-flavour-phase3.md)) repeat the lesson of UV-03: a transition-scale or boundary-condition verdict depends on the measured top mass and on alpha_s. With a free transition scale k_tr the chi2 for one degree of freedom is 7.3 (Mt = 173.34 ± 0.82), 8.8 (Mt = 172.57 ± 0.42) and 3.4 (the same with a 0.7 GeV scheme systematic), always with an alpha_s nuisance; without the nuisance 11.95 for the second case. At the natural scale M_Pl the verdict is 29 sigma. Status: reported, pending reproduction here.

@@ -1,0 +1,175 @@
+{
+  "fetched_at": "2026-12-14",
+  "items": [
+    {
+      "quantity": "NuFIT sin^2(theta12) - variant IC19 without SK atmospheric data",
+      "value": {"NO": {"best_fit": "0.307"}, "IO": {"best_fit": "0.308"}},
+      "uncertainty_or_range": {"NO": {"1sigma": "-0.011 +0.012", "3sigma": "0.275->0.345"}, "IO": {"1sigma": "-0.011 +0.012", "3sigma": "0.275->0.345"}},
+      "units": "dimensionless",
+      "release_or_version": "NuFIT 6.0 as described in arXiv:2410.05380v2 (data up to Sep 2024). Variant IC19 without SK atm. NO Delta chi^2=0.6 (IO best fit). nu-fit.org website itself NOT reachable; values from the paper's Table 1. NO 1-sigma row curl-verified against raw arXiv HTML; other rows from WebFetch text extraction of the same HTML.",
+      "url": "https://arxiv.org/html/2410.05380v2",
+      "verbatim_quote": "| sin²θ12 | 0.307 −0.011 +0.012 | 0.275→0.345 | 0.308 −0.011 +0.012 | 0.275→0.345 |  (raw HTML row: \"0.307   −  0.011    +  0.012    0.307_{-0.011}^{+0.012}\")",
+      "status": "fetched"
+    },
+    {
+      "quantity": "NuFIT sin^2(theta13) - variant IC19 without SK atmospheric data",
+      "value": {"NO": {"best_fit": "0.02195"}, "IO": {"best_fit": "0.02224"}},
+      "uncertainty_or_range": {"NO": {"1sigma": "-0.00058 +0.00054", "3sigma": "0.02023->0.02376"}, "IO": {"1sigma": "-0.00057 +0.00056", "3sigma": "0.02053->0.02397"}},
+      "units": "dimensionless",
+      "release_or_version": "NuFIT 6.0 (arXiv:2410.05380v2), variant IC19 without SK atm. nu-fit.org not reachable.",
+      "url": "https://arxiv.org/html/2410.05380v2",
+      "verbatim_quote": "| sin²θ13 | 0.02195 −0.00058 +0.00054 | 0.02023→0.02376 | 0.02224 −0.00057 +0.00056 | 0.02053→0.02397 |  (raw HTML row: \"0.02195   −  0.00058    +  0.00054    0.02195_{-0.00058}^{+0.00054}\")",
+      "status": "fetched"
+    },
+    {
+      "quantity": "NuFIT sin^2(theta23) - variant IC19 without SK atmospheric data",
+      "value": {"NO": {"best_fit": "0.561"}, "IO": {"best_fit": "0.562"}},
+      "uncertainty_or_range": {"NO": {"1sigma": "-0.015 +0.012", "3sigma": "0.430->0.596"}, "IO": {"1sigma": "-0.015 +0.012", "3sigma": "0.437->0.597"}},
+      "units": "dimensionless",
+      "release_or_version": "NuFIT 6.0 (arXiv:2410.05380v2), variant IC19 without SK atm. nu-fit.org not reachable.",
+      "url": "https://arxiv.org/html/2410.05380v2",
+      "verbatim_quote": "| sin²θ23 | 0.561 −0.015 +0.012 | 0.430→0.596 | 0.562 −0.015 +0.012 | 0.437→0.597 |  (raw HTML row: \"0.561   −  0.015    +  0.012    0.561_{-0.015}^{+0.012}\")",
+      "status": "fetched"
+    },
+    {
+      "quantity": "NuFIT delta_CP - variant IC19 without SK atmospheric data",
+      "value": {"NO": {"best_fit": "177"}, "IO": {"best_fit": "285"}},
+      "uncertainty_or_range": {"NO": {"1sigma": "-20 +19", "3sigma": "96->422"}, "IO": {"1sigma": "-28 +25", "3sigma": "201->348"}},
+      "units": "degrees",
+      "release_or_version": "NuFIT 6.0 (arXiv:2410.05380v2), variant IC19 without SK atm. nu-fit.org not reachable.",
+      "url": "https://arxiv.org/html/2410.05380v2",
+      "verbatim_quote": "| δCP/° | 177 −20 +19 | 96→422 | 285 −28 +25 | 201→348 |  (raw HTML row: \"177   −  20    +  19    177_{-20}^{+19}\")",
+      "status": "fetched"
+    },
+    {
+      "quantity": "NuFIT Delta m^2_21 - variant IC19 without SK atmospheric data",
+      "value": {"NO": {"best_fit": "7.49"}, "IO": {"best_fit": "7.49"}},
+      "uncertainty_or_range": {"NO": {"1sigma": "-0.19 +0.19", "3sigma": "6.92->8.05"}, "IO": {"1sigma": "-0.19 +0.19", "3sigma": "6.92->8.05"}},
+      "units": "10^-5 eV^2",
+      "release_or_version": "NuFIT 6.0 (arXiv:2410.05380v2), variant IC19 without SK atm. nu-fit.org not reachable.",
+      "url": "https://arxiv.org/html/2410.05380v2",
+      "verbatim_quote": "| Δm²21 (10⁻⁵ eV²) | 7.49 −0.19 +0.19 | 6.92→8.05 | 7.49 −0.19 +0.19 | 6.92→8.05 |  (raw HTML row: \"7.49   −  0.19    +  0.19    7.49_{-0.19}^{+0.19}\")",
+      "status": "fetched"
+    },
+    {
+      "quantity": "NuFIT Delta m^2_3l - variant IC19 without SK atmospheric data",
+      "value": {"NO": {"best_fit": "+2.534"}, "IO": {"best_fit": "-2.510"}},
+      "uncertainty_or_range": {"NO": {"1sigma": "-0.023 +0.025", "3sigma": "+2.463->+2.606"}, "IO": {"1sigma": "-0.025 +0.024", "3sigma": "-2.584->-2.438"}},
+      "units": "10^-3 eV^2",
+      "release_or_version": "NuFIT 6.0 (arXiv:2410.05380v2), variant IC19 without SK atm. nu-fit.org not reachable.",
+      "url": "https://arxiv.org/html/2410.05380v2",
+      "verbatim_quote": "| Δm²3ℓ (10⁻³ eV²) | +2.534 −0.023 +0.025 | +2.463→+2.606 | −2.510 −0.025 +0.024 | −2.584→−2.438 |  (raw HTML row: \"+   2.534   −  0.023    +  0.025     +2.534_{-0.023}^{+0.025}\"; IO raw: \"-2.510_{-0.025}^{+0.024}\")",
+      "status": "fetched"
+    },
+    {
+      "quantity": "NuFIT sin^2(theta12) - variant IC24 with SK atmospheric data",
+      "value": {"NO": {"best_fit": "0.308"}, "IO": {"best_fit": "0.308"}},
+      "uncertainty_or_range": {"NO": {"1sigma": "-0.011 +0.012", "3sigma": "0.275->0.345"}, "IO": {"1sigma": "-0.011 +0.012", "3sigma": "0.275->0.345"}},
+      "units": "dimensionless",
+      "release_or_version": "NuFIT 6.0 (arXiv:2410.05380v2), variant IC24 with SK atm (IC24 = 9.3-yr IceCube/DeepCore). IO Delta chi^2=6.1 (NO best fit). nu-fit.org not reachable.",
+      "url": "https://arxiv.org/html/2410.05380v2",
+      "verbatim_quote": "| sin²θ12 | 0.308 −0.011 +0.012 | 0.275→0.345 | 0.308 −0.011 +0.012 | 0.275→0.345 |",
+      "status": "fetched"
+    },
+    {
+      "quantity": "NuFIT sin^2(theta13) - variant IC24 with SK atmospheric data",
+      "value": {"NO": {"best_fit": "0.02215"}, "IO": {"best_fit": "0.02231"}},
+      "uncertainty_or_range": {"NO": {"1sigma": "-0.00058 +0.00056", "3sigma": "0.02030->0.02388"}, "IO": {"1sigma": "-0.00056 +0.00056", "3sigma": "0.02060->0.02409"}},
+      "units": "dimensionless",
+      "release_or_version": "NuFIT 6.0 (arXiv:2410.05380v2), variant IC24 with SK atm. nu-fit.org not reachable.",
+      "url": "https://arxiv.org/html/2410.05380v2",
+      "verbatim_quote": "| sin²θ13 | 0.02215 −0.00058 +0.00056 | 0.02030→0.02388 | 0.02231 −0.00056 +0.00056 | 0.02060→0.02409 |  (raw HTML row: \"0.02215   −  0.00058    +  0.00056    0.02215_{-0.00058}^{+0.00056}\")",
+      "status": "fetched"
+    },
+    {
+      "quantity": "NuFIT sin^2(theta23) - variant IC24 with SK atmospheric data",
+      "value": {"NO": {"best_fit": "0.470"}, "IO": {"best_fit": "0.550"}},
+      "uncertainty_or_range": {"NO": {"1sigma": "-0.013 +0.017", "3sigma": "0.435->0.585"}, "IO": {"1sigma": "-0.015 +0.012", "3sigma": "0.440->0.584"}},
+      "units": "dimensionless",
+      "release_or_version": "NuFIT 6.0 (arXiv:2410.05380v2), variant IC24 with SK atm. nu-fit.org not reachable.",
+      "url": "https://arxiv.org/html/2410.05380v2",
+      "verbatim_quote": "| sin²θ23 | 0.470 −0.013 +0.017 | 0.435→0.585 | 0.550 −0.015 +0.012 | 0.440→0.584 |  (raw HTML row: \"0.470   −  0.013    +  0.017    0.470_{-0.013}^{+0.017}\")",
+      "status": "fetched"
+    },
+    {
+      "quantity": "NuFIT delta_CP - variant IC24 with SK atmospheric data",
+      "value": {"NO": {"best_fit": "212"}, "IO": {"best_fit": "274"}},
+      "uncertainty_or_range": {"NO": {"1sigma": "-41 +26", "3sigma": "124->364"}, "IO": {"1sigma": "-25 +22", "3sigma": "201->335"}},
+      "units": "degrees",
+      "release_or_version": "NuFIT 6.0 (arXiv:2410.05380v2), variant IC24 with SK atm. nu-fit.org not reachable.",
+      "url": "https://arxiv.org/html/2410.05380v2",
+      "verbatim_quote": "| δCP/° | 212 −41 +26 | 124→364 | 274 −25 +22 | 201→335 |  (raw HTML row: \"212   −  41    +  26    212_{-41}^{+26}\")",
+      "status": "fetched"
+    },
+    {
+      "quantity": "NuFIT Delta m^2_21 - variant IC24 with SK atmospheric data",
+      "value": {"NO": {"best_fit": "7.49"}, "IO": {"best_fit": "7.49"}},
+      "uncertainty_or_range": {"NO": {"1sigma": "-0.19 +0.19", "3sigma": "6.92->8.05"}, "IO": {"1sigma": "-0.19 +0.19", "3sigma": "6.92->8.05"}},
+      "units": "10^-5 eV^2",
+      "release_or_version": "NuFIT 6.0 (arXiv:2410.05380v2), variant IC24 with SK atm. nu-fit.org not reachable.",
+      "url": "https://arxiv.org/html/2410.05380v2",
+      "verbatim_quote": "| Δm²21 (10⁻⁵ eV²) | 7.49 −0.19 +0.19 | 6.92→8.05 | 7.49 −0.19 +0.19 | 6.92→8.05 |  (raw HTML row: \"7.49   −  0.19    +  0.19    7.49_{-0.19}^{+0.19}\")",
+      "status": "fetched"
+    },
+    {
+      "quantity": "NuFIT Delta m^2_3l - variant IC24 with SK atmospheric data",
+      "value": {"NO": {"best_fit": "+2.513"}, "IO": {"best_fit": "-2.484"}},
+      "uncertainty_or_range": {"NO": {"1sigma": "-0.019 +0.021", "3sigma": "+2.451->+2.578"}, "IO": {"1sigma": "-0.020 +0.020", "3sigma": "-2.547->-2.421"}},
+      "units": "10^-3 eV^2",
+      "release_or_version": "NuFIT 6.0 (arXiv:2410.05380v2), variant IC24 with SK atm. nu-fit.org not reachable.",
+      "url": "https://arxiv.org/html/2410.05380v2",
+      "verbatim_quote": "| Δm²3ℓ (10⁻³ eV²) | +2.513 −0.019 +0.021 | +2.451→+2.578 | −2.484 −0.020 +0.020 | −2.547→−2.421 |  (raw HTML row: \"+   2.513   −  0.019    +  0.021     +2.513_{-0.019}^{+0.021}\"; IO raw: \"-2.484_{-0.020}^{+0.020}\")",
+      "status": "fetched"
+    },
+    {
+      "quantity": "NuFIT global fit - nu-fit.org website (latest release table)",
+      "value": null,
+      "uncertainty_or_range": null,
+      "units": null,
+      "release_or_version": "Not reachable from this environment: WebFetch returned 'unable to verify the first certificate' for https://www.nu-fit.org/ and 'getaddrinfo ENOTFOUND nu-fit.org' for https://nu-fit.org/; curl to https://www.nu-fit.org/ returned no HTTP response (000).",
+      "url": "https://www.nu-fit.org/",
+      "verbatim_quote": null,
+      "status": "not_found"
+    },
+    {
+      "quantity": "PDG electron mass m_e",
+      "value": "0.51099895069",
+      "uncertainty_or_range": "± 0.00000000016",
+      "units": "MeV",
+      "release_or_version": "PDG 2026 (Review of Particle Physics 2026), listing rpp2026-list-electron; first VALUE row (MOHR 25 RVUE 2022 CODATA value). Verified from PDF text extraction (pdftotext).",
+      "url": "https://pdg.lbl.gov/2026/listings/rpp2026-list-electron.pdf",
+      "verbatim_quote": "0.51099895069± 0.00000000016          MOHR            25 RVUE 2022 CODATA value",
+      "status": "fetched"
+    },
+    {
+      "quantity": "PDG muon mass m_mu",
+      "value": "105.6583755",
+      "uncertainty_or_range": "± 0.0000023",
+      "units": "MeV",
+      "release_or_version": "PDG 2026 (Review of Particle Physics 2026), listing rpp2026-list-muon; first VALUE row (MOHR 25 RVUE 2022 CODATA value). Verified from PDF text extraction (pdftotext).",
+      "url": "https://pdg.lbl.gov/2026/listings/rpp2026-list-muon.pdf",
+      "verbatim_quote": "105.6583755± 0.0000023          MOHR            25 RVUE               2022 CODATA value",
+      "status": "fetched"
+    },
+    {
+      "quantity": "PDG tau mass m_tau",
+      "value": "1776.93",
+      "uncertainty_or_range": "± 0.09",
+      "units": "MeV",
+      "release_or_version": "PDG 2026 (Review of Particle Physics 2026), listing rpp2026-list-tau; 'OUR AVERAGE' row. Verified from PDF text extraction (pdftotext).",
+      "url": "https://pdg.lbl.gov/2026/listings/rpp2026-list-tau.pdf",
+      "verbatim_quote": "1776.93± 0.09 OUR AVERAGE",
+      "status": "fetched"
+    },
+    {
+      "quantity": "Planck 2018 upper bound on sum of neutrino masses (sum m_nu), with BAO",
+      "value": "< 0.12",
+      "uncertainty_or_range": "95% upper limit (per abstract statement: 'we quote 68% confidence regions on measured parameters and 95% on upper limits'); exact dataset combination not stated in fetched abstract",
+      "units": "eV",
+      "release_or_version": "Planck 2018 results VI: Cosmological parameters (arXiv:1807.06209; A&A 641, A6 (2020)). Sentence checked via curl of arXiv abstract page; 95% statement from WebFetch extraction of same page.",
+      "url": "https://arxiv.org/abs/1807.06209",
+      "verbatim_quote": "Combining with BAO we constrain the effective extra relativistic degrees of freedom to be $N_{\\rm eff} = 2.99\\pm 0.17$, and the neutrino mass is tightly constrained to $\\sum m_\\nu< 0.12$eV",
+      "status": "fetched"
+    }
+  ]
+}

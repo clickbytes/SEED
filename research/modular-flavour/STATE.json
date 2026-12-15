@@ -1,0 +1,564 @@
+{
+ "created": "2026-12-14",
+ "iteration": 36,
+ "budget": {
+  "iterations_total": 40,
+  "checkpoint_every": 10,
+  "used": 17,
+  "infrastructure_share_max": 0.2,
+  "alt_branch_share_min": 0.15
+ },
+ "environment": {
+  "cores": 16,
+  "ram_gb": 30,
+  "gpu": null,
+  "python": "3.13",
+  "venv": ".venv"
+ },
+ "nodes": {
+  "A03": {
+   "priority": 9.0,
+   "maturity": 2,
+   "n_experiments": 1,
+   "avg_reward": 0.205
+  },
+  "C01": {
+   "priority": 9.0,
+   "maturity": 1,
+   "n_experiments": 1,
+   "avg_reward": 0.205
+  },
+  "C03": {
+   "priority": 9.0,
+   "maturity": 1,
+   "n_experiments": 1,
+   "avg_reward": 0.205,
+   "evidence_note": "anomaly cancellation does not fix n_g"
+  },
+  "A07": {
+   "priority": 9.5,
+   "maturity": 1,
+   "n_experiments": 1,
+   "avg_reward": 0.15
+  },
+  "A01": {
+   "priority": 9.5,
+   "maturity": 1,
+   "n_experiments": 1,
+   "avg_reward": 0.15
+  },
+  "C02": {
+   "priority": 9.0,
+   "maturity": 3,
+   "n_experiments": 1,
+   "avg_reward": null,
+   "note": "A4 Weinberg + S4 Model I (tau-only) falsified; A4 see-saw & S4 Model II fit but have P>=observables: no predictive power; modular structure shows no advantage over random Y in controls (R03a-c)"
+  },
+  "C05": {
+   "priority": 8.5,
+   "maturity": 0,
+   "n_experiments": 0,
+   "avg_reward": null
+  },
+  "C08": {
+   "priority": 9.0,
+   "maturity": 0,
+   "n_experiments": 0,
+   "avg_reward": null
+  },
+  "E03": {
+   "priority": 9.0,
+   "maturity": 0,
+   "n_experiments": 0,
+   "avg_reward": null
+  },
+  "B04": {
+   "priority": 9.0,
+   "maturity": 0,
+   "n_experiments": 0,
+   "avg_reward": null
+  },
+  "B08": {
+   "priority": 3.0,
+   "maturity": 3,
+   "n_experiments": 2,
+   "avg_reward": null,
+   "note": "exact SM-only FOUNDATION falsified >=15 sigma (R08F2); reopen only with BSM threshold mechanism"
+  },
+  "H": {
+   "priority": 2.0,
+   "maturity": 0,
+   "n_experiments": 0,
+   "avg_reward": null
+  },
+  "C06": {
+   "priority": 4.0,
+   "maturity": 3,
+   "n_experiments": 1,
+   "note": "SM-only gauge unification falsified (U_min 3.7%); MSSM-like content works at 0.5% with extra inputs"
+  },
+  "D02": {
+   "priority": 6.0,
+   "maturity": 1,
+   "n_experiments": 1,
+   "note": "spectral-action boundary g1=g2=g3 fails in SM-only form (R05a)"
+  },
+  "G04": {
+   "priority": 5.0,
+   "maturity": 2,
+   "n_experiments": 1,
+   "note": "dimension is an input for simple graph generators (G04v2b); limited rule list"
+  }
+ },
+ "completed_experiments": [
+  {
+   "id": "R02",
+   "file": "experiments/R02_anomaly.py",
+   "result": "results/R02_anomaly.json",
+   "status": "PASS (reproduction)",
+   "nodes": [
+    "A03",
+    "C01",
+    "C03"
+   ],
+   "valid": true
+  },
+  {
+   "id": "R01",
+   "file": "experiments/R01_inventory.py",
+   "result": "results/R01_inventory.json",
+   "status": "PASS (reproduction)",
+   "nodes": [
+    "A07",
+    "A01"
+   ],
+   "valid": true
+  },
+  {
+   "id": "R07a",
+   "status": "PASS control, source-verified"
+  },
+  {
+   "id": "R07b",
+   "status": "PASS control, source-verified"
+  },
+  {
+   "id": "R03a",
+   "status": "FAIL (candidate falsified)"
+  },
+  {
+   "id": "R02c",
+   "status": "PASS bracket n_g in {3,4,5} under AF+CP"
+  },
+  {
+   "id": "R08F",
+   "status": "superseded"
+  },
+  {
+   "id": "R08F2",
+   "status": "FAIL (exact FOUNDATION falsified, SM-only)"
+  },
+  {
+   "id": "R05a",
+   "status": "FAIL (SM-only unification falsified); control(i) threshold mis-calibrated, disclosed"
+  },
+  {
+   "id": "R03b",
+   "status": "CONDITIONAL / disfavoured by cosmology (LCDM-conditional); no independent prediction power"
+  },
+  {
+   "id": "G04",
+   "status": "v1 invalid; v2b PASS control, H supported (limited)"
+  },
+  {
+   "id": "INFRA_S4",
+   "status": "verified (C.2 typo found)"
+  },
+  {
+   "id": "R03c",
+   "status": "Model I FALSIFIED; Model II conditional, no power; protocol flaw disclosed"
+  },
+  "D1_census",
+  "D1_stage1_fit",
+  "N01_simple_forms",
+  "D1_stage2_closure",
+  "N02_koide",
+  "N03_koide_neutrino",
+  "N04_koide_lookelsewhere",
+  "F01a_npa",
+  "K13",
+  "K22",
+  "K22b",
+  "N05",
+  "N05b",
+  "D1_stage3_polish",
+  "D1_stage4_seesaw",
+  "census_seesaw"
+ ],
+ "reward_history": [
+  {
+   "id": "R02",
+   "I": 0.2,
+   "P": 0,
+   "D": 0.3,
+   "C": 0,
+   "R": 0.9,
+   "F": 0.2,
+   "K": 0.1,
+   "reward": 0.205
+  },
+  {
+   "id": "R01",
+   "I": 0.15,
+   "P": 0,
+   "D": 0.1,
+   "C": 0,
+   "R": 0.9,
+   "F": 0.1,
+   "K": 0.05,
+   "reward": 0.15
+  },
+  {
+   "id": "R07a",
+   "branch": "B_uv_dynamics",
+   "I": 0.2,
+   "P": 0.0,
+   "D": 0.25,
+   "C": 0.0,
+   "R": 0.8,
+   "F": 0.1,
+   "K": 0.1,
+   "reward": 0.175,
+   "note": "positive-control"
+  },
+  {
+   "id": "INFRA_A4",
+   "branch": "C_modular_flavour",
+   "I": 0.1,
+   "P": 0.0,
+   "D": 0.0,
+   "C": 0.0,
+   "R": 0.9,
+   "F": 0.3,
+   "K": 0.15,
+   "reward": 0.1225,
+   "note": "infra-modular-forms-error-caught"
+  },
+  {
+   "id": "R07b",
+   "branch": "B_uv_dynamics",
+   "I": 0.15,
+   "P": 0.0,
+   "D": 0.2,
+   "C": 0.0,
+   "R": 0.95,
+   "F": 0.1,
+   "K": 0.1,
+   "reward": 0.1675,
+   "note": "source-verified-control"
+  },
+  {
+   "id": "R03a",
+   "branch": "C_modular_flavour",
+   "I": 0.35,
+   "P": 0.3,
+   "D": 0.45,
+   "C": 0.0,
+   "R": 0.9,
+   "F": 0.85,
+   "K": 0.3,
+   "reward": 0.3675,
+   "note": "falsification-of-A4-weinberg"
+  },
+  {
+   "id": "R02c",
+   "branch": "A_consistency",
+   "I": 0.15,
+   "P": 0.0,
+   "D": 0.1,
+   "C": 0.0,
+   "R": 0.95,
+   "F": 0.1,
+   "K": 0.05,
+   "reward": 0.155,
+   "note": "ng-bracket"
+  },
+  {
+   "id": "R08F",
+   "branch": "B08_foundation_higgs_crit",
+   "I": 0.3,
+   "P": 0.2,
+   "D": 0.3,
+   "C": 0.0,
+   "R": 0.6,
+   "F": 0.4,
+   "K": 0.3,
+   "reward": 0.23,
+   "note": "instrument-limited-verdict"
+  },
+  {
+   "id": "R08F2",
+   "branch": "B08_foundation_higgs_crit",
+   "I": 0.4,
+   "P": 0.3,
+   "D": 0.5,
+   "C": 0.0,
+   "R": 0.9,
+   "F": 0.9,
+   "K": 0.35,
+   "reward": 0.3875,
+   "note": "foundation-falsified-3loop"
+  },
+  {
+   "id": "R05a",
+   "branch": "D_spectral",
+   "I": 0.25,
+   "P": 0.1,
+   "D": 0.45,
+   "C": 0.0,
+   "R": 0.9,
+   "F": 0.8,
+   "K": 0.15,
+   "reward": 0.32,
+   "note": "SM-gauge-unification-falsified"
+  },
+  {
+   "id": "R03b",
+   "branch": "C_modular_flavour",
+   "I": 0.35,
+   "P": 0.2,
+   "D": 0.5,
+   "C": 0.0,
+   "R": 0.8,
+   "F": 0.6,
+   "K": 0.45,
+   "reward": 0.3,
+   "note": "seesaw-tension-sum-mnu"
+  },
+  {
+   "id": "G04v2b",
+   "branch": "G_recursive",
+   "I": 0.15,
+   "P": 0.0,
+   "D": 0.2,
+   "C": 0.0,
+   "R": 0.5,
+   "F": 0.3,
+   "K": 0.25,
+   "reward": 0.12,
+   "note": "dimension-is-input-supported-with-caveats"
+  },
+  {
+   "id": "R03c",
+   "branch": "C_modular_flavour",
+   "I": 0.3,
+   "P": 0.15,
+   "D": 0.35,
+   "C": 0.0,
+   "R": 0.7,
+   "F": 0.5,
+   "K": 0.4,
+   "reward": 0.235,
+   "note": "S4-modelI-falsified-modelII-no-power"
+  },
+  {
+   "id": "R02d",
+   "branch": "A_consistency",
+   "I": 0.2,
+   "P": 0.0,
+   "D": 0.15,
+   "C": 0.0,
+   "R": 0.95,
+   "F": 0.3,
+   "K": 0.05,
+   "reward": 0.1975,
+   "note": "family-u1-texture"
+  },
+  {
+   "id": "R03c_chal",
+   "branch": "C_modular_flavour",
+   "I": 0.15,
+   "P": 0.2,
+   "D": 0.3,
+   "C": 0.0,
+   "R": 0.8,
+   "F": 0.2,
+   "K": 0.1,
+   "reward": 0.2225,
+   "note": "S4II-sum-fractions"
+  },
+  {
+   "id": "R05b",
+   "branch": "D_spectral",
+   "I": 0.2,
+   "P": 0.2,
+   "D": 0.3,
+   "C": 0.0,
+   "R": 0.7,
+   "F": 0.5,
+   "K": 0.1,
+   "reward": 0.255,
+   "note": "mssm-alpha3-miss"
+  },
+  {
+   "id": "F01a",
+   "branch": "F_info_reconstruction",
+   "I": 0.1,
+   "P": 0.1,
+   "D": 0.2,
+   "C": 0.0,
+   "R": 0.9,
+   "F": 0.1,
+   "K": 0.05,
+   "reward": 0.1775,
+   "note": "npa-chsh-reproduction"
+  }
+ ],
+ "unresolved": [
+  "Origin of gauge group and rep content (inputs)",
+  "Origin of n_g=3",
+  "Whether any of the 28 parameters is derivable",
+  "Reference data (PDG/NuFIT/Planck) not yet sourced with citations",
+  "F branch never run",
+  "A5 modular models",
+  "Planck bound used is LCDM-conditional and abstract-only provenance",
+  "Numeric Sum m_nu/m_bb per cluster for S4 Model II not extracted"
+ ],
+ "next_actions": [
+  "K2.3: second observable for AS-Higgs (needs predicted k_tr, otherwise skip)",
+  "K1 with one extra coupling per quark row (P_q=3) \u2014 low prior given chi2 5224",
+  "K3 global compression only if a mechanism survives",
+  "bandit redesign (owner decision)",
+  "tau-recovery positive control for stage 3",
+  "phase-3 final report: negative map + hint list"
+ ],
+ "branches": {
+  "A_consistency": {
+   "status": "ready",
+   "priority": 9.0,
+   "cost": 0.2,
+   "n": 4,
+   "sum": 0.7075,
+   "alt": false
+  },
+  "B_uv_dynamics": {
+   "status": "ready",
+   "priority": 9.0,
+   "cost": 0.3,
+   "n": 2,
+   "sum": 0.3425,
+   "alt": false
+  },
+  "C_modular_flavour": {
+   "status": "ready",
+   "priority": 9.5,
+   "cost": 0.5,
+   "n": 5,
+   "sum": 1.2474999999999998,
+   "alt": false
+  },
+  "C_baryogenesis": {
+   "status": "blocked (no predictive flavour model)",
+   "priority": 9.0,
+   "cost": 0.6,
+   "n": 0,
+   "sum": 0.0,
+   "alt": false
+  },
+  "D_spectral": {
+   "status": "ready",
+   "priority": 8.0,
+   "cost": 0.5,
+   "n": 2,
+   "sum": 0.575,
+   "alt": true
+  },
+  "F_info_reconstruction": {
+   "status": "ready",
+   "priority": 7.0,
+   "cost": 0.5,
+   "n": 1,
+   "sum": 0.1775,
+   "alt": true
+  },
+  "G_recursive": {
+   "status": "ready",
+   "priority": 5.5,
+   "cost": 0.4,
+   "n": 1,
+   "sum": 0.12,
+   "alt": true
+  },
+  "B08_foundation_higgs_crit": {
+   "status": "closed",
+   "priority": 5.5,
+   "cost": 0.3,
+   "n": 2,
+   "sum": 0.6175,
+   "alt": true,
+   "closed_reason": "R08F2 29 sigma; reopen only with predicted BSM threshold"
+  }
+ },
+ "picks": 15,
+ "closed": [
+  {
+   "id": "C02_A4_weinberg",
+   "reason": "chi2_cal=1722 vs NuFIT6.0 (R03a)",
+   "reopen_only_if": "different charged-lepton sector or weights"
+  },
+  {
+   "id": "B08_exact_SM_foundation",
+   "reason": "R08F2 29sigma Mh, 3-loop robust",
+   "reopen_only_if": "BSM threshold dbeta~1.3e-4 or different criticality scale with new prediction"
+  },
+  {
+   "id": "SM_only_gauge_unification",
+   "reason": "R05a 3.7% spread",
+   "reopen_only_if": "BSM content with predicted threshold spectrum"
+  },
+  {
+   "id": "S4_ModelI_tau_only",
+   "reason": "R03c held-out fail",
+   "reopen_only_if": "different charged-lepton sector"
+  },
+  {
+   "id": "D1_tau_only_census_19",
+   "reason": "D1 stage1: 0/19 (14 distinct) survive, min chi2 274 (s12^2~0.49)",
+   "reopen_only_if": "new e^c irreps (doublets/triplets), higher weights or see-saw"
+  },
+  {
+   "id": "D1_gCP_census_24",
+   "reason": "D1 stage3: 23/24 fit NuFIT but random targets fitted 10/10 -> fits, not evidence",
+   "reopen_only_if": "extra observable (e.g. measured delta, Sum m_nu, m_bb) reduces dof, or a smaller grammar"
+  },
+  {
+   "id": "K13_quark_tau_only",
+   "reason": "K1.3a: 0/599 pairs, best chi2 5224 (small CKM angles + delta unreachable)",
+   "reopen_only_if": "extra couplings in rows (P_q>=3) or different Q irreps/weights"
+  }
+ ],
+ "alt_picks": 6,
+ "decision_2026_12_14": {
+  "summary": "Phase 2: replace single-model anecdotes by an exhaustive census of a bounded grammar with an objective, script-computed reward.",
+  "allocation": {
+   "D1_modular_census": 0.45,
+   "D2_objective_accounting_reward": 0.2,
+   "D3_UV_fixed_points_SM_like": 0.15,
+   "D4_F01_reconstruction": 0.1,
+   "D5_other": 0.1
+  },
+  "paused": [
+   "single literature-model fits outside the census",
+   "rescuing FOUNDATION/unification with unpredicted BSM thresholds",
+   "graph-dimension work"
+  ],
+  "process_rules": [
+   "every model test requires P < number of dimensionless observables",
+   "calibrate control thresholds on a reference calculation before freezing",
+   "rewards computed by script from measured quantities",
+   "infrastructure <=20% with explicit accounting"
+  ],
+  "success_criterion": "list of survivors with P<N_obs and frozen predictions (delta_CP, Sum m_nu, m_bb), or SEARCH_SPACE_EXHAUSTED for the declared grammar"
+ },
+ "phase": 2
+}

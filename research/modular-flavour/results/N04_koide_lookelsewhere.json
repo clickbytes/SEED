@@ -1,0 +1,15 @@
+{
+ "formulas": 9,
+ "rationals": 23,
+ "observed_hits": 1,
+ "null_mean_hits": 0.002645,
+ "P_null_ge_obs": 0.002645,
+ "P_null_any_hit": 0.002645,
+ "hit_list_observed": [
+  [
+   1,
+   0.5,
+   0.6666666666666666
+  ]
+ ]
+}

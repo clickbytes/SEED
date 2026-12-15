@@ -17,8 +17,8 @@ Start with the top-level [README](../README.md) for the findings, then this page
 ## Where the project stands now
 | page | what it is |
 |---|---|
-| [summary.md](summary.md) | numbered list of everything established (56 items), updated each consolidation |
-| [../findings/README.md](../findings/README.md) | the eight findings with scope, controls, caveats and withdrawals |
+| [summary.md](summary.md) | numbered list of everything established (57 items), updated each consolidation |
+| [../findings/README.md](../findings/README.md) | the ten findings (F009 and F010 imported, not yet reproduced) with scope, controls, caveats and withdrawals |
 | [timeline.md](timeline.md) | the history in phases, with turning points |
 | [constants-map.md](constants-map.md) | which constants follow from which, and whether the relation closes |
 | [limit-tree.md](limit-tree.md) | limits connecting theories |
@@ -26,6 +26,9 @@ Start with the top-level [README](../README.md) for the findings, then this page
 | [review-packet-139.md](review-packet-139.md) | what to give an outside reader for iterations 134 and 136, with the instruction and ten questions (review-128 item 6) |
 | [lessons.md](lessons.md) | what the history says about how results got better (iteration 111: two rules from the ledger of 108 iterations) |
 | [negatives.md](negatives.md) | everything that failed, was withdrawn or turned out to be an artefact |
+| [modular-flavour-phase3.md](modular-flavour-phase3.md) | imported run of 2026-12-15 (not yet reproduced here): A4/S4 modular flavour grammars, quark link, asymptotic-safety Higgs, numerology; negative with controls; scripts in `research/modular-flavour/` |
+| [universal-research.md](universal-research.md) | scope and branch priorities of the universal SEED programme (2026-12-14) |
+| [uv-session-handoff.md](uv-session-handoff.md) | external UV session UV-01 to UV-04, reported and pending reproduction (2026-12-14) |
 | [foundation.md](foundation.md) | FOUNDATION in one page: definition, what follows from it and what does not, what it needs, who can supply it (DESSERT's findings), what decides it |
 | [seed-function.md](seed-function.md) | the seed as an inverse problem (owner's framing, 2026-12-07): equations, the tree-level refactoring, the mass hyperbola, reduction of couplings, Higgs criticality, ten families of seed functions; the README's top figure |
 | [classification.md](classification.md) | the inputs and the symbols classified by what conventions change (owner's question after iteration 133): a proposed rule for conclusive tests |

@@ -1,0 +1,72 @@
+{
+ "frozen_spec": "R08F \u2014 FOUNDATION branch (B08): does Higgs criticality lambda(M_Pl)=0 AND beta_lambda(M_Pl)=0 agree with measured (Mt, Mh)?\n\nFROZEN SPEC (before running)\nHypothesis (optional, inherited): lambda_H(M_Pl)=0 and beta_lambda(M_Pl)=0. Two conditions, two inputs (Mt, Mh) -> solvable; the TEST is\n  whether the solution (Mt*, Mh*) agrees with measurements Mt=173.34\u00b10.82 GeV (0.76 (+) 0.3 in quadrature), Mh=125.15\u00b10.24 GeV.\nInputs/equations: SM RGEs one+two loop from sources/sm_rge.md (Buttazzo et al 1307.3536 App. B, eqs 96-99,101), matching at mu=Mt eqs 55,57-60,\n  alpha3(MZ)=0.1184 fixed. Declared approximations: yb=ytau=0 (not source-loaded); 3-loop and 4-loop terms omitted (NOT transcribed);\n  M_Pl=1.2e19 GeV (paper), alternative reduced Planck mass 2.435e18 GeV as sensitivity.\nStep 0 (instrument check, must PASS before step 1): integrate Mt->M_Pl at central inputs; compare with paper eqs 61a-e:\n  g1 .6154, g2 .5055, g3 .4873, yt .3825, lambda -.0143. Tolerances (frozen): couplings within 1.5% relative; lambda within 0.003 absolute\n  (budget for omitted 3-loop + yb,ytau). Also qualitative: lambda crosses 0 at ~1e10 GeV (paper: ~1e10; accept 1e9.5..1e11), beta_lambda zero at 1e17-1e18.\nStep 1: solve lambda(M_Pl)=0, beta_lambda(M_Pl)=0 for (Mt,Mh) via fsolve. Report distance in sigma from measurement.\nPass for FOUNDATION (as a physical candidate): both |Mt*-173.34|<3 sigma_Mt-equivalent AND |Mh*-125.15|<3 sigma_Mh with error budget enlarged by the\n  instrument-check shifts (Step 2). Fail otherwise.\nStep 2 (robustness): shift lambda(M_Pl) by \u00b10.003 (omitted-loop budget) and recompute (Mt*,Mh*); repeat for reduced Planck mass.\nControls: (i) 1-loop only vs 2-loop (size of loop effect); (ii) RK4 hand integrator vs solve_ivp agreement 1e-8.\nSearch budget: none (root finding). Multiplicity: 1 hypothesis.\n",
+ "step0_central": {
+  "g1": {
+   "paper": 0.6154,
+   "this": 0.6152262333463968,
+   "rel_or_abs_err": 0.00028236375301127025
+  },
+  "g2": {
+   "paper": 0.5055,
+   "this": 0.505437105354679,
+   "rel_or_abs_err": 0.00012442066334509072
+  },
+  "g3": {
+   "paper": 0.4873,
+   "this": 0.4873950876770389,
+   "rel_or_abs_err": 0.00019513169923838112
+  },
+  "yt": {
+   "paper": 0.3825,
+   "this": 0.38322852005201197,
+   "rel_or_abs_err": 0.001904627586959374
+  },
+  "lambda": {
+   "paper": -0.0143,
+   "this": -0.015081974042821975,
+   "rel_or_abs_err": 0.0007819740428219746
+  }
+ },
+ "lambda_zero_scale_GeV": [
+  4760181238.608425
+ ],
+ "beta_lambda_zero_scale_GeV": [
+  2.74698139985139e+17
+ ],
+ "beta_lambda_at_MPl_central": 0.00018858318458469454,
+ "rk4_vs_dop853_max_abs": 4.551914400963142e-15,
+ "one_loop_lambda_MPl": -0.03370508635365935,
+ "two_loop_lambda_MPl": -0.015081974042821975,
+ "step0_pass": true,
+ "step1_2_solutions": {
+  "MPl": {
+   "Mt_star": 174.27266860719521,
+   "Mh_star": 132.06802950754363,
+   "converged": true,
+   "dMt_sigma": 1.141482335203208,
+   "dMh_sigma": 28.825122948098425
+  },
+  "MPl_lam+0.003": {
+   "Mt_star": 173.8115709764996,
+   "Mh_star": 131.9398153923441,
+   "converged": true,
+   "dMt_sigma": 0.5771502710781833,
+   "dMh_sigma": 28.29089746810034
+  },
+  "MPl_lam-0.003": {
+   "Mt_star": 174.76094821978316,
+   "Mh_star": 132.2631551185068,
+   "converged": true,
+   "dMt_sigma": 1.7390821129904614,
+   "dMh_sigma": 29.638146327111652
+  },
+  "reduced_MPl": {
+   "Mt_star": 172.6953046697089,
+   "Mh_star": 128.71847610938508,
+   "converged": true,
+   "dMt_sigma": -0.7890351679450018,
+   "dMh_sigma": 14.868650455771142
+  }
+ },
+ "foundation_pass": false
+}

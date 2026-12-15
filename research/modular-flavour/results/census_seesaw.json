@@ -1,0 +1,680 @@
+{
+ "models": [
+  {
+   "id": "A4_L3_k1_N3_k1",
+   "group": "A4",
+   "RL": "3",
+   "kL": 1,
+   "RN": "3",
+   "kN": 1,
+   "kD": 2,
+   "kM": 2,
+   "n_D": 2,
+   "n_M": 1,
+   "P_gCP": 3,
+   "P_complex": 4,
+   "gcp_clean": true,
+   "M_R_invertible": true,
+   "valid": true,
+   "predictive": true,
+   "gcp_D": {
+    "resid": 7.276240003576896e-15,
+    "dim": 2,
+    "clean": true
+   },
+   "gcp_M": {
+    "resid": 3.1388414875730414e-16,
+    "dim": 1,
+    "clean": true
+   },
+   "gcp_Mnu_resid": 2.4570277327696007e-14,
+   "covariance": {
+    "T": {
+     "MD": 1.1202215315350594e-15,
+     "MR": 1.1760072967646008e-15,
+     "Mnu": 1.3243264020345167e-15
+    },
+    "S": {
+     "MD": 5.411045808156102e-15,
+     "MR": 6.934285496630743e-16,
+     "Mnu": 1.0993821740294545e-14
+    }
+   },
+   "n_charged_structures": 17
+  },
+  {
+   "id": "A4_L3_k1_NS_k1",
+   "group": "A4",
+   "RL": "3",
+   "kL": 1,
+   "RN": "S",
+   "kN": 1,
+   "kD": 2,
+   "kM": 2,
+   "n_D": 3,
+   "n_M": 0,
+   "P_gCP": null,
+   "P_complex": null,
+   "gcp_clean": false,
+   "M_R_invertible": false,
+   "valid": false,
+   "predictive": null,
+   "gcp_D": null,
+   "gcp_M": null,
+   "gcp_Mnu_resid": null,
+   "covariance": null,
+   "n_charged_structures": 17
+  },
+  {
+   "id": "A4_L3_k1_N3_k3",
+   "group": "A4",
+   "RL": "3",
+   "kL": 1,
+   "RN": "3",
+   "kN": 3,
+   "kD": 4,
+   "kM": 6,
+   "n_D": 4,
+   "n_M": 3,
+   "P_gCP": 7,
+   "P_complex": 12,
+   "gcp_clean": true,
+   "M_R_invertible": true,
+   "valid": true,
+   "predictive": false,
+   "gcp_D": {
+    "resid": 7.930228858763761e-16,
+    "dim": 4,
+    "clean": true
+   },
+   "gcp_M": {
+    "resid": 1.134424694226209e-15,
+    "dim": 3,
+    "clean": true
+   },
+   "gcp_Mnu_resid": 1.2982101586310113e-14,
+   "covariance": {
+    "T": {
+     "MD": 3.5513810369989743e-15,
+     "MR": 3.713225314572438e-15,
+     "Mnu": 5.5936016324865335e-15
+    },
+    "S": {
+     "MD": 1.4706840399496438e-15,
+     "MR": 2.7286830265472156e-15,
+     "Mnu": 2.4691149743320153e-14
+    }
+   },
+   "n_charged_structures": 17
+  },
+  {
+   "id": "A4_L3_k1_NS_k3",
+   "group": "A4",
+   "RL": "3",
+   "kL": 1,
+   "RN": "S",
+   "kN": 3,
+   "kD": 4,
+   "kM": 6,
+   "n_D": 3,
+   "n_M": 2,
+   "P_gCP": 5,
+   "P_complex": 8,
+   "gcp_clean": true,
+   "M_R_invertible": true,
+   "valid": true,
+   "predictive": false,
+   "gcp_D": {
+    "resid": 5.809112812705493e-16,
+    "dim": 3,
+    "clean": true
+   },
+   "gcp_M": {
+    "resid": 9.110927396373946e-16,
+    "dim": 2,
+    "clean": true
+   },
+   "gcp_Mnu_resid": 1.4168484827564555e-15,
+   "covariance": {
+    "T": {
+     "MD": 4.028689242079347e-15,
+     "MR": 5.899582629285609e-15,
+     "Mnu": 2.007886589606464e-15
+    },
+    "S": {
+     "MD": 2.322517547275643e-15,
+     "MR": 2.941608377671365e-15,
+     "Mnu": 5.187588965391962e-15
+    }
+   },
+   "n_charged_structures": 17
+  },
+  {
+   "id": "A4_L3_k2_N3_k0",
+   "group": "A4",
+   "RL": "3",
+   "kL": 2,
+   "RN": "3",
+   "kN": 0,
+   "kD": 2,
+   "kM": 0,
+   "n_D": 2,
+   "n_M": 1,
+   "P_gCP": 3,
+   "P_complex": 4,
+   "gcp_clean": true,
+   "M_R_invertible": true,
+   "valid": true,
+   "predictive": true,
+   "gcp_D": {
+    "resid": 7.276240003576896e-15,
+    "dim": 2,
+    "clean": true
+   },
+   "gcp_M": {
+    "resid": 2.2208164910268043e-16,
+    "dim": 1,
+    "clean": true
+   },
+   "gcp_Mnu_resid": 2.1397886575423418e-14,
+   "covariance": {
+    "T": {
+     "MD": 1.3380380405282892e-15,
+     "MR": 6.502027050314957e-16,
+     "Mnu": 1.632971407917247e-15
+    },
+    "S": {
+     "MD": 1.46629580972983e-14,
+     "MR": 4.846324825348895e-16,
+     "Mnu": 1.6651843663400363e-14
+    }
+   },
+   "n_charged_structures": 17
+  },
+  {
+   "id": "A4_L3_k2_NS_k0",
+   "group": "A4",
+   "RL": "3",
+   "kL": 2,
+   "RN": "S",
+   "kN": 0,
+   "kD": 2,
+   "kM": 0,
+   "n_D": 3,
+   "n_M": 2,
+   "P_gCP": 5,
+   "P_complex": 8,
+   "gcp_clean": true,
+   "M_R_invertible": true,
+   "valid": true,
+   "predictive": false,
+   "gcp_D": {
+    "resid": 8.327670750480588e-16,
+    "dim": 3,
+    "clean": true
+   },
+   "gcp_M": {
+    "resid": 1.2819751242557095e-16,
+    "dim": 2,
+    "clean": true
+   },
+   "gcp_Mnu_resid": 2.7173384430117924e-15,
+   "covariance": {
+    "T": {
+     "MD": 1.0867558512722953e-15,
+     "MR": 7.128495952089964e-16,
+     "Mnu": 1.5538841082572325e-15
+    },
+    "S": {
+     "MD": 2.241981861394697e-15,
+     "MR": 0.0,
+     "Mnu": 1.8711279388718485e-15
+    }
+   },
+   "n_charged_structures": 17
+  },
+  {
+   "id": "A4_L3_k2_N3_k2",
+   "group": "A4",
+   "RL": "3",
+   "kL": 2,
+   "RN": "3",
+   "kN": 2,
+   "kD": 4,
+   "kM": 4,
+   "n_D": 4,
+   "n_M": 3,
+   "P_gCP": 7,
+   "P_complex": 12,
+   "gcp_clean": true,
+   "M_R_invertible": true,
+   "valid": true,
+   "predictive": false,
+   "gcp_D": {
+    "resid": 7.930228858763761e-16,
+    "dim": 4,
+    "clean": true
+   },
+   "gcp_M": {
+    "resid": 7.07900321099287e-16,
+    "dim": 3,
+    "clean": true
+   },
+   "gcp_Mnu_resid": 7.7858185330005e-15,
+   "covariance": {
+    "T": {
+     "MD": 4.1998165657501084e-15,
+     "MR": 4.002986498427916e-15,
+     "Mnu": 5.570494232492668e-15
+    },
+    "S": {
+     "MD": 2.3675603701935167e-15,
+     "MR": 1.7189387590476959e-15,
+     "Mnu": 2.2984971152146154e-15
+    }
+   },
+   "n_charged_structures": 17
+  },
+  {
+   "id": "A4_L3_k2_NS_k2",
+   "group": "A4",
+   "RL": "3",
+   "kL": 2,
+   "RN": "S",
+   "kN": 2,
+   "kD": 4,
+   "kM": 4,
+   "n_D": 3,
+   "n_M": 4,
+   "P_gCP": 7,
+   "P_complex": 12,
+   "gcp_clean": true,
+   "M_R_invertible": true,
+   "valid": true,
+   "predictive": false,
+   "gcp_D": {
+    "resid": 5.809112812705493e-16,
+    "dim": 3,
+    "clean": true
+   },
+   "gcp_M": {
+    "resid": 6.336514571780149e-16,
+    "dim": 4,
+    "clean": true
+   },
+   "gcp_Mnu_resid": 4.453327480193377e-15,
+   "covariance": {
+    "T": {
+     "MD": 1.666317749690273e-15,
+     "MR": 1.596325914443716e-15,
+     "Mnu": 1.9272638739643307e-15
+    },
+    "S": {
+     "MD": 1.912121790610579e-15,
+     "MR": 3.107918981320167e-15,
+     "Mnu": 2.6242347779531322e-14
+    }
+   },
+   "n_charged_structures": 17
+  },
+  {
+   "id": "A4_L3_k2_N3_k4",
+   "group": "A4",
+   "RL": "3",
+   "kL": 2,
+   "RN": "3",
+   "kN": 4,
+   "kD": 6,
+   "kM": 8,
+   "n_D": 5,
+   "n_M": 5,
+   "P_gCP": 10,
+   "P_complex": 18,
+   "gcp_clean": true,
+   "M_R_invertible": true,
+   "valid": true,
+   "predictive": false,
+   "gcp_D": {
+    "resid": 1.129867594692565e-15,
+    "dim": 5,
+    "clean": true
+   },
+   "gcp_M": {
+    "resid": 2.9893977851998635e-15,
+    "dim": 5,
+    "clean": true
+   },
+   "gcp_Mnu_resid": 2.6795309882857032e-14,
+   "covariance": {
+    "T": {
+     "MD": 8.223010732482461e-15,
+     "MR": 1.3914753642159357e-14,
+     "Mnu": 4.8138132725670585e-15
+    },
+    "S": {
+     "MD": 2.001300962624317e-15,
+     "MR": 4.54083965797292e-15,
+     "Mnu": 1.786455663500781e-14
+    }
+   },
+   "n_charged_structures": 17
+  },
+  {
+   "id": "A4_L3_k2_NS_k4",
+   "group": "A4",
+   "RL": "3",
+   "kL": 2,
+   "RN": "S",
+   "kN": 4,
+   "kD": 6,
+   "kM": 8,
+   "n_D": 6,
+   "n_M": 6,
+   "P_gCP": 12,
+   "P_complex": 22,
+   "gcp_clean": true,
+   "M_R_invertible": true,
+   "valid": true,
+   "predictive": false,
+   "gcp_D": {
+    "resid": 1.0527092055547592e-15,
+    "dim": 6,
+    "clean": true
+   },
+   "gcp_M": {
+    "resid": 3.287696752585938e-15,
+    "dim": 6,
+    "clean": true
+   },
+   "gcp_Mnu_resid": 2.0012975587804825e-14,
+   "covariance": {
+    "T": {
+     "MD": 3.2479793398356504e-15,
+     "MR": 4.033721606131077e-15,
+     "Mnu": 3.637677237351464e-15
+    },
+    "S": {
+     "MD": 1.816088005048208e-15,
+     "MR": 5.988364425572666e-15,
+     "Mnu": 6.021163971844064e-15
+    }
+   },
+   "n_charged_structures": 17
+  },
+  {
+   "id": "A4_L3_k3_N3_k1",
+   "group": "A4",
+   "RL": "3",
+   "kL": 3,
+   "RN": "3",
+   "kN": 1,
+   "kD": 4,
+   "kM": 2,
+   "n_D": 4,
+   "n_M": 1,
+   "P_gCP": 5,
+   "P_complex": 8,
+   "gcp_clean": true,
+   "M_R_invertible": true,
+   "valid": true,
+   "predictive": false,
+   "gcp_D": {
+    "resid": 7.930228858763761e-16,
+    "dim": 4,
+    "clean": true
+   },
+   "gcp_M": {
+    "resid": 3.1388414875730414e-16,
+    "dim": 1,
+    "clean": true
+   },
+   "gcp_Mnu_resid": 1.2390593570110449e-15,
+   "covariance": {
+    "T": {
+     "MD": 2.9775598246742098e-15,
+     "MR": 2.125099691484631e-15,
+     "Mnu": 3.4817490334212763e-15
+    },
+    "S": {
+     "MD": 1.8327457661791463e-15,
+     "MR": 1.221330706781406e-15,
+     "Mnu": 3.050803095052503e-15
+    }
+   },
+   "n_charged_structures": 1
+  },
+  {
+   "id": "A4_L3_k3_NS_k1",
+   "group": "A4",
+   "RL": "3",
+   "kL": 3,
+   "RN": "S",
+   "kN": 1,
+   "kD": 4,
+   "kM": 2,
+   "n_D": 3,
+   "n_M": 0,
+   "P_gCP": null,
+   "P_complex": null,
+   "gcp_clean": false,
+   "M_R_invertible": false,
+   "valid": false,
+   "predictive": null,
+   "gcp_D": null,
+   "gcp_M": null,
+   "gcp_Mnu_resid": null,
+   "covariance": null,
+   "n_charged_structures": 1
+  },
+  {
+   "id": "A4_L3_k3_N3_k3",
+   "group": "A4",
+   "RL": "3",
+   "kL": 3,
+   "RN": "3",
+   "kN": 3,
+   "kD": 6,
+   "kM": 6,
+   "n_D": 5,
+   "n_M": 3,
+   "P_gCP": 8,
+   "P_complex": 14,
+   "gcp_clean": true,
+   "M_R_invertible": true,
+   "valid": true,
+   "predictive": false,
+   "gcp_D": {
+    "resid": 1.129867594692565e-15,
+    "dim": 5,
+    "clean": true
+   },
+   "gcp_M": {
+    "resid": 1.134424694226209e-15,
+    "dim": 3,
+    "clean": true
+   },
+   "gcp_Mnu_resid": 1.0814458059171291e-14,
+   "covariance": {
+    "T": {
+     "MD": 4.83124328807145e-15,
+     "MR": 5.737951824247223e-15,
+     "Mnu": 5.432749148182186e-15
+    },
+    "S": {
+     "MD": 2.4566202848000376e-15,
+     "MR": 2.2156118142565804e-15,
+     "Mnu": 1.2720840147096127e-14
+    }
+   },
+   "n_charged_structures": 1
+  },
+  {
+   "id": "A4_L3_k3_NS_k3",
+   "group": "A4",
+   "RL": "3",
+   "kL": 3,
+   "RN": "S",
+   "kN": 3,
+   "kD": 6,
+   "kM": 6,
+   "n_D": 6,
+   "n_M": 2,
+   "P_gCP": 8,
+   "P_complex": 14,
+   "gcp_clean": true,
+   "M_R_invertible": true,
+   "valid": true,
+   "predictive": false,
+   "gcp_D": {
+    "resid": 1.0527092055547592e-15,
+    "dim": 6,
+    "clean": true
+   },
+   "gcp_M": {
+    "resid": 9.110927396373946e-16,
+    "dim": 2,
+    "clean": true
+   },
+   "gcp_Mnu_resid": 6.5627897149205755e-15,
+   "covariance": {
+    "T": {
+     "MD": 9.746666708739462e-15,
+     "MR": 1.0803647964101799e-14,
+     "Mnu": 7.530164374190757e-15
+    },
+    "S": {
+     "MD": 1.8047785758015225e-15,
+     "MR": 2.979859925310483e-15,
+     "Mnu": 2.9611616702149392e-15
+    }
+   },
+   "n_charged_structures": 1
+  }
+ ],
+ "counts_by_nD_nM_P": {
+  "nD=2,nM=1,P=3": 2,
+  "nD=3,nM=0,P=None": 2,
+  "nD=4,nM=3,P=7": 2,
+  "nD=3,nM=2,P=5": 2,
+  "nD=3,nM=4,P=7": 1,
+  "nD=5,nM=5,P=10": 1,
+  "nD=6,nM=6,P=12": 1,
+  "nD=4,nM=1,P=5": 1,
+  "nD=5,nM=3,P=8": 1,
+  "nD=6,nM=2,P=8": 1
+ },
+ "n_models": 14,
+ "n_valid": 12,
+ "n_gcp_clean_of_valid": 12,
+ "n_predictive": 2,
+ "max_covariance_residual": 2.6242347779531322e-14,
+ "not_implemented": [
+  "N^c singlets with different weights per singlet",
+  "S4",
+  "general X != 1 CP matrices"
+ ],
+ "validation_b": {
+  "model": "arXiv:2012.13390 D5-S2",
+  "tau": [
+   -0.17648,
+   1.12772
+  ],
+  "paper": {
+   "s12": 0.31005,
+   "s13": 0.02237,
+   "s23": 0.56302,
+   "delta": 239.60879999999997,
+   "r": 0.02924
+  },
+  "generator": {
+   "id": "A4_L3_k-1_N3_k1",
+   "n_D": 1,
+   "n_M": 1,
+   "kD": 0,
+   "kM": 2,
+   "cov": {
+    "T": {
+     "MD": 7.735335765758498e-16,
+     "MR": 1.5629417384269049e-15,
+     "Mnu": 3.393255784256539e-15
+    },
+    "S": {
+     "MD": 6.839955988165031e-18,
+     "MR": 9.94602151359489e-16,
+     "Mnu": 2.7943621700445895e-15
+    }
+   }
+  },
+  "MD_vs_P1_resid": 3.3687586690586004e-18,
+  "MR_vs_paperTY2_resid": 4.162389513343131e-16,
+  "charged_rows_in_generator_space": {
+   "k4_l0": {
+    "n_generator": 1,
+    "proj_resid_paper_rows": [
+     5.236859412655009e-16
+    ]
+   },
+   "k6_l1": {
+    "n_generator": 2,
+    "proj_resid_paper_rows": [
+     9.10562804833532e-16,
+     5.816628437453384e-16
+    ]
+   },
+   "k8_l1": {
+    "n_generator": 2,
+    "proj_resid_paper_rows": [
+     2.260654913233e-15,
+     8.971336438876901e-16
+    ]
+   }
+  },
+  "paper_ME_sv_ratios": {
+   "me_mmu": 0.00473690412962488,
+   "mmu_mtau": 0.05856814854413087,
+   "paper": [
+    0.00474,
+    0.05857
+   ]
+  },
+  "direct_paper_ME": {
+   "obs": {
+    "s13": 0.0223683053754115,
+    "s12": 0.3100562504383217,
+    "s23": 0.5630122219954656,
+    "r": 0.029238456430454977,
+    "delta": 239.60905628113653
+   },
+   "max_rel_dev": 7.575434012085935e-05,
+   "ddelta_deg": 0.00025628113655784546
+  },
+  "solver_pole_ratios": {
+   "obs": {
+    "s13": 0.022368348498014348,
+    "s12": 0.3100560822923702,
+    "s23": 0.5629521221777434,
+    "r": 0.029238456430454977,
+    "delta": 239.60955368791616
+   },
+   "max_rel_dev": 0.00012056023277429162,
+   "ddelta_deg": 0.0007536879161875731,
+   "branch": 5
+  },
+  "solver_paper_ratios": {
+   "obs": {
+    "s13": 0.022368305416577833,
+    "s12": 0.3100562502771132,
+    "s23": 0.5630120988290568,
+    "r": 0.029238456430454977,
+    "delta": 239.609057360614
+   },
+   "max_rel_dev": 7.575249987346044e-05,
+   "ddelta_deg": 0.00025736061402881205,
+   "branch": 5
+  },
+  "PASS_direct": true,
+  "PASS_solver_paper_ratios": true,
+  "PASS_solver_pole": true,
+  "PASS_structure": true
+ }
+}

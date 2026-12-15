@@ -1,0 +1,113 @@
+{
+ "frozen_spec": "R02 \u2014 Standard Model consistency reconstruction (anomalies, hypercharge, Yukawa).\n\nFROZEN SPEC (written before running)\nHypothesis: gauge-anomaly cancellation + Yukawa invariance, for one generation of left-handed\n  Weyl fermions with FIXED gauge group SU(3)xSU(2)xU(1) and FIXED representation content,\n  determines hypercharges up to normalisation (possibly discrete branches).\nInputs (all declared, NOT derived): gauge group; rep content Q(3,2), uc(3b,1), dc(3b,1),\n  L(1,2), ec(1,1) [+ optional nuc(1,1)]; Higgs is a doublet (1,2); chirality assignment.\nAssumptions: hypercharges are real numbers (no quantisation assumed); one generation;\n  cubic anomalies via standard Dynkin index / dimension counts.\nPrediction: (a) without Yukawas, anomaly eqs leave >=1 free continuous direction beyond\n  overall scale OR discrete branches; (b) with SM Yukawas, a unique ray up to scale.\nBaseline: SM hypercharges (1/6, -2/3, 1/3, -1/2, 1, [0]).\nControls: the SM point must satisfy every equation (instrument check); a perturbed point\n  must violate them.\nPass: SM verified; solution-set dimension and discrete branches computed exactly (sympy).\nFail: SM point violates an equation (=> instrument bug).\nSearch budget: exact symbolic solve, no scanning. Stopping: when solution sets are listed.\n\nAlso checked: dependence on number of generations n_g, Witten SU(2) anomaly.\n",
+ "SM_control": {
+  "SU3^2 U1": "0",
+  "SU2^2 U1": "0",
+  "grav^2 U1": "0",
+  "U1^3": "0",
+  "yukawa yH=1/2": {
+   "up   Q uc Ht": "-1",
+   "down Q dc H": "1",
+   "lept L ec H": "1"
+  },
+  "yukawa yH=-1/2": {
+   "up   Q uc Ht": "0",
+   "down Q dc H": "0",
+   "lept L ec H": "0"
+  }
+ },
+ "perturbed_control_violations": {
+  "SU3^2 U1": "1/100",
+  "SU2^2 U1": "0",
+  "grav^2 U1": "3/100",
+  "U1^3": "39403/1000000"
+ },
+ "nuc=False, yukawa=False": {
+  "yQ=1/6": [
+   {
+    "yL": "-1/2",
+    "yd": "-2/3",
+    "ye": "1",
+    "yu": "1/3"
+   },
+   {
+    "yL": "-1/2",
+    "yd": "1/3",
+    "ye": "1",
+    "yu": "-2/3"
+   }
+  ],
+  "yQ=0": [
+   {
+    "yL": "0",
+    "yd": "-yu",
+    "ye": "0"
+   }
+  ]
+ },
+ "nuc=False, yukawa=True": {
+  "yQ=1/6": [
+   {
+    "yH": "-1/2",
+    "yL": "-1/2",
+    "yd": "1/3",
+    "ye": "1",
+    "yu": "-2/3"
+   }
+  ],
+  "yQ=0": [
+   {
+    "yH": "0",
+    "yL": "0",
+    "yd": "0",
+    "ye": "0",
+    "yu": "0"
+   }
+  ]
+ },
+ "nuc=True, yukawa=False": {
+  "yQ=1/6": [
+   {
+    "yL": "-1/2",
+    "yd": "-yu - 1/3",
+    "ye": "1/3 - yu",
+    "yn": "yu + 2/3"
+   },
+   {
+    "yL": "-1/2",
+    "yd": "-yu - 1/3",
+    "ye": "yu + 2/3",
+    "yn": "1/3 - yu"
+   }
+  ],
+  "yQ=0": [
+   {
+    "yL": "0",
+    "yd": "-yu",
+    "ye": "-yn"
+   }
+  ]
+ },
+ "nuc=True, yukawa=True": {
+  "yQ=1/6": [
+   {
+    "yH": "yu + 1/6",
+    "yL": "-1/2",
+    "yd": "-yu - 1/3",
+    "ye": "1/3 - yu",
+    "yn": "yu + 2/3"
+   }
+  ],
+  "yQ=0": [
+   {
+    "yH": "yu",
+    "yL": "0",
+    "yd": "-yu",
+    "ye": "-yu",
+    "yn": "yu"
+   }
+  ]
+ },
+ "generation_note": "Anomaly sums are linear in n_g for identical generations; they vanish for any n_g if they vanish for one. Anomaly cancellation does NOT fix n_g.",
+ "witten_SU2": "doublets per generation: Q gives 3, L gives 1 => 4 (even) for any n_g: satisfied."
+}
