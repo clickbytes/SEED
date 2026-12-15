@@ -1,6 +1,6 @@
 # Upper bounds on the sum of neutrino masses: verbatim provenance
 
-Method: each PDF was fetched with `curl -sL https://arxiv.org/pdf/<id>` into `/tmp/claude-1000/s/863136150263/scratchpad/cosmo/<id>/x.pdf` and text-extracted with `pdftotext` (layout mode and per-page mode). Every quoted string was located with a per-page search, and the PDF page index is given. Nothing was taken from memory.
+Method: each PDF was fetched with `curl -sL https://arxiv.org/pdf/<id>` into `<scratch>/cosmo/<id>/x.pdf` and text-extracted with `pdftotext` (layout mode and per-page mode). Every quoted string was located with a per-page search, and the PDF page index is given. Nothing was taken from memory.
 
 Text-layer notes:
 - The sum symbol Σ is extracted as a stray capital "P" glyph. It has been removed from the quotes below, and the quantity is written as mν, as in the papers.

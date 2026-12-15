@@ -17,7 +17,7 @@ Priorities (0–10) are initial engineering judgments, not probabilities or evid
 |---|---:|---|
 | A consistency / mathematical necessity | 9.0 | symbolic anomaly and representation constraints; identify assumptions and remaining solution dimension |
 | B dynamics / UV | 8.5 | RG invariants and reduction equations; independent gravity corrections; no arbitrary H0 rescue |
-| C particle symmetry | 8.5 | reproduce modular A4/S4/A5 neutrino models; count normalization and fit inputs. **Status 2026-12-15:** A4 and S4 done in an imported run, negative with controls ([modular-flavour-phase3.md](modular-flavour-phase3.md), F009, F010); A5 not run; reproduction in this repository pending |
+| C particle symmetry | 8.5 | reproduce modular A4/S4/A5 neutrino models; count normalization and fit inputs. **Status 2026-12-15:** A4 and S4 done in an imported run, negative with controls, reported and pending the import gate ([modular-flavour-phase3.md](modular-flavour-phase3.md), [modular-flavour-results-pending.md](modular-flavour-results-pending.md)); the quark result is quark-only, the lepton-quark link was not tested; FOUNDATION forms stay an open path; A5 not run; reproduction in this repository and the SEED-G dependency audit pending |
 | D geometry / spectra | 7.5 | compare justified operators with matched complexity baselines |
 | E cosmology / selection | 7.5 | test baryogenesis from surviving flavour models; count reheating, washout and heavy masses |
 | F quantum information | 7.0 | reconstruct scoped quantum structures from explicit axioms |
