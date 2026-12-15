@@ -1,0 +1,9 @@
+# SEED-III candidate: minimal static generative description
+
+2026-12-15 · External exploratory research intake. No native claim ID, release, preregistration, or accepted solver is asserted. [Canonical hypothesis and limits](https://github.com/clickbytes/OBJECTIVITY/blob/main/docs/middle-ground.md) · [Raw evidence and replay](https://github.com/clickbytes/HARMONY/tree/main/research/experiments) · [Lab coordination](https://github.com/clickbytes/clickbytes/blob/main/physics/MIDDLE_GROUND_HANDOFF.md).
+
+Treat Ψ₀=P on 3D space as a provisional representation, not a new fundamental constant or replacement of relativity. Compare Ψ candidates (P, stress magnitude, ε, trace, invariants, response, potentials) using identical targets, declared physical units, uncertainty, boundary conditions and decoder complexity. Separate the state map, decoding class and missing information from underlying laws. N-01 identical tensor/different radiation evolution; N-07 nearly indistinguishable normalized pressure profiles with different compactness; N-10 same stress magnitude/opposite E. P-01 topological ordering invariant under increasing mappings; P-04 geometry may survive monotone calibration. Neither produces a universal generative formula. Next: compare predictive error, encoder/decoder information cost and ambiguity on blind outside-family data. No change to frozen FOUNDATION predictions or SEED-G graph statuses; integrate as optional path in [universal research](universal-research.md). Priority 8/10.
+
+## Integration gate
+
+Preserve original findings, nulls and evidence lineage. Imported IDs refer to the dated handoff, not this repo's registry. Native tests/build, allocation of IDs and fresh frozen protocol are pending; do not promote or change existing status until those gates and review pass. No code, generated registers, pins, or release versions changed by this intake.

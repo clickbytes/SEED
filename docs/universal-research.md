@@ -45,3 +45,7 @@ flowchart TD
 Priority sequence: independent-input inventory -> symbolic consistency audit -> modular neutrino reproduction -> held-out observables -> conditional leptogenesis -> cross-sector comparisons. Parallel work on RG and spectral controls is permitted. Preserve old plan nodes and prediction IDs. The isolated agent may use adaptive graph search or a bandit to select experiments, rewarding valid falsification as well as predictions; no policy score is scientific evidence. Do not require a research-boilerplate installation in the isolated workspace.
 
 Completion: distinguish conditional mechanism, partial solution, failed scoped test, awaiting measurement, underdetermined, and resource exhaustion. A universal solution requires an explicit generator, fully accounted inputs, robust cross-sector novel predictions and independent empirical confirmation. Do not infer completion from finite search.
+
+### Related external research intake (2026-12-15)
+
+[Middle Ground / Pressure research note](middle-ground-static-representation.md): exploratory external evidence, constraints, negative results and proposed follow-up; no new native claim or completed gate.
