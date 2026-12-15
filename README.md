@@ -11,6 +11,8 @@
 
 Author: Paweł Potępa (clickbytes).
 
+[Exploratory control](docs/dispersion-control.md) asks which assumptions recover relativistic dispersion from a speed limit.
+
 ## The idea
 
 > Behind the measured constants of physics there may be a short list of inputs, **the SEED**. Below it there may be one condition on the Higgs field at the Planck scale, **the FOUNDATION**, which removes one input and ties the Higgs mass to the top mass. This repository measures what can be measured about both, against random controls, and writes its predictions down before they are tested.
