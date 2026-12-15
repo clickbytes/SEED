@@ -1,0 +1,83 @@
+{
+ "spec": "K2.2c \u2014 Higgs criticality (FOUNDATION forms) with SOURCED inputs only (fix item 10 of FIXLIST.md; replaces the memory-typed inputs of K22/K22b).\nInputs (source: clickbytes/SEED data/pdg-2024/values.md, read 2026-12-06 from PDG 2024): alpha_s(MZ) = 0.1180 \u00b1 0.0009; M_t direct (MC mass) = 172.57 \u00b1 0.29 GeV; M_t pole from cross-section = 172.4 \u00b1 0.7 GeV;\nM_W (no CDF II) = 80.3692 GeV. M_h = 125.20 \u00b1 0.11 GeV (the lab's value, used in SEED iterations 134-164, e.g. experiments/2026-12-07-iter134). Machinery unchanged: R08F linearised (Buttazzo) matching + R08F2 3-loop running.\nFROZEN SPEC (before running): forms (as in SEED docs/foundation.md):\n F1-end: lambda(M_Pl=1.22e19)=0 -> critical M_t at M_h=125.20 (compare SEED E1 170.97 \u00b1 0.48).\n F1+F2-end: lambda=beta=0 at M_Pl -> (Mt*, Mh*) (compare SEED lambda-verdict.md: Mh = 131.97).\n Tangency (lambda=beta=0 at a free scale mu*): 1 net relation; chi2 (1 dof) over (Mt, Mh, alpha_s) with alpha_s either FIXED at 0.1180 or a NUISANCE (prior 0.1180\u00b10.0009), for Mt scenarios:\n   T1 172.57 \u00b1 0.29 (direct, exp only); T2 172.57 \u00b1 hypot(0.29, 0.5) (+0.5 GeV MC-vs-pole definition, SEED uncertainty-sources kind 2); T3 172.4 \u00b1 0.7 (pole from cross-section).\n Report chi2_min, mu*, alpha_s at the minimum, Mt* and Mh*. Viability (frozen, as K22b): chi2 <= 9 (1 dof). Numbers are reported as a function of the scenario; no single verdict.\n",
+ "F1_end_critical_Mt": 170.97329877321457,
+ "F1F2_end_pair": {
+  "Mt": 174.2068759130173,
+  "Mh": 132.0316038280467,
+  "ok": true
+ },
+ "tangency": [
+  {
+   "scenario": "T1",
+   "alpha_s_mode": "fixed",
+   "Mt": 172.57,
+   "sMt": 0.29,
+   "chi2_min": 30.585311766820293,
+   "mu_star": 4.991229473838476e+17,
+   "alpha_s": 0.118,
+   "Mt_star": 170.99363001769007,
+   "Mh_star": 125.3120619107269,
+   "viable": false
+  },
+  {
+   "scenario": "T1",
+   "alpha_s_mode": "nuis",
+   "Mt": 172.57,
+   "sMt": 0.29,
+   "chi2_min": 12.566609052684338,
+   "mu_star": 2.989364147591047e+17,
+   "alpha_s": 0.12044787756545822,
+   "Mt_star": 171.92211672316205,
+   "Mh_star": 125.24638746465925,
+   "viable": false
+  },
+  {
+   "scenario": "T2",
+   "alpha_s_mode": "fixed",
+   "Mt": 172.57,
+   "sMt": 0.578013840664737,
+   "chi2_min": 7.8997121036207645,
+   "mu_star": 4.798170462725894e+17,
+   "alpha_s": 0.118,
+   "Mt_star": 170.95255655162651,
+   "Mh_star": 125.22896824589135,
+   "viable": true
+  },
+  {
+   "scenario": "T2",
+   "alpha_s_mode": "nuis",
+   "Mt": 172.57,
+   "sMt": 0.578013840664737,
+   "chi2_min": 5.76380040390938,
+   "mu_star": 3.829373804976403e+17,
+   "alpha_s": 0.11912320907164123,
+   "Mt_star": 171.3897889322573,
+   "Mh_star": 125.22120624683728,
+   "viable": true
+  },
+  {
+   "scenario": "T3",
+   "alpha_s_mode": "fixed",
+   "Mt": 172.4,
+   "sMt": 0.7,
+   "chi2_min": 4.334576705891614,
+   "mu_star": 4.7726755368122515e+17,
+   "alpha_s": 0.118,
+   "Mt_star": 170.94700646416607,
+   "Mh_star": 125.21774557637383,
+   "viable": true
+  },
+  {
+   "scenario": "T3",
+   "alpha_s_mode": "nuis",
+   "Mt": 172.4,
+   "sMt": 0.7,
+   "chi2_min": 3.458190078946761,
+   "mu_star": 4.1059494582169594e+17,
+   "alpha_s": 0.11875238726371845,
+   "Mt_star": 171.2407285903894,
+   "Mh_star": 125.21419121934821,
+   "viable": true
+  }
+ ]
+}

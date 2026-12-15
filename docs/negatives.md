@@ -181,13 +181,13 @@ No second independent source with units or Lagrangians: Wikidata has 13 statemen
 
 - **Counting how many inputs sit near special values does not test "nature near critical points"** (closed by citation). The null needs a measure on parameter space, which the authors of the mechanism say cannot be assigned, and the prior sets the verdict: θ_QCD below 10⁻¹⁰ has p = 3 × 10⁻¹¹ under a uniform prior and 0.49 under a log-uniform one. The census was not run; the lead's testable form is row E13.
 
-## 2026-12-15: modular flavour and linked constants (imported run; see [modular-flavour-phase3.md](modular-flavour-phase3.md))
+## 2026-12-15: modular flavour and linked constants (imported run, corrected after review; see [modular-flavour-phase3.md](modular-flavour-phase3.md))
 
 | When | Claim tested | Outcome | Why it matters |
 |---|---|---|---|
 | phase 3, D1 stages 1-2 | the modulus tau alone (A4/S4 Weinberg, 19 models, 14 distinct) fits the five neutrino observables | no: 0 survivors, minimum chi2 274, sin²θ12 near 0.49 | the rigid grammar is closed |
 | phase 3, D1 stages 3, 4, 4b | a generalised-CP (P = 4) or see-saw (P = 3) modular model fitting NuFIT 6.0 is evidence for the grammar | no: 24 of 24 and 22 of 34 combinations fit, and 10 of 10 and 7 of 10 random targets are fitted too | fit is not evidence at these parameter counts |
-| phase 3, K13 | one modulus shared by the quark rows reproduces masses and CKM (single-coupling rows) | no: 0 of 599 pairs, best chi2 5224 | the lepton-quark link needs more parameters than it explains |
-| phase 3, K22 | Higgs criticality from asymptotic safety at the natural scale M_Pl | no: 29 sigma; with a free transition scale (4e17 GeV) and alpha_s nuisance chi2 3.4 to 8.8 (1 dof), depending on the top-mass input | not predicted; the free scale is the whole freedom |
+| phase 3, K13 | a single modulus fitted to the four CKM numbers, with quark mass ratios imposed, reproduces the CKM matrix from single-coupling census rows (quark-only closure; [results page](modular-flavour-results-pending.md)) | no: 0 of 599 pairs, best chi2 5224; convention checked on Model B of 2012.13390 (3.5e-4) | single-coupling rows are too rigid for the CKM; the lepton-quark link through a common tau was not tested |
+| phase 3, K22c | the SM-only FOUNDATION forms (F1+F2 at M_Pl; tangency at a free scale) with sourced inputs | F1+F2-end: Mh 132.03 against lambda-verdict 131.97 (4.4 sigma; the earlier "29 sigma" used the experimental Mh error only and is withdrawn); tangency at 4.8e17 GeV: chi2 (1 dof) 3.5 to 30.6 depending on the top-mass reading | the row is scoped to these FOUNDATION forms; FOUNDATION stays an open, input-dependent path (DESSERT P7); tangency is 1 net relation |
 | phase 3, N05b | one common correction factor explains the GUT relations b/tau, s/mu, d/e | weak: p between 0.15% and 10% depending on the null window; post hoc | a hint list entry only |
 | phase 3, review | claim of a cluster at δ about 208 in the gCP survivors; "the quark grammar is not too flexible" | **withdrawn**: duplicate models and a circular target; the control used the real tiny CKM errors | two sentences that looked like results |

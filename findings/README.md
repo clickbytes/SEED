@@ -18,8 +18,6 @@ Everything else stays in `docs/iterations/` and `experiments/probes.md`. A findi
 | [F007](F007-simple-structural-symmetries.md) | Exchange symmetry (21 vs about 9) and power-law scaling (92 vs 85 formulas; exponents 95% in {1, -1, 2, -2}) of formulas, above a strong shuffled baseline; with the authors' units (iteration 99): exchange 23 vs 9.9, scaling beyond units 39 vs 30.5 | positive, weak; second source (iteration 122) undecided: three tests under their power threshold | known to physicists; the measurement of their share is new |
 | [F008](F008-pi-is-geometry-cycle-or-normalisation.md) | pi in formulas is sphere/circle, cycle or Gaussian normalisation: rules written first explain 51% of 69 nodes; coefficient tied to its companion (p < 0.0001); h = 2 pi hbar removes every pi from 11 of 14; with the authors' units (iteration 99): 56% of 41 nodes, p = 0.0019 | positive, controlled; known physics | known (Gauss's law, angular frequency); the count is new |
 | [F004](F004-shared-forms-are-domain-specific.md) | The functional forms of physics laws are more domain-specific than chance; the cross-domain count carries no information | negative | new for this corpus |
-| [F009](F009-modular-flavour-grammars-fit-anything.md) | Minimal A4/S4 modular lepton grammars with P = 3 or 4 fit NuFIT 6.0 and also fit 7 of 10 and 10 of 10 random targets; with the modulus alone they fail (chi2 274) | negative, with a null | new as a calibrated negative; imported, not reproduced here |
-| [F010](F010-quark-tau-link-fails.md) | One modulus shared by the quark rows (single-coupling rows) cannot reproduce the quark masses and CKM: 0 of 599 pairs, best chi2 5224 | negative | new for this grammar; imported, not reproduced here |
 
 ## Note (iteration 46)
 

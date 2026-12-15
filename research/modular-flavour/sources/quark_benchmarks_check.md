@@ -1,6 +1,6 @@
 # Independent check of sources/quark_benchmarks.md
 
-Method: downloaded arXiv:2409.15823 and arXiv:2012.13390 (PDFs) into /tmp/claude-1000/s/863136150263/scratchpad/qb2/, extracted with pdftotext -layout, and checked each value against 130 dpi page renders (pdftoppm). PDF page numbers below are PDF indices. The source file was read only after the paper values were extracted, and each value was compared field by field.
+Method: downloaded arXiv:2409.15823 and arXiv:2012.13390 (PDFs) into <scratch>/qb2/, extracted with pdftotext -layout, and checked each value against 130 dpi page renders (pdftoppm). PDF page numbers below are PDF indices. The source file was read only after the paper values were extracted, and each value was compared field by field.
 
 Result: 37 MATCH, 0 MISMATCH, 0 NOT FOUND (file-coverage sense: every requested paper field appears in the file).
 

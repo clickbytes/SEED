@@ -1,0 +1,598 @@
+{
+ "spec": "K1.3b -- (1,2) do the earlier A4 weight-2 bounds apply to K13's grammar? (3) convention check of K13's CKM extraction on a published point.\nFROZEN SPEC (before running; 2026-12-15).\n(1) Bounds are quoted verbatim (README.md / PLAN-RESULTS.md of a4-composite-seed, line numbers recorded in the JSON) and their stated domain is recorded.\n(2) Applicability test, mechanical: a bound applies to a K13 structure only if (a) all three rows are the weight-2 triplet (k_i=2, n_i=1, cyclic permutations of Y^(2)_3 => equal row norms t, |G_ij|=|z|),\n    (b) rows (e^c / u^c / d^c side) carry the suppression D, and (c) D has the stated form (s,1,1) or (s,s,1) [mass-ratio bounds], or suppression acts on the LEFT (L/Q) index [|V_cb| bound].\n    Numerical sanity: sigma_max^2<=1.5t, sigma_mid^2>=0.75t, |z|<=t/2 are checked for bare weight-2 K13 rows on random tau; K13's solved row weights on its 5 best pairs are\n    compared with the (s,s,1)/(s,1,1) forms. Verdict is reported, not tuned. Bounds \"explain the closure\" only if they exclude the CKM targets for the K13 pairs; otherwise 'no'.\n(3) Convention check. Model A of 2409.15823 is a 2O model with Q=2+1' (doublet+singlet) and u^c in 2^ : NOT representable in census_modular (A4/S4 only, Q triplet) -> deviation, disclosed.\n    Substitute: Model B of 2012.13390 (Yao-Lu-Ding, A4, Q_L~3, rows u^c,c^c,t^c,d^c,s^c,b^c, weights 2,4,6,4,6,8 => exactly the census A4 L=3 grammar, except n=2 rows for t^c,s^c,b^c),\n    unified best fit Eq.(68) (sources/quark_benchmarks.md) and predictions Eq.(69). Rows built from Table 2 of the paper (l=0: (Y1,Y3,Y2) ordering, l=1: (Y3,Y2,Y1)), forms Eqs.(16)-(18), Y_i from modular_a4.Y_eta (same basis).\n    CKM with K13's convention: U_x = eigenvectors of M^dag M (L-space/right singular vectors; = D1.charged_branches H), V=U_u^dag U_d, observables via K13.ckm_obs. Also (i) feed the paper's rows and ratios through K13's\n    branch solver and take the min chi2 over all branch pairs vs Eq.(69) angles. Alternatives tested only if the main convention fails: left singular vectors, conj, transpose.\n    PASS: theta12,theta13,theta23 each within 2% of Eq.(69) values (0.22719,0.00350,0.03988) and delta within 5 deg of 0.38850*pi (=69.93 deg). Mass ratios reported (preflight on the matrix reconstruction; 2% not required).\n    If a convention bug is found: rerun K13 grid for top 20 pairs with the corrected convention only.\nNo criterion changes after seeing results.\n",
+ "bounds_verbatim": {
+  "README.md:9": "A first iteration of an independent study of a seed with a discrete part and a common continuous scale. I take matrices `Y_f = a_f D_f C_f` for the sectors `f = e, d, u`. Each `a_f` is a separate normalisation, `C_f` is the circulant matrix of stage III, and `D_f` multiplies its rows by positive weights. I even allow different `C_f` in the separate sectors. The constraints concern singular values, so they do not depend on `a_f` or on the order of rows. The model is here a condition on the matrices at one common scale, in the MS-bar scheme.",
+  "README.md:13": "Let `G = C C\u2020`, and let `t > 0` be the common squared norm of the rows of `C`. The diagonal elements of `G` are `t`, and the off-diagonal elements have a common modulus `|z|`. From the degree-two identity for modular forms of weight 2 and the triangle inequality for the Fourier spectrum, `\u03c3_max(C)^2 \u2264 tr(G)/2 = 3t/2`. I use the convention `\u03c3_max \u2265 \u03c3_mid \u2265 \u03c3_min`. This carries over to two further inequalities:",
+  "README.md:18": "**One suppressed row, `D = diag(s,1,1)`, `0 < s \u2264 1`.** The block of the two other rows of `D G D` has smallest eigenvalue `t \u2212 |z| \u2265 t/2`. Eigenvalue interlacing gives `\u03c3_mid(D C)^2 \u2265 t/2`. At the same time `\u03c3_max(D C)^2 \u2264 3t/2`. Hence `r = \u03c3_mid/\u03c3_max \u2265 1/\u221a3 \u2248 0.577`.",
+  "README.md:20": "**Two suppressed rows, `D = diag(s,s,1)`.** The inequality for singular values of a product gives `\u03c3_mid(D C)^2 \u2265 s\u00b2 \u03c3_mid(C)^2 \u2265 3s\u00b2t/4`. The largest singular value still satisfies `\u03c3_max(D C)^2 \u2264 3t/2`. For the upper bound on the ratio, interlacing with the block of the two suppressed rows gives `\u03c3_mid(D C)^2 \u2264 s\u00b2(t + |z|) \u2264 3s\u00b2t/2`, and the unsuppressed row gives `\u03c3_max(D C)^2 \u2265 t`. Together:",
+  "README.md:22": "`s/\u221a2 \u2264 r \u2264 s\u221a(3/2)`.",
+  "README.md:24": "With a common `s`, the ratio of the largest `r` of the three sectors to the smallest cannot exceed `\u221a3 \u2248 1.732`. This constraint also covers models that first choose `s` from a discrete catalogue labelled by an integer.",
+  "README.md:58": "where `K = |det C|/t^(3/2)` is common and cancels in the ratio `P_d/P_e`. Rank three follows here from the positive observed couplings. The function `x\u00b2/(1 + 2x\u00b2)^(3/2)` increases on `(0, 1]`, so the earlier intervals for `x_f` give the upper bound `P_d/P_e \u2264 0.306536` at `M_Z`. The data give `1.083148`. This rejects a common shape `C` even with two freely chosen suppressions. In particular both power assignments of the table still need separate shapes `C_f` or another mechanism for building the matrices. The comparison concerns central values at `M_Z`. The version with different shapes and its effect on CKM remains open.",
+  "README.md:85": "I check a separate prediction under the assumption that the suppressions act on left-handed fields in a common basis of both quark sectors. The shapes C_u and C_d and the positions of the unsuppressed rows may differ. After dividing the Gram matrix by t, its block of the two suppressed rows B has norm \u2264 1.5x\u00b2, the element in the distinguished row is 1, and the vector coupling the blocks w has norm \u2264 x/\u221a2, because |z| \u2264 t/2. The largest eigenvalue L \u2265 1. For the eigenvector of the heavy state (v, b) we have (L \u2212 B)v = wb. Hence the tangent of the angle \u03b8 with the distinguished axis is \u2016v\u2016/|b| \u2264 x/[\u221a2(1 \u2212 1.5x\u00b2)] in the range of x studied.",
+  "README.md:87": "With a common axis the angle between the top and bottom states does not exceed \u03b8_u + \u03b8_d, so |V_cb| \u2264 sin(\u03b8_u + \u03b8_d). With orthogonal axes |V_tb| \u2264 sin(\u03b8_u + \u03b8_d). The upper bound from the masses is 0.012984 centrally, 0.013233 after widening to the \u00b11\u03c3 envelope. The data give |V_cb| = 0.04193 and |V_tb| = 0.99911. With the condition imposed at M_Z both orientations fail, regardless of how the x_f are generated. The result needs a choice of chirality. For right-handed weights, or with an extra relative rotation of the left-handed sectors, a separate computation is needed. Reproduction: `python -B mixing_check.py`. The angle data come from equation (5) of [Antusch, Hinze and Saad](https://arxiv.org/html/2510.01312v2)."
+ },
+ "structures_total": 43,
+ "structures_all_rows_weight2": {
+  "A4_3_k1": [
+   "A4_L3_k1_E[1:1,1':1,1'':1]"
+  ],
+  "A4_3_k2": [
+   "A4_L3_k2_E[1:0,1':0,1'':0]"
+  ]
+ },
+ "bare_weight2_bound_checks": {
+  "A4_L3_k1_E[1:1,1':1,1'':1]": {
+   "rows_equal_norm": true,
+   "off_equal": true,
+   "smax2_le_1p5t": true,
+   "smid2_ge_0p75t": true,
+   "z_le_t_over_2": true
+  },
+  "A4_L3_k2_E[1:0,1':0,1'':0]": {
+   "rows_equal_norm": true,
+   "off_equal": true,
+   "smax2_le_1p5t": true,
+   "smid2_ge_0p75t": true,
+   "z_le_t_over_2": true
+  }
+ },
+ "k13_best5": [
+  {
+   "up": "A4_L3_k1_E[1:1,1':3,1'':1]",
+   "down": "A4_L3_k1_E[1:3,1':1,1':3]",
+   "chi2": 5224.493884242078,
+   "tau": [
+    0.43220338983050843,
+    1.8962200364402269
+   ],
+   "obs": [
+    0.2270405633512025,
+    0.0003253495992962773,
+    0.0014106169725687102,
+    0.008159293835366989
+   ],
+   "up_weights": [
+    2,
+    4,
+    2
+   ],
+   "down_weights": [
+    4,
+    2,
+    4
+   ],
+   "all_weight2_up": false,
+   "all_weight2_down": false,
+   "row_weights_sorted_u": [
+    [
+     3.663045291649547e-06,
+     0.0018805487095817852,
+     1.0
+    ],
+    [
+     3.656375885790268e-06,
+     0.0018839790030615211,
+     1.0
+    ],
+    [
+     5.490537555047531e-06,
+     0.004225029331205021,
+     1.0
+    ],
+    [
+     8.238896683286194e-06,
+     0.0028156296277748677,
+     1.0
+    ],
+    [
+     8.238896626296646e-06,
+     0.002815629647251415,
+     1.0
+    ],
+    [
+     5.480540746575509e-06,
+     0.004232736201839885,
+     1.0
+    ]
+   ],
+   "row_weights_sorted_d": [
+    [
+     0.0009308380193368431,
+     0.12223599118298409,
+     1.0
+    ],
+    [
+     0.006156459578648514,
+     0.01830851813159464,
+     1.0
+    ],
+    [
+     0.0006210173178084334,
+     0.054406618900077586,
+     1.0
+    ],
+    [
+     0.002745653991815335,
+     0.012190453996922184,
+     1.0
+    ],
+    [
+     0.004226653849092301,
+     0.026725901033758985,
+     1.0
+    ],
+    [
+     0.006322829976135395,
+     0.01786562884123757,
+     1.0
+    ]
+   ]
+  },
+  {
+   "up": "A4_L3_k2_E[1:0,1':2,1'':0]",
+   "down": "A4_L3_k2_E[1:2,1':0,1':2]",
+   "chi2": 5224.493884242078,
+   "tau": [
+    0.43220338983050843,
+    1.8962200364402269
+   ],
+   "obs": [
+    0.2270405633512025,
+    0.0003253495992962773,
+    0.0014106169725687102,
+    0.008159293835366989
+   ],
+   "up_weights": [
+    2,
+    4,
+    2
+   ],
+   "down_weights": [
+    4,
+    2,
+    4
+   ],
+   "all_weight2_up": false,
+   "all_weight2_down": false,
+   "row_weights_sorted_u": [
+    [
+     3.663045291649547e-06,
+     0.0018805487095817852,
+     1.0
+    ],
+    [
+     3.656375885790268e-06,
+     0.0018839790030615211,
+     1.0
+    ],
+    [
+     5.490537555047531e-06,
+     0.004225029331205021,
+     1.0
+    ],
+    [
+     8.238896683286194e-06,
+     0.0028156296277748677,
+     1.0
+    ],
+    [
+     8.238896626296646e-06,
+     0.002815629647251415,
+     1.0
+    ],
+    [
+     5.480540746575509e-06,
+     0.004232736201839885,
+     1.0
+    ]
+   ],
+   "row_weights_sorted_d": [
+    [
+     0.0009308380193368431,
+     0.12223599118298409,
+     1.0
+    ],
+    [
+     0.006156459578648514,
+     0.01830851813159464,
+     1.0
+    ],
+    [
+     0.0006210173178084334,
+     0.054406618900077586,
+     1.0
+    ],
+    [
+     0.002745653991815335,
+     0.012190453996922184,
+     1.0
+    ],
+    [
+     0.004226653849092301,
+     0.026725901033758985,
+     1.0
+    ],
+    [
+     0.006322829976135395,
+     0.01786562884123757,
+     1.0
+    ]
+   ]
+  },
+  {
+   "up": "A4_L3_k1_E[1:1,1':1,1'':3]",
+   "down": "A4_L3_k1_E[1':3,1'':1,1'':3]",
+   "chi2": 5224.493884268189,
+   "tau": [
+    0.43220338983050843,
+    1.8962200364402269
+   ],
+   "obs": [
+    0.22704056335440484,
+    0.00032534959930080533,
+    0.0014106169725672383,
+    0.008159291585840472
+   ],
+   "up_weights": [
+    2,
+    2,
+    4
+   ],
+   "down_weights": [
+    4,
+    2,
+    4
+   ],
+   "all_weight2_up": false,
+   "all_weight2_down": false,
+   "row_weights_sorted_u": [
+    [
+     5.480540746575492e-06,
+     0.002821824134559935,
+     1.0
+    ],
+    [
+     5.49259775086443e-06,
+     0.002815629647251417,
+     1.0
+    ],
+    [
+     5.484563828685401e-06,
+     0.0028259685045922776,
+     1.0
+    ],
+    [
+     5.49456793747433e-06,
+     0.0028208230643726683,
+     1.0
+    ],
+    [
+     5.490537555047533e-06,
+     0.0028166862208033505,
+     1.0
+    ],
+    [
+     5.492597788857467e-06,
+     0.0028156296277748677,
+     1.0
+    ]
+   ],
+   "row_weights_sorted_d": [
+    [
+     0.0013962570290052612,
+     0.08149066078865658,
+     1.0
+    ],
+    [
+     0.004104306385765695,
+     0.02746277719739194,
+     1.0
+    ],
+    [
+     0.0013972889650689694,
+     0.08160992835011663,
+     1.0
+    ],
+    [
+     0.0041184809877230074,
+     0.02742852149307485,
+     1.0
+    ],
+    [
+     0.002817769232728208,
+     0.011878178237226257,
+     1.0
+    ],
+    [
+     0.0028101466560601896,
+     0.011910419227491722,
+     1.0
+    ]
+   ]
+  },
+  {
+   "up": "A4_L3_k2_E[1:0,1':0,1'':2]",
+   "down": "A4_L3_k2_E[1':2,1'':0,1'':2]",
+   "chi2": 5224.493884268189,
+   "tau": [
+    0.43220338983050843,
+    1.8962200364402269
+   ],
+   "obs": [
+    0.22704056335440484,
+    0.00032534959930080533,
+    0.0014106169725672383,
+    0.008159291585840472
+   ],
+   "up_weights": [
+    2,
+    2,
+    4
+   ],
+   "down_weights": [
+    4,
+    2,
+    4
+   ],
+   "all_weight2_up": false,
+   "all_weight2_down": false,
+   "row_weights_sorted_u": [
+    [
+     5.480540746575492e-06,
+     0.002821824134559935,
+     1.0
+    ],
+    [
+     5.49259775086443e-06,
+     0.002815629647251417,
+     1.0
+    ],
+    [
+     5.484563828685401e-06,
+     0.0028259685045922776,
+     1.0
+    ],
+    [
+     5.49456793747433e-06,
+     0.0028208230643726683,
+     1.0
+    ],
+    [
+     5.490537555047533e-06,
+     0.0028166862208033505,
+     1.0
+    ],
+    [
+     5.492597788857467e-06,
+     0.0028156296277748677,
+     1.0
+    ]
+   ],
+   "row_weights_sorted_d": [
+    [
+     0.0013962570290052612,
+     0.08149066078865658,
+     1.0
+    ],
+    [
+     0.004104306385765695,
+     0.02746277719739194,
+     1.0
+    ],
+    [
+     0.0013972889650689694,
+     0.08160992835011663,
+     1.0
+    ],
+    [
+     0.0041184809877230074,
+     0.02742852149307485,
+     1.0
+    ],
+    [
+     0.002817769232728208,
+     0.011878178237226257,
+     1.0
+    ],
+    [
+     0.0028101466560601896,
+     0.011910419227491722,
+     1.0
+    ]
+   ]
+  },
+  {
+   "up": "A4_L3_k1_E[1:3,1':1,1'':1]",
+   "down": "A4_L3_k1_E[1:1,1:3,1'':3]",
+   "chi2": 5224.493884401742,
+   "tau": [
+    0.43220338983050843,
+    1.8962200364402269
+   ],
+   "obs": [
+    0.22704056335171086,
+    0.0003253495992969682,
+    0.001410616972568296,
+    0.008159282613552619
+   ],
+   "up_weights": [
+    4,
+    2,
+    2
+   ],
+   "down_weights": [
+    2,
+    4,
+    4
+   ],
+   "all_weight2_up": false,
+   "all_weight2_down": false,
+   "row_weights_sorted_u": [
+    [
+     5.4925977888574605e-06,
+     0.0028156296277748686,
+     1.0
+    ],
+    [
+     5.490537555047524e-06,
+     0.0028166862208033523,
+     1.0
+    ],
+    [
+     5.492597750864439e-06,
+     0.0028156296472514166,
+     1.0
+    ],
+    [
+     5.480540746575513e-06,
+     0.0028218241345599276,
+     1.0
+    ],
+    [
+     5.484563828685402e-06,
+     0.002825968504592274,
+     1.0
+    ],
+    [
+     5.494567937474325e-06,
+     0.0028208230643726683,
+     1.0
+    ]
+   ],
+   "row_weights_sorted_d": [
+    [
+     0.0041184809877230005,
+     0.018285680995383264,
+     1.0
+    ],
+    [
+     0.0009315259767126474,
+     0.08160992835011655,
+     1.0
+    ],
+    [
+     0.004226653849092308,
+     0.017817267355839352,
+     1.0
+    ],
+    [
+     0.004215219984090277,
+     0.01786562884123757,
+     1.0
+    ],
+    [
+     0.00410430638576569,
+     0.01830851813159465,
+     1.0
+    ],
+    [
+     0.0009308380193368423,
+     0.08149066078865645,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "applicability_verdict": "see reply; mass-ratio bounds: only the all-weight-2, D=(s,s,1)/(s,1,1) subclass; |V_cb| bound: assumes suppression on the LEFT index (README.md:85,87), K13 suppresses the e^c-row index.",
+ "modelB_paper": {
+  "t12": 0.22719,
+  "t13": 0.0035,
+  "t23": 0.03988,
+  "delta_deg": 69.93,
+  "mu_mc": 0.00166,
+  "mc_mt": 0.00289,
+  "md_ms": 0.04605,
+  "ms_mb": 0.01837
+ },
+ "modelB_mass_ratios_built": {
+  "mu_mc": 0.0016591799694302173,
+  "mc_mt": 0.0028866312556485203,
+  "md_ms": 0.04604608922111688,
+  "ms_mb": 0.018371230158722718
+ },
+ "conventions": {
+  "K13 (right sv of M, V=Uu^dag Ud)": {
+   "t12": 0.22718712372382435,
+   "t13": 0.0035012147912115705,
+   "t23": 0.03988301556650118,
+   "delta_deg": 69.92939437951176,
+   "rel_dev": [
+    1.2660223494220801e-05,
+    0.0003470832033058979,
+    7.561601056127465e-05
+   ],
+   "ddelta_deg": 0.0006056204882440852,
+   "PASS": true
+  },
+  "left sv of M": {
+   "t12": 0.19670575240432467,
+   "t13": 0.0006373939225139089,
+   "t23": 1.253018534138583,
+   "delta_deg": 203.42834247026244,
+   "rel_dev": [
+    0.13417953077017186,
+    0.8178874507103118,
+    30.419722521027662
+   ],
+   "ddelta_deg": 133.4983424702624,
+   "PASS": false
+  },
+  "conj(M), right sv": {
+   "t12": 0.22718712372382435,
+   "t13": 0.0035012147912115705,
+   "t23": 0.03988301556650118,
+   "delta_deg": 290.07060562048827,
+   "rel_dev": [
+    1.2660223494220801e-05,
+    0.0003470832033058979,
+    7.561601056127465e-05
+   ],
+   "ddelta_deg": 139.85939437951174,
+   "PASS": false
+  },
+  "M^T, right sv": {
+   "t12": 0.19670575240432467,
+   "t13": 0.0006373939225139089,
+   "t23": 1.253018534138583,
+   "delta_deg": 156.57165752973756,
+   "rel_dev": [
+    0.13417953077017186,
+    0.8178874507103118,
+    30.419722521027662
+   ],
+   "ddelta_deg": 86.64165752973759,
+   "PASS": false
+  },
+  "M^T, left sv": {
+   "t12": 0.22718712372382435,
+   "t13": 0.0035012147912115705,
+   "t23": 0.03988301556650118,
+   "delta_deg": 290.07060562048827,
+   "rel_dev": [
+    1.2660223494220801e-05,
+    0.0003470832033058979,
+    7.561601056127465e-05
+   ],
+   "ddelta_deg": 139.85939437951174,
+   "PASS": false
+  }
+ },
+ "k13_branch_solver_on_paper_rows": {
+  "n_branches": [
+   6,
+   4
+  ],
+  "min_chi2_vs_paper": 0.0001944339171382946,
+  "obs": [
+   0.22718549169327956,
+   0.003501433624331174,
+   0.03988333974222057,
+   69.92814035274918
+  ],
+  "branches": [
+   5,
+   8
+  ]
+ },
+ "bug_found": false
+}

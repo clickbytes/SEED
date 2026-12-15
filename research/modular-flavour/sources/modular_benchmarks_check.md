@@ -1,6 +1,6 @@
 # Independent check of modular_benchmarks.md
 
-Method: both PDFs re-downloaded from arXiv (2012.13390, 1812.02158) into /tmp/claude-1000/s/863136150263/scratchpad/bench2/ and re-extracted with pdftotext -layout. Table 3 of 2012.13390 (p. 11) was rendered at 300 dpi and read visually because its text layer was garbled. Table 6 and Table 7 of 2012.13390 and eqs. (3.7), (3.11), (3.12) of 1812.02158 had clean text layers and were read from the text.
+Method: both PDFs re-downloaded from arXiv (2012.13390, 1812.02158) into <scratch>/bench2/ and re-extracted with pdftotext -layout. Table 3 of 2012.13390 (p. 11) was rendered at 300 dpi and read visually because its text layer was garbled. Table 6 and Table 7 of 2012.13390 and eqs. (3.7), (3.11), (3.12) of 1812.02158 had clean text layers and were read from the text.
 
 Scope: the fields requested (tau best fit, neutrino coupling ratios, sin^2 theta12/13/23, delta_CP/pi, charged-lepton model label with e^c weights) for the five models C-kY2, C-kY4, D-W1, D-W2, D-W3. Other numbers in the file were spot-checked and also agree with the paper, but they are not counted below.
 

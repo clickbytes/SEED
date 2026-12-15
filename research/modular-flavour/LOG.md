@@ -87,3 +87,4 @@ Decision recorded in STATE.json['decision_2026_12_14'] (analysis given to owner)
 - D1 stage4 see-saw P=3: 19/34 combos fit, neg frac 0.7 -> fits not evidence; pos control 2/4 (search-limited for kL=2 block); archived predictions: IO Sum 0.113 mbb 48 meV.
 - FINAL.md + PROGRESS.md phase 3 conclusions written.
 - stage4b rescan: 3 more combos pass (22/34); verdict unchanged.
+- 2026-12-15: knowledge exported as PRs (not merged): clickbytes/SEED#199 (import + F009/F010), clickbytes/dessert#7, clickbytes/clickbytes#55. SEED-G untouched.
