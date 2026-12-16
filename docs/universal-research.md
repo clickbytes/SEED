@@ -49,3 +49,7 @@ Completion: distinguish conditional mechanism, partial solution, failed scoped t
 ### Related external research intake (2026-12-15)
 
 [Middle Ground / Pressure research note](middle-ground-static-representation.md): exploratory external evidence, constraints, negative results and proposed follow-up; no new native claim or completed gate.
+
+### Cross-cutting PSS branch (2026-12-16; proposed)
+
+[Physical Sector Separation](physical-sector-separation.md) specifies PSS-01–09: inventory distinct information roles, audit the original parameter basis, compare one-root/multiple-root/hierarchical generators and test held-out predictions with full decoder cost. This is not a change to existing sealed predictions, live node statuses or FOUNDATION. No experiment is completed by this addition.
