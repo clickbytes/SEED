@@ -228,7 +228,3 @@ The corpora are finite and textbook-oriented, and several formulas may encode on
 Public domain. Everything written for this project (text, data and code) is dedicated to the public domain under [CC0 1.0](LICENSE): no rights are claimed, and anyone may copy, change and use it for any purpose without asking. Third-party material keeps its own licence; it is listed in [`CREDITS.md`](CREDITS.md) and marked file by file in [`REUSE.toml`](REUSE.toml).
 
 If you think I deserve a contribution, please put my name somewhere in credits list. That should warm my heart <3
-
-## Related research proposal
-
-[Material time — dimensionless clock sensitivities](docs/material-time.md) describes the proposed comparison and its limits.
